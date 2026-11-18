@@ -46,3 +46,5 @@ Số từ ở từng Stage, số từ đã học xong, số ngày học liên ti
 ## Ngoài phạm vi 1.0
 
 Tài khoản · database server · AI · mức kỹ lưỡng · ngữ pháp, đọc, viết, nói · app điện thoại · bảng xếp hạng.
+
+Sau 1.0: mở rộng sang phrasal verb, collocation, cụm nối ý, thành ngữ.
