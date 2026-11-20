@@ -13,8 +13,17 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 - Tự chọn từ và tự soạn nội dung. Bản 1.0 có khoảng **4000 từ**.
 - Mỗi từ có: từ, IPA, từ loại, nghĩa tiếng Việt, 1 câu ví dụ (Anh + Việt), band.
-- Chia theo band: 3.0–5.0 / 6.0–6.5 / 7.0+.
+- Chia theo 5 band: 3.0–3.5 / 4.0–4.5 / 5.0 / 6.0–6.5 / 7.0+.
 - Nghĩa và câu ví dụ tự viết, không chép nguyên văn từ điển hay sách IELTS.
+
+## Band và chủ đề
+
+- Người học **chọn band** để học từ mới; đổi band lúc nào cũng được. Từ đến hạn ôn ở mọi band vẫn được ôn.
+- Trong mỗi band, từ chia theo **chủ đề**; chủ đề **mở khoá lần lượt**: gặp hết từ của chủ đề đang mở thì mở chủ đề tiếp theo.
+- Chủ đề dưới 15 từ gộp vào nhóm "Mixed"; chủ đề trên 60 từ tách thành phần 1, 2, 3…
+- Thành tựu:
+  - Mỗi chủ đề 3 sao: gặp hết từ / mọi từ vào Stage 4 / mọi từ đã học xong.
+  - Mỗi band có mốc 25% / 50% / 75% / 100%.
 
 ## Các Stage
 
@@ -36,12 +45,13 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 ## Cài đặt
 
-- Chỉ có **số từ mới mỗi ngày**.
+- **Band** đang học và **số từ mới mỗi ngày**.
 - Hiện kèm ước lượng **thời gian học mỗi ngày** và **số ngày để xong một band**.
 
 ## Trang tiến độ
 
-Số từ ở từng Stage, số từ đã học xong, số ngày học liên tiếp.
+- Số từ ở từng Stage, số từ đã học xong, số ngày học liên tiếp.
+- Tiến độ từng band (%) và danh sách chủ đề kèm sao.
 
 ## Ngoài phạm vi 1.0
 
