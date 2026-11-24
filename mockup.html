@@ -1,0 +1,810 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Vocab App Mockup</title><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<meta charset="utf-8">
+<title>Vocab App Mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&family=Noto+Sans:wght@400&display=swap">
+<style>
+/* Layout: one centered phone-width column (max 560px) over a soft sky gradient, bottom tab bar inside it */
+:root {
+  --bg: #FBF7EF; --bg-top: #EEF3F9;
+  --surface: #FFFFFF; --glass: rgba(255,255,255,0.78);
+  --primary: #F6B34A; --primary-strong: #B07418; --on-primary: #1F2533;
+  --blue: #4884B8; --blue-deep: #356C9E; --blue-text: #356C9E; --red: #CF002C;
+  --mint: #D6E5F3; --lavender: #E3EDF7; --peach: #FDEFD6;
+  --text: #22283A; --muted: #5D6476; --border: #E6E1D6;
+  --ok-bg: #DCEAF7; --ok: #2E6A9F; --bad-bg: #FBE0E6; --bad: #B8002A;
+  --flame-a: #F6B34A; --flame-b: #CF002C;
+  --shadow: 0 6px 20px rgba(40, 60, 90, 0.10);
+  --font: "Nunito", "Noto Sans", system-ui, sans-serif;
+  --font-ipa: "Noto Sans", "Nunito", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111419; --bg-top: #141922;
+  --surface: #1A1F27; --glass: rgba(26,31,39,0.86);
+  --primary: #E9AE4E; --primary-strong: #A87A2E; --on-primary: #16181D;
+  --blue: #6FA6D8; --blue-deep: #1D2E42; --blue-text: #7FB1E0; --red: #F2546B;
+  --mint: #1D3346; --lavender: #1F2C3C; --peach: #262C36;
+  --text: #EDEFF3; --muted: #9CA4B1; --border: #2A313C;
+  --ok-bg: #17304A; --ok: #8EC2F0; --bad-bg: #3A1820; --bad: #FF8C9C;
+  --flame-a: #E9AE4E; --flame-b: #E0384F;
+  --shadow: 0 6px 20px rgba(0,0,0,0.40);
+  color-scheme: dark;
+} }
+:root[data-theme="dark"] {
+  --bg: #111419; --bg-top: #141922;
+  --surface: #1A1F27; --glass: rgba(26,31,39,0.86);
+  --primary: #E9AE4E; --primary-strong: #A87A2E; --on-primary: #16181D;
+  --blue: #6FA6D8; --blue-deep: #1D2E42; --blue-text: #7FB1E0; --red: #F2546B;
+  --mint: #1D3346; --lavender: #1F2C3C; --peach: #262C36;
+  --text: #EDEFF3; --muted: #9CA4B1; --border: #2A313C;
+  --ok-bg: #17304A; --ok: #8EC2F0; --bad-bg: #3A1820; --bad: #FF8C9C;
+  --flame-a: #E9AE4E; --flame-b: #E0384F;
+  --shadow: 0 6px 20px rgba(0,0,0,0.40);
+  color-scheme: dark;
+}
+html, body { height: 100%; }
+body {
+  background: var(--bg);
+  background-image: linear-gradient(180deg, var(--bg-top) 0, var(--bg) 320px);
+  background-repeat: no-repeat;
+  color: var(--text); font-family: var(--font); font-size: 16px; line-height: 1.5;
+}
+* { box-sizing: border-box; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: 12px; }
+
+.app { max-width: 560px; margin: 0 auto; min-height: 100%; position: relative; }
+.screen { padding-inline: 16px; padding-block: 20px 120px; display: flex; flex-direction: column; gap: 18px; animation: enter .25s ease; }
+.screen.session { padding-bottom: 200px; }
+@keyframes enter { from { opacity: .4; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+h1 { font-size: 26px; font-weight: 800; }
+h2 { font-size: 19px; font-weight: 800; }
+p { margin: 0; }
+.muted { color: var(--muted); }
+.small { font-size: 14px; }
+.eyebrow { font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.row { display: flex; align-items: center; gap: 12px; }
+.between { justify-content: space-between; }
+.stack { display: flex; flex-direction: column; gap: 12px; }
+.num { font-variant-numeric: tabular-nums; }
+
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 18px; box-shadow: var(--shadow); }
+.glass { background: var(--glass); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+
+/* Tappable 3D buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 20px;
+  border-radius: 12px; font-weight: 800; font-size: 17px; border: 2px solid transparent; transition: transform .08s, box-shadow .08s; width: 100%; }
+.btn-primary { background: var(--primary); color: var(--on-primary); border-color: var(--primary-strong); box-shadow: 0 4px 0 var(--primary-strong); }
+.btn-secondary { background: var(--surface); color: var(--text); border-color: var(--border); box-shadow: 0 4px 0 var(--border); }
+.btn:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 2px 0 var(--primary-strong); }
+.btn-secondary:active:not(:disabled) { box-shadow: 0 2px 0 var(--border); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.icon-btn { width: 44px; height: 44px; display: inline-grid; place-items: center; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); }
+.link { background: none; border: 0; padding: 4px 0; color: var(--blue-text); font-weight: 800; }
+
+.chip { display: inline-flex; align-items: center; gap: 4px; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: 800; background: var(--lavender); color: var(--text); }
+.chip.stage { background: var(--peach); }
+.chip.learned { background: var(--mint); }
+
+/* Bottom tab bar */
+.tabbar { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 560px; z-index: 10;
+  display: grid; grid-template-columns: repeat(4, 1fr); padding: 8px 8px calc(8px + env(safe-area-inset-bottom, 0px));
+  background: var(--glass); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-top: 1px solid var(--border); }
+.tab { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 0; border: 0; background: none; color: var(--muted); font-size: 12px; font-weight: 800; min-height: 52px; border-radius: 12px; }
+.tab.active { color: var(--text); }
+.tab.active .tab-ic { background: var(--primary); color: var(--on-primary); }
+.tab-ic { display: grid; place-items: center; width: 52px; height: 30px; border-radius: 999px; transition: background .2s; }
+
+/* Home */
+.streak { display: flex; align-items: center; gap: 16px; background: var(--blue-deep); border-color: transparent; color: #FFFFFF; }
+.streak .flame { width: 76px; height: 76px; border-radius: 22px; display: grid; place-items: center; background: linear-gradient(160deg, var(--flame-a), var(--flame-b)); color: #fff; box-shadow: 0 6px 16px rgba(0,0,0,.25); flex: none; }
+.streak .big { font-size: 44px; font-weight: 800; line-height: 1; }
+.week { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+.day { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: 11px; font-weight: 800; background: rgba(255,255,255,.18); color: #FFFFFF; }
+.day.done { background: #FFFFFF; color: #CF002C; }
+.stats3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.stat { background: var(--bg); border-radius: 14px; padding: 12px; text-align: center; min-width: 0; }
+.stat b { display: block; font-size: 26px; font-weight: 800; line-height: 1.2; }
+.stat span { font-size: 13px; color: var(--muted); font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* Session */
+.topbar { display: flex; align-items: center; gap: 12px; position: sticky; top: env(safe-area-inset-top, 0px); padding-block: 8px; background: var(--bg-top); z-index: 5; }
+.bar { flex: 1; height: 14px; background: var(--border); border-radius: 999px; overflow: hidden; }
+.bar > i { display: block; height: 100%; background: linear-gradient(90deg, var(--blue), var(--blue-deep)); border-radius: 999px; transition: width .35s ease; }
+.counter { font-weight: 800; font-size: 15px; min-width: 44px; text-align: right; }
+.qlabel { display: flex; align-items: center; gap: 8px; }
+.headword { font-size: clamp(44px, 12vw, 64px); font-weight: 800; line-height: 1.05; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.ipa { font-family: var(--font-ipa); color: var(--muted); font-size: 17px; }
+.prompt-vi { font-size: 30px; font-weight: 800; line-height: 1.25; }
+.sentence { font-size: 21px; font-weight: 600; line-height: 1.5; }
+.blank { display: inline-block; min-width: 90px; border-bottom: 3px solid var(--blue); margin: 0 4px; }
+.speak { width: 56px; height: 56px; border-radius: 50%; border: 2px solid var(--primary-strong); background: var(--primary); color: var(--on-primary); display: grid; place-items: center; box-shadow: 0 3px 0 var(--primary-strong); flex: none; }
+.speak.big { width: 96px; height: 96px; margin: 8px auto; }
+.reveal { position: relative; border-radius: 14px; background: var(--bg); padding: 14px 16px; border: 1px dashed var(--border); text-align: left; width: 100%; }
+.reveal .content { transition: filter .25s; }
+.reveal.hidden .content { filter: blur(7px); user-select: none; }
+.reveal .cover { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 800; color: var(--text); font-size: 15px; }
+.options { display: flex; flex-direction: column; gap: 12px; }
+.opt { min-height: 60px; text-align: left; padding: 12px 16px; border-radius: 14px; border: 2px solid var(--border); background: var(--surface); box-shadow: 0 4px 0 var(--border); font-size: 18px; font-weight: 600; display: flex; align-items: center; gap: 12px; transition: transform .08s, background .2s; }
+.opt:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 2px 0 var(--border); }
+.opt .key { width: 30px; height: 30px; flex: none; border-radius: 8px; border: 2px solid var(--border); display: grid; place-items: center; font-size: 14px; font-weight: 800; color: var(--muted); }
+.opt.ok { background: var(--ok-bg); border-color: var(--ok); box-shadow: 0 4px 0 var(--ok); }
+.opt.bad { background: var(--bad-bg); border-color: var(--bad); box-shadow: 0 4px 0 var(--bad); }
+.opt .mark { margin-left: auto; }
+.opt.ok .mark { color: var(--ok); } .opt.bad .mark { color: var(--bad); }
+.opt:disabled { cursor: default; }
+
+.slots { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; min-height: 58px; }
+.slot, .tile { width: 48px; height: 54px; border-radius: 12px; display: grid; place-items: center; font-size: 24px; font-weight: 800; }
+.slot { border: 2px dashed var(--border); background: transparent; }
+.slot.filled { border-style: solid; border-color: var(--blue); background: var(--surface); }
+.tiles { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.tile { border: 2px solid var(--primary-strong); background: var(--primary); color: var(--on-primary); box-shadow: 0 4px 0 var(--primary-strong); }
+.tile:disabled { visibility: hidden; }
+.field { width: 100%; min-height: 58px; border-radius: 14px; border: 2px solid var(--border); background: var(--surface); padding: 0 16px; font-size: 22px; font-weight: 800; }
+.field.ok { border-color: var(--ok); background: var(--ok-bg); }
+.field.bad { border-color: var(--bad); background: var(--bad-bg); }
+.hint { font-size: 14px; color: var(--muted); font-weight: 600; }
+
+.sheet { position: fixed; left: 50%; bottom: 0; transform: translateX(-50%); width: 100%; max-width: 560px; z-index: 20;
+  padding: 18px 16px calc(18px + env(safe-area-inset-bottom, 0px)); border-radius: 20px 20px 0 0; animation: up .25s ease; display: flex; flex-direction: column; gap: 12px; border-top: 2px solid; }
+.sheet.ok { background: var(--ok-bg); border-color: var(--ok); }
+.sheet.bad { background: var(--bad-bg); border-color: var(--bad); }
+.sheet.neutral { background: var(--surface); border-color: var(--border); box-shadow: 0 -8px 30px rgba(0,0,0,.15); }
+.sheet h3 { font-size: 21px; display: flex; align-items: center; gap: 8px; }
+.sheet.ok h3 { color: var(--ok); } .sheet.bad h3 { color: var(--bad); }
+.pop { animation: pop .35s cubic-bezier(.2,1.6,.4,1); display: inline-grid; }
+@keyframes up { from { transform: translate(-50%, 30px); opacity: 0; } to { transform: translate(-50%, 0); opacity: 1; } }
+@keyframes pop { from { transform: scale(.3); } to { transform: scale(1); } }
+
+/* Result */
+.stars { display: flex; justify-content: center; gap: 10px; color: var(--primary); padding-top: 12px; }
+.stars span { animation: pop .5s cubic-bezier(.2,1.6,.4,1) both; display: inline-grid; }
+.stars span:nth-child(2) { animation-delay: .12s; transform: translateY(-12px); }
+.stars span:nth-child(3) { animation-delay: .24s; }
+.move { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+.move:last-child { border-bottom: 0; }
+
+/* Progress */
+.tiles5 { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 10px; }
+.ptile { border-radius: 14px; padding: 14px; background: var(--peach); min-width: 0; }
+.ptile.learned { background: var(--mint); }
+.ptile b { display: block; font-size: 28px; font-weight: 800; line-height: 1.15; }
+.ptile span { font-size: 13px; font-weight: 800; color: var(--muted); }
+.bandrow { display: grid; grid-template-columns: 76px 1fr auto; align-items: center; gap: 12px; font-weight: 800; font-size: 15px; }
+.track { height: 12px; background: var(--border); border-radius: 999px; overflow: hidden; }
+.track i { display: block; height: 100%; background: var(--blue); border-radius: 999px; min-width: 6px; }
+
+/* Words */
+.search { position: relative; }
+.search svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--muted); }
+.search input { padding-left: 44px; font-size: 17px; font-weight: 600; }
+.wrow { display: flex; align-items: center; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--border); }
+.wrow:last-child { border-bottom: 0; }
+.wrow .w { min-width: 0; flex: 1; }
+.wrow .w b { font-size: 18px; }
+.mini { min-height: 40px; width: auto; padding: 0 14px; font-size: 15px; }
+
+/* Settings */
+.stepper { display: flex; align-items: center; gap: 16px; justify-content: center; }
+.stepper b { font-size: 48px; font-weight: 800; min-width: 80px; text-align: center; }
+.stepper .icon-btn { width: 56px; height: 56px; font-size: 28px; font-weight: 800; box-shadow: 0 4px 0 var(--border); }
+.estimates { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.est { border-radius: 14px; padding: 14px; background: var(--bg); }
+.est b { display: block; font-size: 20px; font-weight: 800; }
+.seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; background: var(--bg); padding: 5px; border-radius: 14px; }
+.seg button { border: 0; background: none; padding: 10px 0; border-radius: 10px; font-weight: 800; color: var(--muted); display: flex; align-items: center; justify-content: center; gap: 6px; }
+.seg button.on { background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
+
+.steps { display: flex; flex-direction: column; gap: 10px; }
+.step { display: flex; gap: 12px; align-items: flex-start; }
+.step .n { width: 30px; height: 30px; border-radius: 50%; background: var(--blue-deep); color: #FFFFFF; display: grid; place-items: center; font-weight: 800; flex: none; }
+.intervals { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-weight: 800; font-size: 14px; }
+.intervals span { background: var(--bg); border-radius: 999px; padding: 2px 10px; }
+
+.bandpick { display: grid; grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); gap: 8px; }
+.bandpick button { border: 2px solid var(--border); background: var(--surface); border-radius: 12px; padding: 8px 6px; display: flex; flex-direction: column; align-items: center; box-shadow: 0 3px 0 var(--border); }
+.bandpick button b { font-size: 17px; font-weight: 800; }
+.bandpick button span { font-size: 12px; font-weight: 600; color: var(--muted); }
+.bandpick button.on { background: var(--primary); border-color: var(--primary-strong); box-shadow: 0 3px 0 var(--primary-strong); color: var(--on-primary); }
+.bandpick button.on span { color: var(--on-primary); }
+.path { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.topic { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 14px; background: var(--surface); border: 1px solid var(--border); }
+.topic.current { border: 2px solid var(--primary-strong); box-shadow: 0 4px 0 var(--primary-strong); }
+.topic.locked { background: var(--bg); color: var(--muted); }
+.tnode { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; flex: none; }
+.done .tnode { background: var(--blue-deep); color: #FFFFFF; }
+.current .tnode { background: var(--primary); color: var(--on-primary); }
+.locked .tnode { background: var(--border); color: var(--muted); }
+.tbody { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.tstars { display: flex; gap: 2px; color: var(--primary-strong); flex: none; }
+.tstars .off { color: var(--border); }
+.track.ms { position: relative; }
+.track.ms em { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--surface); }
+.toast { position: fixed; left: 50%; bottom: calc(90px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 30; background: var(--text); color: var(--bg); padding: 12px 18px; border-radius: 14px; font-weight: 800; font-size: 15px; width: max-content; max-width: calc(100% - 32px); animation: up .25s ease; box-shadow: var(--shadow); }
+.banner { font-size: 13px; text-align: center; color: var(--muted); font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+
+<div id="root"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/htm@3.1.1/dist/htm.umd.js"></script>
+<script>
+const { useState, useEffect, useMemo } = React;
+const html = htm.bind(React.createElement);
+
+// ---------- Sample data (from data/vocab.json) ----------
+const WORDS = {
+  w071: { id: "w071", word: "sustainable", ipa: "/səˈsteɪnəbl/", pos: "adjective", vi: "bền vững", en: "We need more sustainable ways to produce energy.", exVi: "Chúng ta cần nhiều cách sản xuất năng lượng bền vững hơn.", band: "5.0" },
+  w032: { id: "w032", word: "pollution", ipa: "/pəˈluːʃn/", pos: "noun", vi: "sự ô nhiễm", en: "Air pollution is a big problem in many cities.", exVi: "Ô nhiễm không khí là vấn đề lớn ở nhiều thành phố.", band: "4.0-4.5" },
+  w031: { id: "w031", word: "environment", ipa: "/ɪnˈvaɪrənmənt/", pos: "noun", vi: "môi trường", en: "Plastic bags are bad for the environment.", exVi: "Túi ni lông có hại cho môi trường.", band: "4.0-4.5" },
+  w931: { id: "w931", word: "habit", ipa: "/ˈhæbɪt/", pos: "noun", vi: "thói quen", en: "Reading before bed is a good habit.", exVi: "Đọc sách trước khi ngủ là một thói quen tốt.", band: "4.0-4.5" },
+  w893: { id: "w893", word: "commute", ipa: "/kəˈmjuːt/", pos: "verb", vi: "đi lại (giữa nhà và nơi làm)", en: "She commutes to work by bus every day.", exVi: "Cô ấy đi làm bằng xe buýt mỗi ngày.", band: "4.0-4.5" },
+  w352: { id: "w352", word: "borrow", ipa: "/ˈbɒrəʊ/", pos: "verb", vi: "mượn, vay", en: "Can I borrow your pen?", exVi: "Tôi mượn bút của bạn được không?", band: "3.0-3.5" },
+};
+const IDS = Object.keys(WORDS);
+const INITIAL_STAGES = { w071: 1, w032: 2, w031: 4, w931: 3, w893: 2, w352: 5 };
+const INITIAL_POINTS = { w032: 2, w931: 3, w893: 4 };
+const TOPICS = [{"band": "3.0–3.5", "topics": [["family", 29], ["city", 31], ["nature", 51], ["travel", 22], ["health", 22], ["shopping", 53], ["food", 56], ["leisure", 27], ["education", 53], ["work", 52], ["technology", 29], ["body", 22], ["emotion", 30], ["home", 49], ["time", 45], ["transport", 44], ["sport", 24], ["animals", 40], ["daily", 25], ["mixed", 26]], "total": 730}, {"band": "4.0–4.5", "topics": [["environment", 35], ["education", 54], ["work", 48], ["city", 24], ["technology", 45], ["travel", 52], ["health", 55], ["society 1", 31], ["society 2", 31], ["food", 50], ["transport", 17], ["media", 37], ["family", 24], ["personality", 22], ["emotion", 32], ["science", 26], ["general 1", 32], ["general 2", 32], ["linking", 24], ["mixed", 19]], "total": 690}, {"band": "5.0", "topics": [["environment", 39], ["society", 49], ["education", 41], ["work", 27], ["economy", 38], ["city", 18], ["health", 30], ["technology", 19], ["culture", 23], ["academic 1", 37], ["academic 2", 36], ["media", 17], ["government", 31], ["opinion", 36], ["personality", 21], ["abstract", 38], ["phrasal verbs", 22], ["mixed", 58]], "total": 580}, {"band": "6.0–6.5", "topics": [["environment 1", 50], ["environment 2", 50], ["education 1", 50], ["education 2", 50], ["work 1", 50], ["work 2", 50], ["health 1", 50], ["health 2", 50], ["technology 1", 39], ["technology 2", 38], ["media", 23], ["society 1", 50], ["society 2", 50], ["urban", 22], ["travel", 22], ["culture", 19], ["arts", 37], ["academic 1", 51], ["academic 2", 51], ["academic 3", 51], ["academic 4", 51], ["academic 5", 51], ["linking", 34], ["mixed", 11]], "total": 1000}, {"band": "7.0+", "topics": [["environment 1", 50], ["environment 2", 50], ["education 1", 50], ["education 2", 50], ["economy 1", 50], ["economy 2", 50], ["health 1", 50], ["health 2", 50], ["technology 1", 39], ["technology 2", 38], ["media", 23], ["society 1", 50], ["society 2", 50], ["culture", 38], ["urban", 20], ["arts", 28], ["academic 1", 60], ["academic 2", 60], ["academic 3", 60], ["academic 4", 59], ["collocation", 29], ["linking", 32], ["mixed", 14]], "total": 1000}];
+const BAND_LEARNED = [48, 0, 0, 0, 0];
+const MOCK_PROGRESS = { 0: { done: [2, 2, 1], seen: 14 } };
+function topicStates(b) {
+  const p = MOCK_PROGRESS[b] || { done: [], seen: 0 };
+  return TOPICS[b].topics.map(([name, n], i) => {
+    if (i < p.done.length) return { name, n, status: "done", stars: p.done[i], seen: n };
+    if (i === p.done.length) return { name, n, status: "current", stars: 0, seen: p.seen };
+    return { name, n, status: "locked", stars: 0, seen: 0 };
+  });
+}
+const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1);
+const REVIEWS_DUE = 12;
+
+// ---------- Icons (simple rounded line icons) ----------
+const ICONS = {
+  home: [["path", { d: "M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" }]],
+  learn: [["path", { d: "M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z" }], ["path", { d: "M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z" }]],
+  progress: [["path", { d: "M5 20V11" }], ["path", { d: "M12 20V4" }], ["path", { d: "M19 20v-6" }]],
+  settings: [["path", { d: "M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1" }], ["circle", { cx: 15, cy: 6, r: 2 }], ["circle", { cx: 9, cy: 12, r: 2 }], ["circle", { cx: 17, cy: 18, r: 2 }]],
+  speaker: [["path", { d: "M11 5 6 9H2v6h4l5 4z" }], ["path", { d: "M15.5 8.5a5 5 0 0 1 0 7" }], ["path", { d: "M19 5a10 10 0 0 1 0 14" }]],
+  x: [["path", { d: "M18 6 6 18M6 6l12 12" }]],
+  check: [["path", { d: "M20 6 9 17l-5-5" }]],
+  flame: [["path", { d: "M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z" }]],
+  search: [["circle", { cx: 11, cy: 11, r: 7 }], ["path", { d: "m20 20-3.5-3.5" }]],
+  back: [["path", { d: "M19 12H5M12 19l-7-7 7-7" }]],
+  chevron: [["path", { d: "m9 18 6-6-6-6" }]],
+  star: [["polygon", { points: "12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26" }]],
+  sun: [["circle", { cx: 12, cy: 12, r: 4 }], ["path", { d: "M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" }]],
+  moon: [["path", { d: "M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z" }]],
+  monitor: [["rect", { x: 3, y: 4, width: 18, height: 12, rx: 2 }], ["path", { d: "M8 20h8M12 16v4" }]],
+  clock: [["circle", { cx: 12, cy: 12, r: 9 }], ["path", { d: "M12 7v5l3 2" }]],
+  refresh: [["path", { d: "M3 12a9 9 0 1 0 3-6.7L3 8" }], ["path", { d: "M3 3v5h5" }]],
+  arrowUp: [["path", { d: "M12 19V5M5 12l7-7 7 7" }]],
+  lock: [["rect", { x: 5, y: 11, width: 14, height: 10, rx: 2 }], ["path", { d: "M8 11V7a4 4 0 0 1 8 0v4" }]],
+  eye: [["path", { d: "M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" }], ["circle", { cx: 12, cy: 12, r: 3 }]],
+};
+function Icon({ name, size = 22, fill = "none", label }) {
+  return html`<svg width=${size} height=${size} viewBox="0 0 24 24" fill=${fill} stroke="currentColor" strokeWidth="2.2"
+    strokeLinecap="round" strokeLinejoin="round" aria-hidden=${label ? undefined : "true"} role=${label ? "img" : undefined} aria-label=${label}>
+    ${ICONS[name].map(([tag, attrs], i) => React.createElement(tag, { key: i, ...attrs }))}
+  </svg>`;
+}
+
+// ---------- Helpers ----------
+function speak(text) {
+  try {
+    if (!("speechSynthesis" in window)) return;
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-GB"; u.rate = 0.9;
+    window.speechSynthesis.speak(u);
+  } catch (e) {}
+}
+function seedOf(s) { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; }
+function optionIds(correctId) {
+  const others = IDS.filter(id => id !== correctId).sort((a, b) => seedOf(a + correctId) - seedOf(b + correctId)).slice(0, 3);
+  const pos = seedOf(correctId) % 4;
+  others.splice(pos, 0, correctId);
+  return others;
+}
+function blankSentence(w) {
+  const re = new RegExp("\\b" + w.word + "\\w*", "i");
+  const parts = w.en.split(re);
+  return parts;
+}
+function scrambled(word) {
+  const letters = word.split("");
+  let s = seedOf(word);
+  for (let i = letters.length - 1; i > 0; i--) { s = (s * 1103515245 + 12345) >>> 0; const j = s % (i + 1); [letters[i], letters[j]] = [letters[j], letters[i]]; }
+  if (letters.join("") === word) letters.reverse();
+  return letters;
+}
+function storageGet(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } }
+function storageSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+const minutesFor = (n) => Math.round(n * 1.2 + REVIEWS_DUE * 0.4);
+const STAGE_NAMES = { 1: "Stage 1", 2: "Stage 2", 3: "Stage 3", 4: "Stage 4", 5: "Learned" };
+
+function buildSession() {
+  return [
+    { kind: "mc", mode: "w2m", id: "w031", stage: 4 },
+    { kind: "intro", id: "w071", stage: 1 },
+    { kind: "mc", mode: "w2m", id: "w071", stage: 1 },
+    { kind: "mc", mode: "m2w", id: "w071", stage: 1 },
+    { kind: "mc", mode: "w2m", id: "w032", stage: 2 },
+    { kind: "mc", mode: "listen", id: "w893", stage: 2 },
+    { kind: "mc", mode: "m2w", id: "w931", stage: 2 },
+    { kind: "mc", mode: "blank", id: "w893", stage: 2 },
+    { kind: "scramble", id: "w352", stage: 3 },
+    { kind: "type", mode: "meaning", id: "w931", stage: 3 },
+    { kind: "type", mode: "sentence", id: "w032", stage: 3 },
+  ];
+}
+
+// ---------- App ----------
+function App() {
+  const [tab, setTab] = useState(() => storageGet("va-tab", "home"));
+  const [theme, setTheme] = useState(() => storageGet("va-theme", "system"));
+  const [newPerDay, setNewPerDay] = useState(10);
+  const [band, setBandState] = useState(() => storageGet("va-band", 0));
+  const setBand = (b) => { setBandState(b); storageSet("va-band", b); };
+  const [stages, setStages] = useState(INITIAL_STAGES);
+  const [points, setPoints] = useState(INITIAL_POINTS);
+  const [streak, setStreak] = useState(12);
+  const [studiedToday, setStudiedToday] = useState(false);
+  const [result, setResult] = useState(null);
+  const [toast, setToast] = useState(null);
+
+  useEffect(() => {
+    const root = document.documentElement;
+    if (theme === "system") root.removeAttribute("data-theme"); else root.setAttribute("data-theme", theme);
+    storageSet("va-theme", theme);
+  }, [theme]);
+  useEffect(() => { if (["home", "learn", "progress", "settings"].includes(tab)) storageSet("va-tab", tab); window.scrollTo(0, 0); }, [tab]);
+  useEffect(() => { if (!toast) return; const t = setTimeout(() => setToast(null), 2600); return () => clearTimeout(t); }, [toast]);
+
+  const startSession = () => setTab("session");
+  const finish = (r) => {
+    if (!studiedToday) { setStreak(s => s + 1); setStudiedToday(true); }
+    setResult({ ...r, streak: studiedToday ? streak : streak + 1 });
+    setTab("result");
+  };
+
+  const props = { band, setBand, setTab, newPerDay, setNewPerDay, stages, setStages, theme, setTheme, streak, studiedToday, startSession, setToast };
+  let screen;
+  if (tab === "home") screen = html`<${Home} ...${props} />`;
+  else if (tab === "learn") screen = html`<${Learn} ...${props} />`;
+  else if (tab === "progress") screen = html`<${Progress} ...${props} />`;
+  else if (tab === "words") screen = html`<${Words} ...${props} />`;
+  else if (tab === "settings") screen = html`<${Settings} ...${props} />`;
+  else if (tab === "session") screen = html`<${Session} points=${points} setPoints=${setPoints} setStages=${setStages} onExit=${() => setTab("home")} onFinish=${finish} setToast=${setToast} />`;
+  else if (tab === "result") screen = html`<${Result} band=${band} result=${result} onHome=${() => setTab("home")} />`;
+
+  const navTab = tab === "words" ? "progress" : tab;
+  const showNav = tab !== "session" && tab !== "result";
+  return html`<div className="app">
+    <main key=${tab}>${screen}</main>
+    ${showNav && html`<nav className="tabbar" aria-label="Main">
+      ${[["home", "Home"], ["learn", "Learn"], ["progress", "Progress"], ["settings", "Settings"]].map(([k, label]) => html`
+        <button key=${k} className=${"tab" + (navTab === k ? " active" : "")} aria-current=${navTab === k ? "page" : undefined} onClick=${() => setTab(k)}>
+          <span className="tab-ic"><${Icon} name=${k} /></span>${label}
+        </button>`)}
+    </nav>`}
+    ${toast && html`<div className="toast" role="status">${toast}</div>`}
+  </div>`;
+}
+
+function BandPicker({ band, setBand, setToast }) {
+  return html`<div className="bandpick" role="radiogroup" aria-label="Band">
+    ${TOPICS.map((b, i) => html`<button key=${i} role="radio" aria-checked=${band === i} className=${band === i ? "on" : ""}
+      onClick=${() => { if (band === i) return; setBand(i); setToast && setToast("Band " + b.band + ": từ mới lấy từ chủ đề " + cap(topicStates(i).find(t => t.status === "current").name)); }}>
+      <b>${b.band}</b><span>${b.total.toLocaleString("en")} từ</span></button>`)}
+  </div>`;
+}
+
+function Stars({ n }) {
+  return html`<span className="tstars" role="img" aria-label=${n + " of 3 stars"}>${[0, 1, 2].map(i => html`<span key=${i} className=${i < n ? "" : "off"}><${Icon} name="star" size=${16} fill="currentColor" /></span>`)}</span>`;
+}
+
+function TopicPath({ band }) {
+  return html`<ol className="path">
+    ${topicStates(band).map((t, i) => html`<li key=${i} className=${"topic " + t.status}>
+      <span className="tnode">${t.status === "done" ? html`<${Icon} name="check" size=${18} />` : t.status === "locked" ? html`<${Icon} name="lock" size=${16} />` : i + 1}</span>
+      <div className="tbody">
+        <b>${cap(t.name)}</b>
+        <span className="small" style=${{ color: "var(--muted)", fontWeight: 600 }}>${t.status === "current" ? t.seen + " / " + t.n + " từ đã gặp" : t.status === "locked" ? t.n + " từ · mở khi xong chủ đề trước" : t.n + " từ"}</span>
+        ${t.status === "current" && html`<div className="track"><i style=${{ width: (t.seen / t.n * 100) + "%" }}></i></div>`}
+      </div>
+      ${t.status !== "locked" && html`<${Stars} n=${t.stars} />`}
+    </li>`)}
+  </ol>`;
+}
+
+function ThemeButton({ theme, setTheme }) {
+  const next = theme === "system" ? "light" : theme === "light" ? "dark" : "system";
+  const icon = theme === "dark" ? "moon" : theme === "light" ? "sun" : "monitor";
+  return html`<button className="icon-btn" onClick=${() => setTheme(next)} aria-label=${"Theme: " + theme + ". Switch to " + next}><${Icon} name=${icon} /></button>`;
+}
+
+function Home({ band, newPerDay, theme, setTheme, streak, studiedToday, startSession, setTab }) {
+  const week = ["M", "T", "W", "T", "F", "S", "S"];
+  const doneDays = studiedToday ? 3 : 2;
+  return html`<div className="screen">
+    <div className="row between">
+      <div><p className="eyebrow">Vocab App</p><h1>Hi there! Ready for today?</h1></div>
+      <${ThemeButton} theme=${theme} setTheme=${setTheme} />
+    </div>
+
+    <section className="card streak" aria-label="Study streak">
+      <div className="flame"><${Icon} name="flame" size=${44} /></div>
+      <div>
+        <div className="big num">${streak}</div>
+        <p style=${{ fontWeight: 800 }}>day streak${studiedToday ? " · done today!" : ""}</p>
+        <div className="week">${week.map((d, i) => html`<span key=${i} className=${"day" + (i <= doneDays ? " done" : "")}>${i <= doneDays ? html`<${Icon} name="check" size=${14} />` : d}</span>`)}</div>
+      </div>
+    </section>
+
+    <section className="card glass stack" aria-label="Today">
+      <div className="row between"><h2>Today</h2><span className="chip"><${Icon} name="clock" size=${14} /> ≈ ${minutesFor(newPerDay)} min</span></div>
+      <div className="stats3">
+        <div className="stat"><b className="num">${studiedToday ? 0 : REVIEWS_DUE}</b><span>Reviews due</span></div>
+        <div className="stat"><b className="num">${studiedToday ? 0 : newPerDay}</b><span>New words</span></div>
+        <div className="stat"><b className="num">15</b><span>In practice</span></div>
+      </div>
+      <button className="btn btn-primary" onClick=${startSession}>${studiedToday ? "Học thêm" : "Bắt đầu học"}</button>
+    </section>
+
+    ${(() => { const ts = topicStates(band); const ci = ts.findIndex(t => t.status === "current"); const cur = ts[ci]; const nxt = ts[ci + 1]; return html`
+    <section className="card stack" aria-label="Current topic">
+      <div className="row between"><span className="chip">Band ${TOPICS[band].band}</span><button className="link" onClick=${() => setTab("learn")}>Lộ trình</button></div>
+      <div><p className="eyebrow">Chủ đề ${ci + 1} / ${ts.length}</p><h2 style=${{ fontSize: 24 }}>${cap(cur.name)}</h2></div>
+      <div className="track"><i style=${{ width: (cur.seen / cur.n * 100) + "%" }}></i></div>
+      <p className="small muted num">${cur.seen} / ${cur.n} từ đã gặp${nxt ? " · tiếp theo: " + cap(nxt.name) : ""}</p>
+    </section>`; })()}
+  </div>`;
+}
+
+function Learn({ band, setBand, setToast, newPerDay, startSession }) {
+  return html`<div className="screen">
+    <div><p className="eyebrow">Learn</p><h1>Today's session</h1></div>
+    <section className="card stack">
+      <div className="steps">
+        <div className="step"><span className="n">1</span><div><b>Review due words</b><p className="muted small">${REVIEWS_DUE} words in Stage 4 come first.</p></div></div>
+        <div className="step"><span className="n">2</span><div><b>Practice Stage 2–3 words</b><p className="muted small">15 words still collecting points.</p></div></div>
+        <div className="step"><span className="n">3</span><div><b>Meet new words</b><p className="muted small">${newPerDay} new words start at Stage 1.</p></div></div>
+      </div>
+      <button className="btn btn-primary" onClick=${startSession}>Bắt đầu học</button>
+    </section>
+    <section className="stack">
+      <h2>Chọn band</h2>
+      <${BandPicker} band=${band} setBand=${setBand} setToast=${setToast} />
+    </section>
+    <section className="stack">
+      <div className="row between"><h2>Lộ trình chủ đề</h2><span className="muted small num">${topicStates(band).filter(t => t.status === "done").length} / ${TOPICS[band].topics.length} xong</span></div>
+      <p className="muted small">⭐ gặp hết từ · ⭐⭐ mọi từ vào Stage 4 · ⭐⭐⭐ mọi từ đã học xong</p>
+      <${TopicPath} band=${band} />
+    </section>
+    <section className="card stack">
+      <h2>How stages work</h2>
+      ${[
+        ["Stage 1", "Introduction", "Word card, listen, 2 meaning questions. Not scored."],
+        ["Stage 2", "Meaning quiz", "Word → meaning, meaning → word, listening, fill the gap. 5 points to move on."],
+        ["Stage 3", "Spelling", "Arrange letters, type the word. 5 points to move on."],
+        ["Stage 4", "Long-term review", "Spaced reviews until the word is learned."],
+      ].map(([s, t, d]) => html`<div key=${s} className="row" style=${{ alignItems: "flex-start" }}>
+          <span className="chip stage" style=${{ flex: "none" }}>${s}</span>
+          <div><b>${t}</b><p className="muted small">${d}</p></div>
+        </div>`)}
+      <div className="intervals" aria-label="Review intervals in days">
+        <span className="muted" style=${{ background: "none", padding: 0 }}>Review after</span>
+        ${[1, 3, 6, 10, 15, 25, 40].map(n => html`<span key=${n}>${n}d</span>`)}
+      </div>
+    </section>
+  </div>`;
+}
+
+function Progress({ stages, streak, setTab }) {
+  const counts = { 1: 4, 2: 9, 3: 6, 4: 23, 5: 6 };
+  return html`<div className="screen">
+    <div><p className="eyebrow">Progress</p><h1>Your words</h1></div>
+    <section className="tiles5" aria-label="Words by stage">
+      ${[1, 2, 3, 4, 5].map(s => html`<div key=${s} className=${"ptile" + (s === 5 ? " learned" : "")}><b className="num">${counts[s]}</b><span>${STAGE_NAMES[s]}</span></div>`)}
+    </section>
+    <section className="card streak" aria-label="Streak">
+      <div className="flame" style=${{ width: 60, height: 60 }}><${Icon} name="flame" size=${34} /></div>
+      <div style=${{ flex: 1 }}><b style=${{ fontSize: 30 }} className="num">${streak} days</b><p style=${{ fontWeight: 800 }}>Current streak</p></div>
+      <div style=${{ textAlign: "right" }}><b style=${{ fontSize: 22 }} className="num">21</b><p className="small" style=${{ fontWeight: 800 }}>Best</p></div>
+    </section>
+    <section className="card stack">
+      <div className="row between"><h2>Learned by band</h2><span className="chip"><${Icon} name="star" size=${14} fill="currentColor" /> 5 / ${TOPICS.reduce((a, b) => a + b.topics.length, 0) * 3}</span></div>
+      ${TOPICS.map((b, i) => { const pct = Math.round(BAND_LEARNED[i] / b.total * 100); return html`<div key=${b.band} className="bandrow">
+        <span>${b.band}</span>
+        <div className="track ms" role="img" aria-label=${pct + "% learned, milestones at 25, 50, 75 percent"}><i style=${{ width: Math.max(pct, 1) + "%" }}></i>${[25, 50, 75].map(m => html`<em key=${m} style=${{ left: m + "%" }}></em>`)}</div>
+        <span className="num muted small">${pct}%</span>
+      </div>`; })}
+      <p className="muted small">Mốc ăn mừng: 25% · 50% · 75% · 100%</p>
+    </section>
+    <button className="btn btn-secondary" onClick=${() => setTab("words")}>Word list <${Icon} name="chevron" size=${18} /></button>
+  </div>`;
+}
+
+function Words({ stages, setStages, setTab, setToast }) {
+  const [q, setQ] = useState("");
+  const list = IDS.map(id => WORDS[id]).filter(w => (w.word + " " + w.vi).toLowerCase().includes(q.trim().toLowerCase()));
+  return html`<div className="screen">
+    <div className="row"><button className="icon-btn" aria-label="Back to progress" onClick=${() => setTab("progress")}><${Icon} name="back" /></button><h1>Word list</h1></div>
+    <div className="search"><${Icon} name="search" size=${20} /><input id="word-search" className="field" placeholder="Search a word or meaning" value=${q} onInput=${e => setQ(e.target.value)} aria-label="Search words" /></div>
+    <section className="card" style=${{ paddingBlock: 4 }}>
+      ${list.length === 0 && html`<p className="muted" style=${{ padding: "16px 0" }}>No word matches "${q}".</p>`}
+      ${list.map(w => html`<div key=${w.id} className="wrow">
+        <div className="w"><b>${w.word}</b> <span className="ipa small">${w.ipa}</span><p className="muted small">${w.vi}</p></div>
+        ${stages[w.id] === 5
+          ? html`<button className="btn btn-secondary mini" onClick=${() => { setStages(s => ({ ...s, [w.id]: 1 })); setToast(w.word + " moved back to Stage 1"); }}><${Icon} name="refresh" size=${16} /> Học lại</button>`
+          : html`<span className="chip stage">${STAGE_NAMES[stages[w.id]]}</span>`}
+      </div>`)}
+    </section>
+    <p className="banner">Showing 6 sample words of 4,000</p>
+  </div>`;
+}
+
+function Settings({ band: bandIdx, setBand, setToast, newPerDay, setNewPerDay, theme, setTheme }) {
+  const band = { name: TOPICS[bandIdx].band, total: TOPICS[bandIdx].total, learned: BAND_LEARNED[bandIdx] };
+  const days = Math.ceil((band.total - band.learned) / newPerDay);
+  return html`<div className="screen">
+    <div><p className="eyebrow">Settings</p><h1>Daily goal</h1></div>
+    <section className="card stack">
+      <p style=${{ fontWeight: 800 }}>Band đang học</p>
+      <${BandPicker} band=${bandIdx} setBand=${setBand} setToast=${setToast} />
+    </section>
+    <section className="card stack">
+      <p style=${{ fontWeight: 800, textAlign: "center" }}>New words per day</p>
+      <div className="stepper">
+        <button className="icon-btn" aria-label="Fewer new words" disabled=${newPerDay <= 5} onClick=${() => setNewPerDay(n => Math.max(5, n - 5))}>−</button>
+        <b className="num" aria-live="polite">${newPerDay}</b>
+        <button className="icon-btn" aria-label="More new words" disabled=${newPerDay >= 30} onClick=${() => setNewPerDay(n => Math.min(30, n + 5))}>+</button>
+      </div>
+      <div className="estimates">
+        <div className="est"><b className="num">≈ ${minutesFor(newPerDay)} phút</b><span className="muted small">mỗi ngày</span></div>
+        <div className="est"><b className="num">≈ ${days} ngày</b><span className="muted small">để xong band ${band.name}</span></div>
+      </div>
+    </section>
+    <section className="card stack">
+      <p style=${{ fontWeight: 800 }}>Appearance</p>
+      <div className="seg" role="radiogroup" aria-label="Theme">
+        ${[["system", "monitor", "Auto"], ["light", "sun", "Light"], ["dark", "moon", "Dark"]].map(([k, ic, label]) => html`
+          <button key=${k} role="radio" aria-checked=${theme === k} className=${theme === k ? "on" : ""} onClick=${() => setTheme(k)}><${Icon} name=${ic} size=${18} />${label}</button>`)}
+      </div>
+    </section>
+    <p className="banner">Progress is saved in this browser.</p>
+  </div>`;
+}
+
+// ---------- Session ----------
+function Session({ points, setPoints, setStages, onExit, onFinish, setToast }) {
+  const [queue, setQueue] = useState(buildSession);
+  const [idx, setIdx] = useState(0);
+  const [feedback, setFeedback] = useState(null);
+  const [score, setScore] = useState({ right: 0, total: 0 });
+  const [moves, setMoves] = useState([]);
+  const [confirmExit, setConfirmExit] = useState(false);
+  const q = queue[idx];
+  const w = WORDS[q.id];
+
+  const next = () => {
+    setFeedback(null);
+    if (idx + 1 >= queue.length) onFinish({ ...score, moves, words: new Set(queue.map(x => x.id)).size });
+    else setIdx(idx + 1);
+  };
+
+  const answer = (ok, correctText) => {
+    setScore(s => ({ right: s.right + (ok ? 1 : 0), total: s.total + 1 }));
+    let note;
+    if (q.stage === 1) {
+      note = "Stage 1 questions are not scored.";
+      if (q.mode === "m2w" && !q.retry) { setMoves(m => [...m, { word: w.word, to: "Stage 2" }]); setStages(s => ({ ...s, [q.id]: 2 })); }
+    }
+    else if (q.stage === 4) note = ok ? "Next review in 10 days." : "Moved back 2 steps: next review tomorrow.";
+    else {
+      const prev = points[q.id] || 0;
+      const p = Math.max(0, prev + (ok ? 1 : -1));
+      setPoints(ps => ({ ...ps, [q.id]: p }));
+      note = (ok ? "+1 point" : "−1 point") + " · " + STAGE_NAMES[q.stage] + ": " + Math.min(p, 5) + "/5";
+      if (ok && p >= 5 && prev < 5) {
+        setMoves(m => [...m, { word: w.word, to: STAGE_NAMES[q.stage + 1] }]);
+        setStages(s => ({ ...s, [q.id]: q.stage + 1 }));
+        note += " · moves to " + STAGE_NAMES[q.stage + 1] + "!";
+      }
+    }
+    if (!ok) {
+      setQueue(list => { const copy = list.slice(); copy.splice(Math.min(idx + 4, copy.length), 0, { ...q, retry: true }); return copy; });
+      note += " You'll see it again in a few questions.";
+    }
+    setFeedback({ ok, correctText, note, ex: w.en, exVi: w.exVi });
+  };
+
+  const skipKnown = () => {
+    setStages(s => ({ ...s, [q.id]: 4 }));
+    setToast(w.word + " → Stage 4, review in 6 days");
+    setMoves(m => [...m, { word: w.word, to: "Stage 4" }]);
+    const rest = queue.filter((x, i) => i <= idx || x.id !== q.id);
+    setQueue(rest);
+    if (idx + 1 >= rest.length) onFinish({ ...score, moves, words: new Set(rest.map(x => x.id)).size });
+    else setIdx(idx + 1);
+  };
+
+  const pct = Math.round((idx + (feedback ? 1 : 0)) / queue.length * 100);
+  let body;
+  if (q.kind === "intro") body = html`<${Intro} w=${w} onNext=${next} onKnown=${skipKnown} />`;
+  else if (q.kind === "mc") body = html`<${MCQ} q=${q} w=${w} locked=${!!feedback} onAnswer=${answer} />`;
+  else if (q.kind === "scramble") body = html`<${Scramble} w=${w} locked=${!!feedback} onAnswer=${answer} />`;
+  else body = html`<${TypeQ} q=${q} w=${w} locked=${!!feedback} onAnswer=${answer} />`;
+
+  return html`<div className="screen session">
+    <div className="topbar">
+      <button className="icon-btn" aria-label="Close session" onClick=${() => setConfirmExit(true)}><${Icon} name="x" /></button>
+      <div className="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow=${pct}><i style=${{ width: pct + "%" }}></i></div>
+      <span className="counter num">${Math.min(idx + 1, queue.length)}/${queue.length}</span>
+    </div>
+    <div key=${idx} className="stack" style=${{ gap: 18, animation: "enter .25s ease" }}>
+      <div className="row"><span className="chip stage">${STAGE_NAMES[q.stage]}${q.stage === 4 ? " · review" : ""}</span>${q.retry && html`<span className="chip">Try again</span>`}</div>
+      ${body}
+    </div>
+    ${feedback && html`<div className=${"sheet " + (feedback.ok ? "ok" : "bad")} role="status">
+      <h3><span className="pop"><${Icon} name=${feedback.ok ? "check" : "x"} size=${26} /></span>${feedback.ok ? "Correct!" : "Not quite"}</h3>
+      ${!feedback.ok && html`<p><b>Answer:</b> ${feedback.correctText}</p>`}
+      <p className="small">${feedback.ex}<br /><span className="muted">${feedback.exVi}</span></p>
+      <p className="small" style=${{ fontWeight: 800 }}>${feedback.note}</p>
+      <button className="btn btn-primary" onClick=${next} autoFocus>Tiếp tục</button>
+    </div>`}
+    ${confirmExit && html`<div className="sheet neutral" role="dialog" aria-label="Leave session">
+      <h3>Leave this session?</h3>
+      <p className="muted">Your answers so far are saved. Remaining questions wait for next time.</p>
+      <button className="btn btn-primary" onClick=${() => setConfirmExit(false)}>Học tiếp</button>
+      <button className="btn btn-secondary" onClick=${onExit}>Thoát</button>
+    </div>`}
+  </div>`;
+}
+
+function WordHead({ w, center }) {
+  return html`<div className="stack" style=${{ gap: 6, alignItems: center ? "center" : "flex-start", textAlign: center ? "center" : "left" }}>
+    <div className="row" style=${{ gap: 14 }}>
+      <span className="headword">${w.word}</span>
+      <button className="speak" aria-label=${"Listen to " + w.word} onClick=${() => speak(w.word)}><${Icon} name="speaker" /></button>
+    </div>
+    <span className="ipa">${w.ipa}</span>
+    <span className="chip">${w.pos}</span>
+  </div>`;
+}
+
+function Intro({ w, onNext, onKnown }) {
+  const [shown, setShown] = useState({ meaning: false, example: false });
+  const all = shown.meaning && shown.example;
+  const Panel = (key, label, content) => html`<button className=${"reveal" + (shown[key] ? "" : " hidden")} onClick=${() => setShown(s => ({ ...s, [key]: true }))} aria-expanded=${shown[key]}>
+    <p className="eyebrow" style=${{ marginBottom: 4 }}>${label}</p>
+    <div className="content" aria-hidden=${!shown[key]}>${content}</div>
+    ${!shown[key] && html`<span className="cover"><span className="row" style=${{ gap: 6 }}><${Icon} name="eye" size=${18} /> Tap to reveal</span></span>`}
+  </button>`;
+  return html`<div className="stack" style=${{ gap: 18 }}>
+    <p className="eyebrow">New word</p>
+    <div className="card glass stack" style=${{ gap: 16 }}>
+      <${WordHead} w=${w} />
+      ${Panel("meaning", "Meaning", html`<p style=${{ fontSize: 24, fontWeight: 800 }}>${w.vi}</p>`)}
+      ${Panel("example", "Example", html`<p style=${{ fontSize: 17, fontWeight: 600 }}>${w.en}</p><p className="muted small">${w.exVi}</p>`)}
+      ${!all && html`<button className="link" style=${{ alignSelf: "flex-start" }} onClick=${() => setShown({ meaning: true, example: true })}>Hiện tất cả</button>`}
+    </div>
+    <button className="btn btn-primary" onClick=${onNext}>Tiếp tục</button>
+    <button className="btn btn-secondary" onClick=${onKnown}>Tôi đã biết từ này</button>
+  </div>`;
+}
+
+function MCQ({ q, w, locked, onAnswer }) {
+  const [picked, setPicked] = useState(null);
+  const ids = useMemo(() => optionIds(q.id), [q.id]);
+  const showVi = q.mode === "w2m";
+  const label = { w2m: "Choose the meaning", m2w: "Choose the word", listen: "Listen and choose the word", blank: "Fill in the blank" }[q.mode];
+  useEffect(() => { if (q.mode === "listen") speak(w.word); }, []);
+  const pick = (id) => {
+    if (locked) return;
+    setPicked(id);
+    onAnswer(id === q.id, showVi ? w.vi : w.word);
+  };
+  let prompt;
+  if (q.mode === "w2m") prompt = html`<${WordHead} w=${w} />`;
+  else if (q.mode === "m2w") prompt = html`<div><p className="prompt-vi">${w.vi}</p><span className="chip" style=${{ marginTop: 8 }}>${w.pos}</span></div>`;
+  else if (q.mode === "listen") prompt = html`<button className="speak big" aria-label="Play the word again" onClick=${() => speak(w.word)}><${Icon} name="speaker" size=${40} /></button>`;
+  else { const [a, b] = blankSentence(w); prompt = html`<div><p className="sentence">${a}<span className="blank"> </span>${b}</p><p className="muted small" style=${{ marginTop: 6 }}>${w.exVi}</p></div>`; }
+  return html`<div className="stack" style=${{ gap: 18 }}>
+    <p className="eyebrow">${label}</p>
+    ${prompt}
+    <div className="options">
+      ${ids.map((id, i) => {
+        const isRight = id === q.id;
+        const cls = locked ? (isRight ? " ok" : id === picked ? " bad" : "") : "";
+        return html`<button key=${id} className=${"opt" + cls} disabled=${locked} onClick=${() => pick(id)}>
+          <span className="key">${i + 1}</span><span>${showVi ? WORDS[id].vi : WORDS[id].word}</span>
+          ${locked && (isRight || id === picked) && html`<span className="mark"><${Icon} name=${isRight ? "check" : "x"} /></span>`}
+        </button>`;
+      })}
+    </div>
+  </div>`;
+}
+
+function Scramble({ w, locked, onAnswer }) {
+  const letters = useMemo(() => scrambled(w.word), [w.word]);
+  const [picked, setPicked] = useState([]);
+  const full = picked.length === letters.length;
+  return html`<div className="stack" style=${{ gap: 18 }}>
+    <p className="eyebrow">Arrange the letters</p>
+    <div><p className="prompt-vi">${w.vi}</p><span className="chip" style=${{ marginTop: 8 }}>${w.pos}</span></div>
+    <div className="slots" aria-label="Your answer">
+      ${letters.map((_, i) => html`<button key=${i} className=${"slot" + (picked[i] !== undefined ? " filled" : "")} disabled=${locked || picked[i] === undefined}
+          aria-label=${picked[i] !== undefined ? "Remove letter " + letters[picked[i]] : "Empty slot"}
+          onClick=${() => setPicked(p => p.filter((_, j) => j !== i))}>${picked[i] !== undefined ? letters[picked[i]] : ""}</button>`)}
+    </div>
+    <div className="tiles">
+      ${letters.map((ch, i) => html`<button key=${i} className="tile" disabled=${locked || picked.includes(i)} onClick=${() => setPicked(p => [...p, i])}>${ch}</button>`)}
+    </div>
+    <button className="btn btn-primary" disabled=${!full || locked} onClick=${() => onAnswer(picked.map(i => letters[i]).join("") === w.word, w.word)}>Kiểm tra</button>
+    <button className="link" disabled=${locked} onClick=${() => setPicked([])}>Clear</button>
+  </div>`;
+}
+
+function TypeQ({ q, w, locked, onAnswer }) {
+  const [val, setVal] = useState("");
+  const [state, setState] = useState("");
+  const check = (e) => {
+    e.preventDefault();
+    if (!val.trim() || locked) return;
+    const ok = val.trim().toLowerCase() === w.word.toLowerCase();
+    setState(ok ? "ok" : "bad");
+    onAnswer(ok, w.word);
+  };
+  const [a, b] = blankSentence(w);
+  return html`<form className="stack" style=${{ gap: 18 }} onSubmit=${check}>
+    <p className="eyebrow">${q.mode === "meaning" ? "Type the English word" : "Type the missing word"}</p>
+    ${q.mode === "meaning"
+      ? html`<div><p className="prompt-vi">${w.vi}</p><span className="chip" style=${{ marginTop: 8 }}>${w.pos}</span></div>`
+      : html`<div><p className="sentence">${a}<span className="blank"> </span>${b}</p><p className="muted small" style=${{ marginTop: 6 }}>${w.exVi}</p></div>`}
+    <input id=${"type-" + q.id + "-" + q.mode} className=${"field " + state} value=${val} onInput=${e => setVal(e.target.value)} readOnly=${locked}
+      autoComplete="off" autoCapitalize="off" spellCheck="false" aria-label="Your answer" placeholder="Type here…" autoFocus />
+    <p className="hint">Starts with "${w.word[0]}" · ${w.word.length} letters</p>
+    <button className="btn btn-primary" type="submit" disabled=${!val.trim() || locked}>Kiểm tra</button>
+  </form>`;
+}
+
+function Result({ band, result, onHome }) {
+  const cur = topicStates(band).find(t => t.status === "current");
+  const acc = result.total ? Math.round(result.right / result.total * 100) : 100;
+  return html`<div className="screen">
+    <div className="stars" aria-hidden="true">${[0, 1, 2].map(i => html`<span key=${i}><${Icon} name="star" size=${i === 1 ? 64 : 48} fill="currentColor" /></span>`)}</div>
+    <div style=${{ textAlign: "center" }}><h1>Session complete!</h1><p className="muted">Nice work. See you tomorrow.</p></div>
+    <div className="stats3">
+      <div className="stat card"><b className="num">${acc}%</b><span>Accuracy</span></div>
+      <div className="stat card"><b className="num">${result.words}</b><span>Words studied</span></div>
+      <div className="stat card"><b className="num" style=${{ color: "var(--flame-b)" }}>${result.streak}</b><span>Day streak</span></div>
+    </div>
+    <section className="card">
+      <h2 style=${{ marginBottom: 6 }}>Stage moves</h2>
+      ${result.moves.length === 0
+        ? html`<p className="muted">No word changed stage this time. Keep collecting points.</p>`
+        : result.moves.map((m, i) => html`<div key=${i} className="move"><span className="pop" style=${{ color: "var(--ok)" }}><${Icon} name="arrowUp" /></span><b>${m.word}</b><span className="muted">→</span><span className="chip stage">${m.to}</span></div>`)}
+    </section>
+    <section className="card stack">
+      <h2>Chủ đề ${cap(cur.name)}</h2>
+      <div className="track"><i style=${{ width: (Math.min(cur.seen + 2, cur.n) / cur.n * 100) + "%" }}></i></div>
+      <p className="small muted num">${cur.seen} → ${Math.min(cur.seen + 2, cur.n)} / ${cur.n} từ đã gặp. Gặp hết để nhận ⭐ và mở khoá chủ đề tiếp theo.</p>
+    </section>
+    <button className="btn btn-primary" onClick=${onHome}>Về trang chủ</button>
+  </div>`;
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(html`<${App} />`);
+</script>
+
+</body></html>
