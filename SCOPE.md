@@ -28,7 +28,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 ## Các Stage
 
 - **Stage 1 — Giới thiệu:** thẻ từ + nút nghe, rồi **2 câu hỏi nghĩa** (không tính điểm).
-  - Nút **"Tôi đã biết từ này"** đưa từ thẳng vào Stage 4, bắt đầu ở mốc 6 ngày.
+  - Nút **"Tôi đã biết từ này"** cho chọn mức: Biết sơ (Stage 2), Biết nghĩa, chưa viết được (Stage 3), Biết rõ (Stage 4, bắt đầu ở mốc 6 ngày), Đã thuộc (học xong).
 - **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ, nghe → chọn từ, điền từ vào câu.
   - Đúng +1, sai −1 (không âm). Đủ **5 điểm** thì qua Stage 3.
 - **Stage 3 — Viết lại từ:** sắp xếp chữ cái, nghĩa → gõ từ, gõ từ vào câu.
@@ -37,6 +37,12 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
   - Ôn sai: lùi 2 mốc.
   - Đúng ở mốc 40 ngày, hoặc bấm **"Đã thuộc"**: **Đã học xong**.
   - Từ đã học xong có thể đưa về học lại.
+
+## Cấp độ đã học
+
+- **Đã học đến band nào** (riêng từ vựng và cụm từ): các band đó tính là đã học xong, không ôn. Tiến độ gốc không bị xoá; bỏ đánh dấu là trở lại.
+- **Mức từng mục:** đổi bất cứ lúc nào trong Kho từ; mức tự chọn thắng band đã đánh dấu.
+- **Kho từ:** lọc theo mức, band, loại; "Luyện" tối đa 20 mục trong danh sách đã lọc, không đổi điểm và lịch ôn.
 
 ## Buổi học
 
