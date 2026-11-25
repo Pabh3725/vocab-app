@@ -28,7 +28,7 @@ const ICONS = {
   eye: [["path", { d: "M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" }], ["circle", { cx: 12, cy: 12, r: 3 }]],
 };
 function Icon({ name, size = 22, fill = "none", label }) {
-  return html`<svg width=${size} height=${size} viewBox="0 0 24 24" fill=${fill} stroke="currentColor" strokeWidth="2.2"
+  return html`<svg width=${size} height=${size} viewBox="0 0 24 24" fill=${fill} stroke="currentColor" strokeWidth="1.9"
     strokeLinecap="round" strokeLinejoin="round" aria-hidden=${label ? undefined : "true"} role=${label ? "img" : undefined} aria-label=${label}>
     ${ICONS[name].map(([tag, attrs], i) => React.createElement(tag, { key: i, ...attrs }))}
   </svg>`;
@@ -49,6 +49,10 @@ const today = () => L.dayKey(new Date());
 const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1);
 const bandLabel = (b) => b.replace("-", "–");
 const STAGE_NAMES = { 0: "Chưa học", 1: "Stage 1", 2: "Stage 2", 3: "Stage 3", 4: "Stage 4", 5: "Đã học xong" };
+const STAGE_COLORS = ["c-slate", "c-blue", "c-violet", "c-peach", "c-pink", "c-mint"];
+const stageColorOf = (name) => STAGE_COLORS[Object.keys(STAGE_NAMES).find((k) => STAGE_NAMES[k] === name)] || "c-slate";
+// Màu thẻ chủ đề xoay vòng theo vị trí, không mang nghĩa Stage.
+const TOPIC_COLORS = ["c-peach", "c-mint", "c-violet", "c-blue", "c-pink"];
 const DECKS = { words: "Từ vựng", phrases: "Cụm từ" };
 const unit = (deck) => (deck === "words" ? "từ" : "cụm");
 const nf = (n) => n.toLocaleString("vi");
@@ -209,18 +213,29 @@ function App({ cat }) {
 
   const solo = tab === "session" || tab === "result";
   return html`<div className=${"app" + (solo ? " solo" : "")}>
-    ${!solo && html`<nav className="tabbar" aria-label="Điều hướng chính">
-      <span className="brand" aria-hidden="true">Vocab App</span>
+    ${!solo && html`<nav className="tabbar" aria-label="Điều hướng chính"><div className="tabs">
+      <span className="brand" aria-hidden="true"><span className="logo">V</span>Vocab App</span>
       ${[["home", "Trang chủ", "home"], ["learn", "Học", "learn"], ["words", "Kho từ", "search"], ["progress", "Tiến độ", "progress"], ["settings", "Cài đặt", "settings"]].map(([k, label, ic]) => html`
         <button key=${k} className=${"tab" + (tab === k ? " active" : "")} aria-current=${tab === k ? "page" : undefined} onClick=${() => setTab(k)}>
-          <span className="tab-ic"><${Icon} name=${ic} /></span>${label}
+          <${Icon} name=${ic} />${label}${k === "learn" && due > 0 && html`<span className="badge num" aria-label=${due + " mục cần ôn"}>${nf(due)}</span>`}
         </button>`)}
-    </nav>`}
+    </div></nav>`}
     <main key=${tab}>${screen}</main>
     ${toast && html`<div className="toast" role="status">${toast}</div>`}
   </div>`;
 }
 
+// Dải chấm tiến độ: có tiến độ thì ít nhất 1 chấm, đủ chấm chỉ khi xong hẳn.
+function Dots({ value, n = 14, color = "", ...rest }) {
+  const on = value >= 1 ? n : value > 0 ? Math.max(1, Math.min(n - 1, Math.floor(value * n))) : 0;
+  return html`<div className=${"dots " + color} role="img" aria-label=${Math.floor(value * 100) + "%"} ...${rest}>${Array.from({ length: n }, (_, i) => html`<i key=${i} className=${i < on ? "f" : ""}></i>`)}</div>`;
+}
+function StageTiles({ cat, counts }) {
+  const started = [1, 2, 3, 4, 5].reduce((a, s) => a + counts[s], 0);
+  return html`<div className="stages">
+    ${[0, 1, 2, 3, 4, 5].map((s) => html`<div key=${s} className=${"tint " + STAGE_COLORS[s]}><b className="num">${nf(s ? counts[s] : cat.items.length - started)}</b><span>${STAGE_NAMES[s]}</span></div>`)}
+  </div>`;
+}
 function SaveNotice({ saveOk }) {
   return saveOk ? null : html`<p className="notice" role="alert">Trình duyệt không cho lưu tiến độ (chế độ riêng tư hoặc hết bộ nhớ). Kết quả học sẽ mất khi đóng trang.</p>`;
 }
@@ -252,23 +267,24 @@ function KnownPicker({ deck, cat, known, setKnown, setToast }) {
     </select></label>`;
 }
 function Stars({ n }) {
-  return html`<span className="tstars" role="img" aria-label=${n + " trên 3 sao"}>${[0, 1, 2].map((i) => html`<span key=${i} className=${i < n ? "" : "off"}><${Icon} name="star" size=${16} fill="currentColor" /></span>`)}</span>`;
+  return html`<span className="tstars" role="img" aria-label=${n + " trên 3 sao"}>${[0, 1, 2].map((i) => html`<span key=${i} className=${i < n ? "" : "off"}><${Icon} name="star" size=${18} fill="currentColor" /></span>`)}</span>`;
 }
-function TopicPath({ deck, tstates }) {
+function TopicPath({ deck, tstates, plan, startSession }) {
   const u = unit(deck);
   const [all, setAll] = useState(false);
   const ci = tstates.findIndex((t) => t.status === "current");
   const from = all || ci < 0 ? 0 : Math.max(0, ci - 1), to = all ? tstates.length : Math.min(tstates.length, from + 6);
   return html`<div className="stack"><ol className="path">
-    ${tstates.slice(from, to).map((t, k) => html`<li key=${t.name} className=${"topic " + t.status}>
-      <span className="tnode">${t.status === "done" ? html`<${Icon} name="check" size=${18} />` : t.status === "locked" ? html`<${Icon} name="lock" size=${16} />` : from + k + 1}</span>
-      <div className="tbody">
-        <b>${topicLabel(t.name)}</b>
-        <span className="small sub">${t.status === "current" ? t.seen + " / " + t.total + " " + u + " đã gặp" : t.total + " " + u + (t.status === "locked" ? " · mở khi xong chủ đề trước" : "")}</span>
-        ${t.status === "current" && html`<div className="track"><i style=${{ width: (t.seen / t.total * 100) + "%" }}></i></div>`}
+    ${tstates.slice(from, to).map((t, k) => { const i = from + k; return html`<li key=${t.name} className="topic frame">
+      <div className=${"tint " + TOPIC_COLORS[i % TOPIC_COLORS.length]}>
+        <div className="row between"><span className="pill">${{ done: "Đã xong", current: "Đang học", locked: "Chưa mở" }[t.status]}</span>
+          ${t.status === "locked" ? html`<span className="tnode"><${Icon} name="lock" size=${16} /></span>` : html`<${Stars} n=${t.stars} />`}</div>
+        <div><p className="small">Chủ đề ${i + 1}</p><h3>${topicLabel(t.name)}</h3></div>
+        <${Dots} value=${t.seen / t.total} />
       </div>
-      ${t.status !== "locked" && html`<${Stars} n=${t.stars} />`}
-    </li>`)}
+      <div className="foot"><span className="small muted num">${t.status === "locked" ? t.total + " " + u + " · mở khi xong chủ đề trước" : t.seen + " / " + t.total + " " + u + " đã gặp"}</span>
+        ${t.status === "current" && html`<button className="btn mini" disabled=${!plan.any} onClick=${startSession}>${plan.any ? "Học tiếp" : "Đã xong"}</button>`}</div>
+    </li>`; })}
   </ol>
   ${tstates.length > 6 && html`<button className="btn btn-secondary" aria-expanded=${all} onClick=${() => setAll(!all)}>${all ? "Thu gọn" : "Xem cả " + tstates.length + " chủ đề"}</button>`}</div>`;
 }
@@ -296,48 +312,44 @@ function Welcome(p) {
     <section className="card stack"><p className="label">Số mục mới mỗi ngày</p>
       <${Seg} value=${newPerDay} onChange=${(n) => setSettings({ newPerDay: n })} options=${[[5, "5"], [10, "10"], [15, "15"], [20, "20"]]} label="Số mục mới mỗi ngày" />
       <p className="muted small">≈ ${L.minutesPerDay(newPerDay)} phút mỗi ngày</p></section>
-    <button className="btn btn-primary" onClick=${() => setSettings({ welcomed: true })}>Bắt đầu</button>
+    <button className="btn" onClick=${() => setSettings({ welcomed: true })}>Bắt đầu</button>
   </div>`;
 }
 
 function Home(p) {
-  const { deck, band, plan, streak, state, day, tstates, startSession, setTab, theme, setTheme, newPerDay } = p;
+  const { cat, counts, deck, band, plan, streak, state, day, tstates, startSession, setTab, theme, setTheme, newPerDay } = p;
   const studied = !!state.days[day];
   const ci = tstates.findIndex((t) => t.status === "current"), cur = tstates[ci], nxt = tstates[ci + 1];
   const cta = !plan.any ? "Hôm nay đã xong" : plan.due ? "Ôn và học" : plan.fresh ? (studied ? "Học tiếp" : "Bắt đầu học") : "Luyện tiếp";
+  const [y, m, d] = day.split("-").map(Number);
   return html`<div className="screen">
-    <div className="row between">
-      <div><p className="eyebrow">Vocab App</p><h1>${studied ? "Hôm nay bạn học tốt lắm!" : "Chào bạn, học một chút nhé?"}</h1></div>
-      <${ThemeButton} theme=${theme} setTheme=${setTheme} />
+    <div className="head">
+      <div><p className="eyebrow">${cap(new Date(y, m - 1, d).toLocaleDateString("vi", { weekday: "long", day: "numeric", month: "long" }))} · ≈ ${L.minutesPerDay(newPerDay)} phút/ngày</p><h1>${studied ? "Hôm nay bạn học tốt lắm!" : "Chào bạn, học một chút nhé?"}</h1></div>
+      <div className="row"><button className="btn" disabled=${!plan.any} onClick=${startSession}>${cta}</button><${ThemeButton} theme=${theme} setTheme=${setTheme} /></div>
     </div>
     <${SaveNotice} saveOk=${p.saveOk} />
-    <div className="cols">
-    <section className="card streak" aria-label="Chuỗi ngày học">
-      <div className="flame"><${Icon} name="flame" size=${44} /></div>
-      <div style=${{ minWidth: 0 }}>
-        <div className="big num">${streak.current}</div>
-        <p style=${{ fontWeight: 800 }}>ngày liên tiếp${studied ? " · hôm nay đã học" : ""}</p>
-        <div className="week">${weekDays(day, state.days).map((d) => html`<span key=${d.label} className=${"day" + (d.done ? " done" : "") + (d.now ? " now" : "")} aria-label=${d.label + (d.done ? ", đã học" : "")}>${d.done ? html`<${Icon} name="check" size=${14} />` : d.label}</span>`)}</div>
-      </div>
+    <section className="today" aria-label="Hôm nay">
+      ${[["c-blue", "Cần ôn", plan.due, "Hỏi trước trong buổi học"], ["c-pink", "Đang luyện", plan.practice, "Stage 1 đến Stage 3"], ["c-mint", "Mục mới", plan.fresh, "Còn lại hôm nay"]].map(([c, t, n, desc]) => html`
+        <div key=${t} className="frame"><div className=${"tint " + c}><span className="pill">${t}</span><div><span className="big num">${nf(n)}</span><p className="small desc">${desc}</p></div></div></div>`)}
     </section>
-    <section className="card stack" aria-label="Hôm nay">
-      <div className="row between"><h2>Hôm nay</h2><span className="chip"><${Icon} name="clock" size=${14} /> ≈ ${L.minutesPerDay(newPerDay)} phút/ngày</span></div>
-      <div className="stats3">
-        <div className="stat"><b className="num">${plan.due}</b><span>Cần ôn</span></div>
-        <div className="stat"><b className="num">${plan.fresh}</b><span>Mục mới</span></div>
-        <div className="stat"><b className="num">${plan.practice}</b><span>Đang luyện</span></div>
+    <div className="cols">
+    <section className="frame" aria-label="Chủ đề đang học">
+      <div className="tint c-violet">
+        <div className="row between"><span className="pill">${DECKS[deck]} · Band ${bandLabel(band)}</span>${cur && html`<span className="small num">${Math.floor(cur.seen / cur.total * 100)}%</span>`}</div>
+        ${cur ? html`<div><p className="small">Chủ đề ${ci + 1} / ${tstates.length}</p><h3>${topicLabel(cur.name)}</h3></div><${Dots} value=${cur.seen / cur.total} />`
+        : html`<p><b>Bạn đã đi hết band này.</b> Chọn band khác để học mục mới.</p>`}
       </div>
-      <button className="btn btn-primary" disabled=${!plan.any} onClick=${startSession}>${cta}</button>
+      <div className="foot"><span className="small muted num">${cur ? cur.seen + " / " + cur.total + " " + unit(deck) + " đã gặp" + (nxt ? " · tiếp theo: " + topicLabel(nxt.name) : "") : ""}</span><button className="btn btn-secondary mini" onClick=${() => setTab("learn")}>Đổi band</button></div>
+    </section>
+    <section className="frame" aria-label="Chuỗi ngày học">
+      <div className="tint c-peach">
+        <div className="row between"><span className="pill">Chuỗi ngày học</span><${Icon} name="flame" /></div>
+        <p><span className="big num">${streak.current}</span> ngày${studied ? " · hôm nay đã học" : ""}</p>
+        <div className="week">${weekDays(day, state.days).map((w) => html`<span key=${w.label} className=${"day" + (w.done ? " done" : "") + (w.now ? " now" : "")} role="img" aria-label=${w.label + (w.done ? ", đã học" : "") + (w.now ? ", hôm nay" : "")}>${w.done ? html`<${Icon} name="check" size=${15} />` : w.label}</span>`)}</div>
+      </div>
     </section>
     </div>
-    <section className="card stack" aria-label="Chủ đề đang học">
-      <div className="row between"><span className="chip">${DECKS[deck]} · Band ${bandLabel(band)}</span><button className="link" onClick=${() => setTab("learn")}>Đổi band</button></div>
-      ${cur ? html`
-        <div><p className="eyebrow">Chủ đề ${ci + 1} / ${tstates.length}</p><h2 style=${{ fontSize: 24 }}>${topicLabel(cur.name)}</h2></div>
-        <div className="track"><i style=${{ width: (cur.seen / cur.total * 100) + "%" }}></i></div>
-        <p className="small muted num">${cur.seen} / ${cur.total} ${unit(deck)} đã gặp${nxt ? " · tiếp theo: " + topicLabel(nxt.name) : ""}</p>`
-      : html`<p><b>Bạn đã đi hết band này.</b> Chọn band khác để học mục mới.</p>`}
-    </section>
+    <section className="card stack"><div className="row between"><h2>Từ của bạn</h2><span className="count num">${nf(cat.items.length)}</span></div><${StageTiles} cat=${cat} counts=${counts} /></section>
   </div>`;
 }
 
@@ -345,20 +357,20 @@ function Learn(p) {
   const { deck, plan, tstates, startSession } = p;
   return html`<div className="screen">
     <h1>Học</h1>
-    <section className="stack"><h2>Nội dung và band</h2><${DeckPicker} ...${p} /><${BandPicker} ...${p} /></section>
+    <section className="card stack"><h2>Nội dung và band</h2><${DeckPicker} ...${p} /><${BandPicker} ...${p} /></section>
     <section className="card stack">
       <h2>Buổi học gồm</h2>
       <div className="steps">
-        <div className="step"><span className="n">1</span><div><b>Ôn mục đến hạn</b><p className="muted small">${plan.due} mục được hỏi trước</p></div></div>
-        <div className="step"><span className="n">2</span><div><b>Luyện Stage 2–3</b><p className="muted small">${plan.practice} mục đang tích điểm</p></div></div>
-        <div className="step"><span className="n">3</span><div><b>Mục mới</b><p className="muted small">Còn ${plan.fresh} hôm nay, mỗi buổi tối đa ${L.SESSION.newItems}</p></div></div>
+        <div className="step c-blue"><span className="n">1</span><div><b>Ôn mục đến hạn</b><p className="muted small">${plan.due} mục được hỏi trước</p></div></div>
+        <div className="step c-pink"><span className="n">2</span><div><b>Luyện Stage 2–3</b><p className="muted small">${plan.practice} mục đang tích điểm</p></div></div>
+        <div className="step c-mint"><span className="n">3</span><div><b>Mục mới</b><p className="muted small">Còn ${plan.fresh} hôm nay, mỗi buổi tối đa ${L.SESSION.newItems}</p></div></div>
       </div>
-      <button className="btn btn-primary" disabled=${!plan.any} onClick=${startSession}>${plan.any ? "Bắt đầu học" : "Hôm nay đã xong"}</button>
+      <button className="btn" disabled=${!plan.any} onClick=${startSession}>${plan.any ? "Bắt đầu học" : "Hôm nay đã xong"}</button>
     </section>
     <section className="stack">
-      <div className="row between"><h2>Lộ trình chủ đề</h2><span className="muted small num">${tstates.filter((t) => t.status === "done").length} / ${tstates.length} xong</span></div>
+      <div className="row between"><h2>Lộ trình chủ đề</h2><span className="count num">${tstates.filter((t) => t.status === "done").length} / ${tstates.length} xong</span></div>
       <p className="muted small">1 sao: gặp hết · 2 sao: tất cả vào Stage 4 · 3 sao: học xong hết</p>
-      <${TopicPath} key=${deck + p.band} deck=${deck} tstates=${tstates} />
+      <${TopicPath} key=${deck + p.band} ...${p} />
     </section>
     <details className="card"><summary><h2>Các Stage hoạt động thế nào?</h2></summary>
       <div className="stack" style=${{ marginTop: 14 }}>
@@ -368,9 +380,9 @@ function Learn(p) {
         ["Stage 3", "Viết lại", "Sắp xếp và gõ. Đủ 5 điểm thì qua."],
         ["Stage 4", "Ôn dài hạn", "Ôn giãn cách tới khi thuộc."],
       ].map(([s, t, d]) => html`<div key=${s} className="row" style=${{ alignItems: "flex-start" }}>
-          <span className="chip stage" style=${{ flex: "none" }}>${s}</span><div><b>${t}</b><p className="muted small">${d}</p></div>
+          <span className=${"chip " + stageColorOf(s)}>${s}</span><div><b>${t}</b><p className="muted small">${d}</p></div>
         </div>`)}
-      <div className="intervals"><span className="plain muted">Ôn sau (ngày)</span>${L.INTERVALS.map((n) => html`<span key=${n}>${n}</span>`)}</div></div>
+      <div className="intervals"><span className="muted">Ôn sau (ngày)</span>${L.INTERVALS.map((n) => html`<span key=${n} className="chip c-pink">${n}</span>`)}</div></div>
     </details>
   </div>`;
 }
@@ -383,21 +395,18 @@ function Progress({ cat, progress, deck, bands, known, counts, streak, setTab, s
   }), [deck, progress]);
   return html`<div className="screen">
     <h1>Tiến độ</h1>
-    <section className="tiles5" aria-label="Số mục theo Stage">
-      ${[1, 2, 3, 4, 5].map((s) => html`<div key=${s} className=${"ptile" + (s === 5 ? " learned" : "")}><b className="num">${nf(counts[s])}</b><span>${STAGE_NAMES[s]}</span></div>`)}
-    </section>
+    <section className="card stack" aria-label="Số mục theo Stage"><div className="row between"><h2>Theo Stage</h2><span className="count num">${nf(cat.items.length)}</span></div><${StageTiles} cat=${cat} counts=${counts} /></section>
     ${counts.known > 0 && html`<p className="muted small">${nf(counts.known)} mục trong "Đã học xong" là do bạn đánh dấu band đã học.</p>`}
-    <section className="card streak" aria-label="Chuỗi ngày học">
-      <div className="flame sm"><${Icon} name="flame" size=${34} /></div>
-      <div style=${{ flex: 1 }}><b style=${{ fontSize: 30 }} className="num">${streak.current} ngày</b><p style=${{ fontWeight: 800 }}>Học liên tiếp</p></div>
-      <div style=${{ textAlign: "right" }}><b style=${{ fontSize: 22 }} className="num">${streak.best}</b><p className="small" style=${{ fontWeight: 800 }}>Dài nhất</p></div>
-    </section>
+    <div className="pair" role="group" aria-label="Chuỗi ngày học">
+      <section className="frame"><div className="tint c-peach"><div className="row between"><span className="pill">Học liên tiếp</span><${Icon} name="flame" /></div><p><span className="big num">${streak.current}</span> ngày</p></div></section>
+      <section className="frame"><div className="tint c-violet"><div className="row between"><span className="pill">Chuỗi dài nhất</span><${Icon} name="star" /></div><p><span className="big num">${streak.best}</span> ngày</p></div></section>
+    </div>
     <section className="card stack">
       <h2>Đã học xong theo band</h2>
       <${DeckPicker} deck=${deck} setSettings=${setSettings} />
       ${rows.map((b) => { const raw = b.learned / b.total * 100, pct = Math.floor(raw); const hit = [100, 75, 50, 25].find((m) => raw >= m); return html`<div key=${b.band} className="bandrow">
-        <span>${bandLabel(b.band)}</span>
-        <div className="track ms" role="img" aria-label=${pct + "% đã học xong"}><i style=${{ width: raw + "%", minWidth: b.learned ? 6 : 0 }}></i>${[25, 50, 75].map((m) => html`<em key=${m} style=${{ left: m + "%" }}></em>`)}</div>
+        <b>${bandLabel(b.band)}</b>
+        <${Dots} value=${raw / 100} n=${20} color="c-mint" aria-label=${pct + "% đã học xong"} />
         <span className="num muted small">${marked.includes(b.band) ? "✓ đã đánh dấu" : (hit ? "🎉 " : "") + pct + "% · ★ " + b.stars + "/" + b.max}</span>
       </div>`; })}
       <p className="muted small">Mốc ăn mừng: 25% · 50% · 75% · 100%</p>
@@ -413,7 +422,7 @@ function LevelSheet({ it, level, levels, onPick, onClose }) {
   <div className="sheet neutral" role="dialog" aria-modal="true" aria-label=${"Mức của " + it.text}>
     <div className="row between"><h3>${it.text}</h3><button className="icon-btn" aria-label="Đóng" onClick=${onClose} ref=${(el) => { if (el && !el.dataset.f) { el.dataset.f = 1; el.focus(); } }}><${Icon} name="x" /></button></div>
     <p className="muted small">${it.vi}</p>
-    <div className="levels">${levels.map(([n, name, desc]) => html`<button key=${n} className=${"level" + (level === n ? " on" : "")} aria-pressed=${level === n} onClick=${() => onPick(n, name)}><b>${name}</b><span>${desc}</span></button>`)}</div>
+    <div className="levels">${levels.map(([n, name, desc]) => html`<button key=${n} className=${"level " + STAGE_COLORS[n] + (level === n ? " on" : "")} aria-pressed=${level === n} onClick=${() => onPick(n, name)}><b>${name}</b><span>${desc}</span></button>`)}</div>
   </div></${React.Fragment}>`;
 }
 
@@ -445,14 +454,14 @@ function Words({ cat, progress, deck: curDeck, chooseLevel, startFree, setToast 
       </select>
     </div>
     <div className="row between wrap"><p className="muted small num">${nf(list.length)} mục</p>
-      ${ready.length > 0 && html`<button className="btn btn-secondary mini" onClick=${() => startFree(ready)}><${Icon} name="refresh" size=${16} /> Luyện ${Math.min(ready.length, L.FREE.items)} mục</button>`}</div>
-    ${list.length === 0 ? html`<section className="card stack" style=${{ textAlign: "center" }}><p><b>${f.st === "learned" && !f.q && f.band === "all" && f.deck === "all" ? "Bạn chưa học mục nào." : "Không có mục nào khớp bộ lọc."}</b></p>
+      ${ready.length > 0 && html`<button className="btn mini" onClick=${() => startFree(ready)}><${Icon} name="refresh" size=${16} /> Luyện ${Math.min(ready.length, L.FREE.items)} mục</button>`}</div>
+    ${list.length === 0 ? html`<section className="card stack center"><p><b>${f.st === "learned" && !f.q && f.band === "all" && f.deck === "all" ? "Bạn chưa học mục nào." : "Không có mục nào khớp bộ lọc."}</b></p>
       <button className="btn btn-secondary" onClick=${() => setF({ q: "", deck: "all", band: "all", st: "all" })}>Xem tất cả</button></section>`
     : html`<section className="card list">
       ${list.slice(0, limit).map((x) => { const s = stageOf(x.id); return html`<div key=${x.id} className="wrow">
         ${canListen && html`<button className="icon-btn" aria-label=${"Nghe " + x.text} onClick=${() => speak(x.text)}><${Icon} name="speaker" size=${18} /></button>`}
         <div className="w"><b>${x.text}</b> <span className="ipa small">${x.ipa}</span><p className="small">${x.vi}</p><p className="muted small">${x.en}</p><p className="muted tiny">Band ${bandLabel(x.band)} · ${posLabel(x.pos)}</p></div>
-        <button className=${"chip lvl " + (s === 5 ? "learned" : s ? "stage" : "")} aria-label=${"Đổi mức của " + x.text + ", đang là " + STAGE_NAMES[s]} onClick=${() => setEdit(x)}>${STAGE_NAMES[s]}<${Icon} name="chevron" size=${14} /></button>
+        <button className=${"chip lvl " + STAGE_COLORS[s]} aria-label=${"Đổi mức của " + x.text + ", đang là " + STAGE_NAMES[s]} onClick=${() => setEdit(x)}>${STAGE_NAMES[s]}<${Icon} name="chevron" size=${14} /></button>
       </div>`; })}
     </section>`}
     ${list.length > limit && html`<button className="btn btn-secondary" onClick=${() => setLimit(limit + 100)}>Xem thêm</button>`}
@@ -473,15 +482,15 @@ function Settings(p) {
       <${KnownPicker} ...${p} deck="words" /><${KnownPicker} ...${p} deck="phrases" /></section>
     <section className="card stack"><h2>Đang học</h2><${DeckPicker} ...${p} /><${BandPicker} ...${p} /></section>
     <section className="card stack">
-      <h2 style=${{ textAlign: "center" }}>Số mục mới mỗi ngày</h2>
+      <h2 className="center">Số mục mới mỗi ngày</h2>
       <div className="stepper">
         <button className="icon-btn" aria-label="Giảm" disabled=${newPerDay <= 5} onClick=${() => setSettings({ newPerDay: Math.max(5, newPerDay - 5) })}>−</button>
         <b className="num" aria-live="polite">${newPerDay}</b>
         <button className="icon-btn" aria-label="Tăng" disabled=${newPerDay >= 30} onClick=${() => setSettings({ newPerDay: Math.min(30, newPerDay + 5) })}>+</button>
       </div>
       <div className="estimates">
-        <div className="est"><b className="num">≈ ${L.minutesPerDay(newPerDay)} phút</b><span className="muted small">mỗi ngày</span></div>
-        <div className="est"><b className="num">≈ ${nf(Math.ceil(left / newPerDay))} ngày</b><span className="muted small">để gặp hết band ${bandLabel(band)}</span></div>
+        <div className="tint c-blue"><b className="num">≈ ${L.minutesPerDay(newPerDay)} phút</b><span className="muted small">mỗi ngày</span></div>
+        <div className="tint c-mint"><b className="num">≈ ${nf(Math.ceil(left / newPerDay))} ngày</b><span className="muted small">để gặp hết band ${bandLabel(band)}</span></div>
       </div>
     </section>
     <section className="card stack"><h2>Giao diện</h2>
@@ -583,38 +592,45 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
   return html`<div className="screen session">
     <div className="topbar">
       <button className="icon-btn" aria-label="Thoát buổi học" onClick=${() => setConfirmExit(true)}><${Icon} name="x" /></button>
-      <div className="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow=${pct}><i style=${{ width: pct + "%" }}></i></div>
+      <${Dots} value=${pct / 100} color=${STAGE_COLORS[q.stage]} role="progressbar" aria-label="Tiến độ buổi học" aria-valuemin="0" aria-valuemax="100" aria-valuenow=${pct} />
       <span className="counter num">${R.pos + 1}/${total}</span>
     </div>
     <div key=${R.pos} className="stack" style=${{ gap: 18, animation: "enter .25s ease" }}>
-      <div className="row"><span className="chip stage">${STAGE_NAMES[q.stage]}${q.type === "review" ? " · ôn" : q.type === "free" ? " · luyện thêm" : ""}</span>${q.retry && html`<span className="chip">Hỏi lại</span>`}</div>
       ${body}
     </div>
     ${feedback && !confirmExit && html`<div className=${"sheet " + (feedback.ok ? "ok" : "bad")} role="status">
       <h3><span className="pop"><${Icon} name=${feedback.ok ? "check" : "x"} size=${26} /></span>${feedback.ok ? "Chính xác!" : "Chưa đúng"}</h3>
       <p><b>${q.it.text}</b> <span className="ipa">${q.it.ipa}</span> — ${q.it.vi}</p>
       <p className="small">${q.it.en}<br /><span className="muted">${q.it.exVi}</span></p>
-      <p className="small" style=${{ fontWeight: 800 }}>${feedback.note}</p>
-      <button className="btn btn-primary" onClick=${() => go(cur.list)} ref=${(el) => el && el.focus()}>Tiếp tục</button>
+      <p className="small" style=${{ fontWeight: 600 }}>${feedback.note}</p>
+      <button className="btn" onClick=${() => go(cur.list)} ref=${(el) => el && el.focus()}>Tiếp tục</button>
       ${feedback.canLearn && html`<button className="link" onClick=${learned}>Đã thuộc, không cần ôn nữa</button>`}
     </div>`}
     ${confirmExit && html`<div className="sheet neutral" role="dialog" aria-label="Thoát buổi học">
       <h3>Thoát buổi học?</h3>
       <p className="muted">Các câu đã trả lời đã được lưu.</p>
-      <button className="btn btn-primary" onClick=${() => setConfirmExit(false)}>Học tiếp</button>
+      <button className="btn" onClick=${() => setConfirmExit(false)}>Học tiếp</button>
       <button className="btn btn-secondary" onClick=${onExit}>Thoát</button>
     </div>`}
   </div>`;
 }
 
+// Thẻ câu hỏi: màu theo Stage của mục.
+function Ask({ q, label, children }) {
+  return html`<div className="frame ask"><div className=${"tint " + STAGE_COLORS[q.stage]}>
+    <div className="row wrap" style=${{ gap: 6 }}><span className="pill">${STAGE_NAMES[q.stage]}${q.type === "review" ? " · ôn" : q.type === "free" ? " · luyện thêm" : ""}</span>${q.retry && html`<span className="pill"><${Icon} name="refresh" size=${14} />Hỏi lại</span>`}</div>
+    <p className="small">${label}</p>
+    ${children}
+  </div></div>`;
+}
 function WordHead({ it }) {
-  return html`<div className="stack" style=${{ gap: 6, alignItems: "flex-start" }}>
-    <div className="row" style=${{ gap: 14 }}>
-      <span className=${"headword" + (it.text.length > 14 ? " long" : "")}>${it.text}</span>
+  const size = it.text.length > 14 ? " long" : it.text.length > 8 ? " mid" : "";
+  return html`<div className="stack" style=${{ gap: 8 }}>
+    <span className=${"headword" + size}>${it.text}</span>
+    <div className="row between">
+      <div className="row wrap" style=${{ gap: "6px 10px", minWidth: 0 }}>${it.ipa && html`<span className="ipa">${it.ipa}</span>`}<span className="tag">${posLabel(it.pos)}</span></div>
       ${canListen && html`<button className="speak" aria-label=${"Nghe " + it.text} onClick=${() => speak(it.text)}><${Icon} name="speaker" /></button>`}
     </div>
-    ${it.ipa && html`<span className="ipa">${it.ipa}</span>`}
-    <span className="chip">${posLabel(it.pos)}</span>
   </div>`;
 }
 function Intro({ it, onNext, onLevel }) {
@@ -627,20 +643,21 @@ function Intro({ it, onNext, onLevel }) {
     ${!shown[key] && html`<span className="cover"><span className="row" style=${{ gap: 6 }}><${Icon} name="eye" size=${18} /> Chạm để xem</span></span>`}
   </button>`;
   return html`<div className="stack" style=${{ gap: 18 }}>
-    <p className="eyebrow">${it.deck === "words" ? "Từ mới" : "Cụm từ mới"}</p>
-    <div className="card glass stack" style=${{ gap: 16 }}>
-      <${WordHead} it=${it} />
-      ${panel("meaning", "Nghĩa", html`<p style=${{ fontSize: 24, fontWeight: 800 }}>${it.vi}</p>`)}
-      ${panel("example", "Ví dụ", html`<${React.Fragment}><p style=${{ fontSize: 17, fontWeight: 600 }}>${it.en}</p><p className="muted small">${it.exVi}</p></${React.Fragment}>`)}
-      ${!all && html`<button className="link" style=${{ alignSelf: "flex-start" }} onClick=${() => setShown({ meaning: true, example: true })}>Hiện tất cả</button>`}
+    <div className="frame ask">
+      <div className="tint c-blue"><div className="row"><span className="pill">Stage 1 · ${it.deck === "words" ? "từ mới" : "cụm từ mới"}</span></div><${WordHead} it=${it} /></div>
+      <div className="panels">
+      ${panel("meaning", "Nghĩa", html`<p style=${{ fontSize: 24, fontWeight: 600 }}>${it.vi}</p>`)}
+      ${panel("example", "Ví dụ", html`<${React.Fragment}><p style=${{ fontSize: 17, fontWeight: 500 }}>${it.en}</p><p className="muted small">${it.exVi}</p></${React.Fragment}>`)}
+      ${!all && html`<button className="link" onClick=${() => setShown({ meaning: true, example: true })}>Hiện tất cả</button>`}
+      </div>
     </div>
-    <button className="btn btn-primary" onClick=${onNext}>Tiếp tục</button>
+    <button className="btn" onClick=${onNext}>Tiếp tục</button>
     <button className="btn btn-secondary" onClick=${() => setChoose(true)}>Tôi đã biết ${it.deck === "words" ? "từ" : "cụm"} này…</button>
     ${choose && html`<${LevelSheet} it=${it} levels=${LEVELS.slice(1)} onPick=${onLevel} onClose=${() => setChoose(false)} />`}
   </div>`;
 }
 function Meaning({ it }) {
-  return html`<div><p className="prompt-vi">${it.vi}</p><span className="chip" style=${{ marginTop: 8 }}>${posLabel(it.pos)}</span></div>`;
+  return html`<div><p className="prompt-vi">${it.vi}</p><span className="tag" style=${{ marginTop: 10 }}>${posLabel(it.pos)}</span></div>`;
 }
 function Blank({ it, cz }) {
   return html`<div><p className="sentence">${cz.before}<span className="blank"> </span>${cz.after}</p><p className="muted small" style=${{ marginTop: 6 }}>${it.exVi}</p></div>`;
@@ -662,35 +679,33 @@ function MCQ({ q, it, cat, locked, onAnswer }) {
   else if (q.kind === "listen") prompt = html`<button className="speak big" aria-label="Nghe lại" onClick=${() => speak(it.text)}><${Icon} name="speaker" size=${40} /></button>`;
   else prompt = html`<${Blank} it=${it} cz=${L.cloze(it)} />`;
   return html`<div className="stack" style=${{ gap: 18 }}>
-    <p className="eyebrow">${{ w2m: "Chọn nghĩa đúng", m2w: "Chọn từ đúng", listen: "Nghe và chọn", blank: "Điền vào chỗ trống" }[q.kind]}</p>
-    ${prompt}
+    <${Ask} q=${q} label=${{ w2m: "Chọn nghĩa đúng", m2w: "Chọn từ đúng", listen: "Nghe và chọn", blank: "Điền vào chỗ trống" }[q.kind]}>${prompt}</${Ask}>
     <div className="options">
       ${options.map((o, i) => {
         const right = o.id === it.id, cls = locked ? (right ? " ok" : o.id === picked ? " bad" : "") : "";
         return html`<button key=${o.id} className=${"opt" + cls} disabled=${locked} onClick=${() => pick(o)}>
           <span className="key">${i + 1}</span><span>${showVi ? o.vi : o.text}</span>
-          ${locked && (right || o.id === picked) && html`<span className="mark"><${Icon} name=${right ? "check" : "x"} /></span>`}
+          ${locked && (right || o.id === picked) && html`<span className="mark">${right ? "Đúng" : "Bạn chọn"}<${Icon} name=${right ? "check" : "x"} size=${20} /></span>`}
         </button>`;
       })}
     </div>
   </div>`;
 }
-function Arrange({ it, locked, onAnswer }) {
+function Arrange({ q, it, locked, onAnswer }) {
   const { units, sep } = useMemo(() => L.arrangeUnits(it), []);
   const tiles = useMemo(() => { let s = units; for (let i = 0; i < 20 && s.join() === units.join(); i++) s = L.shuffle(units, Math.random); return s; }, []);
   const [picked, setPicked] = useState([]);
   const word = sep === " " ? " word" : "";
   return html`<div className="stack" style=${{ gap: 18 }}>
-    <p className="eyebrow">${word ? "Sắp xếp thành cụm" : "Sắp xếp chữ cái"}</p>
-    <${Meaning} it=${it} />
-    <div className="slots" aria-label="Câu trả lời">
+    <${Ask} q=${q} label=${word ? "Sắp xếp thành cụm" : "Sắp xếp chữ cái"}><${Meaning} it=${it} /></${Ask}>
+    <div className=${"slots " + STAGE_COLORS[q.stage]} aria-label="Câu trả lời">
       ${tiles.map((_, i) => html`<button key=${i} className=${"slot" + word + (picked[i] !== undefined ? " filled" : "")} disabled=${locked || picked[i] === undefined}
         aria-label=${picked[i] !== undefined ? "Bỏ " + tiles[picked[i]] : "Ô trống"} onClick=${() => setPicked((p) => p.filter((_, j) => j !== i))}>${picked[i] !== undefined ? tiles[picked[i]] : ""}</button>`)}
     </div>
     <div className="tiles">
       ${tiles.map((ch, i) => html`<button key=${i} className=${"tile" + word} disabled=${locked || picked.includes(i)} onClick=${() => setPicked((p) => [...p, i])}>${ch}</button>`)}
     </div>
-    <button className="btn btn-primary" disabled=${picked.length !== tiles.length || locked} onClick=${() => onAnswer(picked.map((i) => tiles[i]).join(sep) === units.join(sep))}>Kiểm tra</button>
+    <button className="btn" disabled=${picked.length !== tiles.length || locked} onClick=${() => onAnswer(picked.map((i) => tiles[i]).join(sep) === units.join(sep))}>Kiểm tra</button>
     <button className="link" disabled=${locked} onClick=${() => setPicked([])}>Xoá hết</button>
   </div>`;
 }
@@ -706,11 +721,10 @@ function TypeQ({ q, it, locked, onAnswer }) {
     setCls(ok ? "ok" : "bad"); onAnswer(ok);
   };
   return html`<form className="stack" style=${{ gap: 18 }} onSubmit=${check}>
-    <p className="eyebrow">${cz ? "Gõ vào chỗ trống" : "Gõ tiếng Anh"}</p>
-    ${cz ? html`<${Blank} it=${it} cz=${cz} />` : html`<${Meaning} it=${it} />`}
-    <input className=${"field " + cls} value=${val} onInput=${(e) => setVal(e.target.value)} readOnly=${locked} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck="false" aria-label="Câu trả lời" placeholder="Gõ ở đây…" autoFocus />
+    <${Ask} q=${q} label=${cz ? "Gõ vào chỗ trống" : "Gõ tiếng Anh"}>${cz ? html`<${Blank} it=${it} cz=${cz} />` : html`<${Meaning} it=${it} />`}</${Ask}>
+    <input className=${"field answer " + cls} value=${val} onInput=${(e) => setVal(e.target.value)} readOnly=${locked} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck="false" aria-label="Câu trả lời" placeholder="Gõ ở đây…" autoFocus />
     <p className="hint">Bắt đầu bằng "${target[0]}" · ${target.includes(" ") ? target.split(/\s+/).length + " từ" : target.length + " chữ cái"}</p>
-    <button className="btn btn-primary" type="submit" disabled=${!val.trim() || locked}>Kiểm tra</button>
+    <button className="btn" type="submit" disabled=${!val.trim() || locked}>Kiểm tra</button>
   </form>`;
 }
 
@@ -719,20 +733,19 @@ function Result({ result, streak, tstates, deck, plan, startSession, setTab }) {
   const stars = acc === null || acc >= 90 ? 3 : acc >= 70 ? 2 : 1;
   const cur = tstates.find((t) => t.status === "current");
   return html`<div className="screen">
-    <div className="stars" role="img" aria-label=${stars + " trên 3 sao"}>${[0, 1, 2].map((i) => html`<span key=${i} className=${i < stars ? "" : "off"}><${Icon} name="star" size=${i === 1 ? 64 : 48} fill="currentColor" /></span>`)}</div>
-    <div style=${{ textAlign: "center" }}><h1>${result.free ? "Xong lượt luyện!" : "Xong buổi học!"}</h1></div>
-    <div className="stats3">
-      <div className="stat card"><b className="num">${acc === null ? "–" : acc + "%"}</b><span>Chính xác</span></div>
-      <div className="stat card"><b className="num">${result.words}</b><span>Mục đã học</span></div>
-      <div className="stat card"><b className="num">${streak.current}</b><span>Ngày liên tiếp</span></div>
+    <div className="stars c-peach" role="img" aria-label=${stars + " trên 3 sao"}>${[0, 1, 2].map((i) => html`<span key=${i} className=${i < stars ? "" : "off"}><${Icon} name="star" size=${i === 1 ? 64 : 48} fill="currentColor" /></span>`)}</div>
+    <div className="center"><h1>${result.free ? "Xong lượt luyện!" : "Xong buổi học!"}</h1></div>
+    <div className="today">
+      ${[["c-mint", "Chính xác", acc === null ? "–" : acc + "%"], ["c-violet", "Mục đã học", result.words], ["c-peach", "Chuỗi ngày", streak.current]].map(([c, t, n]) => html`
+        <div key=${t} className="frame"><div className=${"tint " + c}><span className="pill">${t}</span><span className="big num">${n}</span></div></div>`)}
     </div>
     ${!result.free && html`<section className="card">
       <h2 style=${{ marginBottom: 6 }}>Chuyển Stage</h2>
       ${result.moves.length === 0 ? html`<p className="muted">Chưa mục nào chuyển Stage trong buổi này.</p>`
-        : result.moves.map((m, i) => html`<div key=${i} className="move"><span style=${{ color: "var(--ok)", display: "inline-grid" }}><${Icon} name="arrowUp" /></span><b className="grow">${m.text}</b><span className="chip stage" style=${{ flex: "none" }}>${m.to}</span></div>`)}
+        : result.moves.map((m, i) => html`<div key=${i} className="move"><span style=${{ color: "var(--mint-st)", display: "inline-grid" }}><${Icon} name="arrowUp" /></span><b className="grow">${m.text}</b><span className=${"chip " + stageColorOf(m.to)}>${m.to}</span></div>`)}
     </section>`}
-    ${cur && !result.free && html`<section className="card stack"><h2>Chủ đề ${topicLabel(cur.name)}</h2><div className="track"><i style=${{ width: (cur.seen / cur.total * 100) + "%" }}></i></div><p className="small muted num">${cur.seen} / ${cur.total} ${unit(deck)} đã gặp</p></section>`}
-    ${plan.any && html`<button className="btn btn-primary" onClick=${startSession}>Học tiếp</button>`}
+    ${cur && !result.free && html`<section className="frame"><div className="tint c-violet"><div><p className="small">Chủ đề đang học</p><h3>${topicLabel(cur.name)}</h3></div><${Dots} value=${cur.seen / cur.total} /><p className="small num">${cur.seen} / ${cur.total} ${unit(deck)} đã gặp</p></div></section>`}
+    ${plan.any && html`<button className="btn" onClick=${startSession}>Học tiếp</button>`}
     <button className="btn btn-secondary" onClick=${() => setTab("home", true)}>Về trang chủ</button>
   </div>`;
 }
@@ -746,7 +759,7 @@ async function boot() {
     root.render(html`<${App} cat=${makeCatalog(L.normalizeItems(w, p))} />`);
   } catch (e) {
     console.error(e);
-    root.render(html`<div className="loading"><p>Không tải được dữ liệu. Kiểm tra mạng rồi thử lại.</p><br /><button className="btn btn-primary" onClick=${boot}>Thử lại</button></div>`);
+    root.render(html`<div className="loading"><p>Không tải được dữ liệu. Kiểm tra mạng rồi thử lại.</p><br /><button className="btn" onClick=${boot}>Thử lại</button></div>`);
   }
 }
 boot();
