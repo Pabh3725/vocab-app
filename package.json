@@ -3,6 +3,18 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test tests/*.test.js"
+    "test": "node --test tests/*.test.js",
+    "dev": "node scripts/dev.mjs",
+    "reset-password": "node --env-file-if-exists=.env.local scripts/reset-password.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.1",
+    "better-auth": "^1.7.25"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.15"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }

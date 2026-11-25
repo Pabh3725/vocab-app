@@ -79,6 +79,10 @@ svg { flex: none; }
 .loading { padding: 40px 16px; text-align: center; color: var(--muted); }
 .notice { background: var(--rose); color: var(--rose-ink); border-radius: 14px; padding: 12px 16px; font-size: 14px; }
 .notice.info { background: var(--violet); color: var(--violet-ink); }
+.pwd { display: grid; justify-items: start; }
+.pwd .pickline { width: 100%; }
+.btn.danger { color: var(--rose-ink); border-color: var(--rose-st); }
+.btn.danger-fill { background: var(--rose-ink); border-color: var(--rose-ink); color: var(--rose); }
 .banner { font-size: 13px; text-align: center; color: var(--muted); }
 
 /* ---------- Khung app ---------- */
@@ -197,6 +201,7 @@ details.card[open] summary::after { content: "−"; }
 /* ---------- Cài đặt ---------- */
 .stepper { display: flex; align-items: center; gap: 16px; justify-content: center; }
 .stepper b { font-size: 44px; line-height: 1.1; min-width: 84px; text-align: center; letter-spacing: -.02em; }
+.stepper input { font-family: inherit; font-size: 44px; font-weight: 700; line-height: 1.1; width: 112px; height: 60px; text-align: center; letter-spacing: -.02em; color: inherit; background: none; border: 1px solid var(--line); border-radius: 16px; }
 .stepper .icon-btn { width: 52px; height: 52px; font-size: 24px; }
 .estimates { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .estimates .tint { gap: 0; }
@@ -252,6 +257,15 @@ details.card[open] summary::after { content: "−"; }
 .level.on { border-color: var(--cs); box-shadow: inset 0 0 0 1px var(--cs); }
 .pop { animation: pop .35s cubic-bezier(.2,1.6,.4,1); display: inline-grid; }
 .toast { position: fixed; left: 50%; bottom: calc(96px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 30; background: var(--btn); color: var(--on-btn); padding: 12px 22px; border-radius: 24px; font-size: 15px; width: max-content; max-width: calc(100vw - 32px); text-align: center; }
+.toast button { margin-left: 8px; min-height: 44px; min-width: 44px; padding: 0 6px; margin-block: -12px; border: 0; background: none; color: inherit; font: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.app.solo .toast { bottom: auto; top: calc(12px + env(safe-area-inset-top, 0px)); }
+.bandlist { display: grid; gap: 8px; }
+.bandlist button { display: flex; align-items: center; gap: 14px; text-align: left; min-height: 60px; padding: 8px 14px; border-radius: 16px; border: 1px solid var(--line); background: none; color: inherit; font: inherit; cursor: pointer; }
+.bandlist button.on { background: var(--mint); color: var(--mint-ink); --muted: var(--mint-ink); border-color: var(--mint-st); }
+.bandlist b { min-width: 64px; }
+.bandlist .grow { display: grid; }
+.undoline { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 14px; }
+.undoline p { flex: 1 1 200px; overflow-wrap: anywhere; }
 
 /* ---------- Kết quả ---------- */
 .stars { display: flex; justify-content: center; gap: 10px; color: var(--cs); padding-top: 20px; }
