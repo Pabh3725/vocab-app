@@ -77,7 +77,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 ## Cài đặt
 
-- **Band đã học**, **số mục mới mỗi ngày** và **số câu mỗi set**. Chọn từ vựng / cụm từ và band đang học ở màn Học.
+- **Band đã học**, **số mục mới mỗi ngày** (từ vựng và cụm từ riêng, 0–100) và **số câu mỗi set**. Chọn từ vựng / cụm từ và band đang học ở màn Học.
 - Hiện kèm ước lượng **thời gian học mỗi ngày** và **số ngày để xong một band**.
 
 ## Trang tiến độ

@@ -162,7 +162,7 @@ function App({ cat, account, onSignOut, onDeleted }) {
   }, []);
 
   const progress = getProgress();
-  const { deck, newPerDay, known } = state.settings;
+  const { deck, perDay, known } = state.settings, newPerDay = L.perDayOf(perDay[deck]);
   const bands = cat.bands[deck];
   const band = bands.some((b) => b.band === state.settings.bands[deck]) ? state.settings.bands[deck] : bands[0].band;
   const topics = cat.topicsOf(deck, band);
@@ -224,6 +224,7 @@ function App({ cat, account, onSignOut, onDeleted }) {
   const planNow = () => L.dayPlan({ progress: getProgress(), topics, today: today(), daily: { n: L.newToday(latest.current.progress, pathIds, today()) }, newPerDay, byId: cat.byId, opts: listenOpts(), deck, band });
   const work = useMemo(planNow, [progress, topics, day, state.days, newPerDay, listenOff]);
   const others = useMemo(() => L.otherPaths({ progress, byId: cat.byId, today: day, deck, bands: { ...state.settings.bands, [deck]: band } }), [progress, day, deck, band, state.settings.bands]);
+  const setPerDay = (d, n) => update((s) => ({ ...s, settings: { ...s.settings, perDay: { ...s.settings.perDay, [d]: n } } }));
   const setPath = (d, b) => update((s) => ({ ...s, settings: { ...s.settings, deck: d, bands: { ...s.settings.bands, [d]: b } } }));
   const plan = { due: work.due.length, fresh: work.fresh.length, practice: work.started.length + work.practice.length, questions: work.questions, sets: L.setCount(work.questions, setSize) };
   plan.any = plan.questions > 0;
@@ -235,7 +236,7 @@ function App({ cat, account, onSignOut, onDeleted }) {
   };
   const startFree = (ids) => open(L.buildFreeSession(ids, Math.random));
 
-  const props = { cat, account, onSignOut, onDeleted, state, progress, deck, band, bands, known, tstates, setSettings, setBand, setKnown, markBand, undos, undo, onReset, chooseLevel, setItem, setTab, theme, setTheme, streak, counts, plan, others, setPath, newPerDay, setSize, startSession, startFree, setToast, day, saveOk: ok };
+  const props = { cat, account, onSignOut, onDeleted, state, progress, deck, band, bands, known, tstates, setSettings, setPerDay, setBand, setKnown, markBand, undos, undo, onReset, chooseLevel, setItem, setTab, theme, setTheme, streak, counts, plan, others, setPath, perDay, setSize, startSession, startFree, setToast, day, saveOk: ok };
   if (!state.settings.welcomed) return html`<div className="app solo"><main><${Welcome} ...${props} /></main>${toast && html`<div className="toast" role="status">${toast.text || toast}</div>`}</div>`;
   let screen;
   if (tab === "home") screen = html`<${Home} ...${props} />`;
@@ -381,7 +382,7 @@ function weekDays(day, days) {
 }
 
 function Welcome(p) {
-  const { setSettings, newPerDay } = p;
+  const { setSettings, perDay, setPerDay } = p;
   return html`<div className="screen">
     <div className="stack" style=${{ gap: 6 }}><p className="eyebrow">Vocab App</p><h1>Chào bạn! Bạn đã học đến đâu?</h1>
       <p className="muted">Phần đã học sẽ được tính là xong và không hỏi lại. Đổi lúc nào cũng được trong Cài đặt.</p></div>
@@ -391,8 +392,9 @@ function Welcome(p) {
     </section>
     <section className="card stack"><p className="label">Muốn học trước</p><${DeckPicker} ...${p} /></section>
     <section className="card stack"><p className="label">Số mục mới mỗi ngày</p>
-      <${Seg} value=${newPerDay} onChange=${(n) => setSettings({ newPerDay: n })} options=${[[5, "5"], [10, "10"], [15, "15"], [20, "20"]]} label="Số mục mới mỗi ngày" />
-      <p className="muted small">≈ ${L.minutesPerDay(newPerDay)} phút mỗi ngày</p></section>
+      ${Object.entries(DECKS).map(([d, name]) => html`<${React.Fragment} key=${d}><p><b>${name}</b></p>
+        <${Seg} value=${perDay[d]} onChange=${(n) => setPerDay(d, n)} options=${[0, 5, 10, 15, 20].map((n) => [n, String(n)])} label=${name + " mới mỗi ngày"} /></${React.Fragment}>`)}
+    </section>
     <button className="btn" onClick=${() => setSettings({ welcomed: true })}>Bắt đầu</button>
   </div>`;
 }
@@ -577,39 +579,36 @@ function Words({ cat, progress, chooseLevel, startFree }) {
   </div>`;
 }
 
-function SetSize({ value, onChange }) {
-  const { min, max, step } = L.SET_SIZE, [text, setText] = useState(null);
+function NumberStepper({ value, range, label, onChange }) {
+  const { min, max, step } = range, [text, setText] = useState(null);
   const set = (n) => { setText(null); if (Number.isFinite(n)) onChange(Math.min(max, Math.max(min, Math.round(n)))); };
   return html`<div className="stepper">
-    <button className="icon-btn" aria-label="Giảm số câu" disabled=${value <= min} onClick=${() => set(value - step)}>−</button>
-    <input className="num" type="text" inputMode="numeric" maxLength="3" aria-label="Số câu mỗi set" value=${text ?? value} onFocus=${(e) => e.target.select()}
+    <button className="icon-btn" aria-label=${"Giảm " + label} disabled=${value <= min} onClick=${() => set(value - step)}>−</button>
+    <input className="num" type="text" inputMode="numeric" maxLength="3" aria-label=${cap(label)} value=${text ?? value} onFocus=${(e) => e.target.select()}
       onInput=${(e) => setText(e.target.value.replace(/\D/g, ""))} onBlur=${() => text !== null && set(text ? Number(text) : value)} onKeyDown=${(e) => e.key === "Enter" && e.target.blur()} />
-    <button className="icon-btn" aria-label="Tăng số câu" disabled=${value >= max} onClick=${() => set(value + step)}>+</button>
+    <button className="icon-btn" aria-label=${"Tăng " + label} disabled=${value >= max} onClick=${() => set(value + step)}>+</button>
   </div>`;
 }
-function Settings(p) {
-  const { deck, band, bands, progress, setSettings, newPerDay, setSize, theme, setTheme } = p;
-  const b = bands.find((x) => x.band === band);
+function PerDay({ d, cat, progress, perDay, setPerDay, state }) {
+  const n = perDay[d], list = cat.bands[d], b = list.find((x) => x.band === state.settings.bands[d]) || list[0];
   const left = b.ids.filter((id) => !progress[id] || progress[id].s === 0).length;
+  return html`<div className="tint c-slate perday"><b>${DECKS[d]}</b>
+    <${NumberStepper} value=${n} range=${L.PER_DAY} label=${"số " + unit(d) + " mới mỗi ngày"} onChange=${(x) => setPerDay(d, x)} />
+    <p className="small center">${n ? html`<span className="num">≈ ${L.minutesPerDay(n)} phút</span> mỗi ngày · <span className="num">≈ ${nf(Math.ceil(left / n))} ngày</span> để gặp hết band ${bandLabel(b.band)}` : "Không học " + unit(d) + " mới, chỉ ôn và luyện"}</p></div>`;
+}
+function Settings(p) {
+  const { setSettings, setSize, theme, setTheme } = p;
   return html`<div className="screen">
     <h1>Cài đặt</h1>
     <${SaveNotice} saveOk=${p.saveOk} />
     <${BandManager} ...${p} />
     <section className="card stack">
-      <h2 className="center">Số mục mới mỗi ngày</h2><p className="muted small center">Tính riêng cho từng band của từ vựng và cụm từ</p>
-      <div className="stepper">
-        <button className="icon-btn" aria-label="Giảm" disabled=${newPerDay <= 5} onClick=${() => setSettings({ newPerDay: Math.max(5, newPerDay - 5) })}>−</button>
-        <b className="num" aria-live="polite">${newPerDay}</b>
-        <button className="icon-btn" aria-label="Tăng" disabled=${newPerDay >= 30} onClick=${() => setSettings({ newPerDay: Math.min(30, newPerDay + 5) })}>+</button>
-      </div>
-      <div className="estimates">
-        <div className="tint c-blue"><b className="num">≈ ${L.minutesPerDay(newPerDay)} phút</b><span className="muted small">mỗi ngày</span></div>
-        <div className="tint c-mint"><b className="num">≈ ${nf(Math.ceil(left / newPerDay))} ngày</b><span className="muted small">để gặp hết ${DECKS[deck].toLowerCase()} band ${bandLabel(band)}</span></div>
-      </div>
+      <h2 className="center">Số mục mới mỗi ngày</h2><p className="muted small center">Từ vựng và cụm từ đặt riêng, tính cho từng band</p>
+      <div className="perdays">${Object.keys(DECKS).map((d) => html`<${PerDay} key=${d} d=${d} ...${p} />`)}</div>
     </section>
     <section className="card stack">
       <h2 className="center">Số câu mỗi set</h2>
-      <${SetSize} value=${setSize} onChange=${(n) => setSettings({ setSize: n })} />
+      <${NumberStepper} value=${setSize} range=${L.SET_SIZE} label="số câu mỗi set" onChange=${(n) => setSettings({ setSize: n })} />
       <p className="muted small center">Từ ${L.SET_SIZE.min} đến ${L.SET_SIZE.max} câu. Tính cả thẻ giới thiệu, chưa kể câu hỏi lại. Set cuối ngày có thể dài hơn một chút để học nốt.</p></section>
     <section className="card stack"><h2>Giao diện</h2>
       <${Seg} value=${theme} onChange=${setTheme} options=${[["system", "Theo máy", "monitor"], ["light", "Sáng", "sun"], ["dark", "Tối", "moon"]]} label="Giao diện" /></section>

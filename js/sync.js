@@ -110,6 +110,8 @@ export function openAccount({ user, device, storage, call, now = Date.now, setTi
         if (meta.sdirty[p] && meta.sdirty[p] >= at) continue; // máy này mới hơn, sẽ gửi sau
         delete meta.sdirty[p]; meta.sats[p] = Math.max(meta.sats[p] || 0, at); out.set(p, v);
       }
+      // Tài khoản từ bản cũ: ô chưa có trên máy chủ thì tính theo số mục mới chung.
+      for (const p of out.keys()) if (p.startsWith("perDay.") && !meta.sats[p] && !meta.sdirty[p]) out.delete(p);
       const v = upgrade({ progress: {}, days: {}, settings: unflatten(out) }).settings;
       if (changedPaths(settings, v).length) settings = v;
     }

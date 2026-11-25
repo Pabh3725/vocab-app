@@ -227,7 +227,7 @@ export function streak(days, today) {
   return { current: cur, best };
 }
 
-export const minutesPerDay = (newPerDay) => Math.max(1, Math.round(newPerDay * 2.4));
+export const minutesPerDay = (newPerDay) => (newPerDay ? Math.max(1, Math.round(newPerDay * 2.4)) : 0);
 
 // ---------- Chữ và câu ----------
 export const isFrame = (it) => it.text.includes("...");
@@ -389,6 +389,8 @@ export function pickKind(it, pr, opts, rnd, avoid, prevKind) {
 }
 
 // ---------- Kế hoạch hôm nay và các set ----------
+export const PER_DAY = { min: 0, max: 100, step: 5, usual: 10 }; // số mục mới mỗi ngày, riêng từng loại
+export const perDayOf = (n) => (Number.isInteger(n) && n >= PER_DAY.min && n <= PER_DAY.max ? n : PER_DAY.usual);
 export const SET_SIZE = { min: 10, max: 100, step: 5, usual: 20 };
 export const setSizeOf = (n) => (Number.isInteger(n) && n >= SET_SIZE.min && n <= SET_SIZE.max ? n : SET_SIZE.usual);
 const SET = { reviewShare: 0.4, newShare: 0.45, newCap: 0.25, practiceMin: 0.15, perItem: 2, perItemMax: 6, tail: 0.3 };
