@@ -37,6 +37,9 @@ function Icon({ name, size = 22, fill = "none", label }) {
 
 // ---------- Tiện ích ----------
 const canListen = "speechSynthesis" in window;
+let listenOff = false; // người học bấm "Không nghe được": bỏ dạng nghe tới khi tải lại trang
+const listenOpts = () => ({ canListen: canListen && !listenOff });
+const KIND_NAMES = { w2m: "Từ → nghĩa", m2w: "Nghĩa → từ", listen: "Nghe → chọn từ", blank: "Điền câu", typeMeaning: "Nghĩa → gõ từ", typeListen: "Nghe → gõ từ" };
 function speak(text) {
   try {
     window.speechSynthesis.cancel();
@@ -60,7 +63,7 @@ const LEVELS = [
   [1, "Chưa biết", "Học từ đầu, Stage 1"],
   [2, "Biết sơ", "Luyện nghĩa, Stage 2"],
   [3, "Biết nghĩa, chưa viết được", "Luyện viết, Stage 3"],
-  [4, "Biết rõ", "Ôn lại sau 6 ngày, Stage 4"],
+  [4, "Biết rõ", "Ôn lại sau " + L.markKnown("2026-01-01").iv + " ngày, Stage 4"],
   [5, "Đã thuộc", "Học xong, không cần ôn"],
 ];
 const GROUPS = [["active", "Đang học", "c-violet"], ["review", "Đang ôn", "c-pink"], ["done", "Đã xong", "c-mint"], ["new", "Chưa học", "c-slate"], ["all", "Tất cả", "c-blue"]];
@@ -191,17 +194,20 @@ function App({ cat }) {
   }, [progress]);
   const due = useMemo(() => L.dueIds(progress, day).filter((id) => cat.byId[id]).length, [progress, day]);
   const streak = useMemo(() => L.streak(state.days, day), [state.days, day]);
-  const plan = { due, fresh: Math.min(L.newLeft(state.days[day], newPerDay), tstates.reduce((a, t) => a + t.total - t.seen, 0)), practice: counts[1] + counts[2] + counts[3] };
-  plan.any = plan.due + plan.fresh + plan.practice > 0;
+  const setSize = L.SET_SIZES.includes(state.settings.setSize) ? state.settings.setSize : 20;
+  const planNow = () => L.dayPlan({ progress: getProgress(), topics, today: today(), daily: latest.current.days[today()], newPerDay, byId: cat.byId, opts: listenOpts() });
+  const work = useMemo(planNow, [progress, topics, day, state.days, newPerDay, listenOff]);
+  const plan = { due, fresh: work.fresh.length, practice: counts[1] + counts[2] + counts[3], questions: work.questions, sets: Math.ceil(work.questions / setSize) };
+  plan.any = plan.questions > 0;
 
   const open = (list) => { setTasks(list); setTab("session", tab === "result"); };
   const startSession = () => {
-    const list = L.buildSession({ progress: getProgress(), topics, today: today(), daily: latest.current.days[today()], newPerDay, has: (id) => !!cat.byId[id] });
+    const list = L.buildSet(planNow(), setSize);
     if (list.length) open(list); else setToast("Hôm nay đã xong. Muốn học thêm, tăng số mục mới hoặc đổi band.");
   };
   const startFree = (ids) => open(L.buildFreeSession(ids, Math.random));
 
-  const props = { cat, state, progress, deck, band, bands, known, tstates, setSettings, setBand, setKnown, chooseLevel, setItem, setTab, theme, setTheme, streak, counts, plan, newPerDay, startSession, startFree, setToast, day, saveOk: ok };
+  const props = { cat, state, progress, deck, band, bands, known, tstates, setSettings, setBand, setKnown, chooseLevel, setItem, setTab, theme, setTheme, streak, counts, plan, newPerDay, setSize, startSession, startFree, setToast, day, saveOk: ok };
   if (!state.settings.welcomed) return html`<div className="app solo"><main><${Welcome} ...${props} /></main></div>`;
   let screen;
   if (tab === "home") screen = html`<${Home} ...${props} />`;
@@ -319,19 +325,20 @@ function Welcome(p) {
 }
 
 function Home(p) {
-  const { cat, counts, deck, band, plan, streak, state, day, tstates, startSession, setTab, theme, setTheme, newPerDay } = p;
+  const { cat, counts, deck, band, plan, streak, state, day, tstates, startSession, setTab, theme, setTheme, setSize } = p;
   const studied = !!state.days[day];
   const ci = tstates.findIndex((t) => t.status === "current"), cur = tstates[ci], nxt = tstates[ci + 1];
-  const cta = !plan.any ? "Hôm nay đã xong" : plan.due ? "Ôn và học" : plan.fresh ? (studied ? "Học tiếp" : "Bắt đầu học") : "Luyện tiếp";
+  const cta = !plan.any ? "Hôm nay đã xong" : studied ? "Học set tiếp" : "Bắt đầu học";
   const [y, m, d] = day.split("-").map(Number);
   return html`<div className="screen">
     <div className="head">
-      <div><p className="eyebrow">${cap(new Date(y, m - 1, d).toLocaleDateString("vi", { weekday: "long", day: "numeric", month: "long" }))} · ≈ ${L.minutesPerDay(newPerDay)} phút/ngày</p><h1>${studied ? "Hôm nay bạn học tốt lắm!" : "Chào bạn, học một chút nhé?"}</h1></div>
+      <div><p className="eyebrow">${cap(new Date(y, m - 1, d).toLocaleDateString("vi", { weekday: "long", day: "numeric", month: "long" }))}</p><h1>${studied ? "Hôm nay bạn học tốt lắm!" : "Chào bạn, học một chút nhé?"}</h1></div>
       <div className="row"><button className="btn" disabled=${!plan.any} onClick=${startSession}>${cta}</button><${ThemeButton} theme=${theme} setTheme=${setTheme} /></div>
     </div>
     <${SaveNotice} saveOk=${p.saveOk} />
+    <p className="muted num">${plan.any ? "Hôm nay còn khoảng " + nf(plan.questions) + " câu, chia " + nf(plan.sets) + " set (mỗi set " + setSize + " câu)" : "Bạn đã xong mọi câu của hôm nay."}</p>
     <section className="today" aria-label="Hôm nay">
-      ${[["c-blue", "Cần ôn", plan.due, "Hỏi trước trong buổi học"], ["c-pink", "Đang học", plan.practice, "Stage 1 đến Stage 3"], ["c-mint", "Mục mới", plan.fresh, "Còn lại hôm nay"]].map(([c, t, n, desc]) => html`
+      ${[["c-blue", "Cần ôn", plan.due, "Trộn vào các set"], ["c-pink", "Đang học", plan.practice, "Stage 1 đến Stage 3"], ["c-mint", "Mục mới", plan.fresh, "Còn lại hôm nay"]].map(([c, t, n, desc]) => html`
         <div key=${t} className="frame"><div className=${"tint " + c}><span className="pill">${t}</span><div><span className="big num">${nf(n)}</span><p className="small desc">${desc}</p></div></div></div>`)}
     </section>
     <div className="cols">
@@ -356,16 +363,17 @@ function Home(p) {
 }
 
 function Learn(p) {
-  const { deck, plan, tstates, startSession } = p;
+  const { plan, deck, tstates, startSession, setSize } = p;
   return html`<div className="screen">
     <h1>Học</h1>
     <section className="card stack"><h2>Nội dung và band</h2><${DeckPicker} ...${p} /><${BandPicker} ...${p} /></section>
     <section className="card stack">
-      <h2>Buổi học gồm</h2>
+      <div className="row between"><h2>Kế hoạch hôm nay</h2><span className="count num">${nf(plan.sets)} set</span></div>
+      <p className="muted small num">Khoảng ${nf(plan.questions)} thẻ và câu hỏi, mỗi set ${setSize} câu, trộn đều ba phần dưới đây.</p>
       <div className="steps">
-        <div className="step c-blue"><span className="n">1</span><div><b>Ôn mục đến hạn</b><p className="muted small">${plan.due} mục được hỏi trước</p></div></div>
-        <div className="step c-pink"><span className="n">2</span><div><b>Luyện Stage 2–3</b><p className="muted small">${plan.practice} mục đang tích điểm</p></div></div>
-        <div className="step c-mint"><span className="n">3</span><div><b>Mục mới</b><p className="muted small">Còn ${plan.fresh} hôm nay, mỗi buổi tối đa ${L.SESSION.newItems}</p></div></div>
+        <div className="step c-blue"><span className="n">1</span><div><b>Ôn mục đến hạn</b><p className="muted small">${plan.due} mục cần ôn, nhiều hơn ở các set đầu</p></div></div>
+        <div className="step c-pink"><span className="n">2</span><div><b>Luyện Stage 2–3</b><p className="muted small">${plan.practice} mục đang học, học bao nhiêu set cũng được</p></div></div>
+        <div className="step c-mint"><span className="n">3</span><div><b>Mục mới</b><p className="muted small">Còn ${plan.fresh} mục mới hôm nay</p></div></div>
       </div>
       <button className="btn" disabled=${!plan.any} onClick=${startSession}>${plan.any ? "Bắt đầu học" : "Hôm nay đã xong"}</button>
     </section>
@@ -378,13 +386,13 @@ function Learn(p) {
       <div className="stack" style=${{ marginTop: 14 }}>
       ${[
         ["Stage 1", "Giới thiệu", "Xem thẻ, nghe, 2 câu hỏi nghĩa. Không tính điểm."],
-        ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ, nghe, điền câu. Đủ 5 điểm thì qua."],
-        ["Stage 3", "Viết lại", "Sắp xếp và gõ. Đủ 5 điểm thì qua."],
-        ["Stage 4", "Ôn dài hạn", "Ôn giãn cách tới khi thuộc."],
+        ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ, nghe, điền câu. Từ vựng: mỗi dạng đủ 2 điểm. Cụm từ: đủ 5 điểm."],
+        ["Stage 3", "Viết lại", "Từ vựng: nghĩa → gõ từ, nghe → gõ từ, mỗi dạng đủ 2 điểm. Cụm từ: sắp xếp và gõ, đủ 5 điểm."],
+        ["Stage 4", "Ôn dài hạn (FSRS 90%)", "Hẹn ôn khi bạn còn nhớ khoảng 90%, cách tối đa 90 ngày. Từ vựng hỏi như Stage 3. Sai thì ôn lại sớm hơn. Đúng ở lần ôn 90 ngày là đã xong."],
       ].map(([s, t, d]) => html`<div key=${s} className="row" style=${{ alignItems: "flex-start" }}>
           <span className=${"chip " + stageColorOf(s)}>${s}</span><div><b>${t}</b><p className="muted small">${d}</p></div>
         </div>`)}
-      <div className="intervals"><span className="muted">Ôn sau (ngày)</span>${L.INTERVALS.map((n) => html`<span key=${n} className="chip c-pink">${n}</span>`)}</div></div>
+      <div className="intervals"><span className="muted">Nếu luôn đúng, ôn sau (ngày)</span>${L.reviewChain().map((n) => html`<span key=${n} className="chip c-pink">${n}</span>`)}</div></div>
     </details>
   </div>`;
 }
@@ -478,7 +486,7 @@ function Words({ cat, progress, deck: curDeck, chooseLevel, startFree, setToast 
 }
 
 function Settings(p) {
-  const { deck, band, bands, progress, setSettings, newPerDay, theme, setTheme } = p;
+  const { deck, band, bands, progress, setSettings, newPerDay, setSize, theme, setTheme } = p;
   const b = bands.find((x) => x.band === band);
   const left = b.ids.filter((id) => !progress[id] || progress[id].s === 0).length;
   return html`<div className="screen">
@@ -500,6 +508,9 @@ function Settings(p) {
         <div className="tint c-mint"><b className="num">≈ ${nf(Math.ceil(left / newPerDay))} ngày</b><span className="muted small">để gặp hết band ${bandLabel(band)}</span></div>
       </div>
     </section>
+    <section className="card stack"><h2>Số câu mỗi set</h2>
+      <${Seg} value=${setSize} onChange=${(n) => setSettings({ setSize: n })} options=${L.SET_SIZES.map((n) => [n, String(n)])} label="Số câu mỗi set" />
+      <p className="muted small">Tính cả thẻ giới thiệu, chưa kể câu hỏi lại. Việc trong ngày được chia đều thành các set này.</p></section>
     <section className="card stack"><h2>Giao diện</h2>
       <${Seg} value=${theme} onChange=${setTheme} options=${[["system", "Theo máy", "monitor"], ["light", "Sáng", "sun"], ["dark", "Tối", "moon"]]} label="Giao diện" /></section>
     <p className="banner">Tiến độ lưu trong trình duyệt này. Xoá dữ liệu trình duyệt sẽ mất tiến độ.</p>
@@ -508,10 +519,10 @@ function Settings(p) {
 
 // ---------- Buổi học ----------
 function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setToast, onExit, onFinish }) {
-  const opts = { canListen };
-  const run = useRef({ pos: 0, last: {}, lastKind: {}, moves: [], right: 0, total: 0, ids: new Set() });
+  const run = useRef({ pos: 0, shown: 0, last: {}, lastKind: {}, moves: [], right: 0, total: 0, ids: new Set() });
   // Biến một task thành câu hỏi cụ thể; bỏ task không còn hợp Stage hiện tại.
   const pickNext = (tasks) => {
+    const opts = listenOpts();
     let list = tasks;
     while (list.length) {
       const i = L.nextTaskIndex(list, run.current.pos, run.current.last);
@@ -553,6 +564,12 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
     setToast(q.it.text + ": " + name);
     go(cur.list.filter((t) => t.id !== q.id));
   };
+  const skipListen = () => {
+    listenOff = true; R.shown++;
+    const { it, kind, stage, ...task } = q;
+    setToast("Đã bỏ các câu nghe tới khi tải lại trang");
+    setCur(pickNext([task, ...cur.list]));
+  };
   const answer = (ok) => {
     R.total++; if (ok) R.right++;
     const pr = getProgress()[q.id];
@@ -567,14 +584,15 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
     } else if (q.type === "review" && q.retry) {
       note = "Câu hỏi lại, lịch ôn giữ nguyên.";
     } else {
-      next = { ...L.applyAnswer(pr, ok, today()), last: new Date().toISOString() };
+      next = { ...L.applyAnswer(pr, ok, today(), { it: q.it, kind: q.kind, opts: listenOpts() }), last: new Date().toISOString() };
       if (q.stage === 4) {
-        note = next.s === L.LEARNED ? "Đã xong!" : (ok ? "Ôn lại sau " : "Lùi 2 mốc, ôn lại sau ") + L.INTERVALS[next.st] + " ngày.";
+        note = next.s === L.LEARNED ? "Đã xong!" : "Ôn lại sau " + next.iv + " ngày.";
         if (next.s === L.LEARNED) R.moves.push({ text: q.it.text, to: STAGE_NAMES[5] });
       } else if (next.s !== pr.s) {
-        note = "Đủ 5 điểm, lên " + STAGE_NAMES[next.s] + "!";
+        note = "Đủ điểm, lên " + STAGE_NAMES[next.s] + "!" + (next.s === 4 ? " Ôn lại sau " + next.iv + " ngày." : "");
         R.moves.push({ text: q.it.text, to: STAGE_NAMES[next.s] });
-      } else note = (ok ? "+1 điểm" : "−1 điểm") + " · " + STAGE_NAMES[pr.s] + ": " + next.p + "/5";
+      } else if (L.isWord(q.it)) note = (ok ? "+1 điểm" : "−1 điểm") + " · " + KIND_NAMES[q.kind] + ": " + next.k[q.kind] + "/" + L.KIND_POINTS;
+      else note = (ok ? "+1 điểm" : "−1 điểm") + " · " + STAGE_NAMES[pr.s] + ": " + next.p + "/" + L.POINTS_TO_PASS;
     }
     if (q.type !== "free") setItem(q.id, () => next, { a: 1 });
     if (!ok) { const { it, kind, stage, ...task } = q; list = L.addRetry(list, task, R.pos); note += " Sẽ hỏi lại sau vài câu."; }
@@ -589,11 +607,11 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
 
   const total = R.pos + 1 + cur.list.length;
   const pct = Math.round((R.pos + (feedback ? 1 : 0)) / total * 100);
-  const qp = { q, it: q.it, cat, locked: !!feedback || confirmExit, onAnswer: answer };
+  const qp = { q, it: q.it, cat, locked: !!feedback || confirmExit, onAnswer: answer, onNoListen: skipListen };
   let body;
   if (q.kind === "intro") body = html`<${Intro} it=${q.it} onNext=${startNew} onLevel=${pickLevel} />`;
   else if (q.kind === "arrange") body = html`<${Arrange} ...${qp} />`;
-  else if (q.kind === "typeMeaning" || q.kind === "typeBlank") body = html`<${TypeQ} ...${qp} />`;
+  else if (q.kind === "typeMeaning" || q.kind === "typeBlank" || q.kind === "typeListen") body = html`<${TypeQ} ...${qp} />`;
   else body = html`<${MCQ} ...${qp} />`;
 
   return html`<div className="screen session">
@@ -602,7 +620,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
       <${Dots} value=${pct / 100} color=${STAGE_COLORS[q.stage]} role="progressbar" aria-label="Tiến độ buổi học" aria-valuemin="0" aria-valuemax="100" aria-valuenow=${pct} />
       <span className="counter num">${R.pos + 1}/${total}</span>
     </div>
-    <div key=${R.pos} className="stack" style=${{ gap: 18, animation: "enter .25s ease" }}>
+    <div key=${R.pos + "-" + R.shown} className="stack" style=${{ gap: 18, animation: "enter .25s ease" }}>
       ${body}
     </div>
     ${feedback && !confirmExit && html`<div className=${"sheet " + (feedback.ok ? "ok" : "bad")} role="status">
@@ -669,7 +687,7 @@ function Meaning({ it }) {
 function Blank({ it, cz }) {
   return html`<div><p className="sentence">${cz.before}<span className="blank"> </span>${cz.after}</p><p className="muted small" style=${{ marginTop: 6 }}>${it.exVi}</p></div>`;
 }
-function MCQ({ q, it, cat, locked, onAnswer }) {
+function MCQ({ q, it, cat, locked, onAnswer, onNoListen }) {
   const [picked, setPicked] = useState(null);
   const options = useMemo(() => L.shuffle([it, ...L.distractors(it, cat.items, Math.random)], Math.random), []);
   const showVi = q.kind === "w2m";
@@ -696,6 +714,7 @@ function MCQ({ q, it, cat, locked, onAnswer }) {
         </button>`;
       })}
     </div>
+    ${q.kind === "listen" && !locked && html`<button className="link" onClick=${onNoListen}>Không nghe được</button>`}
   </div>`;
 }
 function Arrange({ q, it, locked, onAnswer }) {
@@ -716,22 +735,30 @@ function Arrange({ q, it, locked, onAnswer }) {
     <button className="link" disabled=${locked} onClick=${() => setPicked([])}>Xoá hết</button>
   </div>`;
 }
-function TypeQ({ q, it, locked, onAnswer }) {
+function TypeQ({ q, it, cat, locked, onAnswer, onNoListen }) {
+  const listen = q.kind === "typeListen";
   const [val, setVal] = useState("");
+  const [other, setOther] = useState("");
   const [cls, setCls] = useState("");
   const cz = useMemo(() => (q.kind === "typeBlank" ? L.cloze(it) : null), []);
   const target = cz ? cz.answer : it.text;
+  useEffect(() => { if (listen) speak(it.text); }, []);
   const check = (e) => {
     e.preventDefault();
     if (!val.trim() || locked) return;
+    // Gõ đúng một từ khác cùng nghĩa: báo để gõ lại, không chấm.
+    const same = q.kind === "typeMeaning" && L.isWord(it) && L.sameMeaning(it, val, cat.items);
+    if (same) { setOther(same.text); setVal(""); return; }
     const ok = L.isCorrectTyped(it, val, cz && cz.answer);
     setCls(ok ? "ok" : "bad"); onAnswer(ok);
   };
   return html`<form className="stack" style=${{ gap: 18 }} onSubmit=${check}>
-    <${Ask} q=${q} label=${cz ? "Gõ vào chỗ trống" : "Gõ tiếng Anh"}>${cz ? html`<${Blank} it=${it} cz=${cz} />` : html`<${Meaning} it=${it} />`}</${Ask}>
+    <${Ask} q=${q} label=${listen ? "Nghe và gõ từ" : cz ? "Gõ vào chỗ trống" : "Gõ tiếng Anh"}>${listen ? html`<button type="button" className="speak big" aria-label="Nghe lại" onClick=${() => speak(it.text)}><${Icon} name="speaker" size=${40} /></button>` : cz ? html`<${Blank} it=${it} cz=${cz} />` : html`<${Meaning} it=${it} />`}</${Ask}>
     <input className=${"field answer " + cls} value=${val} onInput=${(e) => setVal(e.target.value)} readOnly=${locked} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck="false" aria-label="Câu trả lời" placeholder="Gõ ở đây…" autoFocus />
     <p className="hint">Bắt đầu bằng "${target[0]}" · ${target.includes(" ") ? target.split(/\s+/).length + " từ" : target.length + " chữ cái"}</p>
+    ${other && !locked && html`<p className="notice info" role="status">"${other}" đúng nghĩa, nhưng đang hỏi từ khác. Gõ lại nhé, không bị trừ điểm.</p>`}
     <button className="btn" type="submit" disabled=${!val.trim() || locked}>Kiểm tra</button>
+    ${listen && !locked && html`<button type="button" className="link" onClick=${onNoListen}>Không nghe được</button>`}
   </form>`;
 }
 
@@ -741,7 +768,7 @@ function Result({ result, streak, tstates, deck, plan, startSession, setTab }) {
   const cur = tstates.find((t) => t.status === "current");
   return html`<div className="screen">
     <div className="stars c-peach" role="img" aria-label=${stars + " trên 3 sao"}>${[0, 1, 2].map((i) => html`<span key=${i} className=${i < stars ? "" : "off"}><${Icon} name="star" size=${i === 1 ? 64 : 48} fill="currentColor" /></span>`)}</div>
-    <div className="center"><h1>${result.free ? "Xong lượt luyện!" : "Xong buổi học!"}</h1></div>
+    <div className="center"><h1>${result.free ? "Xong lượt luyện!" : "Xong set!"}</h1></div>
     <div className="today">
       ${[["c-mint", "Chính xác", acc === null ? "–" : acc + "%"], ["c-violet", "Mục đã học", result.words], ["c-peach", "Chuỗi ngày", streak.current]].map(([c, t, n]) => html`
         <div key=${t} className="frame"><div className=${"tint " + c}><span className="pill">${t}</span><span className="big num">${n}</span></div></div>`)}
@@ -752,7 +779,7 @@ function Result({ result, streak, tstates, deck, plan, startSession, setTab }) {
         : result.moves.map((m, i) => html`<div key=${i} className="move"><span style=${{ color: "var(--mint-st)", display: "inline-grid" }}><${Icon} name="arrowUp" /></span><b className="grow">${m.text}</b><span className=${"chip " + stageColorOf(m.to)}>${m.to}</span></div>`)}
     </section>`}
     ${cur && !result.free && html`<section className="frame"><div className="tint c-violet"><div><p className="small">Chủ đề đang học</p><h3>${topicLabel(cur.name)}</h3></div><${Dots} value=${cur.seen / cur.total} /><p className="small num">${cur.seen} / ${cur.total} ${unit(deck)} đã gặp</p></div></section>`}
-    ${plan.any && html`<button className="btn" onClick=${startSession}>Học tiếp</button>`}
+    ${plan.any && html`<p className="center muted num">Hôm nay còn khoảng ${nf(plan.questions)} câu, ${nf(plan.sets)} set</p><button className="btn" onClick=${startSession}>Học set tiếp</button>`}
     <button className="btn btn-secondary" onClick=${() => setTab("home", true)}>Về trang chủ</button>
   </div>`;
 }
