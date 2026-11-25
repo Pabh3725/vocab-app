@@ -45,7 +45,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
   - Cụm dài (từ 5 từ): gõ từ còn thiếu, xếp từ thành cụm.
   - Khung có "…": gõ từ còn thiếu, xếp từ thành khung (khung chỉ 1–2 từ: gõ).
   - Gõ từ còn thiếu che một từ nội dung; phrasal verb che tiểu từ.
-- Stage 2 và 3 không giới hạn theo ngày.
+- **Ngày gặp lần đầu chỉ học Stage 1 và 2** (từ vựng và cụm từ): đủ điểm Stage 2 thì chờ, hôm sau mới học Stage 3. Ngoài ra không giới hạn theo ngày. "Tôi đã biết" vẫn vào Stage 4 hoặc xong ngay.
 - **Stage 4 — Ôn dài hạn:** **FSRS 90%**, cách tối đa **90 ngày**; luôn đúng thì ôn sau 3 → 14 → 57 → 90 ngày.
   - Hỏi như Stage 3, không trắc nghiệm.
   - Ôn sai: FSRS rút ngắn khoảng cách, ôn lại sớm.
