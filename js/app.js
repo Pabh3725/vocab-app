@@ -48,7 +48,7 @@ function speak(text) {
 const today = () => L.dayKey(new Date());
 const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1);
 const bandLabel = (b) => b.replace("-", "–");
-const STAGE_NAMES = { 0: "Chưa học", 1: "Stage 1", 2: "Stage 2", 3: "Stage 3", 4: "Stage 4", 5: "Đã học xong" };
+const STAGE_NAMES = { 0: "Chưa học", 1: "Stage 1", 2: "Stage 2", 3: "Stage 3", 4: "Stage 4", 5: "Đã xong" };
 const STAGE_COLORS = ["c-slate", "c-blue", "c-violet", "c-peach", "c-pink", "c-mint"];
 const stageColorOf = (name) => STAGE_COLORS[Object.keys(STAGE_NAMES).find((k) => STAGE_NAMES[k] === name)] || "c-slate";
 // Màu thẻ chủ đề xoay vòng theo vị trí, không mang nghĩa Stage.
@@ -63,6 +63,8 @@ const LEVELS = [
   [4, "Biết rõ", "Ôn lại sau 6 ngày, Stage 4"],
   [5, "Đã thuộc", "Học xong, không cần ôn"],
 ];
+const GROUPS = [["active", "Đang học", "c-violet"], ["review", "Đang ôn", "c-pink"], ["done", "Đã xong", "c-mint"], ["new", "Chưa học", "c-slate"], ["all", "Tất cả", "c-blue"]];
+const GROUP_EMPTY = { new: "Bạn đã gặp hết các mục.", active: "Không có mục nào đang học.", review: "Chưa có mục nào vào ôn dài hạn.", done: "Chưa có mục nào đã xong." };
 const TOPIC_VI = { family: "Gia đình", city: "Thành phố", nature: "Thiên nhiên", travel: "Du lịch", health: "Sức khoẻ", shopping: "Mua sắm", food: "Ăn uống", leisure: "Giải trí", education: "Giáo dục", work: "Công việc", technology: "Công nghệ", body: "Cơ thể", emotion: "Cảm xúc", home: "Nhà cửa", time: "Thời gian", transport: "Giao thông", sport: "Thể thao", animals: "Động vật", daily: "Hằng ngày", mixed: "Tổng hợp", environment: "Môi trường", society: "Xã hội", media: "Truyền thông", personality: "Tính cách", science: "Khoa học", general: "Từ thông dụng", linking: "Từ nối", economy: "Kinh tế", culture: "Văn hoá", academic: "Học thuật", government: "Nhà nước", opinion: "Quan điểm", abstract: "Khái niệm trừu tượng", "phrasal verbs": "Phrasal verb", urban: "Đô thị", arts: "Nghệ thuật", collocation: "Collocation", "sentence frames": "Mẫu câu", "functional expressions": "Câu giao tiếp", "prepositional phrases": "Cụm giới từ", "fixed expressions": "Cụm cố định", idioms: "Thành ngữ" };
 function topicLabel(name) {
   const m = /^(.*?)( \d+)?$/.exec(name);
@@ -258,7 +260,7 @@ function BandPicker({ deck, band, bands, known, setBand }) {
 function KnownPicker({ deck, cat, known, setKnown, setToast }) {
   const pick = (v) => {
     setKnown(deck, v);
-    if (setToast) setToast(v ? nf(cat.idsUpTo(deck, v).length) + " " + unit(deck) + " được tính là đã học xong" : "Đã bỏ đánh dấu, tiến độ cũ được giữ nguyên");
+    if (setToast) setToast(v ? nf(cat.idsUpTo(deck, v).length) + " " + unit(deck) + " được tính là đã xong" : "Đã bỏ đánh dấu, tiến độ cũ được giữ nguyên");
   };
   return html`<label className="pickline"><span><b>${DECKS[deck]}</b></span>
     <select className="field" value=${known[deck] || ""} onChange=${(e) => pick(e.target.value || null)} aria-label=${"Đã học " + DECKS[deck].toLowerCase() + " đến band"}>
@@ -329,7 +331,7 @@ function Home(p) {
     </div>
     <${SaveNotice} saveOk=${p.saveOk} />
     <section className="today" aria-label="Hôm nay">
-      ${[["c-blue", "Cần ôn", plan.due, "Hỏi trước trong buổi học"], ["c-pink", "Đang luyện", plan.practice, "Stage 1 đến Stage 3"], ["c-mint", "Mục mới", plan.fresh, "Còn lại hôm nay"]].map(([c, t, n, desc]) => html`
+      ${[["c-blue", "Cần ôn", plan.due, "Hỏi trước trong buổi học"], ["c-pink", "Đang học", plan.practice, "Stage 1 đến Stage 3"], ["c-mint", "Mục mới", plan.fresh, "Còn lại hôm nay"]].map(([c, t, n, desc]) => html`
         <div key=${t} className="frame"><div className=${"tint " + c}><span className="pill">${t}</span><div><span className="big num">${nf(n)}</span><p className="small desc">${desc}</p></div></div></div>`)}
     </section>
     <div className="cols">
@@ -396,17 +398,17 @@ function Progress({ cat, progress, deck, bands, known, counts, streak, setTab, s
   return html`<div className="screen">
     <h1>Tiến độ</h1>
     <section className="card stack" aria-label="Số mục theo Stage"><div className="row between"><h2>Theo Stage</h2><span className="count num">${nf(cat.items.length)}</span></div><${StageTiles} cat=${cat} counts=${counts} /></section>
-    ${counts.known > 0 && html`<p className="muted small">${nf(counts.known)} mục trong "Đã học xong" là do bạn đánh dấu band đã học.</p>`}
+    ${counts.known > 0 && html`<p className="muted small">${nf(counts.known)} mục trong "Đã xong" là do bạn đánh dấu band đã học.</p>`}
     <div className="pair" role="group" aria-label="Chuỗi ngày học">
       <section className="frame"><div className="tint c-peach"><div className="row between"><span className="pill">Học liên tiếp</span><${Icon} name="flame" /></div><p><span className="big num">${streak.current}</span> ngày</p></div></section>
       <section className="frame"><div className="tint c-violet"><div className="row between"><span className="pill">Chuỗi dài nhất</span><${Icon} name="star" /></div><p><span className="big num">${streak.best}</span> ngày</p></div></section>
     </div>
     <section className="card stack">
-      <h2>Đã học xong theo band</h2>
+      <h2>Đã xong theo band</h2>
       <${DeckPicker} deck=${deck} setSettings=${setSettings} />
       ${rows.map((b) => { const raw = b.learned / b.total * 100, pct = Math.floor(raw); const hit = [100, 75, 50, 25].find((m) => raw >= m); return html`<div key=${b.band} className="bandrow">
         <b>${bandLabel(b.band)}</b>
-        <${Dots} value=${raw / 100} n=${20} color="c-mint" aria-label=${pct + "% đã học xong"} />
+        <${Dots} value=${raw / 100} n=${20} color="c-mint" aria-label=${pct + "% đã xong"} />
         <span className="num muted small">${marked.includes(b.band) ? "✓ đã đánh dấu" : (hit ? "🎉 " : "") + pct + "% · ★ " + b.stars + "/" + b.max}</span>
       </div>`; })}
       <p className="muted small">Mốc ăn mừng: 25% · 50% · 75% · 100%</p>
@@ -427,25 +429,30 @@ function LevelSheet({ it, level, levels, onPick, onClose }) {
 }
 
 function Words({ cat, progress, deck: curDeck, chooseLevel, startFree, setToast }) {
-  const [f, setFState] = useState({ q: "", deck: "all", band: "all", st: "learned" });
+  const [f, setFState] = useState({ q: "", deck: "all", band: "all", st: "active" });
   const [limit, setLimit] = useState(50);
   const [edit, setEdit] = useState(null);
   const setF = (patch) => { setFState((x) => ({ ...x, ...patch })); setLimit(50); };
   const stageOf = (id) => (progress[id] ? progress[id].s : 0);
-  const list = useMemo(() => {
-    const k = f.q.trim().toLowerCase();
-    const match = { all: () => true, learned: (s) => s >= 1, active: (s) => s >= 1 && s <= 3 }[f.st] || ((s) => s === Number(f.st));
-    return cat.items.filter((x) => (f.deck === "all" || x.deck === f.deck) && (f.band === "all" || x.band === f.band) && match(stageOf(x.id))
-      && (!k || x.text.toLowerCase().includes(k) || x.vi.toLowerCase().includes(k)));
-  }, [f, progress]);
+  // Số trên mỗi nhóm đếm theo ô tìm, band và loại đang chọn.
+  const groups = useMemo(() => {
+    const k = f.q.trim().toLowerCase(), g = { all: [], new: [], active: [], review: [], done: [] };
+    for (const x of cat.items) {
+      if ((f.deck !== "all" && x.deck !== f.deck) || (f.band !== "all" && x.band !== f.band)) continue;
+      if (k && !x.text.toLowerCase().includes(k) && !x.vi.toLowerCase().includes(k)) continue;
+      g.all.push(x); g[L.groupOf(stageOf(x.id))].push(x);
+    }
+    return g;
+  }, [f.q, f.deck, f.band, progress]);
+  const list = groups[f.st];
   const ready = list.filter((x) => stageOf(x.id) >= 2).map((x) => x.id);
   return html`<div className="screen">
     <h1>Kho từ</h1>
     <div className="search"><${Icon} name="search" size=${20} /><input className="field" placeholder="Tìm từ hoặc nghĩa" value=${f.q} onInput=${(e) => setF({ q: e.target.value })} aria-label="Tìm từ" /></div>
+    <div className="groups" role="group" aria-label="Lọc theo tình trạng học">
+      ${GROUPS.map(([k, name, c]) => html`<button key=${k} className=${"group " + c + (f.st === k ? " on" : "")} aria-pressed=${f.st === k} onClick=${(e) => { setF({ st: k }); e.currentTarget.scrollIntoView({ block: "nearest", inline: "nearest" }); }}>${name}<span className="num">${nf(groups[k].length)}</span></button>`)}
+    </div>
     <div className="filters">
-      <select className="field" value=${f.st} onChange=${(e) => setF({ st: e.target.value })} aria-label="Lọc theo mức">
-        <option value="learned">Đã học</option><option value="active">Đang luyện</option>${[1, 2, 3, 4, 5].map((s) => html`<option key=${s} value=${s}>${STAGE_NAMES[s]}</option>`)}<option value="0">Chưa học</option><option value="all">Tất cả</option>
-      </select>
       <select className="field" value=${f.band} onChange=${(e) => setF({ band: e.target.value })} aria-label="Lọc theo band">
         <option value="all">Mọi band</option>${L.BANDS.map((b) => html`<option key=${b} value=${b}>Band ${bandLabel(b)}</option>`)}
       </select>
@@ -455,7 +462,7 @@ function Words({ cat, progress, deck: curDeck, chooseLevel, startFree, setToast 
     </div>
     <div className="row between wrap"><p className="muted small num">${nf(list.length)} mục</p>
       ${ready.length > 0 && html`<button className="btn mini" onClick=${() => startFree(ready)}><${Icon} name="refresh" size=${16} /> Luyện ${Math.min(ready.length, L.FREE.items)} mục</button>`}</div>
-    ${list.length === 0 ? html`<section className="card stack center"><p><b>${f.st === "learned" && !f.q && f.band === "all" && f.deck === "all" ? "Bạn chưa học mục nào." : "Không có mục nào khớp bộ lọc."}</b></p>
+    ${list.length === 0 ? html`<section className="card stack center"><p><b>${!f.q && f.band === "all" && f.deck === "all" && GROUP_EMPTY[f.st] || "Không có mục nào khớp bộ lọc."}</b></p>
       <button className="btn btn-secondary" onClick=${() => setF({ q: "", deck: "all", band: "all", st: "all" })}>Xem tất cả</button></section>`
     : html`<section className="card list">
       ${list.slice(0, limit).map((x) => { const s = stageOf(x.id); return html`<div key=${x.id} className="wrow">
@@ -478,7 +485,7 @@ function Settings(p) {
     <h1>Cài đặt</h1>
     <${SaveNotice} saveOk=${p.saveOk} />
     <section className="card stack"><h2>Tôi đã học đến</h2>
-      <p className="muted small">Các band này được tính là đã học xong, không hỏi lại. Bỏ đánh dấu thì tiến độ cũ trở lại.</p>
+      <p className="muted small">Các band này được tính là đã xong, không hỏi lại. Bỏ đánh dấu thì tiến độ cũ trở lại.</p>
       <${KnownPicker} ...${p} deck="words" /><${KnownPicker} ...${p} deck="phrases" /></section>
     <section className="card stack"><h2>Đang học</h2><${DeckPicker} ...${p} /><${BandPicker} ...${p} /></section>
     <section className="card stack">
@@ -562,7 +569,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
     } else {
       next = { ...L.applyAnswer(pr, ok, today()), last: new Date().toISOString() };
       if (q.stage === 4) {
-        note = next.s === L.LEARNED ? "Đã học xong!" : (ok ? "Ôn lại sau " : "Lùi 2 mốc, ôn lại sau ") + L.INTERVALS[next.st] + " ngày.";
+        note = next.s === L.LEARNED ? "Đã xong!" : (ok ? "Ôn lại sau " : "Lùi 2 mốc, ôn lại sau ") + L.INTERVALS[next.st] + " ngày.";
         if (next.s === L.LEARNED) R.moves.push({ text: q.it.text, to: STAGE_NAMES[5] });
       } else if (next.s !== pr.s) {
         note = "Đủ 5 điểm, lên " + STAGE_NAMES[next.s] + "!";

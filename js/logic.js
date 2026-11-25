@@ -66,6 +66,8 @@ export function topicStates(topics, progress) {
 }
 
 // ---------- Tiến độ một mục: { s: stage, p: điểm, st: mốc, due: ngày ôn } ----------
+// Nhóm lọc trong Kho từ: mỗi mục thuộc đúng một nhóm.
+export const groupOf = (stage) => (!stage ? "new" : stage <= 3 ? "active" : stage === 4 ? "review" : "done");
 export const startItem = () => ({ s: 1, p: 0 });
 export const finishIntro = () => ({ s: 2, p: 0 });
 export const markKnown = (today) => ({ s: 4, p: 0, st: KNOWN_STEP, due: addDays(today, INTERVALS[KNOWN_STEP]) });

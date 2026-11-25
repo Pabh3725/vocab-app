@@ -132,3 +132,6 @@ test("luyện riêng: tối đa 20 mục, không trùng", () => {
   const t = L.buildFreeSession(items.slice(0, 50).map((x) => x.id), rnd);
   assert.equal(t.length, 20); assert.equal(new Set(t.map((x) => x.id)).size, 20);
 });
+test("nhóm lọc Kho từ: mỗi Stage thuộc đúng một nhóm", () => {
+  assert.deepEqual([undefined, 0, 1, 2, 3, 4, 5].map(L.groupOf), ["new", "new", "active", "active", "active", "review", "done"]);
+});
