@@ -15012,7 +15012,7 @@
   "band_min": 3.0,
   "band_max": 3.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1002",
@@ -15027,7 +15027,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1003",
@@ -15462,7 +15462,7 @@
   "band_min": 3.0,
   "band_max": 3.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1032",
@@ -15672,7 +15672,7 @@
   "band_min": 5.0,
   "band_max": 5.0,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1046",
@@ -16737,7 +16737,7 @@
   "band_min": 3.0,
   "band_max": 3.5,
   "topic": "functional expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1117",
@@ -16752,7 +16752,7 @@
   "band_min": 3.0,
   "band_max": 3.5,
   "topic": "functional expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1118",
@@ -16767,7 +16767,7 @@
   "band_min": 3.0,
   "band_max": 3.5,
   "topic": "functional expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1119",
@@ -17232,7 +17232,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "functional expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1150",
@@ -17292,7 +17292,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "functional expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1154",
@@ -18387,7 +18387,7 @@
   "band_min": 5.0,
   "band_max": 5.0,
   "topic": "idioms",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1227",
@@ -19017,7 +19017,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1269",
@@ -19362,7 +19362,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1292",
@@ -19377,7 +19377,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1293",
@@ -20472,7 +20472,7 @@
   "band_min": 5.0,
   "band_max": 5.0,
   "topic": "prepositional phrases",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1366",
@@ -21102,7 +21102,7 @@
   "band_min": 5.0,
   "band_max": 5.0,
   "topic": "phrasal verbs",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1408",
@@ -21537,7 +21537,7 @@
   "band_min": 3.0,
   "band_max": 3.5,
   "topic": "functional expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1437",
@@ -21702,7 +21702,7 @@
   "band_min": 3.0,
   "band_max": 3.5,
   "topic": "functional expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1448",
@@ -21897,7 +21897,7 @@
   "band_min": 3.0,
   "band_max": 3.5,
   "topic": "functional expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1461",
@@ -22182,7 +22182,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1480",
@@ -22197,7 +22197,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1481",
@@ -22227,7 +22227,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1483",
@@ -22287,7 +22287,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1487",
@@ -22377,7 +22377,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1493",
@@ -22407,7 +22407,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1495",
@@ -23142,7 +23142,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "idioms",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1544",
@@ -24582,7 +24582,7 @@
   "band_min": 5.0,
   "band_max": 5.0,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1640",
@@ -26082,7 +26082,7 @@
   "band_min": 3.0,
   "band_max": 3.5,
   "topic": "functional expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1740",
@@ -26622,7 +26622,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1776",
@@ -26637,7 +26637,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1777",
@@ -26787,7 +26787,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1787",
@@ -26952,7 +26952,7 @@
   "band_min": 5.0,
   "band_max": 5.0,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1798",
@@ -27252,7 +27252,7 @@
   "band_min": 5.0,
   "band_max": 5.0,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1818",
@@ -27282,7 +27282,7 @@
   "band_min": 5.0,
   "band_max": 5.0,
   "topic": "fixed expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1820",
@@ -27387,7 +27387,7 @@
   "band_min": 5.0,
   "band_max": 5.0,
   "topic": "idioms",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1827",
@@ -30672,7 +30672,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2046",
@@ -31122,7 +31122,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2076",
@@ -31332,7 +31332,7 @@
   "band_min": 5.0,
   "band_max": 5.0,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2090",
@@ -31407,7 +31407,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2095",
@@ -32322,7 +32322,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2156",
@@ -32487,7 +32487,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2167",
@@ -34557,7 +34557,7 @@
   "band_min": 5.0,
   "band_max": 5.0,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2305",
@@ -34662,7 +34662,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2312",
@@ -34707,7 +34707,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2315",
@@ -34977,7 +34977,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2333",
@@ -41127,7 +41127,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "linking",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2743",
@@ -41787,7 +41787,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2787",
@@ -42657,7 +42657,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2845",
@@ -43092,7 +43092,7 @@
   "band_min": 7.0,
   "band_max": 7.0,
   "topic": "fixed expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2874",
@@ -44787,7 +44787,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2987",
@@ -44892,7 +44892,7 @@
   "band_min": 7.0,
   "band_max": 7.0,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2994",
@@ -52047,7 +52047,7 @@
   "band_min": 7.0,
   "band_max": 7.0,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p3471",
@@ -55722,7 +55722,7 @@
   "band_min": 7.0,
   "band_max": 7.0,
   "topic": "functional expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p3716",
@@ -57297,7 +57297,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "linking",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p3821",
@@ -59637,7 +59637,7 @@
   "band_min": 7.0,
   "band_max": 7.0,
   "topic": "fixed expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p3977",
@@ -59877,7 +59877,7 @@
   "band_min": 7.5,
   "band_max": 7.5,
   "topic": "fixed expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p3993",
@@ -60042,7 +60042,7 @@
   "band_min": 7.0,
   "band_max": 7.0,
   "topic": "fixed expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p4004",
@@ -60147,7 +60147,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "fixed expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p4011",
@@ -60372,7 +60372,7 @@
   "band_min": 7.5,
   "band_max": 7.5,
   "topic": "fixed expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p4026",
@@ -60672,7 +60672,7 @@
   "band_min": 7.0,
   "band_max": 7.0,
   "topic": "idioms",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p4046",
@@ -61407,7 +61407,7 @@
   "band_min": 7.0,
   "band_max": 7.0,
   "topic": "prepositional phrases",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p4095",
@@ -68187,7 +68187,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "functional expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p4547",
@@ -68217,7 +68217,7 @@
   "band_min": 7.0,
   "band_max": 7.0,
   "topic": "functional expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p4549",
@@ -69087,7 +69087,7 @@
   "band_min": 7.5,
   "band_max": 7.5,
   "topic": "linking",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p4607",
@@ -70392,7 +70392,7 @@
   "band_min": 7.0,
   "band_max": 7.0,
   "topic": "fixed expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p4694",
@@ -70677,7 +70677,7 @@
   "band_min": 7.0,
   "band_max": 7.0,
   "topic": "fixed expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p4713",
@@ -76347,7 +76347,7 @@
   "band_min": 7.0,
   "band_max": 7.0,
   "topic": "phrasal verbs",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p5091",
@@ -79362,7 +79362,7 @@
   "band_min": 7.0,
   "band_max": 7.0,
   "topic": "fixed expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p5292",
@@ -79392,7 +79392,7 @@
   "band_min": 7.0,
   "band_max": 7.0,
   "topic": "fixed expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p5294",
@@ -79467,7 +79467,7 @@
   "band_min": 7.0,
   "band_max": 7.0,
   "topic": "fixed expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p5299",
@@ -79523,9 +79523,9 @@
   "example_en": "By a process of elimination, they identified the likely cause.",
   "example_vi": "Bằng phương pháp loại trừ, họ xác định nguyên nhân có khả năng nhất.",
   "note": "Speaking, Reading, Listening",
-  "band": "7.5",
-  "band_min": 7.5,
-  "band_max": 7.5,
+  "band": "7.0+",
+  "band_min": 7.0,
+  "band_max": 7.0,
   "topic": "fixed expressions",
   "approved": true
  },
