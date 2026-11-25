@@ -1,35 +1,23 @@
 <!DOCTYPE html>
-<!-- Dòng trên báo cho trình duyệt: đây là trang HTML5 (bản HTML hiện đại). -->
-
-<!-- <html> bọc toàn bộ trang. lang="en": nội dung chính là tiếng Anh (giúp đọc màn hình, dịch tự động). -->
-<html lang="en">
-
-  <!-- <head>: thông tin VỀ trang, không hiện ra trong trang. -->
+<html lang="vi">
   <head>
-    <!-- Bảng mã UTF-8: hiện đúng tiếng Việt có dấu và ký hiệu IPA như ə, ˈ. -->
     <meta charset="UTF-8">
-    <!-- Trên điện thoại: hiện đúng bề rộng màn hình, không thu nhỏ cả trang. -->
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- Chữ hiện trên tab trình duyệt. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Vocab App</title>
+    <meta name="description" content="Học từ vựng và cụm từ tiếng Anh theo band IELTS">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23F6B34A'/><text x='50' y='72' font-size='62' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='%231F2533'>V</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&family=Noto+Sans:wght@400&display=swap">
+    <link rel="stylesheet" href="css/app.css">
+    <script>try { const t = JSON.parse(localStorage.getItem("va-theme")); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
   </head>
-
-  <!-- <body>: mọi thứ người dùng NHÌN THẤY nằm ở đây. -->
   <body>
-    <!-- <h1>: tiêu đề quan trọng nhất của trang. Mỗi trang nên có đúng một <h1>. -->
-    <h1>sustainable</h1>
-
-    <!-- <p>: một đoạn văn. Trình duyệt tự xuống dòng giữa các <p>. -->
-    <p>/səˈsteɪnəbl/</p>
-
-    <!-- <em>: nhấn mạnh (trình duyệt thường hiện chữ nghiêng). -->
-    <p><em>adjective</em></p>
-
-    <!-- <strong>: quan trọng (thường hiện chữ đậm). -->
-    <p><strong>bền vững</strong></p>
-
-    <!-- lang="vi" cho riêng câu tiếng Việt. -->
-    <p>We need more sustainable ways to produce energy.</p>
-    <p lang="vi">Chúng ta cần nhiều cách sản xuất năng lượng bền vững hơn.</p>
+    <div id="root"><p class="loading">Đang tải dữ liệu…</p></div>
+    <noscript><p class="loading">Trang cần bật JavaScript.</p></noscript>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js" integrity="sha384-DGyLxAyjq0f9SPpVevD6IgztCFlnMF6oW/XQGmfe+IsZ8TqEiDrcHkMLKI6fiB/Z" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js" integrity="sha384-gTGxhz21lVGYNMcdJOyq01Edg0jhn/c22nsx0kyqP0TxaV5WVdsSH1fSDUf5YJj1" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/htm@3.1.1/dist/htm.umd.js" integrity="sha384-toVdrLSMaw7Y55MowcKqkmFL/Ek6Sky62NOk0b5sDDZBu2wcoPyyQUt9unDVjXhL" crossorigin="anonymous"></script>
+    <script type="module" src="js/app.js"></script>
   </body>
 </html>
