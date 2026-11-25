@@ -13,7 +13,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 - Tự chọn từ và tự soạn nội dung. Bản 1.0 có khoảng **5200 từ** và **5300 cụm từ**.
 - Mỗi từ có: từ, IPA (từ và cụm từ bổ sung sau để trống), từ loại, nghĩa tiếng Việt, 1 câu ví dụ (Anh + Việt), band.
-- Chia theo 7 band: 3.0–3.5 / 4.0–4.5 / 5.0 / 6.0–6.5 / 7.0+ / 7.5 / 8.0+ (từ vựng hiện có đến 7.5; cụm từ có đủ 7 band).
+- Chia theo 7 band: 3.0–3.5 / 4.0–4.5 / 5.0 / 6.0–6.5 / 7.0+ / 7.5 / 8.0+; từ vựng và cụm từ đều có đủ 7 band.
 - Nghĩa và câu ví dụ tự viết, không chép nguyên văn từ điển hay sách IELTS.
 
 ## Band và chủ đề

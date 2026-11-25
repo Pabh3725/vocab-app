@@ -4628,164 +4628,164 @@ w4626,intermittently,,adverb,ngắt quãng,It rained intermittently throughout t
 w4627,marginally,,adverb,ở mức nhỏ,Prices rose only marginally last month.,Giá cả chỉ tăng nhẹ vào tháng trước.,7.0+,7.0,7.0,abstract,true
 w4628,recurrently,,adverb,lặp đi lặp lại,The same problems appear recurrently in student essays.,Những lỗi giống nhau xuất hiện lặp đi lặp lại trong bài luận của học sinh.,7.0+,7.0,7.0,abstract,true
 w4629,sharply,,adverb,đột ngột hoặc rõ rệt,The number of visitors fell sharply after the storm.,Số lượng du khách giảm mạnh sau cơn bão.,7.0+,7.0,7.0,abstract,true
-w4630,arbitration,,noun,trọng tài,Both parties agreed to resolve the dispute through arbitration.,Hai bên đồng ý giải quyết tranh chấp thông qua trọng tài.,7.5,7.5,7.5,government,true
+w4630,arbitration,,noun,trọng tài,Both parties agreed to resolve the dispute through arbitration.,Hai bên đồng ý giải quyết tranh chấp thông qua trọng tài.,8.0+,8.0,9.0,government,true
 w4631,legitimacy,,noun,tính chính danh,The decision raised questions about the legitimacy of the process.,Quyết định đặt ra câu hỏi về tính chính danh của quy trình.,7.5,7.5,7.5,government,true
 w4632,oversight,,noun,sự giám sát,The study describes systemic failures of oversight.,Nghiên cứu mô tả thất bại giám sát mang tính hệ thống.,7.5,7.5,7.5,government,true
-w4633,ratification,,noun,sự phê chuẩn,The agreement requires parliamentary ratification.,Thỏa thuận cần được quốc hội phê chuẩn.,7.5,7.5,7.5,government,true
+w4633,ratification,,noun,sự phê chuẩn,The agreement requires parliamentary ratification.,Thỏa thuận cần được quốc hội phê chuẩn.,8.0+,8.0,9.0,government,true
 w4634,throughput,,noun,lưu lượng xử lý,The new processor increased data throughput.,Bộ xử lý mới đã tăng thông lượng dữ liệu.,7.5,7.5,7.5,technology,true
 w4635,traceability,,noun,khả năng truy xuất,Traceability allows engineers to track the origin of defects.,Khả năng truy xuất giúp kỹ sư lần theo nguồn gốc lỗi.,7.5,7.5,7.5,technology,true
 w4636,self-efficacy,,noun,niềm tin vào năng lực bản thân,Positive feedback can strengthen students’ self-efficacy.,Phản hồi tích cực có thể củng cố niềm tin của học sinh vào năng lực bản thân.,7.5,7.5,7.5,education,true
-w4637,commodification,,noun,sự hàng hóa hóa,The commodification of education raises ethical concerns.,Việc hàng hóa hóa giáo dục đặt ra những lo ngại về đạo đức.,7.5,7.5,7.5,economy,true
-w4638,externality,,noun,tác động ngoại lai,Air pollution is a negative externality of industrial production.,Ô nhiễm không khí là tác động ngoại lai tiêu cực của sản xuất công nghiệp.,7.5,7.5,7.5,economy,true
+w4637,commodification,,noun,sự hàng hóa hóa,The commodification of education raises ethical concerns.,Việc hàng hóa hóa giáo dục đặt ra những lo ngại về đạo đức.,8.0+,8.0,9.0,economy,true
+w4638,externality,,noun,tác động ngoại lai,Air pollution is a negative externality of industrial production.,Ô nhiễm không khí là tác động ngoại lai tiêu cực của sản xuất công nghiệp.,8.0+,8.0,9.0,economy,true
 w4639,procurement,,noun,hoạt động mua sắm đấu thầu,Public procurement rules require transparent bidding.,Quy định mua sắm công đòi hỏi đấu thầu minh bạch.,7.5,7.5,7.5,economy,true
 w4640,baseline,,noun,mức cơ sở,The indicator appears to remain below the baseline.,Chỉ số dường như duy trì dưới mức cơ sở.,7.5,7.5,7.5,economy,true
 w4641,causality,,noun,quan hệ nhân quả,Researchers should substantiate an assertion of causality.,Các nhà nghiên cứu nên đưa bằng chứng chứng minh khẳng định về quan hệ nhân quả.,7.5,7.5,7.5,opinion,true
 w4642,counterargument,,noun,lập luận phản biện,The counterargument rests on a different premise.,Lập luận phản biện dựa trên tiền đề khác.,7.5,7.5,7.5,opinion,true
 w4643,counterexample,,noun,phản ví dụ,"In the discussion, she said: “I can think of a counterexample that complicates the claim.”","Trong cuộc thảo luận, cô ấy nói: “Tôi nghĩ ra một phản ví dụ làm phức tạp nhận định ấy.”",7.5,7.5,7.5,opinion,true
 w4644,interdependence,,noun,sự phụ thuộc lẫn nhau,Global trade has increased economic interdependence.,Thương mại toàn cầu làm tăng sự phụ thuộc lẫn nhau về kinh tế.,7.5,7.5,7.5,opinion,true
-w4645,carbonisation,,noun,quá trình carbon hóa,Carbonisation changes the chemical structure of organic material.,Quá trình carbon hóa làm thay đổi cấu trúc hóa học của vật liệu hữu cơ.,7.5,7.5,7.5,environment,true
-w4646,eutrophication,,noun,hiện tượng phú dưỡng,Fertiliser runoff can cause eutrophication in lakes.,Phân bón chảy tràn có thể gây hiện tượng phú dưỡng ở hồ.,7.5,7.5,7.5,environment,true
-w4647,sequestration,,noun,sự cô lập hoặc lưu giữ carbon,Carbon sequestration can help reduce atmospheric carbon dioxide.,Việc lưu giữ carbon có thể giúp giảm carbon dioxide trong khí quyển.,7.5,7.5,7.5,environment,true
+w4645,carbonisation,,noun,quá trình carbon hóa,Carbonisation changes the chemical structure of organic material.,Quá trình carbon hóa làm thay đổi cấu trúc hóa học của vật liệu hữu cơ.,8.0+,8.0,9.0,environment,true
+w4646,eutrophication,,noun,hiện tượng phú dưỡng,Fertiliser runoff can cause eutrophication in lakes.,Phân bón chảy tràn có thể gây hiện tượng phú dưỡng ở hồ.,8.0+,8.0,9.0,environment,true
+w4647,sequestration,,noun,sự cô lập hoặc lưu giữ carbon,Carbon sequestration can help reduce atmospheric carbon dioxide.,Việc lưu giữ carbon có thể giúp giảm carbon dioxide trong khí quyển.,8.0+,8.0,9.0,environment,true
 w4648,fallacy,,noun,lỗi lập luận,The argument contains a common logical fallacy.,Lập luận chứa một lỗi logic phổ biến.,7.5,7.5,7.5,academic,true
 w4649,magnitude,,noun,độ lớn,Analysts need to quantify the magnitude of change.,Các nhà phân tích cần định lượng độ lớn của thay đổi.,7.5,7.5,7.5,academic,true
 w4650,oversimplification,,noun,sự đơn giản hóa quá mức,It would be an oversimplification to suggest that income determines happiness.,Sẽ quá đơn giản nếu cho rằng thu nhập quyết định hạnh phúc.,7.5,7.5,7.5,academic,true
 w4651,rebuttal,,noun,lập luận phản bác,Her rebuttal addressed the main weaknesses in the argument.,Lập luận phản bác của cô ấy đề cập đến những điểm yếu chính trong lập luận.,7.5,7.5,7.5,academic,true
-w4652,refutation,,noun,sự bác bỏ,The article offers a detailed refutation of the earlier claim.,Bài viết đưa ra lập luận bác bỏ chi tiết đối với nhận định trước đó.,7.5,7.5,7.5,academic,true
+w4652,refutation,,noun,sự bác bỏ,The article offers a detailed refutation of the earlier claim.,Bài viết đưa ra lập luận bác bỏ chi tiết đối với nhận định trước đó.,8.0+,8.0,9.0,academic,true
 w4653,rigour,,noun,tính chặt chẽ,The study lacks the methodological rigour required for publication.,Nghiên cứu thiếu tính chặt chẽ về phương pháp cần thiết để được công bố.,7.5,7.5,7.5,academic,true
-w4654,salience,,noun,tính nổi bật,The salience of the issue increased after the report was published.,Mức độ nổi bật của vấn đề tăng lên sau khi báo cáo được công bố.,7.5,7.5,7.5,academic,true
+w4654,salience,,noun,tính nổi bật,The salience of the issue increased after the report was published.,Mức độ nổi bật của vấn đề tăng lên sau khi báo cáo được công bố.,8.0+,8.0,9.0,academic,true
 w4655,asymmetry,,noun,sự bất đối xứng,The outcome could give rise to an asymmetry of information.,Kết quả có thể dẫn đến hoặc làm phát sinh sự bất cân xứng thông tin.,7.5,7.5,7.5,health,true
-w4656,epidemiology,,noun,dịch tễ học,Epidemiology helps researchers understand the spread of disease.,Dịch tễ học giúp các nhà nghiên cứu hiểu sự lây lan của bệnh.,7.5,7.5,7.5,health,true
+w4656,epidemiology,,noun,dịch tễ học,Epidemiology helps researchers understand the spread of disease.,Dịch tễ học giúp các nhà nghiên cứu hiểu sự lây lan của bệnh.,8.0+,8.0,9.0,health,true
 w4657,stigmatisation,,noun,sự kỳ thị hóa,Stigmatisation can discourage people from seeking treatment.,Sự kỳ thị có thể khiến mọi người ngại tìm kiếm điều trị.,7.5,7.5,7.5,health,true
-w4658,hegemony,,noun,quyền bá chủ,The author questions the cultural hegemony of large media companies.,Tác giả đặt nghi vấn về quyền bá chủ văn hóa của các công ty truyền thông lớn.,7.5,7.5,7.5,culture,true
+w4658,hegemony,,noun,quyền bá chủ,The author questions the cultural hegemony of large media companies.,Tác giả đặt nghi vấn về quyền bá chủ văn hóa của các công ty truyền thông lớn.,8.0+,8.0,9.0,culture,true
 w4659,displacement,,noun,việc buộc phải rời nơi ở,The conflict caused large-scale displacement of families.,Xung đột khiến nhiều gia đình phải rời bỏ nơi ở trên diện rộng.,7.5,7.5,7.5,society,true
-w4660,paternalism,,noun,thái độ gia trưởng áp đặt,Critics described the policy as a form of paternalism.,Những người chỉ trích coi chính sách là một hình thức áp đặt kiểu gia trưởng.,7.5,7.5,7.5,society,true
+w4660,paternalism,,noun,thái độ gia trưởng áp đặt,Critics described the policy as a form of paternalism.,Những người chỉ trích coi chính sách là một hình thức áp đặt kiểu gia trưởng.,8.0+,8.0,9.0,society,true
 w4661,polarisation,,noun,sự phân cực,Social media may contribute to political polarisation.,Mạng xã hội có thể góp phần gây ra phân cực chính trị.,7.5,7.5,7.5,society,true
 w4662,fine-tune,,verb,tinh chỉnh,The engineers fine-tuned the model using new data.,Các kỹ sư tinh chỉnh mô hình bằng dữ liệu mới.,7.5,7.5,7.5,technology,true
-w4663,interpolate,,verb,nội suy,The program interpolates missing values between measurements.,Chương trình nội suy các giá trị còn thiếu giữa những lần đo.,7.5,7.5,7.5,technology,true
+w4663,interpolate,,verb,nội suy,The program interpolates missing values between measurements.,Chương trình nội suy các giá trị còn thiếu giữa những lần đo.,8.0+,8.0,9.0,technology,true
 w4664,reconfigure,,verb,cấu hình lại,Organisations can reconfigure urban transport networks.,Các tổ chức có thể tái cấu hình mạng lưới vận tải đô thị.,7.5,7.5,7.5,technology,true
-w4665,refactor,,verb,tái cấu trúc mã nguồn,Developers refactor code to make it easier to maintain.,Lập trình viên tái cấu trúc mã để dễ bảo trì hơn.,7.5,7.5,7.5,technology,true
+w4665,refactor,,verb,tái cấu trúc mã nguồn,Developers refactor code to make it easier to maintain.,Lập trình viên tái cấu trúc mã để dễ bảo trì hơn.,8.0+,8.0,9.0,technology,true
 w4666,scale,,verb,mở rộng quy mô,Organisations often try to scale back an ambitious funding programme.,Các tổ chức thường cố gắng thu hẹp quy mô một chương trình tài trợ tham vọng.,7.5,7.5,7.5,technology,true
-w4667,throttle,,verb,giới hạn tốc độ xử lý,The server throttles requests during peak traffic.,Máy chủ giới hạn tốc độ yêu cầu vào giờ cao điểm.,7.5,7.5,7.5,technology,true
-w4668,tokenise,,verb,phân tách thành đơn vị ký hiệu,The system tokenises the sentence into individual words.,Hệ thống tách câu thành các đơn vị từ riêng lẻ.,7.5,7.5,7.5,technology,true
-w4669,antagonise,,verb,gây đối kháng,An aggressive response could antagonise local residents.,Phản ứng gay gắt có thể khiến cư dân địa phương đối kháng.,7.5,7.5,7.5,emotion,true
+w4667,throttle,,verb,giới hạn tốc độ xử lý,The server throttles requests during peak traffic.,Máy chủ giới hạn tốc độ yêu cầu vào giờ cao điểm.,8.0+,8.0,9.0,technology,true
+w4668,tokenise,,verb,phân tách thành đơn vị ký hiệu,The system tokenises the sentence into individual words.,Hệ thống tách câu thành các đơn vị từ riêng lẻ.,8.0+,8.0,9.0,technology,true
+w4669,antagonise,,verb,gây đối kháng,An aggressive response could antagonise local residents.,Phản ứng gay gắt có thể khiến cư dân địa phương đối kháng.,8.0+,8.0,9.0,emotion,true
 w4670,confide,,verb,tâm sự,Many teenagers confide in a close friend.,Nhiều thanh thiếu niên tâm sự với bạn thân.,7.5,7.5,7.5,emotion,true
-w4671,ostracise,,verb,tẩy chay,The group ostracised members who disagreed with it.,Nhóm tẩy chay những thành viên bất đồng quan điểm.,7.5,7.5,7.5,emotion,true
+w4671,ostracise,,verb,tẩy chay,The group ostracised members who disagreed with it.,Nhóm tẩy chay những thành viên bất đồng quan điểm.,8.0+,8.0,9.0,emotion,true
 w4672,repress,,verb,đè nén về mặt tâm lý,Some people repress painful memories.,Một số người đè nén ký ức đau buồn.,7.5,7.5,7.5,emotion,true
-w4673,ruminate,,verb,suy nghĩ luẩn quẩn,She tends to ruminate on past mistakes.,Cô ấy có xu hướng suy nghĩ luẩn quẩn về lỗi lầm trước đây.,7.5,7.5,7.5,emotion,true
+w4673,ruminate,,verb,suy nghĩ luẩn quẩn,She tends to ruminate on past mistakes.,Cô ấy có xu hướng suy nghĩ luẩn quẩn về lỗi lầm trước đây.,8.0+,8.0,9.0,emotion,true
 w4674,scaffold,,verb,hỗ trợ học tập theo từng bước,Teachers scaffold difficult tasks with step-by-step guidance.,Giáo viên hỗ trợ các nhiệm vụ khó bằng hướng dẫn từng bước.,7.5,7.5,7.5,education,true
 w4675,standardise,,verb,tiêu chuẩn hóa,A careful reform may help to standardise data collection protocols.,Cải cách thận trọng có thể giúp chuẩn hóa quy trình thu thập dữ liệu.,7.5,7.5,7.5,education,true
-w4676,amortise,,verb,phân bổ chi phí dần,The company will amortise the cost over five years.,Công ty sẽ phân bổ chi phí trong vòng năm năm.,7.5,7.5,7.5,economy,true
+w4676,amortise,,verb,phân bổ chi phí dần,The company will amortise the cost over five years.,Công ty sẽ phân bổ chi phí trong vòng năm năm.,8.0+,8.0,9.0,economy,true
 w4677,default,,verb,không trả được nợ đúng hạn,Borrowers may default on their loans during a recession.,Người vay có thể không trả được khoản vay khi kinh tế suy thoái.,7.5,7.5,7.5,economy,true
-w4678,divest,,verb,thoái vốn,The fund decided to divest from coal companies.,Quỹ quyết định thoái vốn khỏi các công ty than.,7.5,7.5,7.5,economy,true
+w4678,divest,,verb,thoái vốn,The fund decided to divest from coal companies.,Quỹ quyết định thoái vốn khỏi các công ty than.,8.0+,8.0,9.0,economy,true
 w4679,leverage,,verb,tận dụng nguồn lực,Community leaders should leverage existing infrastructure.,Lãnh đạo cộng đồng nên tận dụng hạ tầng hiện có.,7.5,7.5,7.5,economy,true
-w4680,liquidate,,verb,thanh lý,The firm had to liquidate some of its assets.,Doanh nghiệp phải thanh lý một phần tài sản.,7.5,7.5,7.5,economy,true
+w4680,liquidate,,verb,thanh lý,The firm had to liquidate some of its assets.,Doanh nghiệp phải thanh lý một phần tài sản.,8.0+,8.0,9.0,economy,true
 w4681,monetise,,verb,kiếm tiền từ,The platform is trying to monetise its digital services.,Nền tảng đang cố gắng kiếm doanh thu từ dịch vụ số.,7.5,7.5,7.5,economy,true
 w4682,redistribute,,verb,phân phối lại,Policymakers should redistribute resources more equitably.,Nhà hoạch định chính sách nên phân phối lại nguồn lực công bằng hơn.,7.5,7.5,7.5,economy,true
-w4683,desalinate,,verb,khử mặn,The plant desalinated seawater to supply drinking water.,Nhà máy khử mặn nước biển để cung cấp nước uống.,7.5,7.5,7.5,environment,true
+w4683,desalinate,,verb,khử mặn,The plant desalinated seawater to supply drinking water.,Nhà máy khử mặn nước biển để cung cấp nước uống.,8.0+,8.0,9.0,environment,true
 w4684,greenwash,,verb,quảng bá xanh sai lệch,Some companies greenwash their products in advertising.,Một số công ty quảng bá sai lệch rằng sản phẩm của họ thân thiện với môi trường.,7.5,7.5,7.5,environment,true
 w4685,reforest,,verb,trồng rừng lại,Local groups plan to reforest degraded hillsides.,Các nhóm địa phương dự định trồng rừng lại trên những sườn đồi suy thoái.,7.5,7.5,7.5,environment,true
 w4686,contextualise,,verb,đặt trong bối cảnh,Analysts need to contextualise historical evidence.,Các nhà phân tích cần đặt vào bối cảnh bằng chứng lịch sử.,7.5,7.5,7.5,academic,true
 w4687,differentiate,,verb,phân biệt,Organisations should differentiate immediate needs from strategic goals.,Các tổ chức nên phân biệt nhu cầu trước mắt với mục tiêu chiến lược.,7.5,7.5,7.5,academic,true
-w4688,disentangle,,verb,gỡ rối hoặc tách bạch,It is difficult to disentangle cause from correlation.,Rất khó tách biệt nguyên nhân khỏi mối tương quan.,7.5,7.5,7.5,academic,true
-w4689,elucidate,,verb,làm sáng tỏ,The diagram helps elucidate the mechanism.,Sơ đồ giúp làm sáng tỏ cơ chế.,7.5,7.5,7.5,academic,true
-w4690,interrogate,,verb,chất vấn hoặc xem xét sâu,Researchers should interrogate established assumptions.,Các nhà nghiên cứu nên đặt câu hỏi phản biện về các giả định đã được chấp nhận.,7.5,7.5,7.5,academic,true
-w4691,misconstrue,,verb,hiểu sai,Readers may misconstrue the cautious conclusion.,Độc giả có thể hiểu sai kết luận thận trọng của tác giả.,7.5,7.5,7.5,academic,true
-w4692,operationalise,,verb,biến khái niệm thành tiêu chí đo được,Researchers operationalised the concept using three indicators.,Các nhà nghiên cứu chuyển khái niệm thành tiêu chí đo bằng ba chỉ báo.,7.5,7.5,7.5,academic,true
+w4688,disentangle,,verb,gỡ rối hoặc tách bạch,It is difficult to disentangle cause from correlation.,Rất khó tách biệt nguyên nhân khỏi mối tương quan.,8.0+,8.0,9.0,academic,true
+w4689,elucidate,,verb,làm sáng tỏ,The diagram helps elucidate the mechanism.,Sơ đồ giúp làm sáng tỏ cơ chế.,8.0+,8.0,9.0,academic,true
+w4690,interrogate,,verb,chất vấn hoặc xem xét sâu,Researchers should interrogate established assumptions.,Các nhà nghiên cứu nên đặt câu hỏi phản biện về các giả định đã được chấp nhận.,8.0+,8.0,9.0,academic,true
+w4691,misconstrue,,verb,hiểu sai,Readers may misconstrue the cautious conclusion.,Độc giả có thể hiểu sai kết luận thận trọng của tác giả.,8.0+,8.0,9.0,academic,true
+w4692,operationalise,,verb,biến khái niệm thành tiêu chí đo được,Researchers operationalised the concept using three indicators.,Các nhà nghiên cứu chuyển khái niệm thành tiêu chí đo bằng ba chỉ báo.,8.0+,8.0,9.0,academic,true
 w4693,overstate,,verb,phóng đại,It is important not to overstate the implications.,Điều quan trọng là không phóng đại các hệ quả.,7.5,7.5,7.5,academic,true
 w4694,qualify,,verb,hạn định nhận định,Researchers aim to qualify an earlier statement.,Các nhà nghiên cứu hướng tới việc điều chỉnh một phát biểu trước cho chính xác hơn.,7.5,7.5,7.5,academic,true
-w4695,rebut,,verb,phản bác,She rebutted the criticism with clear evidence.,Cô ấy phản bác lời chỉ trích bằng bằng chứng rõ ràng.,7.5,7.5,7.5,academic,true
+w4695,rebut,,verb,phản bác,She rebutted the criticism with clear evidence.,Cô ấy phản bác lời chỉ trích bằng bằng chứng rõ ràng.,8.0+,8.0,9.0,academic,true
 w4696,reframe,,verb,đặt vấn đề theo cách nhìn mới,A careful reform may help to reframe the public debate.,Cải cách thận trọng có thể giúp diễn giải lại theo khung mới cuộc tranh luận công khai.,7.5,7.5,7.5,academic,true
-w4697,triangulate,,verb,kiểm chứng bằng nhiều nguồn,Researchers triangulate data from interviews and surveys.,Các nhà nghiên cứu kiểm chứng dữ liệu bằng cách kết hợp phỏng vấn và khảo sát.,7.5,7.5,7.5,academic,true
-w4698,acquit,,verb,tuyên trắng án,The court acquitted the defendant of all charges.,Tòa án tuyên bị cáo trắng án đối với mọi cáo buộc.,7.5,7.5,7.5,society,true
-w4699,bureaucratise,,verb,quan liêu hóa,Excessive rules can bureaucratise a simple process.,Quá nhiều quy định có thể làm một quy trình đơn giản trở nên quan liêu.,7.5,7.5,7.5,society,true
-w4700,disenfranchise,,verb,tước quyền bầu cử,Restrictive voting rules can disenfranchise eligible citizens.,Quy định bỏ phiếu khắt khe có thể tước quyền của công dân đủ điều kiện.,7.5,7.5,7.5,society,true
-w4701,entrench,,verb,làm ăn sâu cố hữu,Unintended incentives may entrench existing inequalities.,Động lực không chủ ý có thể làm ăn sâu và khó thay đổi bất bình đẳng hiện hữu.,7.5,7.5,7.5,society,true
+w4697,triangulate,,verb,kiểm chứng bằng nhiều nguồn,Researchers triangulate data from interviews and surveys.,Các nhà nghiên cứu kiểm chứng dữ liệu bằng cách kết hợp phỏng vấn và khảo sát.,8.0+,8.0,9.0,academic,true
+w4698,acquit,,verb,tuyên trắng án,The court acquitted the defendant of all charges.,Tòa án tuyên bị cáo trắng án đối với mọi cáo buộc.,8.0+,8.0,9.0,society,true
+w4699,bureaucratise,,verb,quan liêu hóa,Excessive rules can bureaucratise a simple process.,Quá nhiều quy định có thể làm một quy trình đơn giản trở nên quan liêu.,8.0+,8.0,9.0,society,true
+w4700,disenfranchise,,verb,tước quyền bầu cử,Restrictive voting rules can disenfranchise eligible citizens.,Quy định bỏ phiếu khắt khe có thể tước quyền của công dân đủ điều kiện.,8.0+,8.0,9.0,society,true
+w4701,entrench,,verb,làm ăn sâu cố hữu,Unintended incentives may entrench existing inequalities.,Động lực không chủ ý có thể làm ăn sâu và khó thay đổi bất bình đẳng hiện hữu.,8.0+,8.0,9.0,society,true
 w4702,institutionalise,,verb,thể chế hóa,Policymakers should institutionalise transparent procedures.,Nhà hoạch định chính sách nên thể chế hóa quy trình minh bạch.,7.5,7.5,7.5,society,true
 w4703,retaliate,,verb,trả đũa,The company denied that it had retaliated against workers.,Công ty phủ nhận việc trả đũa người lao động.,7.5,7.5,7.5,society,true
-w4704,scapegoat,,verb,đổ lỗi cho một người hoặc nhóm,Leaders should not scapegoat minority groups for economic problems.,Lãnh đạo không nên đổ lỗi cho các nhóm thiểu số về vấn đề kinh tế.,7.5,7.5,7.5,society,true
-w4705,stigmatise,,verb,kỳ thị hóa,Negative labels can stigmatise people with mental illness.,Những nhãn tiêu cực có thể kỳ thị hóa người mắc bệnh tâm thần.,7.5,7.5,7.5,society,true
+w4704,scapegoat,,verb,đổ lỗi cho một người hoặc nhóm,Leaders should not scapegoat minority groups for economic problems.,Lãnh đạo không nên đổ lỗi cho các nhóm thiểu số về vấn đề kinh tế.,8.0+,8.0,9.0,society,true
+w4705,stigmatise,,verb,kỳ thị hóa,Negative labels can stigmatise people with mental illness.,Những nhãn tiêu cực có thể kỳ thị hóa người mắc bệnh tâm thần.,8.0+,8.0,9.0,society,true
 w4706,accommodate,,verb,đáp ứng hoặc thích nghi,Organisations can accommodate diverse learning needs.,Các tổ chức có thể đáp ứng hoặc thích ứng với nhu cầu học tập đa dạng.,7.5,7.5,7.5,opinion,true
 w4707,converge,,verb,hội tụ,The indicator appears to converge towards a common level.,Chỉ số dường như tiến gần về cùng một mức.,7.5,7.5,7.5,opinion,true
 w4708,diverge,,verb,phân kỳ,The series may diverge markedly over time.,Chuỗi số liệu có thể phân kỳ rõ rệt theo thời gian.,7.5,7.5,7.5,opinion,true
 w4709,outpace,,verb,vượt nhanh hơn,The data suggest that the indicator may outpace population growth.,Dữ liệu cho thấy chỉ số có thể tăng nhanh hơn tốc độ tăng dân số.,7.5,7.5,7.5,opinion,true
-w4710,asynchronous,,adjective,không đồng bộ,Asynchronous communication does not require an immediate reply.,Giao tiếp không đồng bộ không đòi hỏi phản hồi ngay lập tức.,7.5,7.5,7.5,science,true
-w4711,immunocompromised,,adjective,suy giảm miễn dịch,Immunocompromised patients may need additional protection.,Bệnh nhân suy giảm miễn dịch có thể cần bảo vệ bổ sung.,7.5,7.5,7.5,environment,true
+w4710,asynchronous,,adjective,không đồng bộ,Asynchronous communication does not require an immediate reply.,Giao tiếp không đồng bộ không đòi hỏi phản hồi ngay lập tức.,8.0+,8.0,9.0,science,true
+w4711,immunocompromised,,adjective,suy giảm miễn dịch,Immunocompromised patients may need additional protection.,Bệnh nhân suy giảm miễn dịch có thể cần bảo vệ bổ sung.,8.0+,8.0,9.0,environment,true
 w4712,non-biodegradable,,adjective,không thể phân hủy sinh học,Non-biodegradable waste can persist for decades.,Rác không phân hủy sinh học có thể tồn tại hàng chục năm.,7.5,7.5,7.5,environment,true
 w4713,consequential,,adjective,có hệ quả quan trọng,The distinction is consequential because the remedies differ.,Sự phân biệt ấy quan trọng vì biện pháp khắc phục khác nhau.,7.5,7.5,7.5,abstract,true
-w4714,intractable,,adjective,khó giải quyết,Housing affordability remains an intractable problem.,Khả năng chi trả cho nhà ở vẫn là một vấn đề khó giải quyết.,7.5,7.5,7.5,abstract,true
+w4714,intractable,,adjective,khó giải quyết,Housing affordability remains an intractable problem.,Khả năng chi trả cho nhà ở vẫn là một vấn đề khó giải quyết.,8.0+,8.0,9.0,abstract,true
 w4715,counterintuitive,,adjective,trái trực giác,The study produced a counterintuitive result.,Nghiên cứu đưa ra một kết quả trái với trực giác.,7.5,7.5,7.5,academic,true
-w4716,granular,,adjective,có mức chi tiết cao,Granular data can reveal regional differences.,Dữ liệu chi tiết có thể cho thấy sự khác biệt giữa các khu vực.,7.5,7.5,7.5,academic,true
-w4717,spurious,,adjective,giả hoặc không có cơ sở,The apparent correlation may be spurious.,Mối tương quan có vẻ tồn tại có thể không có cơ sở thực sự.,7.5,7.5,7.5,academic,true
-w4718,succinct,,adjective,ngắn gọn,A succinct conclusion can strengthen an essay.,Một kết luận ngắn gọn có thể khiến bài luận chặt chẽ hơn.,7.5,7.5,7.5,abstract,true
-w4719,coercive,,adjective,mang tính cưỡng ép,Coercive measures can undermine public trust.,Các biện pháp cưỡng ép có thể làm suy giảm lòng tin của công chúng.,7.5,7.5,7.5,society,true
+w4716,granular,,adjective,có mức chi tiết cao,Granular data can reveal regional differences.,Dữ liệu chi tiết có thể cho thấy sự khác biệt giữa các khu vực.,8.0+,8.0,9.0,academic,true
+w4717,spurious,,adjective,giả hoặc không có cơ sở,The apparent correlation may be spurious.,Mối tương quan có vẻ tồn tại có thể không có cơ sở thực sự.,8.0+,8.0,9.0,academic,true
+w4718,succinct,,adjective,ngắn gọn,A succinct conclusion can strengthen an essay.,Một kết luận ngắn gọn có thể khiến bài luận chặt chẽ hơn.,8.0+,8.0,9.0,abstract,true
+w4719,coercive,,adjective,mang tính cưỡng ép,Coercive measures can undermine public trust.,Các biện pháp cưỡng ép có thể làm suy giảm lòng tin của công chúng.,8.0+,8.0,9.0,society,true
 w4720,mixed-use,,adjective,đa chức năng hoặc kết hợp nhiều mục đích sử dụng,The city approved a mixed-use development near the station.,Thành phố phê duyệt một dự án đa chức năng gần nhà ga.,7.5,7.5,7.5,urban,true
 w4721,categorically,,adverb,một cách dứt khoát,The company categorically denied the allegations.,Công ty dứt khoát phủ nhận các cáo buộc.,7.5,7.5,7.5,opinion,true
-w4722,inadvertently,,adverb,ngoài ý muốn,The policy inadvertently disadvantaged small businesses.,Chính sách vô tình gây bất lợi cho doanh nghiệp nhỏ.,7.5,7.5,7.5,opinion,true
+w4722,inadvertently,,adverb,ngoài ý muốn,The policy inadvertently disadvantaged small businesses.,Chính sách vô tình gây bất lợi cho doanh nghiệp nhỏ.,8.0+,8.0,9.0,opinion,true
 w4723,sporadically,,adverb,thất thường rải rác,The disease occurs sporadically in the region.,Bệnh xuất hiện rải rác trong khu vực.,7.5,7.5,7.5,abstract,true
 w4724,affluence,,noun,sự giàu có,Growing affluence has changed people's eating habits.,Sự giàu có ngày càng tăng đã thay đổi thói quen ăn uống của mọi người.,7.5,7.5,7.5,society,true
 w4725,aspiration,,noun,khát vọng,Many young people have aspirations to study abroad.,Nhiều người trẻ có khát vọng đi du học.,7.5,7.5,7.5,society,true
 w4726,backlash,,noun,phản ứng dữ dội,The tax rise caused a public backlash.,Việc tăng thuế gây ra phản ứng dữ dội từ công chúng.,7.5,7.5,7.5,society,true
 w4727,coexistence,,noun,sự cùng tồn tại,Peaceful coexistence between the two groups took many years.,Sự cùng tồn tại hòa bình giữa hai nhóm mất nhiều năm.,7.5,7.5,7.5,society,true
-w4728,disenchantment,,noun,sự vỡ mộng,There is growing disenchantment with traditional politics.,Ngày càng có sự vỡ mộng với nền chính trị truyền thống.,7.5,7.5,7.5,society,true
+w4728,disenchantment,,noun,sự vỡ mộng,There is growing disenchantment with traditional politics.,Ngày càng có sự vỡ mộng với nền chính trị truyền thống.,8.0+,8.0,9.0,society,true
 w4729,disillusionment,,noun,sự mất niềm tin,Low pay led to disillusionment among young teachers.,Lương thấp dẫn đến sự mất niềm tin ở các giáo viên trẻ.,7.5,7.5,7.5,society,true
-w4730,estrangement,,noun,sự xa cách,Years of estrangement ended when the brothers met again.,Nhiều năm xa cách đã kết thúc khi hai anh em gặp lại.,7.5,7.5,7.5,society,true
+w4730,estrangement,,noun,sự xa cách,Years of estrangement ended when the brothers met again.,Nhiều năm xa cách đã kết thúc khi hai anh em gặp lại.,8.0+,8.0,9.0,society,true
 w4731,exclusivity,,noun,tính độc quyền hoặc tính dành riêng,Luxury brands depend on a sense of exclusivity.,Các thương hiệu xa xỉ dựa vào cảm giác dành riêng.,7.5,7.5,7.5,society,true
 w4732,exploitation,,noun,sự bóc lột,The report exposed the exploitation of migrant workers.,Báo cáo đã vạch trần sự bóc lột lao động nhập cư.,7.5,7.5,7.5,society,true
 w4733,instability,,noun,tình trạng bất ổn,Political instability has scared away foreign investors.,Tình trạng bất ổn chính trị đã khiến các nhà đầu tư nước ngoài chùn bước.,7.5,7.5,7.5,society,true
-w4734,intermarriage,,noun,hôn nhân giữa các nhóm,Intermarriage between the communities is now common.,Hôn nhân giữa các cộng đồng hiện nay rất phổ biến.,7.5,7.5,7.5,society,true
+w4734,intermarriage,,noun,hôn nhân giữa các nhóm,Intermarriage between the communities is now common.,Hôn nhân giữa các cộng đồng hiện nay rất phổ biến.,8.0+,8.0,9.0,society,true
 w4735,norm,,noun,chuẩn mực,Working from home has become the norm for many people.,Làm việc tại nhà đã trở thành chuẩn mực với nhiều người.,7.5,7.5,7.5,society,true
-w4736,opportunism,,noun,chủ nghĩa cơ hội,Critics accused the politician of opportunism.,Giới phê bình cáo buộc chính trị gia đó theo chủ nghĩa cơ hội.,7.5,7.5,7.5,society,true
+w4736,opportunism,,noun,chủ nghĩa cơ hội,Critics accused the politician of opportunism.,Giới phê bình cáo buộc chính trị gia đó theo chủ nghĩa cơ hội.,8.0+,8.0,9.0,society,true
 w4737,privilege,,noun,đặc quyền,"Education should be a right, not a privilege.","Giáo dục nên là một quyền, không phải một đặc quyền.",7.5,7.5,7.5,society,true
 w4738,reconciliation,,noun,sự hòa giải,The leaders called for reconciliation after the war.,Các nhà lãnh đạo kêu gọi hòa giải sau chiến tranh.,7.5,7.5,7.5,society,true
 w4739,relocation,,noun,việc chuyển địa điểm,The relocation of the factory cost hundreds of jobs.,Việc chuyển nhà máy đi nơi khác đã làm mất hàng trăm việc làm.,7.5,7.5,7.5,society,true
-w4740,reparations,,noun,việc bồi thường thiệt hại lịch sử,Some groups are demanding reparations for past injustices.,Một số nhóm đang đòi bồi thường cho những bất công trong quá khứ.,7.5,7.5,7.5,society,true
+w4740,reparations,,noun,việc bồi thường thiệt hại lịch sử,Some groups are demanding reparations for past injustices.,Một số nhóm đang đòi bồi thường cho những bất công trong quá khứ.,8.0+,8.0,9.0,society,true
 w4741,resurgence,,noun,sự trỗi dậy trở lại,There has been a resurgence of interest in vinyl records.,Đã có sự trỗi dậy trở lại của mối quan tâm đến đĩa than.,7.5,7.5,7.5,society,true
-w4742,secularisation,,noun,thế tục hóa,The secularisation of society has reduced church attendance.,Sự thế tục hóa xã hội đã làm giảm số người đi nhà thờ.,7.5,7.5,7.5,society,true
-w4743,subordination,,noun,sự lệ thuộc,"Historically, the law reinforced the subordination of women.","Trong lịch sử, luật pháp đã củng cố sự lệ thuộc của phụ nữ.",7.5,7.5,7.5,society,true
-w4744,urbanity,,noun,nếp sống đô thị văn minh,The novel contrasts rural simplicity with urbanity.,Cuốn tiểu thuyết đối lập sự giản dị nông thôn với nếp sống đô thị văn minh.,7.5,7.5,7.5,society,true
+w4742,secularisation,,noun,thế tục hóa,The secularisation of society has reduced church attendance.,Sự thế tục hóa xã hội đã làm giảm số người đi nhà thờ.,8.0+,8.0,9.0,society,true
+w4743,subordination,,noun,sự lệ thuộc,"Historically, the law reinforced the subordination of women.","Trong lịch sử, luật pháp đã củng cố sự lệ thuộc của phụ nữ.",8.0+,8.0,9.0,society,true
+w4744,urbanity,,noun,nếp sống đô thị văn minh,The novel contrasts rural simplicity with urbanity.,Cuốn tiểu thuyết đối lập sự giản dị nông thôn với nếp sống đô thị văn minh.,8.0+,8.0,9.0,society,true
 w4745,visibility,,noun,mức độ được nhìn thấy,The campaign increased the visibility of the issue.,Chiến dịch đã làm tăng mức độ được chú ý của vấn đề.,7.5,7.5,7.5,society,true
-w4746,adjudication,,noun,việc phân xử,The dispute was sent to an independent body for adjudication.,Tranh chấp được chuyển đến một cơ quan độc lập để phân xử.,7.5,7.5,7.5,government,true
-w4747,authoritarianism,,noun,chủ nghĩa chuyên chế,The country slowly moved away from authoritarianism.,Đất nước dần rời xa chủ nghĩa chuyên chế.,7.5,7.5,7.5,government,true
-w4748,circumvention,,noun,sự lách luật,Tax lawyers helped the company with the circumvention of rules.,Các luật sư thuế đã giúp công ty lách các quy định.,7.5,7.5,7.5,government,true
-w4749,culpability,,noun,trách nhiệm về lỗi,The court must decide the degree of culpability of each driver.,Tòa án phải xác định mức độ lỗi của từng tài xế.,7.5,7.5,7.5,government,true
+w4746,adjudication,,noun,việc phân xử,The dispute was sent to an independent body for adjudication.,Tranh chấp được chuyển đến một cơ quan độc lập để phân xử.,8.0+,8.0,9.0,government,true
+w4747,authoritarianism,,noun,chủ nghĩa chuyên chế,The country slowly moved away from authoritarianism.,Đất nước dần rời xa chủ nghĩa chuyên chế.,8.0+,8.0,9.0,government,true
+w4748,circumvention,,noun,sự lách luật,Tax lawyers helped the company with the circumvention of rules.,Các luật sư thuế đã giúp công ty lách các quy định.,8.0+,8.0,9.0,government,true
+w4749,culpability,,noun,trách nhiệm về lỗi,The court must decide the degree of culpability of each driver.,Tòa án phải xác định mức độ lỗi của từng tài xế.,8.0+,8.0,9.0,government,true
 w4750,decentralisation,,noun,phân quyền,Decentralisation gives local councils more power.,Phân quyền trao cho chính quyền địa phương nhiều quyền hơn.,7.5,7.5,7.5,government,true
-w4751,devolution,,noun,chuyển giao quyền lực,Devolution allowed Scotland to set some of its own laws.,Việc chuyển giao quyền lực cho phép Scotland tự đặt ra một số luật.,7.5,7.5,7.5,government,true
-w4752,impunity,,noun,tình trạng không bị trừng phạt,Corrupt officials acted with impunity for years.,Các quan chức tham nhũng hành động mà không bị trừng phạt trong nhiều năm.,7.5,7.5,7.5,government,true
-w4753,injunction,,noun,lệnh cấm của tòa,The court issued an injunction to stop the building work.,Tòa án đã ban hành lệnh cấm để dừng việc xây dựng.,7.5,7.5,7.5,government,true
-w4754,noncompliance,,noun,sự không tuân thủ,Noncompliance with the rules can lead to heavy fines.,Việc không tuân thủ quy định có thể dẫn đến mức phạt nặng.,7.5,7.5,7.5,government,true
-w4755,ombudsman,,noun,thanh tra viên bảo vệ quyền lợi công dân,Residents complained to the ombudsman about the council.,Cư dân đã khiếu nại về hội đồng lên thanh tra viên.,7.5,7.5,7.5,government,true
-w4756,proportionality,,noun,tính tương xứng,Punishments should respect the principle of proportionality.,Hình phạt nên tôn trọng nguyên tắc tương xứng.,7.5,7.5,7.5,government,true
-w4757,restitution,,noun,sự hoàn trả bồi thường,The company was ordered to make restitution to its customers.,Công ty bị buộc phải bồi hoàn cho khách hàng.,7.5,7.5,7.5,government,true
-w4758,subsidiarity,,noun,nguyên tắc giải quyết ở cấp gần dân,"Under subsidiarity, decisions are made at the most local level possible.","Theo nguyên tắc giải quyết ở cấp gần dân, quyết định được đưa ra ở cấp càng địa phương càng tốt.",7.5,7.5,7.5,government,true
+w4751,devolution,,noun,chuyển giao quyền lực,Devolution allowed Scotland to set some of its own laws.,Việc chuyển giao quyền lực cho phép Scotland tự đặt ra một số luật.,8.0+,8.0,9.0,government,true
+w4752,impunity,,noun,tình trạng không bị trừng phạt,Corrupt officials acted with impunity for years.,Các quan chức tham nhũng hành động mà không bị trừng phạt trong nhiều năm.,8.0+,8.0,9.0,government,true
+w4753,injunction,,noun,lệnh cấm của tòa,The court issued an injunction to stop the building work.,Tòa án đã ban hành lệnh cấm để dừng việc xây dựng.,8.0+,8.0,9.0,government,true
+w4754,noncompliance,,noun,sự không tuân thủ,Noncompliance with the rules can lead to heavy fines.,Việc không tuân thủ quy định có thể dẫn đến mức phạt nặng.,8.0+,8.0,9.0,government,true
+w4755,ombudsman,,noun,thanh tra viên bảo vệ quyền lợi công dân,Residents complained to the ombudsman about the council.,Cư dân đã khiếu nại về hội đồng lên thanh tra viên.,8.0+,8.0,9.0,government,true
+w4756,proportionality,,noun,tính tương xứng,Punishments should respect the principle of proportionality.,Hình phạt nên tôn trọng nguyên tắc tương xứng.,8.0+,8.0,9.0,government,true
+w4757,restitution,,noun,sự hoàn trả bồi thường,The company was ordered to make restitution to its customers.,Công ty bị buộc phải bồi hoàn cho khách hàng.,8.0+,8.0,9.0,government,true
+w4758,subsidiarity,,noun,nguyên tắc giải quyết ở cấp gần dân,"Under subsidiarity, decisions are made at the most local level possible.","Theo nguyên tắc giải quyết ở cấp gần dân, quyết định được đưa ra ở cấp càng địa phương càng tốt.",8.0+,8.0,9.0,government,true
 w4759,whistleblower,,noun,người tố giác sai phạm,A whistleblower revealed the safety problems at the factory.,Một người tố giác đã tiết lộ các vấn đề an toàn tại nhà máy.,7.5,7.5,7.5,government,true
 w4760,abstraction,,noun,sự trừu tượng hóa,Mathematics requires a high level of abstraction.,Toán học đòi hỏi mức độ trừu tượng hóa cao.,7.5,7.5,7.5,technology,true
 w4761,approximation,,noun,sự xấp xỉ,The figure is only a rough approximation of the real cost.,Con số này chỉ là một sự xấp xỉ sơ bộ của chi phí thực.,7.5,7.5,7.5,technology,true
-w4762,determinism,,noun,thuyết quyết định luận,Some philosophers reject determinism and believe in free will.,Một số triết gia bác bỏ thuyết quyết định luận và tin vào ý chí tự do.,7.5,7.5,7.5,technology,true
+w4762,determinism,,noun,thuyết quyết định luận,Some philosophers reject determinism and believe in free will.,Một số triết gia bác bỏ thuyết quyết định luận và tin vào ý chí tự do.,8.0+,8.0,9.0,technology,true
 w4763,emergence,,noun,sự xuất hiện tính chất mới,The emergence of social media changed politics.,Sự xuất hiện của mạng xã hội đã thay đổi chính trị.,7.5,7.5,7.5,technology,true
-w4764,explainability,,noun,khả năng giải thích của hệ thống,Banks need explainability in the AI tools they use for loans.,Ngân hàng cần khả năng giải thích ở các công cụ AI dùng để xét cho vay.,7.5,7.5,7.5,technology,true
-w4765,falsifiability,,noun,khả năng kiểm chứng bằng phản chứng,Falsifiability is a key feature of a scientific theory.,Khả năng kiểm chứng bằng phản chứng là đặc điểm then chốt của một lý thuyết khoa học.,7.5,7.5,7.5,technology,true
-w4766,granularity,,noun,mức độ chi tiết,The data lack the granularity needed for local planning.,Dữ liệu thiếu mức độ chi tiết cần thiết cho việc lập kế hoạch địa phương.,7.5,7.5,7.5,technology,true
-w4767,heuristic,,noun,quy tắc kinh nghiệm giải quyết vấn đề,A simple heuristic is to buy only what you need.,Một quy tắc kinh nghiệm đơn giản là chỉ mua thứ mình cần.,7.5,7.5,7.5,technology,true
-w4768,interpretability,,noun,khả năng diễn giải,Doctors value the interpretability of medical AI models.,Bác sĩ coi trọng khả năng diễn giải của các mô hình AI y tế.,7.5,7.5,7.5,technology,true
-w4769,provenance,,noun,nguồn gốc xuất xứ,The museum checked the provenance of the painting.,Bảo tàng đã kiểm tra nguồn gốc xuất xứ của bức tranh.,7.5,7.5,7.5,technology,true
+w4764,explainability,,noun,khả năng giải thích của hệ thống,Banks need explainability in the AI tools they use for loans.,Ngân hàng cần khả năng giải thích ở các công cụ AI dùng để xét cho vay.,8.0+,8.0,9.0,technology,true
+w4765,falsifiability,,noun,khả năng kiểm chứng bằng phản chứng,Falsifiability is a key feature of a scientific theory.,Khả năng kiểm chứng bằng phản chứng là đặc điểm then chốt của một lý thuyết khoa học.,8.0+,8.0,9.0,technology,true
+w4766,granularity,,noun,mức độ chi tiết,The data lack the granularity needed for local planning.,Dữ liệu thiếu mức độ chi tiết cần thiết cho việc lập kế hoạch địa phương.,8.0+,8.0,9.0,technology,true
+w4767,heuristic,,noun,quy tắc kinh nghiệm giải quyết vấn đề,A simple heuristic is to buy only what you need.,Một quy tắc kinh nghiệm đơn giản là chỉ mua thứ mình cần.,8.0+,8.0,9.0,technology,true
+w4768,interpretability,,noun,khả năng diễn giải,Doctors value the interpretability of medical AI models.,Bác sĩ coi trọng khả năng diễn giải của các mô hình AI y tế.,8.0+,8.0,9.0,technology,true
+w4769,provenance,,noun,nguồn gốc xuất xứ,The museum checked the provenance of the painting.,Bảo tàng đã kiểm tra nguồn gốc xuất xứ của bức tranh.,8.0+,8.0,9.0,technology,true
 w4770,scalability,,noun,khả năng mở rộng,Scalability is essential for a fast-growing online service.,Khả năng mở rộng là thiết yếu đối với một dịch vụ trực tuyến phát triển nhanh.,7.5,7.5,7.5,technology,true
-w4771,singularity,,noun,điểm kỳ dị,Physicists believe a black hole contains a singularity.,Các nhà vật lý tin rằng lỗ đen chứa một điểm kỳ dị.,7.5,7.5,7.5,technology,true
-w4772,stochasticity,,noun,tính ngẫu nhiên,Weather models must account for the stochasticity of the atmosphere.,Các mô hình thời tiết phải tính đến tính ngẫu nhiên của khí quyển.,7.5,7.5,7.5,technology,true
+w4771,singularity,,noun,điểm kỳ dị,Physicists believe a black hole contains a singularity.,Các nhà vật lý tin rằng lỗ đen chứa một điểm kỳ dị.,8.0+,8.0,9.0,technology,true
+w4772,stochasticity,,noun,tính ngẫu nhiên,Weather models must account for the stochasticity of the atmosphere.,Các mô hình thời tiết phải tính đến tính ngẫu nhiên của khí quyển.,8.0+,8.0,9.0,technology,true
 w4773,credential,,noun,chứng chỉ hoặc giấy chứng nhận,Employers checked her academic credentials.,Nhà tuyển dụng đã kiểm tra bằng cấp học thuật của cô ấy.,7.5,7.5,7.5,education,true
-w4774,credentialism,,noun,việc đề cao bằng cấp,Credentialism means degrees matter more than real skills.,Việc đề cao bằng cấp khiến tấm bằng quan trọng hơn kỹ năng thực.,7.5,7.5,7.5,education,true
+w4774,credentialism,,noun,việc đề cao bằng cấp,Credentialism means degrees matter more than real skills.,Việc đề cao bằng cấp khiến tấm bằng quan trọng hơn kỹ năng thực.,8.0+,8.0,9.0,education,true
 w4775,differentiation,,noun,dạy học phân hóa,Differentiation helps teachers meet the needs of every student.,Dạy học phân hóa giúp giáo viên đáp ứng nhu cầu của mọi học sinh.,7.5,7.5,7.5,education,true
 w4776,dissemination,,noun,sự phổ biến tri thức,The internet allows rapid dissemination of research.,Internet cho phép phổ biến nghiên cứu một cách nhanh chóng.,7.5,7.5,7.5,education,true
 w4777,facilitation,,noun,sự hỗ trợ điều phối,Good facilitation keeps a discussion focused.,Sự điều phối tốt giúp cuộc thảo luận đúng trọng tâm.,7.5,7.5,7.5,education,true
-w4778,intellectualism,,noun,sự coi trọng hoạt động trí tuệ,The university is known for its intellectualism.,Trường đại học nổi tiếng với sự coi trọng hoạt động trí tuệ.,7.5,7.5,7.5,education,true
-w4779,interdisciplinarity,,noun,tính liên ngành,The course encourages interdisciplinarity between art and science.,Khóa học khuyến khích tính liên ngành giữa nghệ thuật và khoa học.,7.5,7.5,7.5,education,true
+w4778,intellectualism,,noun,sự coi trọng hoạt động trí tuệ,The university is known for its intellectualism.,Trường đại học nổi tiếng với sự coi trọng hoạt động trí tuệ.,8.0+,8.0,9.0,education,true
+w4779,interdisciplinarity,,noun,tính liên ngành,The course encourages interdisciplinarity between art and science.,Khóa học khuyến khích tính liên ngành giữa nghệ thuật và khoa học.,8.0+,8.0,9.0,education,true
 w4780,misconception,,noun,quan niệm sai,It is a common misconception that bats are blind.,Một quan niệm sai phổ biến là dơi bị mù.,7.5,7.5,7.5,education,true
-w4781,remediation,,noun,biện pháp khắc phục thiếu hụt học tập,The school offers remediation for pupils who fall behind.,Trường có biện pháp khắc phục cho học sinh bị tụt lại.,7.5,7.5,7.5,education,true
+w4781,remediation,,noun,biện pháp khắc phục thiếu hụt học tập,The school offers remediation for pupils who fall behind.,Trường có biện pháp khắc phục cho học sinh bị tụt lại.,8.0+,8.0,9.0,education,true
 w4782,scaffolding,,noun,sự hỗ trợ từng bước trong học tập,Scaffolding helps beginners tackle difficult tasks.,Sự hỗ trợ từng bước giúp người mới học xử lý những nhiệm vụ khó.,7.5,7.5,7.5,education,true
 w4783,specialisation,,noun,sự chuyên môn hóa,Early specialisation can limit students' choices.,Sự chuyên môn hóa quá sớm có thể hạn chế lựa chọn của học sinh.,7.5,7.5,7.5,education,true
 w4784,standardisation,,noun,sự tiêu chuẩn hóa,Standardisation of plugs makes travel easier.,Việc tiêu chuẩn hóa ổ cắm giúp đi lại thuận tiện hơn.,7.5,7.5,7.5,education,true
 w4785,underachievement,,noun,thành tích dưới mức tiềm năng,Boredom can lead to underachievement among bright pupils.,Sự nhàm chán có thể khiến học sinh giỏi đạt thành tích dưới mức tiềm năng.,7.5,7.5,7.5,education,true
 w4786,appreciation,,noun,sự tăng giá tiền tệ,The appreciation of the yen made Japanese exports more expensive.,Sự tăng giá của đồng yên khiến hàng xuất khẩu của Nhật đắt hơn.,7.5,7.5,7.5,economy,true
-w4787,arbitrage,,noun,việc kinh doanh chênh lệch giá,Traders profit from arbitrage between different markets.,Các nhà giao dịch kiếm lời từ việc kinh doanh chênh lệch giá giữa các thị trường.,7.5,7.5,7.5,economy,true
+w4787,arbitrage,,noun,việc kinh doanh chênh lệch giá,Traders profit from arbitrage between different markets.,Các nhà giao dịch kiếm lời từ việc kinh doanh chênh lệch giá giữa các thị trường.,8.0+,8.0,9.0,economy,true
 w4788,bargaining,,noun,việc mặc cả hoặc thương lượng,"After hours of bargaining, the union accepted the offer.","Sau nhiều giờ thương lượng, công đoàn đã chấp nhận đề nghị.",7.5,7.5,7.5,economy,true
 w4789,bottleneck,,noun,điểm nghẽn,The port has become a bottleneck for exports.,Cảng biển đã trở thành điểm nghẽn đối với xuất khẩu.,7.5,7.5,7.5,economy,true
 w4790,consolidation,,noun,sự hợp nhất,The consolidation of small banks created a larger company.,Sự hợp nhất các ngân hàng nhỏ đã tạo ra một công ty lớn hơn.,7.5,7.5,7.5,economy,true
@@ -4793,46 +4793,46 @@ w4791,contraction,,noun,sự thu hẹp,The economy suffered a sharp contraction 
 w4792,depreciation,,noun,sự mất giá hoặc khấu hao,Cars suffer rapid depreciation in their first year.,Ô tô bị mất giá nhanh trong năm đầu tiên.,7.5,7.5,7.5,economy,true
 w4793,digitisation,,noun,số hóa,The digitisation of old books protects them for the future.,Việc số hóa sách cũ giúp bảo tồn chúng cho tương lai.,7.5,7.5,7.5,economy,true
 w4794,diversification,,noun,sự đa dạng hóa,Diversification reduces the risk of losing money.,Đa dạng hóa làm giảm nguy cơ mất tiền.,7.5,7.5,7.5,economy,true
-w4795,indebtedness,,noun,tình trạng mắc nợ,Household indebtedness has reached record levels.,Tình trạng mắc nợ của hộ gia đình đã đạt mức kỷ lục.,7.5,7.5,7.5,economy,true
-w4796,insolvency,,noun,tình trạng mất khả năng thanh toán,The airline is facing insolvency after months of losses.,Hãng hàng không đang đứng trước nguy cơ mất khả năng thanh toán sau nhiều tháng thua lỗ.,7.5,7.5,7.5,economy,true
+w4795,indebtedness,,noun,tình trạng mắc nợ,Household indebtedness has reached record levels.,Tình trạng mắc nợ của hộ gia đình đã đạt mức kỷ lục.,8.0+,8.0,9.0,economy,true
+w4796,insolvency,,noun,tình trạng mất khả năng thanh toán,The airline is facing insolvency after months of losses.,Hãng hàng không đang đứng trước nguy cơ mất khả năng thanh toán sau nhiều tháng thua lỗ.,8.0+,8.0,9.0,economy,true
 w4797,offshoring,,noun,việc chuyển hoạt động ra nước ngoài,Offshoring has moved many factory jobs to Asia.,Việc chuyển hoạt động ra nước ngoài đã đưa nhiều việc làm nhà máy sang châu Á.,7.5,7.5,7.5,economy,true
-w4798,abatement,,noun,sự giảm bớt,The new filters led to an abatement of air pollution.,Các bộ lọc mới đã giúp giảm bớt ô nhiễm không khí.,7.5,7.5,7.5,economy,true
-w4799,collateral,,noun,tài sản thế chấp,He used his house as collateral for the loan.,Anh ấy dùng ngôi nhà làm tài sản thế chấp cho khoản vay.,7.5,7.5,7.5,economy,true
-w4800,disinvestment,,noun,sự rút vốn đầu tư,Students campaigned for disinvestment from oil companies.,Sinh viên vận động rút vốn đầu tư khỏi các công ty dầu mỏ.,7.5,7.5,7.5,economy,true
-w4801,elasticity,,noun,độ co giãn,The price elasticity of petrol is quite low.,Độ co giãn theo giá của xăng khá thấp.,7.5,7.5,7.5,economy,true
-w4802,endowment,,noun,tài sản hoặc nguồn lực được cấp,The university's endowment funds many scholarships.,Nguồn quỹ tài trợ của trường đại học chi trả cho nhiều học bổng.,7.5,7.5,7.5,economy,true
-w4803,foreclosure,,noun,việc tịch thu tài sản thế chấp,Many families lost their homes to foreclosure.,Nhiều gia đình mất nhà vì bị tịch thu tài sản thế chấp.,7.5,7.5,7.5,economy,true
+w4798,abatement,,noun,sự giảm bớt,The new filters led to an abatement of air pollution.,Các bộ lọc mới đã giúp giảm bớt ô nhiễm không khí.,8.0+,8.0,9.0,economy,true
+w4799,collateral,,noun,tài sản thế chấp,He used his house as collateral for the loan.,Anh ấy dùng ngôi nhà làm tài sản thế chấp cho khoản vay.,8.0+,8.0,9.0,economy,true
+w4800,disinvestment,,noun,sự rút vốn đầu tư,Students campaigned for disinvestment from oil companies.,Sinh viên vận động rút vốn đầu tư khỏi các công ty dầu mỏ.,8.0+,8.0,9.0,economy,true
+w4801,elasticity,,noun,độ co giãn,The price elasticity of petrol is quite low.,Độ co giãn theo giá của xăng khá thấp.,8.0+,8.0,9.0,economy,true
+w4802,endowment,,noun,tài sản hoặc nguồn lực được cấp,The university's endowment funds many scholarships.,Nguồn quỹ tài trợ của trường đại học chi trả cho nhiều học bổng.,8.0+,8.0,9.0,economy,true
+w4803,foreclosure,,noun,việc tịch thu tài sản thế chấp,Many families lost their homes to foreclosure.,Nhiều gia đình mất nhà vì bị tịch thu tài sản thế chấp.,8.0+,8.0,9.0,economy,true
 w4804,hedge,,noun,biện pháp phòng hộ rủi ro,Gold is often seen as a hedge against inflation.,Vàng thường được xem là biện pháp phòng hộ trước lạm phát.,7.5,7.5,7.5,economy,true
-w4805,oligopoly,,noun,thị trường thiểu số độc quyền,The mobile phone market is an oligopoly of a few firms.,Thị trường điện thoại di động là thị trường do vài công ty chi phối.,7.5,7.5,7.5,economy,true
+w4805,oligopoly,,noun,thị trường thiểu số độc quyền,The mobile phone market is an oligopoly of a few firms.,Thị trường điện thoại di động là thị trường do vài công ty chi phối.,8.0+,8.0,9.0,economy,true
 w4806,reallocation,,noun,sự tái phân bổ,The reallocation of funds benefited rural schools.,Việc tái phân bổ ngân sách đã có lợi cho các trường nông thôn.,7.5,7.5,7.5,economy,true
 w4807,reinvestment,,noun,việc tái đầu tư,Profits are used for reinvestment in new equipment.,Lợi nhuận được dùng để tái đầu tư vào thiết bị mới.,7.5,7.5,7.5,economy,true
 w4808,underemployment,,noun,việc làm không đủ năng lực hoặc thời gian,Underemployment is common among recent graduates.,Tình trạng làm việc dưới năng lực phổ biến ở sinh viên mới tốt nghiệp.,7.5,7.5,7.5,economy,true
 w4809,adequacy,,noun,mức độ đầy đủ,Experts questioned the adequacy of the safety measures.,Các chuyên gia đặt câu hỏi về mức độ đầy đủ của các biện pháp an toàn.,7.5,7.5,7.5,opinion,true
 w4810,aggregation,,noun,sự tổng hợp nhiều phần,The aggregation of data from many hospitals gave clearer results.,Việc tổng hợp dữ liệu từ nhiều bệnh viện cho kết quả rõ ràng hơn.,7.5,7.5,7.5,opinion,true
 w4811,alignment,,noun,sự phù hợp đồng bộ,There is little alignment between school courses and job needs.,Có rất ít sự phù hợp giữa chương trình học và nhu cầu việc làm.,7.5,7.5,7.5,opinion,true
-w4812,ambivalence,,noun,cảm xúc trái chiều,Many voters feel ambivalence towards both candidates.,Nhiều cử tri có cảm xúc trái chiều với cả hai ứng viên.,7.5,7.5,7.5,opinion,true
+w4812,ambivalence,,noun,cảm xúc trái chiều,Many voters feel ambivalence towards both candidates.,Nhiều cử tri có cảm xúc trái chiều với cả hai ứng viên.,8.0+,8.0,9.0,opinion,true
 w4813,amplification,,noun,sự khuếch đại,Social media can lead to the amplification of false stories.,Mạng xã hội có thể dẫn đến sự khuếch đại của tin giả.,7.5,7.5,7.5,opinion,true
-w4814,anachronism,,noun,sự lỗi thời không đúng thời đại,The old voting rules seem like an anachronism today.,Các quy định bầu cử cũ ngày nay có vẻ lỗi thời.,7.5,7.5,7.5,opinion,true
-w4815,antagonism,,noun,sự đối kháng,There is long-standing antagonism between the two groups.,Giữa hai nhóm có sự đối kháng từ lâu.,7.5,7.5,7.5,opinion,true
+w4814,anachronism,,noun,sự lỗi thời không đúng thời đại,The old voting rules seem like an anachronism today.,Các quy định bầu cử cũ ngày nay có vẻ lỗi thời.,8.0+,8.0,9.0,opinion,true
+w4815,antagonism,,noun,sự đối kháng,There is long-standing antagonism between the two groups.,Giữa hai nhóm có sự đối kháng từ lâu.,8.0+,8.0,9.0,opinion,true
 w4816,apprehension,,noun,nỗi lo ngại,Students waited for their results with apprehension.,Học sinh chờ kết quả với nỗi lo lắng.,7.5,7.5,7.5,opinion,true
-w4817,archetype,,noun,hình mẫu nguyên thủy,The hero is an archetype found in many myths.,Người anh hùng là một hình mẫu nguyên thủy có trong nhiều thần thoại.,7.5,7.5,7.5,opinion,true
+w4817,archetype,,noun,hình mẫu nguyên thủy,The hero is an archetype found in many myths.,Người anh hùng là một hình mẫu nguyên thủy có trong nhiều thần thoại.,8.0+,8.0,9.0,opinion,true
 w4818,attribution,,noun,sự quy kết nguyên nhân,The attribution of blame for the accident is still unclear.,Việc quy trách nhiệm cho vụ tai nạn vẫn chưa rõ ràng.,7.5,7.5,7.5,opinion,true
 w4819,chronology,,noun,trình tự thời gian,The book follows the chronology of the war.,Cuốn sách đi theo trình tự thời gian của cuộc chiến.,7.5,7.5,7.5,opinion,true
-w4820,continuum,,noun,dải liên tục,Health and illness exist on a continuum.,Sức khỏe và bệnh tật tồn tại trên một dải liên tục.,7.5,7.5,7.5,opinion,true
+w4820,continuum,,noun,dải liên tục,Health and illness exist on a continuum.,Sức khỏe và bệnh tật tồn tại trên một dải liên tục.,8.0+,8.0,9.0,opinion,true
 w4821,deduction,,noun,sự suy diễn,"By deduction, the detective identified the thief.","Bằng sự suy diễn, thám tử đã xác định được kẻ trộm.",7.5,7.5,7.5,opinion,true
 w4822,deliberation,,noun,sự cân nhắc kỹ,"After much deliberation, the jury reached a verdict.","Sau nhiều cân nhắc, bồi thẩm đoàn đã đưa ra phán quyết.",7.5,7.5,7.5,opinion,true
 w4823,diffusion,,noun,sự lan truyền,The diffusion of new technology is often slow in rural areas.,Sự lan truyền công nghệ mới thường chậm ở nông thôn.,7.5,7.5,7.5,opinion,true
-w4824,dissonance,,noun,sự bất hòa,There is dissonance between what he says and what he does.,Có sự bất hòa giữa những gì anh ta nói và những gì anh ta làm.,7.5,7.5,7.5,opinion,true
+w4824,dissonance,,noun,sự bất hòa,There is dissonance between what he says and what he does.,Có sự bất hòa giữa những gì anh ta nói và những gì anh ta làm.,8.0+,8.0,9.0,opinion,true
 w4825,distortion,,noun,sự bóp méo,The article was a distortion of the facts.,Bài báo là một sự bóp méo sự thật.,7.5,7.5,7.5,opinion,true
-w4826,intangibility,,noun,tính vô hình,The intangibility of services makes them hard to sell.,Tính vô hình của dịch vụ khiến chúng khó bán.,7.5,7.5,7.5,opinion,true
+w4826,intangibility,,noun,tính vô hình,The intangibility of services makes them hard to sell.,Tính vô hình của dịch vụ khiến chúng khó bán.,8.0+,8.0,9.0,opinion,true
 w4827,intensity,,noun,cường độ,The storm grew in intensity overnight.,Cường độ cơn bão tăng lên trong đêm.,7.5,7.5,7.5,opinion,true
-w4828,latitude,,noun,quyền tự do lựa chọn,Teachers have some latitude in how they teach the syllabus.,Giáo viên có một chút tự do trong cách dạy giáo trình.,7.5,7.5,7.5,opinion,true
+w4828,latitude,,noun,quyền tự do lựa chọn,Teachers have some latitude in how they teach the syllabus.,Giáo viên có một chút tự do trong cách dạy giáo trình.,8.0+,8.0,9.0,opinion,true
 w4829,mediation,,noun,sự trung gian hòa giải,The dispute was settled through mediation.,Tranh chấp được giải quyết thông qua hòa giải.,7.5,7.5,7.5,opinion,true
 w4830,moderation,,noun,sự điều tiết hoặc vừa phải,Doctors recommend drinking alcohol only in moderation.,Bác sĩ khuyên chỉ nên uống rượu ở mức vừa phải.,7.5,7.5,7.5,opinion,true
-w4831,multiplicity,,noun,tính đa dạng,A multiplicity of factors caused the crisis.,Rất nhiều yếu tố đã gây ra cuộc khủng hoảng.,7.5,7.5,7.5,opinion,true
-w4832,partiality,,noun,sự thiên vị,The referee was accused of partiality.,Trọng tài bị cáo buộc thiên vị.,7.5,7.5,7.5,opinion,true
+w4831,multiplicity,,noun,tính đa dạng,A multiplicity of factors caused the crisis.,Rất nhiều yếu tố đã gây ra cuộc khủng hoảng.,8.0+,8.0,9.0,opinion,true
+w4832,partiality,,noun,sự thiên vị,The referee was accused of partiality.,Trọng tài bị cáo buộc thiên vị.,8.0+,8.0,9.0,opinion,true
 w4833,plausibility,,noun,tính hợp lý bề ngoài,The plausibility of his story convinced the police.,Tính hợp lý trong câu chuyện của anh ta đã thuyết phục cảnh sát.,7.5,7.5,7.5,opinion,true
-w4834,plurality,,noun,tính đa nguyên,A healthy democracy depends on a plurality of opinions.,Một nền dân chủ lành mạnh dựa vào tính đa nguyên của quan điểm.,7.5,7.5,7.5,opinion,true
+w4834,plurality,,noun,tính đa nguyên,A healthy democracy depends on a plurality of opinions.,Một nền dân chủ lành mạnh dựa vào tính đa nguyên của quan điểm.,8.0+,8.0,9.0,opinion,true
 w4835,precondition,,noun,điều kiện tiên quyết,Peace is a precondition for economic growth.,Hòa bình là điều kiện tiên quyết cho tăng trưởng kinh tế.,7.5,7.5,7.5,opinion,true
 w4836,prerequisite,,noun,điều kiện tiên quyết,Basic maths is a prerequisite for this course.,Toán cơ bản là điều kiện tiên quyết cho khóa học này.,7.5,7.5,7.5,opinion,true
 w4837,probability,,noun,xác suất,There is a high probability of rain tomorrow.,Khả năng ngày mai có mưa rất cao.,7.5,7.5,7.5,opinion,true
@@ -4841,159 +4841,159 @@ w4839,specificity,,noun,tính cụ thể,The report lacks specificity about how 
 w4840,subset,,noun,tập con,Only a small subset of patients reacted to the drug.,Chỉ một nhóm nhỏ bệnh nhân phản ứng với thuốc.,7.5,7.5,7.5,opinion,true
 w4841,utility,,noun,mức độ hữu ích,Economists measure the utility people get from goods.,Các nhà kinh tế đo mức độ hữu ích mà con người nhận được từ hàng hóa.,7.5,7.5,7.5,opinion,true
 w4842,acidification,,noun,sự axit hóa,Ocean acidification is harming coral reefs.,Sự axit hóa đại dương đang gây hại cho các rạn san hô.,7.5,7.5,7.5,environment,true
-w4843,anthropocene,,noun,kỷ nguyên con người ảnh hưởng địa chất,Some scientists say we now live in the Anthropocene.,Một số nhà khoa học cho rằng chúng ta đang sống trong kỷ nguyên con người.,7.5,7.5,7.5,environment,true
-w4844,bioaccumulation,,noun,sự tích lũy sinh học,Bioaccumulation of mercury makes some fish unsafe to eat.,Sự tích lũy sinh học của thủy ngân khiến một số loài cá không an toàn để ăn.,7.5,7.5,7.5,environment,true
-w4845,biomagnification,,noun,sự khuếch đại sinh học,Biomagnification means predators carry the most toxins.,Khuếch đại sinh học có nghĩa là động vật ăn thịt tích nhiều độc tố nhất.,7.5,7.5,7.5,environment,true
-w4846,circularity,,noun,tính tuần hoàn,Circularity in design means products can be reused or recycled.,Tính tuần hoàn trong thiết kế nghĩa là sản phẩm có thể tái sử dụng hoặc tái chế.,7.5,7.5,7.5,environment,true
-w4847,stewardship,,noun,trách nhiệm quản lý bảo vệ,Farmers have long practised careful stewardship of the land.,Nông dân từ lâu đã quản lý và bảo vệ đất đai cẩn thận.,7.5,7.5,7.5,environment,true
-w4848,confounder,,noun,yếu tố gây nhiễu,Age may be a confounder in the study of diet and health.,Tuổi tác có thể là yếu tố gây nhiễu trong nghiên cứu về chế độ ăn và sức khỏe.,7.5,7.5,7.5,academic,true
-w4849,conjecture,,noun,sự phỏng đoán,The idea is still just conjecture.,Ý tưởng đó vẫn chỉ là phỏng đoán.,7.5,7.5,7.5,academic,true
+w4843,anthropocene,,noun,kỷ nguyên con người ảnh hưởng địa chất,Some scientists say we now live in the Anthropocene.,Một số nhà khoa học cho rằng chúng ta đang sống trong kỷ nguyên con người.,8.0+,8.0,9.0,environment,true
+w4844,bioaccumulation,,noun,sự tích lũy sinh học,Bioaccumulation of mercury makes some fish unsafe to eat.,Sự tích lũy sinh học của thủy ngân khiến một số loài cá không an toàn để ăn.,8.0+,8.0,9.0,environment,true
+w4845,biomagnification,,noun,sự khuếch đại sinh học,Biomagnification means predators carry the most toxins.,Khuếch đại sinh học có nghĩa là động vật ăn thịt tích nhiều độc tố nhất.,8.0+,8.0,9.0,environment,true
+w4846,circularity,,noun,tính tuần hoàn,Circularity in design means products can be reused or recycled.,Tính tuần hoàn trong thiết kế nghĩa là sản phẩm có thể tái sử dụng hoặc tái chế.,8.0+,8.0,9.0,environment,true
+w4847,stewardship,,noun,trách nhiệm quản lý bảo vệ,Farmers have long practised careful stewardship of the land.,Nông dân từ lâu đã quản lý và bảo vệ đất đai cẩn thận.,8.0+,8.0,9.0,environment,true
+w4848,confounder,,noun,yếu tố gây nhiễu,Age may be a confounder in the study of diet and health.,Tuổi tác có thể là yếu tố gây nhiễu trong nghiên cứu về chế độ ăn và sức khỏe.,8.0+,8.0,9.0,academic,true
+w4849,conjecture,,noun,sự phỏng đoán,The idea is still just conjecture.,Ý tưởng đó vẫn chỉ là phỏng đoán.,8.0+,8.0,9.0,academic,true
 w4850,consistency,,noun,tính nhất quán,Consistency is important when you mark exams.,Tính nhất quán rất quan trọng khi chấm bài thi.,7.5,7.5,7.5,academic,true
-w4851,contention,,noun,luận điểm gây tranh cãi,The author's main contention is that schools start too early.,Luận điểm chính của tác giả là trường học bắt đầu quá sớm.,7.5,7.5,7.5,academic,true
+w4851,contention,,noun,luận điểm gây tranh cãi,The author's main contention is that schools start too early.,Luận điểm chính của tác giả là trường học bắt đầu quá sớm.,8.0+,8.0,9.0,academic,true
 w4852,convergence,,noun,sự hội tụ,There is a convergence of opinion on the need for reform.,Có sự hội tụ quan điểm về nhu cầu cải cách.,7.5,7.5,7.5,academic,true
-w4853,corroboration,,noun,sự xác nhận bổ sung,The witness's account needs corroboration.,Lời khai của nhân chứng cần được xác nhận thêm.,7.5,7.5,7.5,academic,true
+w4853,corroboration,,noun,sự xác nhận bổ sung,The witness's account needs corroboration.,Lời khai của nhân chứng cần được xác nhận thêm.,8.0+,8.0,9.0,academic,true
 w4854,divergence,,noun,sự phân kỳ,There is a growing divergence between rich and poor regions.,Khoảng cách giữa vùng giàu và vùng nghèo ngày càng phân kỳ.,7.5,7.5,7.5,academic,true
-w4855,extrapolation,,noun,sự ngoại suy,Extrapolation from current trends suggests prices will rise.,Ngoại suy từ xu hướng hiện tại cho thấy giá sẽ tăng.,7.5,7.5,7.5,academic,true
+w4855,extrapolation,,noun,sự ngoại suy,Extrapolation from current trends suggests prices will rise.,Ngoại suy từ xu hướng hiện tại cho thấy giá sẽ tăng.,8.0+,8.0,9.0,academic,true
 w4856,generalisation,,noun,sự khái quát hóa,Avoid making a generalisation from a single example.,Tránh khái quát hóa từ một ví dụ duy nhất.,7.5,7.5,7.5,academic,true
-w4857,impartiality,,noun,tính không thiên vị,Judges must show complete impartiality.,Thẩm phán phải thể hiện sự không thiên vị tuyệt đối.,7.5,7.5,7.5,academic,true
+w4857,impartiality,,noun,tính không thiên vị,Judges must show complete impartiality.,Thẩm phán phải thể hiện sự không thiên vị tuyệt đối.,8.0+,8.0,9.0,academic,true
 w4858,outlier,,noun,giá trị ngoại lai,One outlier can distort the average.,Một giá trị ngoại lai có thể làm sai lệch giá trị trung bình.,7.5,7.5,7.5,academic,true
-w4859,replicability,,noun,khả năng lặp lại nghiên cứu,Replicability is a growing concern in psychology research.,Khả năng lặp lại nghiên cứu đang là mối lo ngày càng lớn trong tâm lý học.,7.5,7.5,7.5,academic,true
+w4859,replicability,,noun,khả năng lặp lại nghiên cứu,Replicability is a growing concern in psychology research.,Khả năng lặp lại nghiên cứu đang là mối lo ngày càng lớn trong tâm lý học.,8.0+,8.0,9.0,academic,true
 w4860,reproducibility,,noun,tính tái lập kết quả,Sharing data improves the reproducibility of results.,Chia sẻ dữ liệu giúp tăng tính tái lập của kết quả.,7.5,7.5,7.5,academic,true
 w4861,robustness,,noun,độ vững chắc,The researchers tested the robustness of their findings.,Các nhà nghiên cứu kiểm tra độ vững chắc của kết quả.,7.5,7.5,7.5,academic,true
 w4862,subjectivity,,noun,tính chủ quan,Art criticism always involves some subjectivity.,Phê bình nghệ thuật luôn có phần chủ quan.,7.5,7.5,7.5,academic,true
-w4863,substantiation,,noun,sự chứng minh bằng bằng chứng,The claims were made without substantiation.,Các tuyên bố được đưa ra mà không có bằng chứng chứng minh.,7.5,7.5,7.5,academic,true
-w4864,triangulation,,noun,kiểm chứng bằng nhiều nguồn,Triangulation of data makes the study more reliable.,Kiểm chứng dữ liệu bằng nhiều nguồn giúp nghiên cứu đáng tin cậy hơn.,7.5,7.5,7.5,academic,true
+w4863,substantiation,,noun,sự chứng minh bằng bằng chứng,The claims were made without substantiation.,Các tuyên bố được đưa ra mà không có bằng chứng chứng minh.,8.0+,8.0,9.0,academic,true
+w4864,triangulation,,noun,kiểm chứng bằng nhiều nguồn,Triangulation of data makes the study more reliable.,Kiểm chứng dữ liệu bằng nhiều nguồn giúp nghiên cứu đáng tin cậy hơn.,8.0+,8.0,9.0,academic,true
 w4865,variance,,noun,phương sai hoặc độ biến thiên,There was little variance in the students' scores.,Điểm số của học sinh có rất ít biến thiên.,7.5,7.5,7.5,academic,true
-w4866,comorbidity,,noun,tình trạng đồng mắc bệnh,Comorbidity makes treatment more complicated.,Tình trạng đồng mắc bệnh khiến việc điều trị phức tạp hơn.,7.5,7.5,7.5,health,true
-w4867,compulsivity,,noun,tính cưỡng bách,Compulsivity is a feature of some gambling problems.,Tính cưỡng bách là một đặc điểm của một số vấn đề cờ bạc.,7.5,7.5,7.5,health,true
+w4866,comorbidity,,noun,tình trạng đồng mắc bệnh,Comorbidity makes treatment more complicated.,Tình trạng đồng mắc bệnh khiến việc điều trị phức tạp hơn.,8.0+,8.0,9.0,health,true
+w4867,compulsivity,,noun,tính cưỡng bách,Compulsivity is a feature of some gambling problems.,Tính cưỡng bách là một đặc điểm của một số vấn đề cờ bạc.,8.0+,8.0,9.0,health,true
 w4868,desensitisation,,noun,sự giảm nhạy cảm,Some fear violent games lead to desensitisation.,Một số người lo ngại trò chơi bạo lực dẫn đến sự giảm nhạy cảm.,7.5,7.5,7.5,health,true
-w4869,dissociation,,noun,sự phân ly tâm lý,Trauma can cause dissociation in some patients.,Chấn thương tâm lý có thể gây phân ly ở một số bệnh nhân.,7.5,7.5,7.5,health,true
-w4870,homeostasis,,noun,cân bằng nội môi,Sweating helps the body maintain homeostasis.,Đổ mồ hôi giúp cơ thể duy trì cân bằng nội môi.,7.5,7.5,7.5,health,true
+w4869,dissociation,,noun,sự phân ly tâm lý,Trauma can cause dissociation in some patients.,Chấn thương tâm lý có thể gây phân ly ở một số bệnh nhân.,8.0+,8.0,9.0,health,true
+w4870,homeostasis,,noun,cân bằng nội môi,Sweating helps the body maintain homeostasis.,Đổ mồ hôi giúp cơ thể duy trì cân bằng nội môi.,8.0+,8.0,9.0,health,true
 w4871,impulsivity,,noun,tính bốc đồng,Impulsivity can lead to poor financial decisions.,Tính bốc đồng có thể dẫn đến các quyết định tài chính kém.,7.5,7.5,7.5,health,true
-w4872,neurodiversity,,noun,đa dạng thần kinh,Schools are learning to respect neurodiversity.,Trường học đang học cách tôn trọng sự đa dạng thần kinh.,7.5,7.5,7.5,health,true
-w4873,pathologisation,,noun,việc coi là bệnh lý,Critics warn against the pathologisation of normal sadness.,Giới phê bình cảnh báo việc coi nỗi buồn bình thường là bệnh lý.,7.5,7.5,7.5,health,true
-w4874,rumination,,noun,suy nghĩ luẩn quẩn,Rumination can make depression worse.,Suy nghĩ luẩn quẩn có thể khiến trầm cảm nặng hơn.,7.5,7.5,7.5,health,true
+w4872,neurodiversity,,noun,đa dạng thần kinh,Schools are learning to respect neurodiversity.,Trường học đang học cách tôn trọng sự đa dạng thần kinh.,8.0+,8.0,9.0,health,true
+w4873,pathologisation,,noun,việc coi là bệnh lý,Critics warn against the pathologisation of normal sadness.,Giới phê bình cảnh báo việc coi nỗi buồn bình thường là bệnh lý.,8.0+,8.0,9.0,health,true
+w4874,rumination,,noun,suy nghĩ luẩn quẩn,Rumination can make depression worse.,Suy nghĩ luẩn quẩn có thể khiến trầm cảm nặng hơn.,8.0+,8.0,9.0,health,true
 w4875,self-regulation,,noun,sự tự điều chỉnh,Young children are still developing self-regulation.,Trẻ nhỏ vẫn đang phát triển khả năng tự điều chỉnh.,7.5,7.5,7.5,health,true
 w4876,agenda-setting,,noun,việc thiết lập chương trình nghị sự,The media play a major role in agenda-setting.,Truyền thông đóng vai trò lớn trong việc thiết lập chương trình nghị sự.,7.5,7.5,7.5,culture,true
 w4877,appropriation,,noun,sự chiếm dụng văn hóa,The designer was accused of cultural appropriation.,Nhà thiết kế bị cáo buộc chiếm dụng văn hóa.,7.5,7.5,7.5,culture,true
-w4878,connotation,,noun,nghĩa hàm ý,The word 'cheap' can have a negative connotation.,"Từ ""cheap"" có thể mang nghĩa hàm ý tiêu cực.",7.5,7.5,7.5,culture,true
-w4879,denotation,,noun,nghĩa biểu vật,The denotation of 'home' is simply a place where you live.,"Nghĩa biểu vật của ""home"" chỉ đơn giản là nơi bạn sống.",7.5,7.5,7.5,culture,true
-w4880,editorialisation,,noun,việc thêm ý kiến vào tin tức,Readers complained about the editorialisation of news stories.,Độc giả phàn nàn về việc thêm ý kiến chủ quan vào tin tức.,7.5,7.5,7.5,culture,true
+w4878,connotation,,noun,nghĩa hàm ý,The word 'cheap' can have a negative connotation.,"Từ ""cheap"" có thể mang nghĩa hàm ý tiêu cực.",8.0+,8.0,9.0,culture,true
+w4879,denotation,,noun,nghĩa biểu vật,The denotation of 'home' is simply a place where you live.,"Nghĩa biểu vật của ""home"" chỉ đơn giản là nơi bạn sống.",8.0+,8.0,9.0,culture,true
+w4880,editorialisation,,noun,việc thêm ý kiến vào tin tức,Readers complained about the editorialisation of news stories.,Độc giả phàn nàn về việc thêm ý kiến chủ quan vào tin tức.,8.0+,8.0,9.0,culture,true
 w4881,framing,,noun,cách đóng khung vấn đề,The framing of the question influenced people's answers.,Cách đóng khung câu hỏi đã ảnh hưởng đến câu trả lời của mọi người.,7.5,7.5,7.5,culture,true
-w4882,homogenisation,,noun,sự đồng nhất hóa,Global chains have led to the homogenisation of city centres.,Các chuỗi cửa hàng toàn cầu đã dẫn đến sự đồng nhất hóa các trung tâm thành phố.,7.5,7.5,7.5,culture,true
-w4883,intertextuality,,noun,tính liên văn bản,The film's intertextuality rewards viewers who know the original novel.,Tính liên văn bản của bộ phim mang lại thích thú cho người xem đã biết tiểu thuyết gốc.,7.5,7.5,7.5,culture,true
-w4884,sensationalisation,,noun,việc giật gân hóa,The sensationalisation of crime makes people more afraid.,Việc giật gân hóa tin tội phạm khiến mọi người sợ hãi hơn.,7.5,7.5,7.5,culture,true
-w4885,subtext,,noun,ẩn ý,The subtext of the play is a criticism of war.,Ẩn ý của vở kịch là sự phê phán chiến tranh.,7.5,7.5,7.5,culture,true
-w4886,acculturation,,noun,sự thích nghi văn hóa,Acculturation can be stressful for new immigrants.,Sự thích nghi văn hóa có thể gây căng thẳng cho người nhập cư mới.,7.5,7.5,7.5,society,true
+w4882,homogenisation,,noun,sự đồng nhất hóa,Global chains have led to the homogenisation of city centres.,Các chuỗi cửa hàng toàn cầu đã dẫn đến sự đồng nhất hóa các trung tâm thành phố.,8.0+,8.0,9.0,culture,true
+w4883,intertextuality,,noun,tính liên văn bản,The film's intertextuality rewards viewers who know the original novel.,Tính liên văn bản của bộ phim mang lại thích thú cho người xem đã biết tiểu thuyết gốc.,8.0+,8.0,9.0,culture,true
+w4884,sensationalisation,,noun,việc giật gân hóa,The sensationalisation of crime makes people more afraid.,Việc giật gân hóa tin tội phạm khiến mọi người sợ hãi hơn.,8.0+,8.0,9.0,culture,true
+w4885,subtext,,noun,ẩn ý,The subtext of the play is a criticism of war.,Ẩn ý của vở kịch là sự phê phán chiến tranh.,8.0+,8.0,9.0,culture,true
+w4886,acculturation,,noun,sự thích nghi văn hóa,Acculturation can be stressful for new immigrants.,Sự thích nghi văn hóa có thể gây căng thẳng cho người nhập cư mới.,8.0+,8.0,9.0,society,true
 w4887,alienation,,noun,sự xa lánh,Long working hours can lead to alienation from family life.,Làm việc nhiều giờ có thể dẫn đến sự xa lánh cuộc sống gia đình.,7.5,7.5,7.5,society,true
 w4888,assimilation,,noun,sự đồng hóa,Some migrants resist assimilation into the main culture.,Một số người di cư chống lại sự đồng hóa vào văn hóa chủ đạo.,7.5,7.5,7.5,society,true
-w4889,disenfranchisement,,noun,sự tước quyền bầu cử,New ID rules led to the disenfranchisement of poorer voters.,Quy định mới về giấy tờ tùy thân đã dẫn đến việc tước quyền bầu cử của cử tri nghèo.,7.5,7.5,7.5,society,true
+w4889,disenfranchisement,,noun,sự tước quyền bầu cử,New ID rules led to the disenfranchisement of poorer voters.,Quy định mới về giấy tờ tùy thân đã dẫn đến việc tước quyền bầu cử của cử tri nghèo.,8.0+,8.0,9.0,society,true
 w4890,fragmentation,,noun,sự phân mảnh,The fragmentation of forests threatens wildlife.,Sự phân mảnh rừng đe dọa đời sống hoang dã.,7.5,7.5,7.5,society,true
-w4891,heterogeneity,,noun,tính không đồng nhất,The heterogeneity of the class makes teaching challenging.,Tính không đồng nhất của lớp học khiến việc giảng dạy trở nên khó khăn.,7.5,7.5,7.5,society,true
-w4892,homogeneity,,noun,tính đồng nhất,The homogeneity of the sample limits the study's value.,Tính đồng nhất của mẫu nghiên cứu làm giảm giá trị của nghiên cứu.,7.5,7.5,7.5,society,true
-w4893,intersectionality,,noun,tính giao thoa của các bất bình đẳng,Intersectionality shows how race and gender can combine to cause disadvantage.,Tính giao thoa cho thấy chủng tộc và giới tính có thể kết hợp gây ra bất lợi.,7.5,7.5,7.5,society,true
-w4894,kinship,,noun,quan hệ họ hàng,Kinship ties are very strong in rural villages.,Quan hệ họ hàng rất gắn bó ở các làng quê.,7.5,7.5,7.5,society,true
-w4895,reciprocity,,noun,tính có đi có lại,Friendship depends on reciprocity and trust.,Tình bạn dựa trên sự có đi có lại và lòng tin.,7.5,7.5,7.5,society,true
+w4891,heterogeneity,,noun,tính không đồng nhất,The heterogeneity of the class makes teaching challenging.,Tính không đồng nhất của lớp học khiến việc giảng dạy trở nên khó khăn.,8.0+,8.0,9.0,society,true
+w4892,homogeneity,,noun,tính đồng nhất,The homogeneity of the sample limits the study's value.,Tính đồng nhất của mẫu nghiên cứu làm giảm giá trị của nghiên cứu.,8.0+,8.0,9.0,society,true
+w4893,intersectionality,,noun,tính giao thoa của các bất bình đẳng,Intersectionality shows how race and gender can combine to cause disadvantage.,Tính giao thoa cho thấy chủng tộc và giới tính có thể kết hợp gây ra bất lợi.,8.0+,8.0,9.0,society,true
+w4894,kinship,,noun,quan hệ họ hàng,Kinship ties are very strong in rural villages.,Quan hệ họ hàng rất gắn bó ở các làng quê.,8.0+,8.0,9.0,society,true
+w4895,reciprocity,,noun,tính có đi có lại,Friendship depends on reciprocity and trust.,Tình bạn dựa trên sự có đi có lại và lòng tin.,8.0+,8.0,9.0,society,true
 w4896,segregation,,noun,sự phân tách,Racial segregation in schools was made illegal.,Sự phân biệt chủng tộc trong trường học đã bị coi là bất hợp pháp.,7.5,7.5,7.5,society,true
-w4897,stratification,,noun,sự phân tầng,Social stratification affects access to good schools.,Sự phân tầng xã hội ảnh hưởng đến khả năng tiếp cận trường tốt.,7.5,7.5,7.5,society,true
-w4898,brownfield,,noun,khu đất từng sử dụng công nghiệp,The new homes were built on a brownfield site.,Những ngôi nhà mới được xây trên một khu đất từng dùng cho công nghiệp.,7.5,7.5,7.5,urban,true
-w4899,greenfield,,noun,khu đất chưa xây dựng,Building on greenfield land destroys natural habitats.,Xây dựng trên đất chưa khai thác phá hủy môi trường sống tự nhiên.,7.5,7.5,7.5,urban,true
+w4897,stratification,,noun,sự phân tầng,Social stratification affects access to good schools.,Sự phân tầng xã hội ảnh hưởng đến khả năng tiếp cận trường tốt.,8.0+,8.0,9.0,society,true
+w4898,brownfield,,noun,khu đất từng sử dụng công nghiệp,The new homes were built on a brownfield site.,Những ngôi nhà mới được xây trên một khu đất từng dùng cho công nghiệp.,8.0+,8.0,9.0,urban,true
+w4899,greenfield,,noun,khu đất chưa xây dựng,Building on greenfield land destroys natural habitats.,Xây dựng trên đất chưa khai thác phá hủy môi trường sống tự nhiên.,8.0+,8.0,9.0,urban,true
 w4900,land-use,,noun,việc sử dụng đất,Good land-use planning can reduce traffic.,Quy hoạch sử dụng đất tốt có thể giảm giao thông.,7.5,7.5,7.5,urban,true
 w4901,liveability,,noun,mức độ đáng sống,Green spaces improve the liveability of a city.,Không gian xanh giúp thành phố đáng sống hơn.,7.5,7.5,7.5,urban,true
 w4902,sprawl,,noun,sự đô thị hóa lan rộng,Urban sprawl increases the need for cars.,Đô thị hóa lan rộng làm tăng nhu cầu sử dụng ô tô.,7.5,7.5,7.5,urban,true
 w4903,walkability,,noun,mức độ thuận tiện cho người đi bộ,Wide pavements improve the walkability of the area.,Vỉa hè rộng giúp khu vực thuận tiện hơn cho người đi bộ.,7.5,7.5,7.5,urban,true
 w4904,anonymise,,verb,ẩn danh hóa,Researchers must anonymise patient data before sharing it.,Các nhà nghiên cứu phải ẩn danh hóa dữ liệu bệnh nhân trước khi chia sẻ.,7.5,7.5,7.5,technology,true
-w4905,containerise,,verb,đóng gói vào container,The team decided to containerise the application.,Nhóm quyết định đóng gói ứng dụng vào container.,7.5,7.5,7.5,technology,true
-w4906,deduplicate,,verb,loại trùng dữ liệu,The script deduplicates customer records automatically.,Đoạn mã tự động loại bỏ các hồ sơ khách hàng trùng lặp.,7.5,7.5,7.5,technology,true
-w4907,downsample,,verb,lấy mẫu thưa hơn,We downsampled the images to save storage space.,Chúng tôi đã giảm độ phân giải mẫu của ảnh để tiết kiệm dung lượng.,7.5,7.5,7.5,technology,true
+w4905,containerise,,verb,đóng gói vào container,The team decided to containerise the application.,Nhóm quyết định đóng gói ứng dụng vào container.,8.0+,8.0,9.0,technology,true
+w4906,deduplicate,,verb,loại trùng dữ liệu,The script deduplicates customer records automatically.,Đoạn mã tự động loại bỏ các hồ sơ khách hàng trùng lặp.,8.0+,8.0,9.0,technology,true
+w4907,downsample,,verb,lấy mẫu thưa hơn,We downsampled the images to save storage space.,Chúng tôi đã giảm độ phân giải mẫu của ảnh để tiết kiệm dung lượng.,8.0+,8.0,9.0,technology,true
 w4908,encode,,verb,mã hóa,Messages are encoded before they are sent.,Tin nhắn được mã hóa trước khi gửi.,7.5,7.5,7.5,technology,true
 w4909,normalise,,verb,chuẩn hóa,You should normalise the data before comparing groups.,Bạn nên chuẩn hóa dữ liệu trước khi so sánh các nhóm.,7.5,7.5,7.5,technology,true
-w4910,parallelise,,verb,song song hóa,Engineers parallelised the task to finish it faster.,Các kỹ sư đã song song hóa nhiệm vụ để hoàn thành nhanh hơn.,7.5,7.5,7.5,technology,true
-w4911,parameterise,,verb,tham số hóa,We parameterised the model so users can adjust it.,Chúng tôi đã tham số hóa mô hình để người dùng có thể điều chỉnh.,7.5,7.5,7.5,technology,true
+w4910,parallelise,,verb,song song hóa,Engineers parallelised the task to finish it faster.,Các kỹ sư đã song song hóa nhiệm vụ để hoàn thành nhanh hơn.,8.0+,8.0,9.0,technology,true
+w4911,parameterise,,verb,tham số hóa,We parameterised the model so users can adjust it.,Chúng tôi đã tham số hóa mô hình để người dùng có thể điều chỉnh.,8.0+,8.0,9.0,technology,true
 w4912,preprocess,,verb,tiền xử lý,The text was preprocessed to remove errors.,Văn bản đã được tiền xử lý để loại bỏ lỗi.,7.5,7.5,7.5,technology,true
-w4913,quantise,,verb,lượng tử hóa,The model was quantised to run on phones.,Mô hình đã được lượng tử hóa để chạy trên điện thoại.,7.5,7.5,7.5,technology,true
-w4914,reinitialise,,verb,khởi tạo lại,Restart the device to reinitialise the settings.,Khởi động lại thiết bị để khởi tạo lại các thiết lập.,7.5,7.5,7.5,technology,true
-w4915,vectorise,,verb,chuyển thành vectơ,The software vectorises words so computers can compare them.,Phần mềm chuyển từ ngữ thành vectơ để máy tính có thể so sánh.,7.5,7.5,7.5,technology,true
-w4916,virtualise,,verb,ảo hóa,Many companies virtualise their servers to save money.,Nhiều công ty ảo hóa máy chủ để tiết kiệm tiền.,7.5,7.5,7.5,technology,true
-w4917,catastrophise,,verb,tưởng tượng kết quả thảm họa,Anxious people often catastrophise about small problems.,Người hay lo âu thường tưởng tượng ra thảm họa từ những vấn đề nhỏ.,7.5,7.5,7.5,emotion,true
-w4918,confound,,verb,làm bối rối,The results confounded the experts.,Kết quả khiến các chuyên gia bối rối.,7.5,7.5,7.5,emotion,true
+w4913,quantise,,verb,lượng tử hóa,The model was quantised to run on phones.,Mô hình đã được lượng tử hóa để chạy trên điện thoại.,8.0+,8.0,9.0,technology,true
+w4914,reinitialise,,verb,khởi tạo lại,Restart the device to reinitialise the settings.,Khởi động lại thiết bị để khởi tạo lại các thiết lập.,8.0+,8.0,9.0,technology,true
+w4915,vectorise,,verb,chuyển thành vectơ,The software vectorises words so computers can compare them.,Phần mềm chuyển từ ngữ thành vectơ để máy tính có thể so sánh.,8.0+,8.0,9.0,technology,true
+w4916,virtualise,,verb,ảo hóa,Many companies virtualise their servers to save money.,Nhiều công ty ảo hóa máy chủ để tiết kiệm tiền.,8.0+,8.0,9.0,technology,true
+w4917,catastrophise,,verb,tưởng tượng kết quả thảm họa,Anxious people often catastrophise about small problems.,Người hay lo âu thường tưởng tượng ra thảm họa từ những vấn đề nhỏ.,8.0+,8.0,9.0,emotion,true
+w4918,confound,,verb,làm bối rối,The results confounded the experts.,Kết quả khiến các chuyên gia bối rối.,8.0+,8.0,9.0,emotion,true
 w4919,desensitise,,verb,làm giảm nhạy cảm,Constant bad news may desensitise viewers.,Tin xấu liên tục có thể làm người xem giảm nhạy cảm.,7.5,7.5,7.5,emotion,true
-w4920,dissociate,,verb,tách rời về mặt tâm lý,Some trauma victims dissociate from painful memories.,Một số nạn nhân chấn thương tâm lý tách mình khỏi những ký ức đau đớn.,7.5,7.5,7.5,emotion,true
+w4920,dissociate,,verb,tách rời về mặt tâm lý,Some trauma victims dissociate from painful memories.,Một số nạn nhân chấn thương tâm lý tách mình khỏi những ký ức đau đớn.,8.0+,8.0,9.0,emotion,true
 w4921,intimidate,,verb,đe dọa tinh thần,The gang tried to intimidate the witnesses.,Băng nhóm đã cố đe dọa các nhân chứng.,7.5,7.5,7.5,emotion,true
 w4922,invalidate,,verb,phủ nhận tính chính đáng,Don't invalidate other people's feelings.,Đừng phủ nhận cảm xúc của người khác.,7.5,7.5,7.5,emotion,true
-w4923,misattribute,,verb,quy sai nguyên nhân,People often misattribute their success to luck.,Mọi người thường quy sai thành công của mình cho may mắn.,7.5,7.5,7.5,emotion,true
-w4924,placate,,verb,xoa dịu cơn giận,The manager tried to placate the angry customer.,Người quản lý cố xoa dịu vị khách đang tức giận.,7.5,7.5,7.5,emotion,true
+w4923,misattribute,,verb,quy sai nguyên nhân,People often misattribute their success to luck.,Mọi người thường quy sai thành công của mình cho may mắn.,8.0+,8.0,9.0,emotion,true
+w4924,placate,,verb,xoa dịu cơn giận,The manager tried to placate the angry customer.,Người quản lý cố xoa dịu vị khách đang tức giận.,8.0+,8.0,9.0,emotion,true
 w4925,provoke,,verb,khiêu khích,His comments were meant to provoke a reaction.,Những bình luận của anh ta nhằm khiêu khích phản ứng.,7.5,7.5,7.5,emotion,true
-w4926,reappraise,,verb,đánh giá lại,Therapy helps patients reappraise stressful situations.,Trị liệu giúp bệnh nhân đánh giá lại những tình huống căng thẳng.,7.5,7.5,7.5,emotion,true
-w4927,reciprocate,,verb,đáp lại tương xứng,"She helped me, so I want to reciprocate.","Cô ấy đã giúp tôi, nên tôi muốn đáp lại.",7.5,7.5,7.5,emotion,true
+w4926,reappraise,,verb,đánh giá lại,Therapy helps patients reappraise stressful situations.,Trị liệu giúp bệnh nhân đánh giá lại những tình huống căng thẳng.,8.0+,8.0,9.0,emotion,true
+w4927,reciprocate,,verb,đáp lại tương xứng,"She helped me, so I want to reciprocate.","Cô ấy đã giúp tôi, nên tôi muốn đáp lại.",8.0+,8.0,9.0,emotion,true
 w4928,suppress,,verb,kìm nén,He tried to suppress his anger.,Anh ấy cố kìm nén cơn giận.,7.5,7.5,7.5,emotion,true
 w4929,consolidate,,verb,củng cố,Review sessions help students consolidate what they learnt.,Các buổi ôn tập giúp học sinh củng cố những gì đã học.,7.5,7.5,7.5,education,true
-w4930,credentialise,,verb,chứng nhận năng lực,The course credentialises workers who already have experience.,Khóa học chứng nhận năng lực cho những người lao động đã có kinh nghiệm.,7.5,7.5,7.5,education,true
+w4930,credentialise,,verb,chứng nhận năng lực,The course credentialises workers who already have experience.,Khóa học chứng nhận năng lực cho những người lao động đã có kinh nghiệm.,8.0+,8.0,9.0,education,true
 w4931,demotivate,,verb,làm giảm động lực,Constant criticism can demotivate employees.,Chỉ trích liên tục có thể làm giảm động lực của nhân viên.,7.5,7.5,7.5,education,true
 w4932,disengage,,verb,rút khỏi sự tham gia,Bored students often disengage from lessons.,Học sinh chán học thường không còn tham gia vào bài học.,7.5,7.5,7.5,education,true
-w4933,instil,,verb,thấm nhuần,Parents try to instil good values in their children.,Cha mẹ cố gắng làm con cái thấm nhuần những giá trị tốt.,7.5,7.5,7.5,education,true
+w4933,instil,,verb,thấm nhuần,Parents try to instil good values in their children.,Cha mẹ cố gắng làm con cái thấm nhuần những giá trị tốt.,8.0+,8.0,9.0,education,true
 w4934,personalise,,verb,cá nhân hóa,The app personalises lessons for each learner.,Ứng dụng cá nhân hóa bài học cho từng người học.,7.5,7.5,7.5,education,true
-w4935,remediate,,verb,khắc phục sự thiếu hụt,Extra classes were offered to remediate gaps in reading.,Các lớp học thêm được mở để khắc phục thiếu hụt về kỹ năng đọc.,7.5,7.5,7.5,education,true
+w4935,remediate,,verb,khắc phục sự thiếu hụt,Extra classes were offered to remediate gaps in reading.,Các lớp học thêm được mở để khắc phục thiếu hụt về kỹ năng đọc.,8.0+,8.0,9.0,education,true
 w4936,reskill,,verb,đào tạo kỹ năng mới,Older workers need opportunities to reskill.,Người lao động lớn tuổi cần cơ hội để học kỹ năng mới.,7.5,7.5,7.5,education,true
 w4937,retrain,,verb,đào tạo lại,Miners were retrained as solar panel technicians.,Thợ mỏ đã được đào tạo lại thành kỹ thuật viên pin mặt trời.,7.5,7.5,7.5,education,true
 w4938,self-assess,,verb,tự đánh giá,Students are asked to self-assess their essays.,Học sinh được yêu cầu tự đánh giá bài luận của mình.,7.5,7.5,7.5,education,true
 w4939,upskill,,verb,nâng cao kỹ năng,Companies should upskill staff to use new technology.,Các công ty nên nâng cao kỹ năng cho nhân viên để sử dụng công nghệ mới.,7.5,7.5,7.5,education,true
 w4940,capitalise,,verb,biến thành vốn hoặc tận dụng,The town capitalised on its beautiful scenery to attract tourists.,Thị trấn đã tận dụng cảnh quan đẹp để thu hút du khách.,7.5,7.5,7.5,economy,true
-w4941,commodify,,verb,biến thành hàng hóa,Critics say social media commodifies friendship.,Giới phê bình cho rằng mạng xã hội biến tình bạn thành hàng hóa.,7.5,7.5,7.5,economy,true
-w4942,commoditise,,verb,biến thành hàng hóa đồng nhất,Cheap imports have commoditised the clothing market.,Hàng nhập khẩu giá rẻ đã biến thị trường quần áo thành hàng hóa đồng nhất.,7.5,7.5,7.5,economy,true
+w4941,commodify,,verb,biến thành hàng hóa,Critics say social media commodifies friendship.,Giới phê bình cho rằng mạng xã hội biến tình bạn thành hàng hóa.,8.0+,8.0,9.0,economy,true
+w4942,commoditise,,verb,biến thành hàng hóa đồng nhất,Cheap imports have commoditised the clothing market.,Hàng nhập khẩu giá rẻ đã biến thị trường quần áo thành hàng hóa đồng nhất.,8.0+,8.0,9.0,economy,true
 w4943,deregulate,,verb,bãi bỏ quy định,The government plans to deregulate the energy market.,Chính phủ dự định bãi bỏ các quy định trên thị trường năng lượng.,7.5,7.5,7.5,economy,true
 w4944,devalue,,verb,phá giá hoặc hạ giá trị,The central bank decided to devalue the currency.,Ngân hàng trung ương quyết định phá giá đồng tiền.,7.5,7.5,7.5,economy,true
-w4945,disintermediate,,verb,loại bỏ trung gian,Online platforms disintermediate travel agents.,Các nền tảng trực tuyến loại bỏ vai trò trung gian của đại lý du lịch.,7.5,7.5,7.5,economy,true
-w4946,externalise,,verb,chuyển chi phí ra bên ngoài,Polluting firms externalise the cost of damage to society.,Các công ty gây ô nhiễm chuyển chi phí thiệt hại sang cho xã hội.,7.5,7.5,7.5,economy,true
+w4945,disintermediate,,verb,loại bỏ trung gian,Online platforms disintermediate travel agents.,Các nền tảng trực tuyến loại bỏ vai trò trung gian của đại lý du lịch.,8.0+,8.0,9.0,economy,true
+w4946,externalise,,verb,chuyển chi phí ra bên ngoài,Polluting firms externalise the cost of damage to society.,Các công ty gây ô nhiễm chuyển chi phí thiệt hại sang cho xã hội.,8.0+,8.0,9.0,economy,true
 w4947,reinvest,,verb,tái đầu tư,The company reinvests most of its profits.,Công ty tái đầu tư phần lớn lợi nhuận.,7.5,7.5,7.5,economy,true
 w4948,speculate,,verb,đầu cơ,Some people speculate on property to make quick profits.,Một số người đầu cơ bất động sản để kiếm lời nhanh.,7.5,7.5,7.5,economy,true
 w4949,upscale,,verb,nâng cấp quy mô hoặc chất lượng,The hotel plans to upscale its rooms to attract richer guests.,Khách sạn dự định nâng cấp phòng để thu hút khách giàu hơn.,7.5,7.5,7.5,economy,true
-w4950,acidify,,verb,làm axit hóa,Carbon dioxide acidifies the oceans.,Khí CO2 làm axit hóa đại dương.,7.5,7.5,7.5,environment,true
-w4951,afforest,,verb,trồng rừng trên đất chưa có rừng,The project aims to afforest former farmland.,Dự án nhằm trồng rừng trên đất nông nghiệp cũ.,7.5,7.5,7.5,environment,true
-w4952,desertify,,verb,biến thành sa mạc,Overgrazing can desertify grasslands.,Chăn thả quá mức có thể biến đồng cỏ thành sa mạc.,7.5,7.5,7.5,environment,true
+w4950,acidify,,verb,làm axit hóa,Carbon dioxide acidifies the oceans.,Khí CO2 làm axit hóa đại dương.,8.0+,8.0,9.0,environment,true
+w4951,afforest,,verb,trồng rừng trên đất chưa có rừng,The project aims to afforest former farmland.,Dự án nhằm trồng rừng trên đất nông nghiệp cũ.,8.0+,8.0,9.0,environment,true
+w4952,desertify,,verb,biến thành sa mạc,Overgrazing can desertify grasslands.,Chăn thả quá mức có thể biến đồng cỏ thành sa mạc.,8.0+,8.0,9.0,environment,true
 w4953,overexploit,,verb,khai thác quá mức,Fishing fleets continue to overexploit the oceans.,Các đội tàu đánh cá tiếp tục khai thác đại dương quá mức.,7.5,7.5,7.5,environment,true
 w4954,overharvest,,verb,thu hoạch quá mức,Farmers must not overharvest the wild herbs.,Nông dân không được thu hoạch quá mức các loại thảo mộc hoang dã.,7.5,7.5,7.5,environment,true
 w4955,rewild,,verb,khôi phục hệ sinh thái tự nhiên,Conservationists want to rewild parts of the countryside.,Các nhà bảo tồn muốn khôi phục hệ sinh thái tự nhiên cho một số vùng nông thôn.,7.5,7.5,7.5,environment,true
-w4956,codify,,verb,hệ thống hóa thành quy tắc,The government plans to codify the rules into law.,Chính phủ dự định hệ thống hóa các quy tắc thành luật.,7.5,7.5,7.5,academic,true
+w4956,codify,,verb,hệ thống hóa thành quy tắc,The government plans to codify the rules into law.,Chính phủ dự định hệ thống hóa các quy tắc thành luật.,8.0+,8.0,9.0,academic,true
 w4957,conceptualise,,verb,khái niệm hóa,It is hard to conceptualise how large the universe is.,Thật khó hình dung vũ trụ lớn đến mức nào.,7.5,7.5,7.5,academic,true
-w4958,deconstruct,,verb,phân tích tháo rời,Students learn to deconstruct advertisements.,Học sinh học cách phân tích tách bạch các quảng cáo.,7.5,7.5,7.5,academic,true
+w4958,deconstruct,,verb,phân tích tháo rời,Students learn to deconstruct advertisements.,Học sinh học cách phân tích tách bạch các quảng cáo.,8.0+,8.0,9.0,academic,true
 w4959,disprove,,verb,chứng minh là sai,New evidence disproved the old theory.,Bằng chứng mới đã chứng minh lý thuyết cũ là sai.,7.5,7.5,7.5,academic,true
-w4960,falsify,,verb,bác bỏ bằng bằng chứng hoặc làm sai lệch,The scientist was fired for falsifying data.,Nhà khoa học bị sa thải vì làm sai lệch dữ liệu.,7.5,7.5,7.5,academic,true
+w4960,falsify,,verb,bác bỏ bằng bằng chứng hoặc làm sai lệch,The scientist was fired for falsifying data.,Nhà khoa học bị sa thải vì làm sai lệch dữ liệu.,8.0+,8.0,9.0,academic,true
 w4961,misinterpret,,verb,diễn giải sai,Readers may misinterpret the graph.,Người đọc có thể diễn giải sai biểu đồ.,7.5,7.5,7.5,academic,true
-w4962,problematise,,verb,đặt vấn đề phê phán,The essay problematises the idea of progress.,Bài luận đặt vấn đề phê phán quan niệm về sự tiến bộ.,7.5,7.5,7.5,academic,true
+w4962,problematise,,verb,đặt vấn đề phê phán,The essay problematises the idea of progress.,Bài luận đặt vấn đề phê phán quan niệm về sự tiến bộ.,8.0+,8.0,9.0,academic,true
 w4963,theorise,,verb,đưa ra lý thuyết,Scientists theorise that the planet once had water.,Các nhà khoa học đưa ra giả thuyết rằng hành tinh này từng có nước.,7.5,7.5,7.5,academic,true
 w4964,understate,,verb,nói giảm mức độ,The report understates the cost of the project.,Báo cáo nói giảm chi phí của dự án.,7.5,7.5,7.5,academic,true
-w4965,appease,,verb,xoa dịu,The government tried to appease the protesters.,Chính phủ cố xoa dịu người biểu tình.,7.5,7.5,7.5,society,true
-w4966,disenchant,,verb,làm vỡ mộng,Endless delays disenchanted many supporters.,Những lần trì hoãn không dứt đã làm nhiều người ủng hộ vỡ mộng.,7.5,7.5,7.5,society,true
+w4965,appease,,verb,xoa dịu,The government tried to appease the protesters.,Chính phủ cố xoa dịu người biểu tình.,8.0+,8.0,9.0,society,true
+w4966,disenchant,,verb,làm vỡ mộng,Endless delays disenchanted many supporters.,Những lần trì hoãn không dứt đã làm nhiều người ủng hộ vỡ mộng.,8.0+,8.0,9.0,society,true
 w4967,dismantle,,verb,tháo dỡ,Workers began to dismantle the old bridge.,Công nhân bắt đầu tháo dỡ cây cầu cũ.,7.5,7.5,7.5,society,true
 w4968,liberalise,,verb,tự do hóa,The country decided to liberalise trade.,Quốc gia đó quyết định tự do hóa thương mại.,7.5,7.5,7.5,society,true
 w4969,polarise,,verb,làm phân cực,The debate has polarised the nation.,Cuộc tranh luận đã làm phân cực cả quốc gia.,7.5,7.5,7.5,society,true
 w4970,politicise,,verb,chính trị hóa,Health issues should not be politicised.,Các vấn đề sức khỏe không nên bị chính trị hóa.,7.5,7.5,7.5,society,true
 w4971,privatise,,verb,tư nhân hóa,The government wants to privatise the railways.,Chính phủ muốn tư nhân hóa ngành đường sắt.,7.5,7.5,7.5,society,true
 w4972,segregate,,verb,phân tách,Waste should be segregated before it is recycled.,Rác nên được phân loại trước khi tái chế.,7.5,7.5,7.5,society,true
-w4973,vilify,,verb,bôi nhọ,The press vilified the minister after the scandal.,Báo chí đã bôi nhọ vị bộ trưởng sau vụ bê bối.,7.5,7.5,7.5,society,true
+w4973,vilify,,verb,bôi nhọ,The press vilified the minister after the scandal.,Báo chí đã bôi nhọ vị bộ trưởng sau vụ bê bối.,8.0+,8.0,9.0,society,true
 w4974,accentuate,,verb,làm nổi bật,The dark frame accentuates the colours of the painting.,Khung màu tối làm nổi bật màu sắc của bức tranh.,7.5,7.5,7.5,opinion,true
-w4975,adjudicate,,verb,phân xử,A panel of judges will adjudicate the competition.,Một hội đồng giám khảo sẽ phân xử cuộc thi.,7.5,7.5,7.5,opinion,true
+w4975,adjudicate,,verb,phân xử,A panel of judges will adjudicate the competition.,Một hội đồng giám khảo sẽ phân xử cuộc thi.,8.0+,8.0,9.0,opinion,true
 w4976,aggregate,,verb,tổng hợp,The website aggregates news from many sources.,Trang web tổng hợp tin tức từ nhiều nguồn.,7.5,7.5,7.5,opinion,true
 w4977,amplify,,verb,khuếch đại,Social media can amplify small disagreements.,Mạng xã hội có thể khuếch đại những bất đồng nhỏ.,7.5,7.5,7.5,opinion,true
-w4978,arbitrate,,verb,làm trọng tài,An independent expert was asked to arbitrate the dispute.,Một chuyên gia độc lập được mời làm trọng tài cho tranh chấp.,7.5,7.5,7.5,opinion,true
-w4979,attest,,verb,chứng thực,Several witnesses can attest to his honesty.,Nhiều nhân chứng có thể chứng thực sự trung thực của anh ấy.,7.5,7.5,7.5,opinion,true
-w4980,catalyse,,verb,xúc tác thúc đẩy,The crisis catalysed major reforms.,Cuộc khủng hoảng đã thúc đẩy những cải cách lớn.,7.5,7.5,7.5,opinion,true
-w4981,circumscribe,,verb,giới hạn phạm vi,The new law circumscribes the powers of the police.,Luật mới giới hạn quyền hạn của cảnh sát.,7.5,7.5,7.5,opinion,true
-w4982,coalesce,,verb,hợp nhất,Small groups coalesced into a national movement.,Các nhóm nhỏ đã hợp nhất thành một phong trào quốc gia.,7.5,7.5,7.5,opinion,true
+w4978,arbitrate,,verb,làm trọng tài,An independent expert was asked to arbitrate the dispute.,Một chuyên gia độc lập được mời làm trọng tài cho tranh chấp.,8.0+,8.0,9.0,opinion,true
+w4979,attest,,verb,chứng thực,Several witnesses can attest to his honesty.,Nhiều nhân chứng có thể chứng thực sự trung thực của anh ấy.,8.0+,8.0,9.0,opinion,true
+w4980,catalyse,,verb,xúc tác thúc đẩy,The crisis catalysed major reforms.,Cuộc khủng hoảng đã thúc đẩy những cải cách lớn.,8.0+,8.0,9.0,opinion,true
+w4981,circumscribe,,verb,giới hạn phạm vi,The new law circumscribes the powers of the police.,Luật mới giới hạn quyền hạn của cảnh sát.,8.0+,8.0,9.0,opinion,true
+w4982,coalesce,,verb,hợp nhất,Small groups coalesced into a national movement.,Các nhóm nhỏ đã hợp nhất thành một phong trào quốc gia.,8.0+,8.0,9.0,opinion,true
 w4983,coincide,,verb,trùng hợp,The festival coincides with the school holidays.,Lễ hội trùng với kỳ nghỉ của trường.,7.5,7.5,7.5,opinion,true
 w4984,complement,,verb,bổ sung cho,Online lessons complement classroom teaching.,Bài học trực tuyến bổ sung cho việc giảng dạy trên lớp.,7.5,7.5,7.5,opinion,true
-w4985,concur,,verb,đồng tình,Most experts concur that the plan is too risky.,Hầu hết chuyên gia đồng tình rằng kế hoạch quá rủi ro.,7.5,7.5,7.5,opinion,true
-w4986,crystallise,,verb,làm rõ thành hình,Writing an outline helps you crystallise your ideas.,Viết dàn ý giúp bạn làm rõ ý tưởng của mình.,7.5,7.5,7.5,opinion,true
+w4985,concur,,verb,đồng tình,Most experts concur that the plan is too risky.,Hầu hết chuyên gia đồng tình rằng kế hoạch quá rủi ro.,8.0+,8.0,9.0,opinion,true
+w4986,crystallise,,verb,làm rõ thành hình,Writing an outline helps you crystallise your ideas.,Viết dàn ý giúp bạn làm rõ ý tưởng của mình.,8.0+,8.0,9.0,opinion,true
 w4987,destabilise,,verb,làm mất ổn định,Rising food prices could destabilise the region.,Giá thực phẩm tăng có thể làm mất ổn định khu vực.,7.5,7.5,7.5,opinion,true
 w4988,diffuse,,verb,lan tỏa,New ideas diffuse quickly through social networks.,Ý tưởng mới lan tỏa nhanh qua mạng xã hội.,7.5,7.5,7.5,opinion,true
 w4989,equate,,verb,đánh đồng,Don't equate wealth with happiness.,Đừng đánh đồng sự giàu có với hạnh phúc.,7.5,7.5,7.5,opinion,true
 w4990,foreground,,verb,làm nổi bật,The film foregrounds the voices of women.,Bộ phim làm nổi bật tiếng nói của phụ nữ.,7.5,7.5,7.5,opinion,true
 w4991,hypothesise,,verb,đưa ra giả thuyết,We hypothesised that sleep improves memory.,Chúng tôi đưa ra giả thuyết rằng giấc ngủ cải thiện trí nhớ.,7.5,7.5,7.5,opinion,true
-w4992,impinge,,verb,ảnh hưởng đến,Noise from the airport impinges on residents' sleep.,Tiếng ồn từ sân bay ảnh hưởng đến giấc ngủ của cư dân.,7.5,7.5,7.5,opinion,true
+w4992,impinge,,verb,ảnh hưởng đến,Noise from the airport impinges on residents' sleep.,Tiếng ồn từ sân bay ảnh hưởng đến giấc ngủ của cư dân.,8.0+,8.0,9.0,opinion,true
 w4993,initiate,,verb,khởi xướng,The council initiated a tree-planting scheme.,Hội đồng đã khởi xướng một chương trình trồng cây.,7.5,7.5,7.5,opinion,true
-w4994,permeate,,verb,thấm khắp,A sense of fear permeated the town.,Cảm giác sợ hãi bao trùm khắp thị trấn.,7.5,7.5,7.5,opinion,true
-w4995,predominate,,verb,chiếm ưu thế,Women predominate in the nursing profession.,Phụ nữ chiếm ưu thế trong nghề điều dưỡng.,7.5,7.5,7.5,opinion,true
+w4994,permeate,,verb,thấm khắp,A sense of fear permeated the town.,Cảm giác sợ hãi bao trùm khắp thị trấn.,8.0+,8.0,9.0,opinion,true
+w4995,predominate,,verb,chiếm ưu thế,Women predominate in the nursing profession.,Phụ nữ chiếm ưu thế trong nghề điều dưỡng.,8.0+,8.0,9.0,opinion,true
 w4996,presume,,verb,cho rằng,I presume the meeting will start on time.,Tôi cho rằng cuộc họp sẽ bắt đầu đúng giờ.,7.5,7.5,7.5,opinion,true
 w4997,reshape,,verb,định hình lại,Technology will reshape the job market.,Công nghệ sẽ định hình lại thị trường việc làm.,7.5,7.5,7.5,opinion,true
 w4998,resonate,,verb,gây đồng cảm,Her story resonated with many young mothers.,Câu chuyện của cô ấy gây đồng cảm với nhiều bà mẹ trẻ.,7.5,7.5,7.5,opinion,true
@@ -5002,111 +5002,111 @@ w5000,underscore,,verb,nhấn mạnh,The accident underscores the need for bette
 w5001,unfold,,verb,diễn ra,We watched the events unfold on television.,Chúng tôi theo dõi các sự kiện diễn ra trên truyền hình.,7.5,7.5,7.5,opinion,true
 w5002,apprehensive,,adjective,lo lắng dự cảm,She felt apprehensive about starting her new job.,Cô ấy cảm thấy lo lắng khi bắt đầu công việc mới.,7.5,7.5,7.5,emotion,true
 w5003,disillusioned,,adjective,vỡ mộng,Many voters are disillusioned with politics.,Nhiều cử tri đã vỡ mộng với chính trị.,7.5,7.5,7.5,emotion,true
-w5004,disingenuous,,adjective,thiếu chân thành,It would be disingenuous to blame only the students.,Sẽ là thiếu chân thành nếu chỉ đổ lỗi cho học sinh.,7.5,7.5,7.5,emotion,true
-w5005,dispassionate,,adjective,không bị cảm xúc chi phối,A judge must take a dispassionate view of the case.,Thẩm phán phải có cái nhìn không bị cảm xúc chi phối về vụ án.,7.5,7.5,7.5,emotion,true
-w5006,facetious,,adjective,đùa cợt không đúng lúc,His facetious remarks upset the grieving family.,Những lời đùa không đúng lúc của anh ta làm gia đình đang đau buồn phật lòng.,7.5,7.5,7.5,emotion,true
-w5007,forthright,,adjective,thẳng thắn,She is known for her forthright opinions.,Cô ấy nổi tiếng với những ý kiến thẳng thắn.,7.5,7.5,7.5,emotion,true
+w5004,disingenuous,,adjective,thiếu chân thành,It would be disingenuous to blame only the students.,Sẽ là thiếu chân thành nếu chỉ đổ lỗi cho học sinh.,8.0+,8.0,9.0,emotion,true
+w5005,dispassionate,,adjective,không bị cảm xúc chi phối,A judge must take a dispassionate view of the case.,Thẩm phán phải có cái nhìn không bị cảm xúc chi phối về vụ án.,8.0+,8.0,9.0,emotion,true
+w5006,facetious,,adjective,đùa cợt không đúng lúc,His facetious remarks upset the grieving family.,Những lời đùa không đúng lúc của anh ta làm gia đình đang đau buồn phật lòng.,8.0+,8.0,9.0,emotion,true
+w5007,forthright,,adjective,thẳng thắn,She is known for her forthright opinions.,Cô ấy nổi tiếng với những ý kiến thẳng thắn.,8.0+,8.0,9.0,emotion,true
 w5008,inconspicuous,,adjective,khó nhận thấy,The security cameras are small and inconspicuous.,Các camera an ninh nhỏ và khó nhận thấy.,7.5,7.5,7.5,emotion,true
-w5009,inscrutable,,adjective,khó hiểu hoặc khó đoán,His face remained inscrutable during the meeting.,Gương mặt anh ta vẫn khó đoán suốt cuộc họp.,7.5,7.5,7.5,emotion,true
-w5010,nonchalant,,adjective,thản nhiên,He seemed nonchalant about the exam results.,Anh ấy có vẻ thản nhiên về kết quả thi.,7.5,7.5,7.5,emotion,true
-w5011,obdurate,,adjective,cứng đầu không chịu thay đổi,The obdurate manager refused to change the policy.,Người quản lý cứng đầu từ chối thay đổi chính sách.,7.5,7.5,7.5,emotion,true
-w5012,obstinate,,adjective,bướng bỉnh,The obstinate child would not eat his vegetables.,Đứa trẻ bướng bỉnh không chịu ăn rau.,7.5,7.5,7.5,emotion,true
-w5013,reticent,,adjective,ít nói dè dặt,She was reticent about her private life.,Cô ấy dè dặt khi nói về đời tư.,7.5,7.5,7.5,emotion,true
+w5009,inscrutable,,adjective,khó hiểu hoặc khó đoán,His face remained inscrutable during the meeting.,Gương mặt anh ta vẫn khó đoán suốt cuộc họp.,8.0+,8.0,9.0,emotion,true
+w5010,nonchalant,,adjective,thản nhiên,He seemed nonchalant about the exam results.,Anh ấy có vẻ thản nhiên về kết quả thi.,8.0+,8.0,9.0,emotion,true
+w5011,obdurate,,adjective,cứng đầu không chịu thay đổi,The obdurate manager refused to change the policy.,Người quản lý cứng đầu từ chối thay đổi chính sách.,8.0+,8.0,9.0,emotion,true
+w5012,obstinate,,adjective,bướng bỉnh,The obstinate child would not eat his vegetables.,Đứa trẻ bướng bỉnh không chịu ăn rau.,8.0+,8.0,9.0,emotion,true
+w5013,reticent,,adjective,ít nói dè dặt,She was reticent about her private life.,Cô ấy dè dặt khi nói về đời tư.,8.0+,8.0,9.0,emotion,true
 w5014,self-assured,,adjective,tự tin,"He gave a calm, self-assured presentation.",Anh ấy đã có một bài thuyết trình bình tĩnh và tự tin.,7.5,7.5,7.5,emotion,true
 w5015,self-conscious,,adjective,ngượng ngùng tự ý thức,Teenagers often feel self-conscious about their appearance.,Thanh thiếu niên thường ngượng ngùng về ngoại hình của mình.,7.5,7.5,7.5,emotion,true
-w5016,self-deprecating,,adjective,tự giễu bản thân,His self-deprecating humour made everyone laugh.,Lối hài hước tự giễu của anh ấy khiến mọi người bật cười.,7.5,7.5,7.5,emotion,true
-w5017,self-effacing,,adjective,khiêm nhường không phô trương,"Despite her fame, she remained self-effacing.","Dù nổi tiếng, cô ấy vẫn khiêm nhường.",7.5,7.5,7.5,emotion,true
-w5018,taciturn,,adjective,kiệm lời,My taciturn grandfather rarely spoke at dinner.,Ông tôi kiệm lời nên hiếm khi nói trong bữa tối.,7.5,7.5,7.5,emotion,true
-w5019,unassuming,,adjective,khiêm tốn,"Despite his success, he is a modest and unassuming man.","Dù thành công, ông ấy vẫn là người giản dị và khiêm tốn.",7.5,7.5,7.5,emotion,true
-w5020,unflappable,,adjective,bình tĩnh trước áp lực,A good pilot must be unflappable in an emergency.,Một phi công giỏi phải bình tĩnh trong tình huống khẩn cấp.,7.5,7.5,7.5,emotion,true
-w5021,vindictive,,adjective,hay thù dai,Her vindictive ex-partner spread rumours about her.,Người yêu cũ hay thù dai của cô ấy đã lan truyền tin đồn về cô.,7.5,7.5,7.5,emotion,true
+w5016,self-deprecating,,adjective,tự giễu bản thân,His self-deprecating humour made everyone laugh.,Lối hài hước tự giễu của anh ấy khiến mọi người bật cười.,8.0+,8.0,9.0,emotion,true
+w5017,self-effacing,,adjective,khiêm nhường không phô trương,"Despite her fame, she remained self-effacing.","Dù nổi tiếng, cô ấy vẫn khiêm nhường.",8.0+,8.0,9.0,emotion,true
+w5018,taciturn,,adjective,kiệm lời,My taciturn grandfather rarely spoke at dinner.,Ông tôi kiệm lời nên hiếm khi nói trong bữa tối.,8.0+,8.0,9.0,emotion,true
+w5019,unassuming,,adjective,khiêm tốn,"Despite his success, he is a modest and unassuming man.","Dù thành công, ông ấy vẫn là người giản dị và khiêm tốn.",8.0+,8.0,9.0,emotion,true
+w5020,unflappable,,adjective,bình tĩnh trước áp lực,A good pilot must be unflappable in an emergency.,Một phi công giỏi phải bình tĩnh trong tình huống khẩn cấp.,8.0+,8.0,9.0,emotion,true
+w5021,vindictive,,adjective,hay thù dai,Her vindictive ex-partner spread rumours about her.,Người yêu cũ hay thù dai của cô ấy đã lan truyền tin đồn về cô.,8.0+,8.0,9.0,emotion,true
 w5022,wary,,adjective,thận trọng đề phòng,Be wary of emails asking for your password.,Hãy cảnh giác với những email yêu cầu mật khẩu của bạn.,7.5,7.5,7.5,emotion,true
 w5023,emergent,,adjective,tự xuất hiện từ tương tác phức tạp,Traffic jams are an emergent result of many drivers' choices.,Ùn tắc giao thông là kết quả tự phát sinh từ lựa chọn của nhiều tài xế.,7.5,7.5,7.5,science,true
 w5024,explainable,,adjective,có thể giải thích được,Decisions about loans should be explainable to customers.,Quyết định cho vay nên có thể giải thích được cho khách hàng.,7.5,7.5,7.5,science,true
 w5025,fail-safe,,adjective,có cơ chế an toàn khi hỏng,The lift has a fail-safe brake.,Thang máy có phanh an toàn tự động khi gặp sự cố.,7.5,7.5,7.5,science,true
-w5026,fault-tolerant,,adjective,có khả năng chịu lỗi,Banks need fault-tolerant computer systems.,Ngân hàng cần hệ thống máy tính có khả năng chịu lỗi.,7.5,7.5,7.5,science,true
+w5026,fault-tolerant,,adjective,có khả năng chịu lỗi,Banks need fault-tolerant computer systems.,Ngân hàng cần hệ thống máy tính có khả năng chịu lỗi.,8.0+,8.0,9.0,science,true
 w5027,future-proof,,adjective,có khả năng đáp ứng nhu cầu tương lai,The new building is designed to be future-proof.,Tòa nhà mới được thiết kế để đáp ứng nhu cầu tương lai.,7.5,7.5,7.5,science,true
-w5028,hardware-agnostic,,adjective,không phụ thuộc vào phần cứng,The software is hardware-agnostic and runs on any device.,Phần mềm không phụ thuộc phần cứng và chạy được trên mọi thiết bị.,7.5,7.5,7.5,science,true
-w5029,high-throughput,,adjective,có thông lượng cao,The lab uses high-throughput testing to screen thousands of samples.,Phòng thí nghiệm dùng xét nghiệm thông lượng cao để sàng lọc hàng nghìn mẫu.,7.5,7.5,7.5,science,true
+w5028,hardware-agnostic,,adjective,không phụ thuộc vào phần cứng,The software is hardware-agnostic and runs on any device.,Phần mềm không phụ thuộc phần cứng và chạy được trên mọi thiết bị.,8.0+,8.0,9.0,science,true
+w5029,high-throughput,,adjective,có thông lượng cao,The lab uses high-throughput testing to screen thousands of samples.,Phòng thí nghiệm dùng xét nghiệm thông lượng cao để sàng lọc hàng nghìn mẫu.,8.0+,8.0,9.0,science,true
 w5030,interpretable,,adjective,có thể diễn giải được,Doctors prefer AI models that are interpretable.,Bác sĩ thích các mô hình AI có thể diễn giải được.,7.5,7.5,7.5,science,true
 w5031,low-latency,,adjective,có độ trễ thấp,Online games need a low-latency connection.,Trò chơi trực tuyến cần kết nối có độ trễ thấp.,7.5,7.5,7.5,science,true
 w5032,non-linear,,adjective,phi tuyến,The relationship between stress and performance is non-linear.,Mối quan hệ giữa căng thẳng và hiệu suất là phi tuyến.,7.5,7.5,7.5,science,true
 w5033,self-learning,,adjective,tự học,Self-learning systems improve as they collect more data.,Hệ thống tự học tiến bộ khi thu thập thêm dữ liệu.,7.5,7.5,7.5,science,true
 w5034,self-regulating,,adjective,tự điều chỉnh,A healthy forest is a self-regulating ecosystem.,Một khu rừng khỏe mạnh là hệ sinh thái tự điều chỉnh.,7.5,7.5,7.5,science,true
-w5035,synchronous,,adjective,đồng bộ,The course uses synchronous online classes.,Khóa học sử dụng các lớp trực tuyến đồng bộ.,7.5,7.5,7.5,science,true
+w5035,synchronous,,adjective,đồng bộ,The course uses synchronous online classes.,Khóa học sử dụng các lớp trực tuyến đồng bộ.,8.0+,8.0,9.0,science,true
 w5036,capital-intensive,,adjective,thâm dụng vốn,Car manufacturing is a capital-intensive industry.,Sản xuất ô tô là ngành thâm dụng vốn.,7.5,7.5,7.5,economy,true
 w5037,consumer-driven,,adjective,do người tiêu dùng dẫn dắt,The economy has become more consumer-driven.,Nền kinh tế đã trở nên do người tiêu dùng dẫn dắt nhiều hơn.,7.5,7.5,7.5,economy,true
-w5038,contractionary,,adjective,có tính thắt chặt,Contractionary policy can reduce inflation.,Chính sách thắt chặt có thể làm giảm lạm phát.,7.5,7.5,7.5,economy,true
-w5039,countercyclical,,adjective,ngược chu kỳ kinh tế,Countercyclical spending supports the economy during recessions.,Chi tiêu ngược chu kỳ hỗ trợ nền kinh tế trong thời kỳ suy thoái.,7.5,7.5,7.5,economy,true
+w5038,contractionary,,adjective,có tính thắt chặt,Contractionary policy can reduce inflation.,Chính sách thắt chặt có thể làm giảm lạm phát.,8.0+,8.0,9.0,economy,true
+w5039,countercyclical,,adjective,ngược chu kỳ kinh tế,Countercyclical spending supports the economy during recessions.,Chi tiêu ngược chu kỳ hỗ trợ nền kinh tế trong thời kỳ suy thoái.,8.0+,8.0,9.0,economy,true
 w5040,data-driven,,adjective,dựa trên dữ liệu,The company makes data-driven decisions.,Công ty đưa ra quyết định dựa trên dữ liệu.,7.5,7.5,7.5,economy,true
 w5041,deflationary,,adjective,gây giảm phát,Falling prices can have a deflationary effect.,Giá giảm có thể gây ra tác động giảm phát.,7.5,7.5,7.5,economy,true
 w5042,evidence-based,,adjective,dựa trên bằng chứng,Doctors should follow evidence-based guidelines.,Bác sĩ nên tuân theo hướng dẫn dựa trên bằng chứng.,7.5,7.5,7.5,economy,true
 w5043,expansionary,,adjective,có tính mở rộng,Expansionary policy aims to create jobs.,Chính sách mở rộng nhằm tạo ra việc làm.,7.5,7.5,7.5,economy,true
 w5044,indebted,,adjective,mắc nợ,Many students leave university heavily indebted.,Nhiều sinh viên ra trường với khoản nợ nặng nề.,7.5,7.5,7.5,economy,true
-w5045,insolvent,,adjective,mất khả năng thanh toán,The company became insolvent after losing its biggest client.,Công ty mất khả năng thanh toán sau khi mất khách hàng lớn nhất.,7.5,7.5,7.5,economy,true
-w5046,liquidity-constrained,,adjective,bị giới hạn bởi thanh khoản,Liquidity-constrained households cut spending first.,Các hộ gia đình bị giới hạn thanh khoản cắt giảm chi tiêu trước tiên.,7.5,7.5,7.5,economy,true
-w5047,monopolistic,,adjective,mang tính độc quyền,Regulators fined the firm for monopolistic practices.,Cơ quan quản lý phạt công ty vì hành vi độc quyền.,7.5,7.5,7.5,economy,true
-w5048,oligopolistic,,adjective,thuộc thị trường ít người bán,The airline industry is highly oligopolistic.,Ngành hàng không có tính độc quyền nhóm rất cao.,7.5,7.5,7.5,economy,true
-w5049,overleveraged,,adjective,sử dụng đòn bẩy quá mức,Overleveraged banks were hit hardest by the crisis.,Các ngân hàng sử dụng đòn bẩy quá mức bị ảnh hưởng nặng nhất trong khủng hoảng.,7.5,7.5,7.5,economy,true
+w5045,insolvent,,adjective,mất khả năng thanh toán,The company became insolvent after losing its biggest client.,Công ty mất khả năng thanh toán sau khi mất khách hàng lớn nhất.,8.0+,8.0,9.0,economy,true
+w5046,liquidity-constrained,,adjective,bị giới hạn bởi thanh khoản,Liquidity-constrained households cut spending first.,Các hộ gia đình bị giới hạn thanh khoản cắt giảm chi tiêu trước tiên.,8.0+,8.0,9.0,economy,true
+w5047,monopolistic,,adjective,mang tính độc quyền,Regulators fined the firm for monopolistic practices.,Cơ quan quản lý phạt công ty vì hành vi độc quyền.,8.0+,8.0,9.0,economy,true
+w5048,oligopolistic,,adjective,thuộc thị trường ít người bán,The airline industry is highly oligopolistic.,Ngành hàng không có tính độc quyền nhóm rất cao.,8.0+,8.0,9.0,economy,true
+w5049,overleveraged,,adjective,sử dụng đòn bẩy quá mức,Overleveraged banks were hit hardest by the crisis.,Các ngân hàng sử dụng đòn bẩy quá mức bị ảnh hưởng nặng nhất trong khủng hoảng.,8.0+,8.0,9.0,economy,true
 w5050,overvalued,,adjective,được định giá quá cao,Some analysts think tech shares are overvalued.,Một số nhà phân tích cho rằng cổ phiếu công nghệ đang bị định giá quá cao.,7.5,7.5,7.5,economy,true
 w5051,price-sensitive,,adjective,nhạy cảm với giá,Students are very price-sensitive shoppers.,Sinh viên là những người mua sắm rất nhạy cảm với giá.,7.5,7.5,7.5,economy,true
-w5052,redistributive,,adjective,phân phối lại,Redistributive taxes can reduce inequality.,Thuế phân phối lại có thể làm giảm bất bình đẳng.,7.5,7.5,7.5,economy,true
+w5052,redistributive,,adjective,phân phối lại,Redistributive taxes can reduce inequality.,Thuế phân phối lại có thể làm giảm bất bình đẳng.,8.0+,8.0,9.0,economy,true
 w5053,regressive,,adjective,có tính lũy thoái,A sales tax is regressive because poorer people pay a larger share.,Thuế bán hàng có tính lũy thoái vì người nghèo phải trả phần lớn hơn.,7.5,7.5,7.5,economy,true
-w5054,rent-seeking,,adjective,trục lợi từ đặc quyền,Critics accused the firm of rent-seeking behaviour.,Giới phê bình cáo buộc công ty có hành vi trục lợi từ đặc quyền.,7.5,7.5,7.5,economy,true
+w5054,rent-seeking,,adjective,trục lợi từ đặc quyền,Critics accused the firm of rent-seeking behaviour.,Giới phê bình cáo buộc công ty có hành vi trục lợi từ đặc quyền.,8.0+,8.0,9.0,economy,true
 w5055,resource-intensive,,adjective,tiêu tốn nhiều tài nguyên,Beef production is very resource-intensive.,Sản xuất thịt bò tiêu tốn rất nhiều tài nguyên.,7.5,7.5,7.5,economy,true
 w5056,risk-averse,,adjective,ngại rủi ro,Older investors tend to be more risk-averse.,Nhà đầu tư lớn tuổi thường ngại rủi ro hơn.,7.5,7.5,7.5,economy,true
 w5057,risk-tolerant,,adjective,chấp nhận rủi ro,Young entrepreneurs are often more risk-tolerant.,Các doanh nhân trẻ thường chấp nhận rủi ro nhiều hơn.,7.5,7.5,7.5,economy,true
 w5058,underrepresented,,adjective,thiếu đại diện,Women are underrepresented in engineering.,Phụ nữ thiếu đại diện trong ngành kỹ thuật.,7.5,7.5,7.5,economy,true
 w5059,underutilised,,adjective,chưa được sử dụng hết,Many school buildings are underutilised at weekends.,Nhiều tòa nhà trường học chưa được sử dụng hết vào cuối tuần.,7.5,7.5,7.5,economy,true
 w5060,undervalued,,adjective,được định giá quá thấp,Care work is often undervalued by society.,Công việc chăm sóc thường bị xã hội đánh giá thấp.,7.5,7.5,7.5,economy,true
-w5061,bioaccumulative,,adjective,có tính tích lũy sinh học,Some pesticides are bioaccumulative and harm birds.,Một số thuốc trừ sâu có tính tích lũy sinh học và gây hại cho chim.,7.5,7.5,7.5,environment,true
+w5061,bioaccumulative,,adjective,có tính tích lũy sinh học,Some pesticides are bioaccumulative and harm birds.,Một số thuốc trừ sâu có tính tích lũy sinh học và gây hại cho chim.,8.0+,8.0,9.0,environment,true
 w5062,carbon-neutral,,adjective,trung hòa carbon,The company aims to be carbon-neutral by 2030.,Công ty đặt mục tiêu trung hòa carbon vào năm 2030.,7.5,7.5,7.5,environment,true
 w5063,carcinogenic,,adjective,gây ung thư,Tobacco smoke contains carcinogenic chemicals.,Khói thuốc lá chứa các hóa chất gây ung thư.,7.5,7.5,7.5,environment,true
 w5064,climate-resilient,,adjective,chống chịu khí hậu tốt,Coastal cities must become more climate-resilient.,Các thành phố ven biển phải trở nên chống chịu khí hậu tốt hơn.,7.5,7.5,7.5,environment,true
-w5065,comorbid,,adjective,đồng mắc bệnh,Depression is often comorbid with anxiety.,Trầm cảm thường đồng mắc với rối loạn lo âu.,7.5,7.5,7.5,environment,true
-w5066,ecosystemic,,adjective,thuộc hệ sinh thái,Climate change has ecosystemic effects across the region.,Biến đổi khí hậu gây ra tác động ở cấp hệ sinh thái trên toàn khu vực.,7.5,7.5,7.5,environment,true
+w5065,comorbid,,adjective,đồng mắc bệnh,Depression is often comorbid with anxiety.,Trầm cảm thường đồng mắc với rối loạn lo âu.,8.0+,8.0,9.0,environment,true
+w5066,ecosystemic,,adjective,thuộc hệ sinh thái,Climate change has ecosystemic effects across the region.,Biến đổi khí hậu gây ra tác động ở cấp hệ sinh thái trên toàn khu vực.,8.0+,8.0,9.0,environment,true
 w5067,energy-intensive,,adjective,tiêu tốn nhiều năng lượng,Steel production is extremely energy-intensive.,Sản xuất thép tiêu tốn cực kỳ nhiều năng lượng.,7.5,7.5,7.5,environment,true
-w5068,eutrophic,,adjective,giàu dinh dưỡng quá mức,Fertiliser runoff has made the lake eutrophic.,Phân bón trôi xuống đã khiến hồ nước giàu dinh dưỡng quá mức.,7.5,7.5,7.5,environment,true
-w5069,neurodegenerative,,adjective,thoái hóa thần kinh,Alzheimer's is a neurodegenerative disease.,Alzheimer là một bệnh thoái hóa thần kinh.,7.5,7.5,7.5,environment,true
+w5068,eutrophic,,adjective,giàu dinh dưỡng quá mức,Fertiliser runoff has made the lake eutrophic.,Phân bón trôi xuống đã khiến hồ nước giàu dinh dưỡng quá mức.,8.0+,8.0,9.0,environment,true
+w5069,neurodegenerative,,adjective,thoái hóa thần kinh,Alzheimer's is a neurodegenerative disease.,Alzheimer là một bệnh thoái hóa thần kinh.,8.0+,8.0,9.0,environment,true
 w5070,pathogenic,,adjective,gây bệnh,Some bacteria in the water are pathogenic.,Một số vi khuẩn trong nước có khả năng gây bệnh.,7.5,7.5,7.5,environment,true
-w5071,psychosomatic,,adjective,có yếu tố tâm lý gây triệu chứng thể chất,Her headaches may be psychosomatic.,Chứng đau đầu của cô ấy có thể do yếu tố tâm lý gây ra.,7.5,7.5,7.5,environment,true
+w5071,psychosomatic,,adjective,có yếu tố tâm lý gây triệu chứng thể chất,Her headaches may be psychosomatic.,Chứng đau đầu của cô ấy có thể do yếu tố tâm lý gây ra.,8.0+,8.0,9.0,environment,true
 w5072,self-sustaining,,adjective,có khả năng tự duy trì,The village wants to build a self-sustaining local economy.,Ngôi làng muốn xây dựng một nền kinh tế địa phương có khả năng tự duy trì.,7.5,7.5,7.5,environment,true
-w5073,anomalous,,adjective,bất thường,The scientists noticed an anomalous result in the data.,Các nhà khoa học nhận thấy một kết quả bất thường trong dữ liệu.,7.5,7.5,7.5,abstract,true
-w5074,commensurate,,adjective,tương xứng,Pay should be commensurate with experience.,Lương nên tương xứng với kinh nghiệm.,7.5,7.5,7.5,abstract,true
-w5075,contingent,,adjective,phụ thuộc điều kiện,The job offer is contingent on a health check.,Lời mời làm việc còn phụ thuộc vào kết quả kiểm tra sức khỏe.,7.5,7.5,7.5,abstract,true
-w5076,deleterious,,adjective,có hại nghiêm trọng,Lack of sleep has deleterious effects on health.,Thiếu ngủ có tác hại nghiêm trọng đến sức khỏe.,7.5,7.5,7.5,abstract,true
-w5077,incontrovertible,,adjective,không thể tranh cãi,The evidence against him was incontrovertible.,Bằng chứng chống lại anh ta là không thể tranh cãi.,7.5,7.5,7.5,abstract,true
-w5078,indeterminate,,adjective,không xác định,The project has been delayed for an indeterminate period.,Dự án bị trì hoãn trong một khoảng thời gian không xác định.,7.5,7.5,7.5,abstract,true
-w5079,infinitesimal,,adjective,cực kỳ nhỏ,The risk of harm from the vaccine is infinitesimal.,Nguy cơ gây hại từ vắc-xin là cực kỳ nhỏ.,7.5,7.5,7.5,abstract,true
-w5080,manifold,,adjective,nhiều loại,The benefits of exercise are manifold.,Lợi ích của việc tập thể dục rất nhiều.,7.5,7.5,7.5,abstract,true
-w5081,multifarious,,adjective,đa dạng phức tạp,The city faces multifarious problems.,Thành phố đối mặt với nhiều vấn đề đa dạng và phức tạp.,7.5,7.5,7.5,abstract,true
-w5082,nascent,,adjective,mới hình thành,The country's nascent film industry is growing fast.,Ngành điện ảnh mới hình thành của quốc gia đó đang phát triển nhanh.,7.5,7.5,7.5,abstract,true
-w5083,pernicious,,adjective,có hại ngấm ngầm,Corruption has a pernicious effect on public trust.,Tham nhũng gây tác hại ngấm ngầm đến niềm tin công chúng.,7.5,7.5,7.5,abstract,true
+w5073,anomalous,,adjective,bất thường,The scientists noticed an anomalous result in the data.,Các nhà khoa học nhận thấy một kết quả bất thường trong dữ liệu.,8.0+,8.0,9.0,abstract,true
+w5074,commensurate,,adjective,tương xứng,Pay should be commensurate with experience.,Lương nên tương xứng với kinh nghiệm.,8.0+,8.0,9.0,abstract,true
+w5075,contingent,,adjective,phụ thuộc điều kiện,The job offer is contingent on a health check.,Lời mời làm việc còn phụ thuộc vào kết quả kiểm tra sức khỏe.,8.0+,8.0,9.0,abstract,true
+w5076,deleterious,,adjective,có hại nghiêm trọng,Lack of sleep has deleterious effects on health.,Thiếu ngủ có tác hại nghiêm trọng đến sức khỏe.,8.0+,8.0,9.0,abstract,true
+w5077,incontrovertible,,adjective,không thể tranh cãi,The evidence against him was incontrovertible.,Bằng chứng chống lại anh ta là không thể tranh cãi.,8.0+,8.0,9.0,abstract,true
+w5078,indeterminate,,adjective,không xác định,The project has been delayed for an indeterminate period.,Dự án bị trì hoãn trong một khoảng thời gian không xác định.,8.0+,8.0,9.0,abstract,true
+w5079,infinitesimal,,adjective,cực kỳ nhỏ,The risk of harm from the vaccine is infinitesimal.,Nguy cơ gây hại từ vắc-xin là cực kỳ nhỏ.,8.0+,8.0,9.0,abstract,true
+w5080,manifold,,adjective,nhiều loại,The benefits of exercise are manifold.,Lợi ích của việc tập thể dục rất nhiều.,8.0+,8.0,9.0,abstract,true
+w5081,multifarious,,adjective,đa dạng phức tạp,The city faces multifarious problems.,Thành phố đối mặt với nhiều vấn đề đa dạng và phức tạp.,8.0+,8.0,9.0,abstract,true
+w5082,nascent,,adjective,mới hình thành,The country's nascent film industry is growing fast.,Ngành điện ảnh mới hình thành của quốc gia đó đang phát triển nhanh.,8.0+,8.0,9.0,abstract,true
+w5083,pernicious,,adjective,có hại ngấm ngầm,Corruption has a pernicious effect on public trust.,Tham nhũng gây tác hại ngấm ngầm đến niềm tin công chúng.,8.0+,8.0,9.0,abstract,true
 w5084,sporadic,,adjective,rải rác không thường xuyên,There were sporadic outbreaks of violence.,Đã có những vụ bạo lực bùng phát rải rác.,7.5,7.5,7.5,abstract,true
 w5085,unambiguous,,adjective,không mơ hồ,The instructions must be clear and unambiguous.,Hướng dẫn phải rõ ràng và không mơ hồ.,7.5,7.5,7.5,abstract,true
-w5086,axiomatic,,adjective,được xem là hiển nhiên,It is axiomatic that good health matters more than money.,Sức khỏe quan trọng hơn tiền bạc là điều hiển nhiên.,7.5,7.5,7.5,academic,true
-w5087,confounding,,adjective,gây nhiễu,Income is a confounding factor in the study.,Thu nhập là một yếu tố gây nhiễu trong nghiên cứu.,7.5,7.5,7.5,academic,true
-w5088,contestable,,adjective,có thể bị phản bác,The claim that video games cause violence is highly contestable.,Tuyên bố rằng trò chơi điện tử gây bạo lực rất dễ bị phản bác.,7.5,7.5,7.5,academic,true
-w5089,counterfactual,,adjective,giả định trái thực tế,Historians sometimes ask counterfactual questions about the war.,Các nhà sử học đôi khi đặt ra những câu hỏi giả định trái thực tế về cuộc chiến.,7.5,7.5,7.5,academic,true
-w5090,deterministic,,adjective,có tính tất định,A deterministic model always gives the same output for the same input.,Mô hình tất định luôn cho cùng một kết quả với cùng một đầu vào.,7.5,7.5,7.5,academic,true
-w5091,epistemic,,adjective,thuộc nhận thức luận,Philosophers discuss epistemic questions about how we know things.,Các triết gia thảo luận những câu hỏi nhận thức luận về cách chúng ta biết mọi thứ.,7.5,7.5,7.5,academic,true
-w5092,equivocal,,adjective,không rõ ràng hoặc nước đôi,The minister gave an equivocal answer.,Bộ trưởng đưa ra một câu trả lời nước đôi.,7.5,7.5,7.5,academic,true
-w5093,falsifiable,,adjective,có thể kiểm chứng để bác bỏ,A good scientific hypothesis must be falsifiable.,Một giả thuyết khoa học tốt phải có thể kiểm chứng để bác bỏ.,7.5,7.5,7.5,academic,true
+w5086,axiomatic,,adjective,được xem là hiển nhiên,It is axiomatic that good health matters more than money.,Sức khỏe quan trọng hơn tiền bạc là điều hiển nhiên.,8.0+,8.0,9.0,academic,true
+w5087,confounding,,adjective,gây nhiễu,Income is a confounding factor in the study.,Thu nhập là một yếu tố gây nhiễu trong nghiên cứu.,8.0+,8.0,9.0,academic,true
+w5088,contestable,,adjective,có thể bị phản bác,The claim that video games cause violence is highly contestable.,Tuyên bố rằng trò chơi điện tử gây bạo lực rất dễ bị phản bác.,8.0+,8.0,9.0,academic,true
+w5089,counterfactual,,adjective,giả định trái thực tế,Historians sometimes ask counterfactual questions about the war.,Các nhà sử học đôi khi đặt ra những câu hỏi giả định trái thực tế về cuộc chiến.,8.0+,8.0,9.0,academic,true
+w5090,deterministic,,adjective,có tính tất định,A deterministic model always gives the same output for the same input.,Mô hình tất định luôn cho cùng một kết quả với cùng một đầu vào.,8.0+,8.0,9.0,academic,true
+w5091,epistemic,,adjective,thuộc nhận thức luận,Philosophers discuss epistemic questions about how we know things.,Các triết gia thảo luận những câu hỏi nhận thức luận về cách chúng ta biết mọi thứ.,8.0+,8.0,9.0,academic,true
+w5092,equivocal,,adjective,không rõ ràng hoặc nước đôi,The minister gave an equivocal answer.,Bộ trưởng đưa ra một câu trả lời nước đôi.,8.0+,8.0,9.0,academic,true
+w5093,falsifiable,,adjective,có thể kiểm chứng để bác bỏ,A good scientific hypothesis must be falsifiable.,Một giả thuyết khoa học tốt phải có thể kiểm chứng để bác bỏ.,8.0+,8.0,9.0,academic,true
 w5094,generalisable,,adjective,có thể khái quát,The results may not be generalisable to other countries.,Kết quả có thể không khái quát được cho các quốc gia khác.,7.5,7.5,7.5,academic,true
-w5095,idiosyncratic,,adjective,mang nét riêng khác thường,He has an idiosyncratic way of writing.,Anh ấy có cách viết mang nét riêng khác thường.,7.5,7.5,7.5,academic,true
+w5095,idiosyncratic,,adjective,mang nét riêng khác thường,He has an idiosyncratic way of writing.,Anh ấy có cách viết mang nét riêng khác thường.,8.0+,8.0,9.0,academic,true
 w5096,multifaceted,,adjective,có nhiều khía cạnh,Poverty is a multifaceted problem.,Nghèo đói là một vấn đề có nhiều khía cạnh.,7.5,7.5,7.5,academic,true
-w5097,ontological,,adjective,thuộc bản thể luận,The lecture raised ontological questions about the nature of reality.,Bài giảng đặt ra những câu hỏi bản thể luận về bản chất của thực tại.,7.5,7.5,7.5,academic,true
+w5097,ontological,,adjective,thuộc bản thể luận,The lecture raised ontological questions about the nature of reality.,Bài giảng đặt ra những câu hỏi bản thể luận về bản chất của thực tại.,8.0+,8.0,9.0,academic,true
 w5098,overarching,,adjective,bao trùm,The overarching aim of the policy is to reduce poverty.,Mục tiêu bao trùm của chính sách là giảm nghèo.,7.5,7.5,7.5,academic,true
-w5099,parsimonious,,adjective,tiết kiệm giả định,Scientists prefer the most parsimonious explanation.,Các nhà khoa học ưa thích lời giải thích dùng ít giả định nhất.,7.5,7.5,7.5,academic,true
+w5099,parsimonious,,adjective,tiết kiệm giả định,Scientists prefer the most parsimonious explanation.,Các nhà khoa học ưa thích lời giải thích dùng ít giả định nhất.,8.0+,8.0,9.0,academic,true
 w5100,provisional,,adjective,tạm thời,These figures are provisional and may change.,Những số liệu này là tạm thời và có thể thay đổi.,7.5,7.5,7.5,academic,true
-w5101,replicable,,adjective,có thể lặp lại,A good experiment should be replicable by other researchers.,Một thí nghiệm tốt phải có thể được các nhà nghiên cứu khác lặp lại.,7.5,7.5,7.5,academic,true
+w5101,replicable,,adjective,có thể lặp lại,A good experiment should be replicable by other researchers.,Một thí nghiệm tốt phải có thể được các nhà nghiên cứu khác lặp lại.,8.0+,8.0,9.0,academic,true
 w5102,reproducible,,adjective,có thể tái lập,The findings were reproducible in three different labs.,Kết quả có thể tái lập tại ba phòng thí nghiệm khác nhau.,7.5,7.5,7.5,academic,true
-w5103,stochastic,,adjective,có tính ngẫu nhiên,Stock prices follow a stochastic pattern.,Giá cổ phiếu biến động theo mô hình ngẫu nhiên.,7.5,7.5,7.5,academic,true
-w5104,transdisciplinary,,adjective,vượt ranh giới ngành,Climate research needs a transdisciplinary approach.,Nghiên cứu khí hậu cần một cách tiếp cận vượt ranh giới ngành.,7.5,7.5,7.5,academic,true
+w5103,stochastic,,adjective,có tính ngẫu nhiên,Stock prices follow a stochastic pattern.,Giá cổ phiếu biến động theo mô hình ngẫu nhiên.,8.0+,8.0,9.0,academic,true
+w5104,transdisciplinary,,adjective,vượt ranh giới ngành,Climate research needs a transdisciplinary approach.,Nghiên cứu khí hậu cần một cách tiếp cận vượt ranh giới ngành.,8.0+,8.0,9.0,academic,true
 w5105,unsubstantiated,,adjective,chưa được chứng minh,The rumours were completely unsubstantiated.,Những tin đồn hoàn toàn chưa được chứng minh.,7.5,7.5,7.5,academic,true
-w5106,untenable,,adjective,không thể bảo vệ được,His position became untenable after the scandal.,Vị trí của ông ấy trở nên không thể giữ được sau vụ bê bối.,7.5,7.5,7.5,academic,true
-w5107,ancillary,,adjective,phụ trợ,The hospital employs many ancillary staff such as cleaners.,Bệnh viện tuyển nhiều nhân viên phụ trợ như lao công.,7.5,7.5,7.5,abstract,true
-w5108,antithetical,,adjective,đối nghịch,Violence is antithetical to the values of the movement.,Bạo lực đối nghịch với các giá trị của phong trào.,7.5,7.5,7.5,abstract,true
+w5106,untenable,,adjective,không thể bảo vệ được,His position became untenable after the scandal.,Vị trí của ông ấy trở nên không thể giữ được sau vụ bê bối.,8.0+,8.0,9.0,academic,true
+w5107,ancillary,,adjective,phụ trợ,The hospital employs many ancillary staff such as cleaners.,Bệnh viện tuyển nhiều nhân viên phụ trợ như lao công.,8.0+,8.0,9.0,abstract,true
+w5108,antithetical,,adjective,đối nghịch,Violence is antithetical to the values of the movement.,Bạo lực đối nghịch với các giá trị của phong trào.,8.0+,8.0,9.0,abstract,true
 w5109,bilateral,,adjective,song phương,The two countries signed a bilateral trade agreement.,Hai nước đã ký một hiệp định thương mại song phương.,7.5,7.5,7.5,abstract,true
 w5110,boundless,,adjective,không có giới hạn,Children have boundless energy.,Trẻ em có nguồn năng lượng vô tận.,7.5,7.5,7.5,abstract,true
 w5111,complementary,,adjective,bổ trợ,The two treatments are complementary.,Hai phương pháp điều trị này bổ trợ cho nhau.,7.5,7.5,7.5,abstract,true
@@ -5115,62 +5115,62 @@ w5113,convergent,,adjective,hội tụ,Convergent evidence from several studies 
 w5114,decisive,,adjective,có tính quyết định,Education played a decisive role in the country's growth.,Giáo dục đóng vai trò quyết định trong sự phát triển của đất nước.,7.5,7.5,7.5,abstract,true
 w5115,divergent,,adjective,phân kỳ,The two experts hold divergent views on the issue.,Hai chuyên gia có quan điểm trái chiều về vấn đề.,7.5,7.5,7.5,abstract,true
 w5116,exhaustive,,adjective,toàn diện đầy đủ,The report includes an exhaustive list of sources.,Báo cáo có một danh sách nguồn đầy đủ toàn diện.,7.5,7.5,7.5,abstract,true
-w5117,inalienable,,adjective,không thể tước đoạt,Freedom of speech is an inalienable right.,Tự do ngôn luận là một quyền không thể tước đoạt.,7.5,7.5,7.5,abstract,true
-w5118,invariable,,adjective,không thay đổi,His morning routine is invariable.,Thói quen buổi sáng của anh ấy không bao giờ thay đổi.,7.5,7.5,7.5,abstract,true
-w5119,normative,,adjective,thuộc chuẩn tắc,Ethics deals with normative questions about right and wrong.,Đạo đức học bàn về những câu hỏi chuẩn tắc về đúng và sai.,7.5,7.5,7.5,abstract,true
-w5120,perennial,,adjective,kéo dài thường xuyên,Traffic is a perennial problem in Ho Chi Minh City.,Giao thông là vấn đề dai dẳng ở Thành phố Hồ Chí Minh.,7.5,7.5,7.5,abstract,true
-w5121,potent,,adjective,có tác động mạnh,Television is a potent tool for shaping opinions.,Truyền hình là công cụ có tác động mạnh trong việc định hình dư luận.,7.5,7.5,7.5,abstract,true
+w5117,inalienable,,adjective,không thể tước đoạt,Freedom of speech is an inalienable right.,Tự do ngôn luận là một quyền không thể tước đoạt.,8.0+,8.0,9.0,abstract,true
+w5118,invariable,,adjective,không thay đổi,His morning routine is invariable.,Thói quen buổi sáng của anh ấy không bao giờ thay đổi.,8.0+,8.0,9.0,abstract,true
+w5119,normative,,adjective,thuộc chuẩn tắc,Ethics deals with normative questions about right and wrong.,Đạo đức học bàn về những câu hỏi chuẩn tắc về đúng và sai.,8.0+,8.0,9.0,abstract,true
+w5120,perennial,,adjective,kéo dài thường xuyên,Traffic is a perennial problem in Ho Chi Minh City.,Giao thông là vấn đề dai dẳng ở Thành phố Hồ Chí Minh.,8.0+,8.0,9.0,abstract,true
+w5121,potent,,adjective,có tác động mạnh,Television is a potent tool for shaping opinions.,Truyền hình là công cụ có tác động mạnh trong việc định hình dư luận.,8.0+,8.0,9.0,abstract,true
 w5122,proportionate,,adjective,tương xứng,The punishment should be proportionate to the crime.,Hình phạt nên tương xứng với tội phạm.,7.5,7.5,7.5,abstract,true
 w5123,reciprocal,,adjective,có đi có lại,The two countries have a reciprocal visa agreement.,Hai nước có thỏa thuận thị thực có đi có lại.,7.5,7.5,7.5,abstract,true
 w5124,simultaneous,,adjective,đồng thời,The talk was given with simultaneous translation.,Bài nói chuyện được dịch đồng thời.,7.5,7.5,7.5,abstract,true
 w5125,substantive,,adjective,thực chất,The meeting produced no substantive changes.,Cuộc họp không tạo ra thay đổi thực chất nào.,7.5,7.5,7.5,abstract,true
-w5126,tenable,,adjective,có cơ sở bảo vệ,The theory is no longer tenable.,Lý thuyết này không còn có cơ sở để bảo vệ.,7.5,7.5,7.5,abstract,true
+w5126,tenable,,adjective,có cơ sở bảo vệ,The theory is no longer tenable.,Lý thuyết này không còn có cơ sở để bảo vệ.,8.0+,8.0,9.0,abstract,true
 w5127,trivial,,adjective,không đáng kể,Don't worry about such trivial mistakes.,Đừng lo lắng về những lỗi nhỏ không đáng kể như vậy.,7.5,7.5,7.5,abstract,true
 w5128,bipartisan,,adjective,được hai đảng lớn ủng hộ,The bill received bipartisan support.,Dự luật nhận được sự ủng hộ của cả hai đảng.,7.5,7.5,7.5,society,true
 w5129,decentralised,,adjective,được phân quyền,A decentralised system gives more power to local people.,Một hệ thống được phân quyền trao nhiều quyền hơn cho người dân địa phương.,7.5,7.5,7.5,society,true
-w5130,disenfranchised,,adjective,bị tước quyền,Many disenfranchised citizens feel ignored by politicians.,Nhiều công dân bị tước quyền cảm thấy bị các chính trị gia phớt lờ.,7.5,7.5,7.5,society,true
-w5131,exclusionary,,adjective,mang tính loại trừ,High fees can be exclusionary for poorer students.,Học phí cao có thể loại trừ các sinh viên nghèo.,7.5,7.5,7.5,society,true
-w5132,hegemonic,,adjective,có tính bá quyền,The empire held a hegemonic position in the region.,Đế chế nắm vị thế bá quyền trong khu vực.,7.5,7.5,7.5,society,true
+w5130,disenfranchised,,adjective,bị tước quyền,Many disenfranchised citizens feel ignored by politicians.,Nhiều công dân bị tước quyền cảm thấy bị các chính trị gia phớt lờ.,8.0+,8.0,9.0,society,true
+w5131,exclusionary,,adjective,mang tính loại trừ,High fees can be exclusionary for poorer students.,Học phí cao có thể loại trừ các sinh viên nghèo.,8.0+,8.0,9.0,society,true
+w5132,hegemonic,,adjective,có tính bá quyền,The empire held a hegemonic position in the region.,Đế chế nắm vị thế bá quyền trong khu vực.,8.0+,8.0,9.0,society,true
 w5133,multilateral,,adjective,đa phương,Climate change requires multilateral cooperation.,Biến đổi khí hậu đòi hỏi sự hợp tác đa phương.,7.5,7.5,7.5,society,true
 w5134,nonpartisan,,adjective,không đảng phái,A nonpartisan group monitored the election.,Một nhóm không đảng phái đã giám sát cuộc bầu cử.,7.5,7.5,7.5,society,true
-w5135,paternalistic,,adjective,có tính gia trưởng áp đặt,Some people find the health warnings paternalistic.,Một số người thấy các cảnh báo sức khỏe mang tính gia trưởng áp đặt.,7.5,7.5,7.5,society,true
+w5135,paternalistic,,adjective,có tính gia trưởng áp đặt,Some people find the health warnings paternalistic.,Một số người thấy các cảnh báo sức khỏe mang tính gia trưởng áp đặt.,8.0+,8.0,9.0,society,true
 w5136,populist,,adjective,theo chủ nghĩa dân túy,The populist leader promised quick solutions.,Nhà lãnh đạo theo chủ nghĩa dân túy hứa hẹn những giải pháp nhanh chóng.,7.5,7.5,7.5,society,true
-w5137,reactionary,,adjective,phản động hoặc bảo thủ cực đoan,The reactionary group opposed all social change.,Nhóm bảo thủ cực đoan phản đối mọi thay đổi xã hội.,7.5,7.5,7.5,society,true
+w5137,reactionary,,adjective,phản động hoặc bảo thủ cực đoan,The reactionary group opposed all social change.,Nhóm bảo thủ cực đoan phản đối mọi thay đổi xã hội.,8.0+,8.0,9.0,society,true
 w5138,repressive,,adjective,mang tính đàn áp,The repressive government jailed journalists.,Chính phủ đàn áp đã bỏ tù các nhà báo.,7.5,7.5,7.5,society,true
 w5139,structural,,adjective,thuộc cấu trúc,Unemployment is partly a structural problem.,Thất nghiệp một phần là vấn đề mang tính cấu trúc.,7.5,7.5,7.5,society,true
-w5140,subversive,,adjective,mang tính lật đổ,The book was banned for being subversive.,Cuốn sách bị cấm vì mang tính lật đổ.,7.5,7.5,7.5,society,true
+w5140,subversive,,adjective,mang tính lật đổ,The book was banned for being subversive.,Cuốn sách bị cấm vì mang tính lật đổ.,8.0+,8.0,9.0,society,true
 w5141,systemic,,adjective,thuộc toàn hệ thống,The report found systemic problems in the health service.,Báo cáo phát hiện những vấn đề mang tính hệ thống trong ngành y tế.,7.5,7.5,7.5,society,true
-w5142,technocratic,,adjective,theo giới kỹ trị,Critics say the technocratic government ignores ordinary people.,Giới phê bình cho rằng chính phủ kỹ trị phớt lờ người dân bình thường.,7.5,7.5,7.5,society,true
+w5142,technocratic,,adjective,theo giới kỹ trị,Critics say the technocratic government ignores ordinary people.,Giới phê bình cho rằng chính phủ kỹ trị phớt lờ người dân bình thường.,8.0+,8.0,9.0,society,true
 w5143,unaccountable,,adjective,thiếu trách nhiệm giải trình,Powerful companies can become unaccountable.,Các công ty quyền lực có thể trở nên thiếu trách nhiệm giải trình.,7.5,7.5,7.5,society,true
 w5144,unconstitutional,,adjective,vi hiến,The court ruled that the law was unconstitutional.,Tòa án phán quyết rằng đạo luật là vi hiến.,7.5,7.5,7.5,society,true
 w5145,unilateral,,adjective,đơn phương,The country took unilateral action without consulting its allies.,Quốc gia đó hành động đơn phương mà không tham vấn đồng minh.,7.5,7.5,7.5,society,true
 w5146,anecdotally,,adverb,dựa trên chuyện kể cá nhân,"Anecdotally, many teachers report that pupils read less.","Theo lời kể cá nhân, nhiều giáo viên cho biết học sinh đọc ít hơn.",7.5,7.5,7.5,opinion,true
 w5147,counterintuitively,,adverb,trái với trực giác,"Counterintuitively, adding more roads can increase traffic.","Trái với trực giác, xây thêm đường có thể làm tăng giao thông.",7.5,7.5,7.5,opinion,true
-w5148,epistemically,,adverb,về mặt nhận thức luận,"Epistemically, the claim rests on weak evidence.","Về mặt nhận thức luận, tuyên bố này dựa trên bằng chứng yếu.",7.5,7.5,7.5,opinion,true
-w5149,equivocally,,adverb,một cách nước đôi,The spokesperson answered equivocally.,Người phát ngôn trả lời một cách nước đôi.,7.5,7.5,7.5,opinion,true
-w5150,incisively,,adverb,một cách sắc bén,The critic wrote incisively about the film.,Nhà phê bình viết về bộ phim một cách sắc bén.,7.5,7.5,7.5,opinion,true
-w5151,judiciously,,adverb,một cách sáng suốt,Public money should be spent judiciously.,Tiền công nên được chi tiêu một cách sáng suốt.,7.5,7.5,7.5,opinion,true
+w5148,epistemically,,adverb,về mặt nhận thức luận,"Epistemically, the claim rests on weak evidence.","Về mặt nhận thức luận, tuyên bố này dựa trên bằng chứng yếu.",8.0+,8.0,9.0,opinion,true
+w5149,equivocally,,adverb,một cách nước đôi,The spokesperson answered equivocally.,Người phát ngôn trả lời một cách nước đôi.,8.0+,8.0,9.0,opinion,true
+w5150,incisively,,adverb,một cách sắc bén,The critic wrote incisively about the film.,Nhà phê bình viết về bộ phim một cách sắc bén.,8.0+,8.0,9.0,opinion,true
+w5151,judiciously,,adverb,một cách sáng suốt,Public money should be spent judiciously.,Tiền công nên được chi tiêu một cách sáng suốt.,8.0+,8.0,9.0,opinion,true
 w5152,methodologically,,adverb,về mặt phương pháp,The study is methodologically sound.,Nghiên cứu vững chắc về mặt phương pháp.,7.5,7.5,7.5,opinion,true
 w5153,meticulously,,adverb,một cách tỉ mỉ,She meticulously checked every figure in the report.,Cô ấy kiểm tra tỉ mỉ từng con số trong báo cáo.,7.5,7.5,7.5,opinion,true
-w5154,nominally,,adverb,trên danh nghĩa,The king is nominally the head of state.,Nhà vua trên danh nghĩa là người đứng đầu nhà nước.,7.5,7.5,7.5,opinion,true
+w5154,nominally,,adverb,trên danh nghĩa,The king is nominally the head of state.,Nhà vua trên danh nghĩa là người đứng đầu nhà nước.,8.0+,8.0,9.0,opinion,true
 w5155,pragmatically,,adverb,một cách thực dụng,We need to approach the problem pragmatically.,Chúng ta cần tiếp cận vấn đề một cách thực tế.,7.5,7.5,7.5,opinion,true
-w5156,probabilistically,,adverb,theo xác suất,Weather forecasts are expressed probabilistically.,Dự báo thời tiết được thể hiện theo xác suất.,7.5,7.5,7.5,opinion,true
+w5156,probabilistically,,adverb,theo xác suất,Weather forecasts are expressed probabilistically.,Dự báo thời tiết được thể hiện theo xác suất.,8.0+,8.0,9.0,opinion,true
 w5157,proportionately,,adverb,một cách tương xứng,Funding was shared proportionately among the schools.,Kinh phí được chia tương xứng giữa các trường.,7.5,7.5,7.5,opinion,true
-w5158,putatively,,adverb,được cho là,The putatively healthy snack is full of sugar.,Món ăn vặt được cho là lành mạnh lại chứa đầy đường.,7.5,7.5,7.5,opinion,true
+w5158,putatively,,adverb,được cho là,The putatively healthy snack is full of sugar.,Món ăn vặt được cho là lành mạnh lại chứa đầy đường.,8.0+,8.0,9.0,opinion,true
 w5159,substantively,,adverb,về nội dung thực chất,The two proposals differ substantively.,Hai đề xuất khác nhau về nội dung thực chất.,7.5,7.5,7.5,opinion,true
 w5160,superficially,,adverb,một cách hời hợt,The report only superficially examined the causes.,Báo cáo chỉ xem xét nguyên nhân một cách hời hợt.,7.5,7.5,7.5,opinion,true
 w5161,tentatively,,adverb,một cách dè dặt,She tentatively suggested a new idea.,Cô ấy dè dặt đề xuất một ý tưởng mới.,7.5,7.5,7.5,opinion,true
-w5162,unwittingly,,adverb,một cách vô tình,He unwittingly shared false information online.,Anh ấy vô tình chia sẻ thông tin sai trên mạng.,7.5,7.5,7.5,opinion,true
+w5162,unwittingly,,adverb,một cách vô tình,He unwittingly shared false information online.,Anh ấy vô tình chia sẻ thông tin sai trên mạng.,8.0+,8.0,9.0,opinion,true
 w5163,algorithmically,,adverb,bằng thuật toán,Social media feeds are algorithmically selected.,Nội dung trên mạng xã hội được chọn lọc bằng thuật toán.,7.5,7.5,7.5,abstract,true
-w5164,asymmetrically,,adverb,không đối xứng,The costs and benefits are distributed asymmetrically.,Chi phí và lợi ích được phân bổ không đối xứng.,7.5,7.5,7.5,abstract,true
+w5164,asymmetrically,,adverb,không đối xứng,The costs and benefits are distributed asymmetrically.,Chi phí và lợi ích được phân bổ không đối xứng.,8.0+,8.0,9.0,abstract,true
 w5165,autonomously,,adverb,một cách tự chủ,The robot can navigate the warehouse autonomously.,Robot có thể tự di chuyển trong nhà kho.,7.5,7.5,7.5,abstract,true
 w5166,cumulatively,,adverb,theo cách tích lũy,Small savings add up cumulatively over the years.,Những khoản tiết kiệm nhỏ tích lũy dần qua nhiều năm.,7.5,7.5,7.5,abstract,true
 w5167,irreversibly,,adverb,không thể đảo ngược,Some species have been irreversibly lost.,Một số loài đã biến mất không thể đảo ngược.,7.5,7.5,7.5,abstract,true
-w5168,nonlinearly,,adverb,theo quan hệ phi tuyến,Risk increases nonlinearly with speed.,Rủi ro tăng theo quan hệ phi tuyến với tốc độ.,7.5,7.5,7.5,abstract,true
-w5169,normatively,,adverb,theo chuẩn tắc,The policy is normatively desirable but hard to implement.,Chính sách này đáng mong muốn về mặt chuẩn tắc nhưng khó thực hiện.,7.5,7.5,7.5,abstract,true
+w5168,nonlinearly,,adverb,theo quan hệ phi tuyến,Risk increases nonlinearly with speed.,Rủi ro tăng theo quan hệ phi tuyến với tốc độ.,8.0+,8.0,9.0,abstract,true
+w5169,normatively,,adverb,theo chuẩn tắc,The policy is normatively desirable but hard to implement.,Chính sách này đáng mong muốn về mặt chuẩn tắc nhưng khó thực hiện.,8.0+,8.0,9.0,abstract,true
 w5170,perpetually,,adverb,mãi liên tục,He seems perpetually tired.,Anh ấy dường như lúc nào cũng mệt mỏi.,7.5,7.5,7.5,abstract,true
-w5171,precipitously,,adverb,đột ngột mạnh,Share prices fell precipitously after the announcement.,Giá cổ phiếu giảm đột ngột sau thông báo.,7.5,7.5,7.5,abstract,true
-w5172,recursively,,adverb,theo cách đệ quy,The program searches the folders recursively.,Chương trình tìm kiếm trong các thư mục theo cách đệ quy.,7.5,7.5,7.5,abstract,true
+w5171,precipitously,,adverb,đột ngột mạnh,Share prices fell precipitously after the announcement.,Giá cổ phiếu giảm đột ngột sau thông báo.,8.0+,8.0,9.0,abstract,true
+w5172,recursively,,adverb,theo cách đệ quy,The program searches the folders recursively.,Chương trình tìm kiếm trong các thư mục theo cách đệ quy.,8.0+,8.0,9.0,abstract,true
 w5173,strategically,,adverb,một cách có chiến lược,The shop is strategically located near the station.,Cửa hàng được đặt ở vị trí chiến lược gần nhà ga.,7.5,7.5,7.5,abstract,true
 w5174,systematically,,adverb,một cách có hệ thống,The data were collected systematically over five years.,Dữ liệu được thu thập một cách có hệ thống trong năm năm.,7.5,7.5,7.5,abstract,true
 w5175,transparently,,adverb,một cách minh bạch,Public funds must be managed transparently.,Quỹ công phải được quản lý một cách minh bạch.,7.5,7.5,7.5,abstract,true
