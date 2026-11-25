@@ -36,7 +36,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 ## Các Stage
 
 - **Stage 1 — Giới thiệu:** thẻ từ + nút nghe, rồi **2 câu hỏi nghĩa** (không tính điểm).
-  - Nút **"Tôi đã biết từ này"** hỏi có ôn tiếp ở Stage 4 không: có (ôn lại sau 8 ngày) hoặc không (học xong). Chưa chắc thì chọn Biết sơ (Stage 2) hay Biết nghĩa, chưa viết được (Stage 3).
+- Nút **"Tôi đã biết từ này"** có ở mọi thẻ (Stage 1 đến 4, trước và sau khi trả lời), hỏi có ôn tiếp ở Stage 4 không: có (ôn lại sau 8 ngày; từ đang ôn thì tính là đúng hoặc giữ lịch vừa hẹn) hoặc không (học xong). Cả hai đều bỏ từ khỏi các set đang học. Mức Biết sơ, Biết nghĩa chọn trong Kho từ.
 - Stage 2 và 3: **mỗi dạng câu đủ 2 điểm** (đúng +1, sai −1, từ 0 đến 2) thì qua Stage. Mục hay máy không hỏi được dạng nào thì bỏ dạng đó. Gõ đúng từ / cụm khác cùng nghĩa thì cho gõ lại, không trừ điểm.
 - **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ, nghe → chọn từ; cụm từ thêm điền cụm vào câu (từ vựng không có câu điền ở Stage nào). Khung có "…": cụm → nghĩa, nghĩa → cụm, chọn khung cho câu ví dụ.
 - **Stage 3 — Viết lại:**
@@ -50,7 +50,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
   - Hỏi như Stage 3, không trắc nghiệm.
   - Ôn sai: FSRS rút ngắn khoảng cách, ôn lại sớm.
   - Tiến độ theo mốc cũ giữ nguyên ngày ôn, lần ôn kế chuyển sang FSRS.
-  - Đúng ở lần ôn 90 ngày, hoặc bấm **"Đã thuộc"**: **Đã xong**.
+  - Đúng ở lần ôn 90 ngày, hoặc chọn **"Không, coi như đã xong"**: **Đã xong**.
   - Từ đã học xong có thể đưa về học lại.
 
 ## Cấp độ đã học
