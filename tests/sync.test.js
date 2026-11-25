@@ -128,3 +128,13 @@ test("cài đặt cũ \"đã học đến band\" đổi thành danh sách band",
   const u = await newUser(), mem = memory(); mem.setItem("vocab-app-v1:" + u.id, JSON.stringify({ progress: {}, days: {}, settings: { known: { words: "5.0", phrases: null }, welcomed: true } }));
   assert.deepEqual(machine(u, "device-aaaa", mem).st().settings.known, { words: ["3.0-3.5", "4.0-4.5", "5.0"], phrases: [] });
 });
+
+test("hai tab cùng đổi cài đặt: giữ cả hai, bản trả về là bản đã gộp", async () => {
+  const u = await newUser(), mem = memory(), clock = { t: 1 }, x = machine(u, "device-aaaa", mem, clock), y = machine(u, "device-aaaa", mem, clock);
+  const xs = x.st(), ys = y.st(); // cả hai tab đang cầm bản cũ
+  x.acc.save({ ...xs, settings: { ...xs.settings, newPerDay: 20, known: { ...xs.settings.known, words: ["5.0"] }, bands: { ...xs.settings.bands, words: "6.0-6.5" } } }); clock.t++;
+  let seen = null; y.acc.onChange((s) => (seen = s)); y.acc.save({ ...ys, settings: { ...ys.settings, setSize: 35, known: { ...ys.settings.known, phrases: ["4.0-4.5"] } } });
+  const want = { ...xs.settings, newPerDay: 20, setSize: 35, known: { words: ["5.0"], phrases: ["4.0-4.5"] }, bands: { ...xs.settings.bands, words: "6.0-6.5" } };
+  assert.deepEqual(seen.settings, want); assert.deepEqual(x.st().settings, want); await y.acc.sync();
+  const b = machine(u, "device-bbbb"); await b.acc.sync(); assert.deepEqual(b.st().settings, want);
+});

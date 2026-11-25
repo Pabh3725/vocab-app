@@ -49,6 +49,16 @@ export function openAccount({ user, device, storage, call, now = Date.now, setTi
     }
     if (prev.settings !== next.settings) { meta.setAt = Math.max(now(), meta.setAt + 1); meta.setDirty = true; }
   }
+  // Chỉ lấy ô cài đặt vừa đổi (bands, known: theo từng loại nội dung), ô khác theo bản mới nhất.
+  function mergeSettings(prev, next, base) {
+    if (prev === next) return base;
+    const out = { ...base };
+    for (const k in next) if (prev[k] !== next[k]) {
+      const nested = next[k] && typeof next[k] === "object" && !Array.isArray(next[k]);
+      out[k] = nested ? { ...base[k], ...Object.fromEntries(Object.entries(next[k]).filter(([d, v]) => !prev[k] || prev[k][d] !== v)) } : next[k];
+    }
+    return out;
+  }
   function rebase(prev, next, base) {
     const progress = { ...base.progress }, days = { ...base.days };
     for (const id in next.progress) if (prev.progress[id] !== next.progress[id]) progress[id] = next.progress[id];
@@ -57,7 +67,7 @@ export function openAccount({ user, device, storage, call, now = Date.now, setTi
       const p = prev.days[d] || { n: 0, a: 0 }, q = next.days[d], c = days[d] || { n: 0, a: 0 };
       days[d] = { n: c.n + q.n - p.n, a: c.a + q.a - p.a };
     }
-    return { progress, days, settings: prev.settings !== next.settings ? next.settings : base.settings };
+    return { progress, days, settings: mergeSettings(prev.settings, next.settings, base.settings) };
   }
   const pending = () => Object.keys(meta.dirty).length + Object.keys(meta.ddays).length + (meta.setDirty ? 1 : 0);
   function tell(kind) { status = { kind, at: kind === "ok" ? now() : status.at, pending: pending() }; for (const f of watchers) f(status); }
