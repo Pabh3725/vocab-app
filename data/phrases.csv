@@ -562,7 +562,7 @@ p0560,in the long term,/ɪn ðə lɒŋ ˈtɜːm/,fixed phrase,về lâu dài,"In
 p0561,at the end of the day,/ət ði ˌend əv ðə ˈdeɪ/,idiom,"rốt cuộc thì, suy cho cùng","At the end of the day, health is more important than money.","Suy cho cùng, sức khoẻ quan trọng hơn tiền bạc.",hợp Speaking,5.0,5.0,5.0,opinion,true
 p0562,every cloud has a silver lining,/evri klaʊd hæz ə sɪlvə ˈlaɪnɪŋ/,idiom,trong cái rủi có cái may,"I lost my job, but every cloud has a silver lining.","Tôi mất việc, nhưng trong cái rủi có cái may.",,5.0,5.0,5.0,emotion,true
 p0563,better late than never,/betə leɪt ðən ˈnevə/,idiom,muộn còn hơn không,You finally started learning English. Better late than never!,Cuối cùng bạn cũng bắt đầu học tiếng Anh. Muộn còn hơn không!,,5.0,5.0,5.0,general,true
-p0564,the pros and cons,/ðə prəʊz ən ˈkɒnz/,fixed phrase,ưu và nhược điểm,Let's discuss the pros and cons of living abroad.,Hãy thảo luận ưu nhược điểm của việc sống ở nước ngoài.,,5.0,5.0,5.0,opinion,true
+p0564,the pros and cons,/ðə prəʊz ən ˈkɒnz/,fixed phrase,ưu và nhược điểm,Let's discuss the pros and cons of living abroad.,Hãy thảo luận ưu nhược điểm của việc sống ở nước ngoài.,,5.0,5.0,5.0,opinion,false
 p0565,a blessing in disguise,/ə blesɪŋ ɪn dɪsˈɡaɪz/,idiom,"tái ông thất mã, trong rủi có may",Failing that exam was a blessing in disguise.,Trượt kỳ thi đó hoá ra lại là điều may.,,5.0,5.0,5.0,emotion,true
 p0566,go the extra mile,/ɡəʊ ði ekstrə ˈmaɪl/,idiom,nỗ lực hơn mức cần thiết,Good teachers go the extra mile for their students.,Giáo viên giỏi luôn nỗ lực hết mình vì học sinh.,,5.0,5.0,5.0,work,true
 p0567,think outside the box,/θɪŋk aʊtsaɪd ðə ˈbɒks/,idiom,"suy nghĩ sáng tạo, khác lối mòn",We need to think outside the box to solve this.,Chúng ta cần suy nghĩ sáng tạo để giải quyết việc này.,,5.0,5.0,5.0,work,true
@@ -1144,7 +1144,7 @@ p1142,Do you mean ...?,,functional expression,Ý bạn có phải là ... không
 p1143,I'm not sure I understand.,,functional expression,Tôi chưa chắc mình hiểu.,I'm not sure I understand.,Tôi chưa chắc mình hiểu.,"Speaking, Listening",4.0-4.5,4.0,4.5,functional expressions,true
 p1144,Can you clarify this point?,,functional expression,Bạn làm rõ điểm này được không?,Can you clarify this point?,Bạn làm rõ điểm này được không?,"Speaking, Listening",5.0,5.0,5.0,functional expressions,true
 p1145,Let me put it another way.,,functional expression,Để tôi diễn đạt theo cách khác.,Let me put it another way.,Để tôi diễn đạt theo cách khác.,"Speaking, Listening",5.0,5.0,5.0,functional expressions,true
-p1146,"In other words, ...",,functional expression,"Nói cách khác, ...","In other words, we need more time.","Nói cách khác, chúng ta cần thêm thời gian.","Speaking, Listening",5.0,5.0,5.0,functional expressions,true
+p1146,"In other words, ...",,functional expression,"Nói cách khác, ...","In other words, we need more time.","Nói cách khác, chúng ta cần thêm thời gian.","Speaking, Listening",5.0,5.0,5.0,functional expressions,false
 p1147,What I'm trying to say is ...,,functional expression,Điều tôi muốn nói là ...,What I'm trying to say is that practice matters.,Ý tôi là việc luyện tập rất quan trọng.,"Speaking, Listening",4.0-4.5,4.0,4.5,functional expressions,true
 p1148,I think ...,,functional expression,Tôi nghĩ ...,I think technology is useful.,Tôi nghĩ công nghệ hữu ích.,"Speaking, Listening",3.0-3.5,3.0,3.5,functional expressions,true
 p1149,"In my opinion, ...",,functional expression,"Theo ý kiến tôi, ...","In my opinion, public transport should be improved.","Theo tôi, giao thông công cộng nên được cải thiện.","Speaking, Listening",4.0-4.5,4.0,4.5,functional expressions,false
@@ -1226,7 +1226,7 @@ p1224,over and over again,,fixed phrase,lặp đi lặp lại,I practise English
 p1225,give someone a hand,,idiom,giúp đỡ ai,Can you give me a hand with this box?,Bạn giúp tôi bê hộp này được không?,"Speaking, Listening, Reading",4.0-4.5,4.0,4.5,idioms,true
 p1226,get the hang of something,,idiom,nắm được cách làm việc gì,I soon got the hang of the software.,Tôi nhanh chóng biết cách dùng phần mềm.,"Speaking, Listening, Reading",5.0,5.0,5.0,idioms,false
 p1227,not my cup of tea,,idiom,không phải sở thích của tôi,Horror films are not my cup of tea.,Phim kinh dị không phải sở thích của tôi.,"Speaking, Listening, Reading",5.0,5.0,5.0,idioms,true
-p1228,the tip of the iceberg,,idiom,phần nổi của tảng băng chìm,The problem is just the tip of the iceberg.,Vấn đề này chỉ là phần nổi của tảng băng chìm.,"Speaking, Listening, Reading",6.0-6.5,6.0,6.5,idioms,true
+p1228,the tip of the iceberg,,idiom,phần nổi của tảng băng chìm,The problem is just the tip of the iceberg.,Vấn đề này chỉ là phần nổi của tảng băng chìm.,"Speaking, Listening, Reading",6.0-6.5,6.0,6.5,idioms,false
 p1229,first,,linking,đầu tiên,"First, wash your hands before you cook.","Đầu tiên, hãy rửa tay trước khi nấu ăn.","Writing, Reading, Speaking",3.0-3.5,3.0,3.5,linking,true
 p1230,at the beginning,,linking,lúc đầu,"At the beginning, the lessons felt very hard.","Lúc đầu, các bài học có vẻ rất khó.","Writing, Reading, Speaking",3.0-3.5,3.0,3.5,linking,true
 p1231,next,,linking,tiếp theo,"Next, add some salt to the soup.","Tiếp theo, cho một ít muối vào canh.","Writing, Reading, Speaking",3.0-3.5,3.0,3.5,linking,true
@@ -1472,23 +1472,23 @@ p1470,unlike,,linking,không giống,"Unlike his brother, he likes reading.","Kh
 p1471,because,,linking,bởi vì,I study English because it is useful.,Tôi học tiếng Anh vì nó hữu ích.,"Writing, Reading, Speaking",3.0-3.5,3.0,3.5,linking,true
 p1472,since,,linking,"vì, do","Since it was late, we went home.","Vì đã muộn, chúng tôi về nhà.","Writing, Reading, Speaking",4.0-4.5,4.0,4.5,linking,true
 p1473,as,,linking,"vì, do","As it was raining, we stayed inside.","Vì trời mưa, chúng tôi ở trong nhà.","Writing, Reading, Speaking",4.0-4.5,4.0,4.5,linking,true
-p1474,"For example, ...",,sentence frame,Ví dụ ...,"For example, many people study online.","Ví dụ, nhiều người học trực tuyến.","Writing, Speaking",3.0-3.5,3.0,3.5,sentence frames,true
-p1475,"For instance, ...",,sentence frame,Chẳng hạn ...,"For instance, students can use online dictionaries.","Chẳng hạn, học sinh có thể dùng từ điển trực tuyến.","Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,true
+p1474,"For example, ...",,sentence frame,Ví dụ ...,"For example, many people study online.","Ví dụ, nhiều người học trực tuyến.","Writing, Speaking",3.0-3.5,3.0,3.5,sentence frames,false
+p1475,"For instance, ...",,sentence frame,Chẳng hạn ...,"For instance, students can use online dictionaries.","Chẳng hạn, học sinh có thể dùng từ điển trực tuyến.","Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,false
 p1476,A good example is ...,,sentence frame,Một ví dụ điển hình là ...,A good example is public transport.,Một ví dụ điển hình là phương tiện công cộng.,"Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,true
 p1477,Another example is ...,,sentence frame,Ví dụ khác là ...,Another example is renewable energy.,Một ví dụ khác là năng lượng tái tạo.,"Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,true
 p1478,"In my experience, ...",,sentence frame,Theo trải nghiệm của tôi ...,"In my experience, daily practice works well.","Theo kinh nghiệm của tôi, luyện tập hằng ngày có hiệu quả.","Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,true
 p1479,"Compared with ..., ...",,sentence frame,So với ... thì ...,"Compared with cars, buses are cheaper.","So với ô tô, xe buýt rẻ hơn.","Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,false
 p1480,"While ..., ...",,sentence frame,Trong khi hoặc mặc dù ... thì ...,"While some people enjoy cities, others prefer the countryside.","Trong khi một số người thích thành phố, những người khác thích nông thôn.","Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,false
-p1481,"Although ..., ...",,sentence frame,Mặc dù ... nhưng ...,"Although it was raining, we went outside.","Mặc dù trời mưa, chúng tôi vẫn ra ngoài.","Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,true
+p1481,"Although ..., ...",,sentence frame,Mặc dù ... nhưng ...,"Although it was raining, we went outside.","Mặc dù trời mưa, chúng tôi vẫn ra ngoài.","Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,false
 p1482,"Even though ..., ...",,sentence frame,Dù ... thì ...,"Even though it was difficult, I continued studying.","Dù khó khăn, tôi vẫn tiếp tục học.","Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,false
 p1483,"If ..., ... will ...",,sentence frame,Nếu ... thì ... sẽ ...,"If I study hard, I will improve.","Nếu tôi chăm học, tôi sẽ tiến bộ.","Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,true
 p1484,"If I had ..., I would ...",,sentence frame,Nếu tôi có ... thì tôi sẽ ...,"If I had more time, I would exercise daily.","Nếu có nhiều thời gian hơn, tôi sẽ tập thể dục mỗi ngày.","Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,true
-p1485,"Unless ..., ...",,sentence frame,Trừ khi ... thì ...,"Unless it rains, we will go cycling.","Trừ khi trời mưa, chúng tôi sẽ đi đạp xe.","Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,true
+p1485,"Unless ..., ...",,sentence frame,Trừ khi ... thì ...,"Unless it rains, we will go cycling.","Trừ khi trời mưa, chúng tôi sẽ đi đạp xe.","Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,false
 p1486,"As soon as ..., ...",,sentence frame,Ngay khi ... thì ...,"As soon as I get home, I will call you.","Ngay khi về nhà, tôi sẽ gọi cho bạn.","Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,false
 p1487,"Before ..., ...",,sentence frame,Trước khi ... thì ...,"Before I go to bed, I read a book.","Trước khi ngủ, tôi đọc sách.","Writing, Speaking",3.0-3.5,3.0,3.5,sentence frames,true
 p1488,"After ..., ...",,sentence frame,Sau khi ... thì ...,"After I finish work, I go jogging.","Sau khi làm việc xong, tôi chạy bộ.","Writing, Speaking",3.0-3.5,3.0,3.5,sentence frames,true
 p1489,"When ..., ...",,sentence frame,Khi ... thì ...,"When I have time, I practise speaking.","Khi có thời gian, tôi luyện nói.","Writing, Speaking",3.0-3.5,3.0,3.5,sentence frames,true
-p1490,"Whenever ..., ...",,sentence frame,Bất cứ khi nào ... thì ...,"Whenever I feel stressed, I take a walk.","Bất cứ khi nào căng thẳng, tôi đi dạo.","Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,true
+p1490,"Whenever ..., ...",,sentence frame,Bất cứ khi nào ... thì ...,"Whenever I feel stressed, I take a walk.","Bất cứ khi nào căng thẳng, tôi đi dạo.","Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,false
 p1491,"The more ..., the more ...",,sentence frame,Càng ... thì càng ...,"The more I practise, the more confident I become.",Tôi càng luyện tập thì càng tự tin.,"Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,true
 p1492,Not only ... but also ...,,sentence frame,Không chỉ ... mà còn ...,She is not only friendly but also helpful.,Cô ấy không chỉ thân thiện mà còn hay giúp đỡ.,"Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,false
 p1493,Both ... and ...,,sentence frame,Cả ... và ...,Both reading and listening are important.,Cả đọc và nghe đều quan trọng.,"Writing, Speaking",4.0-4.5,4.0,4.5,sentence frames,true
@@ -1536,7 +1536,7 @@ p1534,no matter what,,fixed phrase,bất kể điều gì,I will continue no mat
 p1535,no matter how,,fixed phrase,dù như thế nào,"No matter how difficult it is, keep trying.","Dù khó đến đâu, hãy tiếp tục cố gắng.","Listening, Speaking, Reading",4.0-4.5,4.0,4.5,fixed expressions,true
 p1536,as soon as possible,,fixed phrase,sớm nhất có thể,Please reply as soon as possible.,Hãy trả lời sớm nhất có thể.,"Listening, Speaking, Reading",4.0-4.5,4.0,4.5,fixed expressions,true
 p1537,as far as possible,,fixed phrase,hết mức có thể,We try to reduce waste as far as possible.,Chúng tôi cố giảm rác thải hết mức có thể.,"Listening, Speaking, Reading",5.0,5.0,5.0,fixed expressions,true
-p1538,a double-edged sword,,idiom,con dao hai lưỡi,Technology can be a double-edged sword.,Công nghệ có thể là con dao hai lưỡi.,"Speaking, Listening, Reading",6.0-6.5,6.0,6.5,idioms,true
+p1538,a double-edged sword,,idiom,con dao hai lưỡi,Technology can be a double-edged sword.,Công nghệ có thể là con dao hai lưỡi.,"Speaking, Listening, Reading",6.0-6.5,6.0,6.5,idioms,false
 p1539,out of the blue,,idiom,"đột ngột, bất ngờ",The message arrived out of the blue.,Tin nhắn đến rất bất ngờ.,"Speaking, Listening, Reading",5.0,5.0,5.0,idioms,true
 p1540,learn the hard way,,idiom,rút kinh nghiệm qua thất bại,He learned the hard way about safety.,Anh ấy đã rút kinh nghiệm về an toàn qua thất bại.,"Speaking, Listening, Reading",5.0,5.0,5.0,idioms,true
 p1541,be on cloud nine,,idiom,vui sướng tột độ,She was on cloud nine after the result.,Cô ấy vui sướng tột độ sau khi có kết quả.,"Speaking, Listening, Reading",5.0,5.0,5.0,idioms,true
@@ -1740,7 +1740,7 @@ p1738,I really appreciate your help.,,functional expression,Tôi thực sự tr�
 p1739,No worries.,,functional expression,"Đừng lo, không sao đâu.",No worries.,"Đừng lo, không sao đâu.","Speaking, Listening",3.0-3.5,3.0,3.5,functional expressions,false
 p1740,No problem at all.,,functional expression,Hoàn toàn không vấn đề gì.,No problem at all.,Hoàn toàn không vấn đề gì.,"Speaking, Listening",3.0-3.5,3.0,3.5,functional expressions,true
 p1741,I'm afraid I can't ...,,functional expression,Rất tiếc tôi không thể ...,I'm afraid I can't attend the meeting.,Rất tiếc tôi không thể dự cuộc họp.,"Speaking, Listening",4.0-4.5,4.0,4.5,functional expressions,true
-p1742,"Unfortunately, ...",,functional expression,"Thật không may, ...","Unfortunately, the museum was closed.","Thật không may, bảo tàng đã đóng cửa.","Speaking, Listening",4.0-4.5,4.0,4.5,functional expressions,true
+p1742,"Unfortunately, ...",,functional expression,"Thật không may, ...","Unfortunately, the museum was closed.","Thật không may, bảo tàng đã đóng cửa.","Speaking, Listening",4.0-4.5,4.0,4.5,functional expressions,false
 p1743,That's understandable.,,functional expression,Điều đó có thể hiểu được.,That's understandable.,Điều đó có thể hiểu được.,"Speaking, Listening",5.0,5.0,5.0,functional expressions,true
 p1744,I hope everything goes well.,,functional expression,Tôi hy vọng mọi việc suôn sẻ.,I hope everything goes well.,Tôi hy vọng mọi việc suôn sẻ.,"Speaking, Listening",4.0-4.5,4.0,4.5,functional expressions,true
 p1745,Let me think for a moment.,,functional expression,Để tôi suy nghĩ một lát.,Let me think for a moment.,Để tôi suy nghĩ một lát.,"Speaking, Listening",4.0-4.5,4.0,4.5,functional expressions,true
@@ -1752,8 +1752,8 @@ p1750,"On the positive side, ...",,functional expression,"Về mặt tích cực
 p1751,"On the negative side, ...",,functional expression,"Về mặt tiêu cực, ...","On the negative side, it uses a lot of power.","Về mặt tiêu cực, nó tiêu tốn nhiều điện.","Speaking, Listening",5.0,5.0,5.0,functional expressions,true
 p1752,I haven't thought about that before.,,functional expression,Trước đây tôi chưa nghĩ về điều đó.,I haven't thought about that before.,Trước đây tôi chưa nghĩ về điều đó.,"Speaking, Listening",4.0-4.5,4.0,4.5,functional expressions,true
 p1753,It varies from person to person.,,functional expression,Điều đó khác nhau tùy người.,It varies from person to person.,Điều đó khác nhau tùy người.,"Speaking, Listening",5.0,5.0,5.0,functional expressions,true
-p1754,"In the long run, ...",,functional expression,"Về lâu dài, ...","In the long run, education benefits society.","Về lâu dài, giáo dục mang lại lợi ích cho xã hội.","Speaking, Listening",5.0,5.0,5.0,functional expressions,true
-p1755,"All things considered, ...",,functional expression,"Xét tất cả các mặt, ...","All things considered, this is a good option.","Xét tất cả các mặt, đây là một lựa chọn tốt.","Speaking, Listening",6.0-6.5,6.0,6.5,functional expressions,true
+p1754,"In the long run, ...",,functional expression,"Về lâu dài, ...","In the long run, education benefits society.","Về lâu dài, giáo dục mang lại lợi ích cho xã hội.","Speaking, Listening",5.0,5.0,5.0,functional expressions,false
+p1755,"All things considered, ...",,functional expression,"Xét tất cả các mặt, ...","All things considered, this is a good option.","Xét tất cả các mặt, đây là một lựa chọn tốt.","Speaking, Listening",6.0-6.5,6.0,6.5,functional expressions,false
 p1756,That's all I can say about it.,,functional expression,Đó là tất cả những gì tôi có thể nói về điều đó.,That's all I can say about it.,Đó là tất cả những gì tôi có thể nói về điều đó.,"Speaking, Listening",4.0-4.5,4.0,4.5,functional expressions,true
 p1757,I would be happy to help.,,functional expression,Tôi rất sẵn lòng giúp.,I would be happy to help.,Tôi rất sẵn lòng giúp.,"Speaking, Listening",4.0-4.5,4.0,4.5,functional expressions,true
 p1758,How much does it cost?,,functional expression,Cái này giá bao nhiêu?,How much does it cost?,Cái này giá bao nhiêu?,"Speaking, Listening",3.0-3.5,3.0,3.5,functional expressions,true
@@ -2045,7 +2045,7 @@ p2043,steady upward trend,,collocation,xu hướng tăng ổn định,The articl
 p2044,gradual downward trend,,collocation,xu hướng giảm dần,The article discusses gradual downward trend.,Bài viết đề cập đến xu hướng giảm dần.,"Reading, Writing, Speaking",6.0-6.5,6.0,6.5,collocation,true
 p2045,a sharp rise,,collocation,mức tăng mạnh,The article discusses a sharp rise.,Bài viết đề cập đến mức tăng mạnh.,"Reading, Writing, Speaking",6.0-6.5,6.0,6.5,collocation,false
 p2046,a slight drop,,collocation,mức giảm nhẹ,The article discusses a slight drop.,Bài viết đề cập đến mức giảm nhẹ.,"Reading, Writing, Speaking",5.0,5.0,5.0,collocation,true
-p2047,an ageing population,,collocation,dân số già hóa,The article discusses an ageing population.,Bài viết đề cập đến dân số già hóa.,"Reading, Writing, Speaking",6.0-6.5,6.0,6.5,collocation,true
+p2047,an ageing population,,collocation,dân số già hóa,The article discusses an ageing population.,Bài viết đề cập đến dân số già hóa.,"Reading, Writing, Speaking",6.0-6.5,6.0,6.5,collocation,false
 p2048,a growing proportion,,collocation,tỷ lệ ngày càng tăng,The article discusses a growing proportion.,Bài viết đề cập đến tỷ lệ ngày càng tăng.,"Reading, Writing, Speaking",6.0-6.5,6.0,6.5,collocation,true
 p2049,a declining birth rate,,collocation,tỷ lệ sinh đang giảm,The article discusses a declining birth rate.,Bài viết đề cập đến tỷ lệ sinh đang giảm.,"Reading, Writing, Speaking",6.0-6.5,6.0,6.5,collocation,true
 p2050,increasing life expectancy,,collocation,tuổi thọ kỳ vọng ngày càng tăng,The article discusses increasing life expectancy.,Bài viết đề cập đến tuổi thọ kỳ vọng ngày càng tăng.,"Reading, Writing, Speaking",6.0-6.5,6.0,6.5,collocation,true
@@ -2152,7 +2152,7 @@ p2150,healthcare professionals,,collocation,nhân viên chuyên môn y tế,The 
 p2151,preventive healthcare,,collocation,chăm sóc sức khỏe dự phòng,The article discusses preventive healthcare.,Bài viết đề cập đến chăm sóc sức khỏe dự phòng.,"Reading, Writing, Speaking",6.0-6.5,6.0,6.5,collocation,true
 p2152,emotional well-being,,collocation,trạng thái tinh thần và cảm xúc tốt,The article discusses emotional well-being.,Bài viết đề cập đến trạng thái tinh thần và cảm xúc tốt.,"Reading, Writing, Speaking",6.0-6.5,6.0,6.5,collocation,true
 p2153,physical fitness,,collocation,thể lực,The article discusses physical fitness.,Bài viết đề cập đến thể lực.,"Reading, Writing, Speaking",5.0,5.0,5.0,collocation,true
-p2154,a sedentary lifestyle,,collocation,lối sống ít vận động,The article discusses a sedentary lifestyle.,Bài viết đề cập đến lối sống ít vận động.,"Reading, Writing, Speaking",6.0-6.5,6.0,6.5,collocation,true
+p2154,a sedentary lifestyle,,collocation,lối sống ít vận động,The article discusses a sedentary lifestyle.,Bài viết đề cập đến lối sống ít vận động.,"Reading, Writing, Speaking",6.0-6.5,6.0,6.5,collocation,false
 p2155,a balanced diet,,collocation,chế độ ăn cân bằng,The article discusses a balanced diet.,Bài viết đề cập đến chế độ ăn cân bằng.,"Reading, Writing, Speaking",4.0-4.5,4.0,4.5,collocation,false
 p2156,nutritional needs,,collocation,nhu cầu dinh dưỡng,The article discusses nutritional needs.,Bài viết đề cập đến nhu cầu dinh dưỡng.,"Reading, Writing, Speaking",6.0-6.5,6.0,6.5,collocation,true
 p2157,chronic stress,,collocation,căng thẳng kéo dài,The article discusses chronic stress.,Bài viết đề cập đến căng thẳng kéo dài.,"Reading, Writing, Speaking",6.0-6.5,6.0,6.5,collocation,true
@@ -2923,7 +2923,7 @@ p2921,without question,,fixed phrase,không nghi ngờ gì,This is without quest
 p2922,worth bearing in mind,,fixed phrase,đáng ghi nhớ,It is worth bearing in mind that data can be incomplete.,Cần nhớ rằng dữ liệu có thể không đầy đủ.,"Reading, Speaking, Listening",6.0-6.5,6.0,6.5,fixed expressions,true
 p2923,add fuel to the fire,,idiom,đổ thêm dầu vào lửa,His comment added fuel to the fire during the argument.,Lời bình của anh ấy khiến cuộc tranh cãi căng thẳng hơn.,"Speaking, Listening, Reading",6.0-6.5,6.0,6.5,idioms,true
 p2924,a hard nut to crack,,idiom,vấn đề hoặc người khó giải quyết,This problem is a hard nut to crack.,Vấn đề này rất khó giải quyết.,"Speaking, Listening, Reading",6.0-6.5,6.0,6.5,idioms,true
-p2925,a learning curve,,idiom,quá trình thích nghi học hỏi,Using the software involves a steep learning curve.,Sử dụng phần mềm đòi hỏi quá trình học khá khó.,"Speaking, Listening, Reading",6.0-6.5,6.0,6.5,idioms,true
+p2925,a learning curve,,idiom,quá trình thích nghi học hỏi,Using the software involves a steep learning curve.,Sử dụng phần mềm đòi hỏi quá trình học khá khó.,"Speaking, Listening, Reading",6.0-6.5,6.0,6.5,idioms,false
 p2926,a narrow escape,,idiom,thoát hiểm trong gang tấc,They had a narrow escape during the storm.,Họ thoát hiểm trong gang tấc giữa cơn bão.,"Speaking, Listening, Reading",6.0-6.5,6.0,6.5,idioms,true
 p2927,be caught off guard,,idiom,bị bất ngờ không kịp chuẩn bị,The unexpected question caught me off guard.,Câu hỏi bất ngờ khiến tôi lúng túng.,"Speaking, Listening, Reading",6.0-6.5,6.0,6.5,idioms,true
 p2928,be out of one's depth,,idiom,ở tình thế vượt quá khả năng,I felt out of my depth in the advanced class.,Tôi thấy vượt quá khả năng khi học lớp nâng cao.,"Speaking, Listening, Reading",7.0+,7.0,7.0,idioms,true
