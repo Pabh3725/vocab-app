@@ -14,7 +14,7 @@ export const MERGED = {
   p1538: "w3942", p1742: "w4133", p1754: "w2963", p1755: "w3972", p2047: "w3376", p2154: "w3323", p2925: "w3192",
 };
 
-const score = (p) => p.s * 1e4 + (p.iv || 0) * 10 + (p.p || 0);
+export const score = (p) => p.s * 1e4 + (p.iv || 0) * 10 + (p.p || 0);
 // Chuyển tiến độ của cụm đã gộp sang cụm giữ lại; nếu cả hai đều đã học thì lấy bên tiến xa hơn.
 export function mergeProgress(progress) {
   const old = Object.keys(MERGED).filter((id) => progress[id]);

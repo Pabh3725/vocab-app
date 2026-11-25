@@ -27,9 +27,8 @@ test("từ vựng: mỗi dạng 2 điểm mới qua Stage, không lấy dạng n
   p = ans(p, "w2m", false); assert.equal(p.s, 2); assert.equal(p.k.w2m, 0);
   for (let i = 0; i < 9; i++) p = ans(p, "w2m", true);
   assert.equal(p.s, 2); assert.equal(p.k.w2m, 2); assert.ok(p.p <= 4);
-  for (const k of ["m2w", "listen"]) for (let i = 0; i < 2; i++) p = ans(p, k, true);
-  p = ans(p, "w2m", false); assert.equal(p.k.w2m, 1);
-  for (let i = 0; i < 2; i++) p = ans(p, "blank", true);
+  p = ans(p, "m2w", true); p = ans(p, "m2w", true); p = ans(p, "w2m", false); assert.equal(p.k.w2m, 1);
+  for (let i = 0; i < 2; i++) p = ans(p, "listen", true);
   assert.equal(p.s, 2, "còn thiếu w2m"); p = ans(p, "w2m", true); assert.deepEqual(p, { s: 3, p: 0 });
   for (let i = 0; i < 2; i++) p = ans(p, "typeMeaning", true);
   assert.equal(p.s, 3); p = ans(p, "typeListen", true); p = ans(p, "typeListen", true);
@@ -44,7 +43,15 @@ test("từ vựng: Stage 3 và 4 chỉ gõ từ; không nghe được thì bỏ 
   assert.equal(L.applyAnswer(half, true, T, { it: word, kind: "typeMeaning", opts: MUTE }).k.typeListen, 1, "giữ điểm nghe khi tạm tắt nghe");
 });
 test("từ vựng: hỏi dạng còn thiếu điểm trước", () => {
-  for (let i = 0; i < 40; i++) assert.equal(L.pickKind(word, { s: 2, p: 4, k: { w2m: 2, m2w: 2, listen: 2, blank: 1 } }, OPTS, rnd, "blank"), "blank");
+  for (let i = 0; i < 40; i++) assert.equal(L.pickKind(word, { s: 2, p: 4, k: { w2m: 2, m2w: 2, listen: 1 } }, OPTS, rnd, "listen"), "listen");
+});
+test("từ vựng không có câu điền vào câu ở Stage 2, 3, 4 và luyện thêm; điểm cũ của dạng này không chặn lên Stage", () => {
+  for (const x of items.filter((x) => x.deck === "words")) for (const st of [2, 3, 4]) assert.ok(!L.stageKinds(x, st, OPTS).includes("blank"), x.text);
+  for (let i = 0; i < 60; i++) assert.notEqual(L.pickFreeKind(word, OPTS, rnd), "blank");
+  assert.equal(L.needOf(word, undefined, OPTS), 13); assert.equal(L.needOf(word, undefined, MUTE), 9);
+  const old = { s: 2, p: 4, k: { w2m: 2, m2w: 2, listen: 1, blank: 0 } };
+  assert.deepEqual(L.applyAnswer(old, true, T, { it: word, kind: "listen", opts: OPTS }), { s: 3, p: 0 });
+  assert.ok(phrases.some((x) => L.stageKinds(x, 2, OPTS).includes("blank")), "cụm từ giữ câu điền");
 });
 test("tiến độ cũ ở Stage 2–3 giữ Stage, điểm chia vào các dạng, chưa tự qua", () => {
   for (const s of [2, 3]) for (let p = 0; p < 5; p++) {
@@ -210,6 +217,7 @@ function runSet(progress, st, size, accuracy) {
   assert.ok(pos < 3000, "set phải kết thúc");
   return { order, planned };
 }
+const SIZES = [10, 20, 30, 40, 50, 100];
 const state0 = () => ({ daily: { n: 0 }, clock: 0 });
 const mixed = () => {
   const progress = {}, ws = items.filter((x) => x.deck === "words").slice(1000, 1060);
@@ -217,25 +225,39 @@ const mixed = () => {
   return progress;
 };
 test("mọi cỡ set: không quá cỡ đã chọn, đủ cả ôn, luyện, mới và trộn đều", () => {
-  for (const size of L.SET_SIZES) {
+  for (const size of SIZES) {
     const progress = mixed(), tasks = L.buildSet(planOf(progress, state0()), size);
     assert.equal(tasks.length, size);
     const kind = (t) => (t.type === "review" ? "r" : t.type === "practice" ? "p" : "n"), halves = [tasks.slice(0, size / 2), tasks.slice(size / 2)].map((h) => h.map(kind));
-    for (const k of ["r", "p", "n"]) { const [x, y] = halves.map((h) => h.filter((v) => v === k).length); assert.ok(x + y >= 3, size + k); assert.ok(Math.abs(x - y) <= 2, size + k + x + "/" + y); }
+    for (const k of ["r", "p", "n"]) { const [x, y] = halves.map((h) => h.filter((v) => v === k).length); assert.ok(x + y >= 2, size + k); assert.ok(Math.abs(x - y) <= 2, size + k + x + "/" + y); }
   }
 });
 test("set đầu tiên của người mới: thẻ trước câu hỏi, rồi luyện Stage 2 cho đủ set", () => {
   const { order, planned } = runSet({}, state0(), 20, 1);
-  assert.equal(planned, 20); assert.equal(new Set(order.map((t) => t.id)).size, 4);
+  assert.equal(planned, 20); assert.equal(new Set(order.map((t) => t.id)).size, 5);
   for (const id of new Set(order.map((t) => t.id))) assert.deepEqual(order.filter((t) => t.id === id).slice(0, 3).map((t) => t.mode || t.type), ["intro", "w2m", "m2w"]);
 });
 test("cả ngày qua nhiều set: số câu đúng như kế hoạch, học hết tới Stage 4, không giới hạn ngày", () => {
-  for (const size of L.SET_SIZES) {
+  for (const size of SIZES) {
     const progress = mixed(), st = state0(), total = planOf(progress, st).questions; let n = 0, sets = 0;
-    while (planOf(progress, st).questions > 0 && sets < 400) { const before = planOf(progress, st).questions, r = runSet(progress, st, size, 1); assert.ok(r.order.length <= size); assert.ok(r.order.length > 0); assert.equal(planOf(progress, st).questions, before - r.order.length); n += r.order.length; sets++; }
+    while (planOf(progress, st).questions > 0 && sets < 400) { const before = planOf(progress, st).questions, r = runSet(progress, st, size, 1); assert.ok(r.order.length <= size * 1.3); assert.ok(r.order.length > 0); assert.equal(planOf(progress, st).questions, before - r.order.length); n += r.order.length; sets++; }
     assert.equal(n, total); assert.equal(st.daily.n, 10);
-    assert.ok(Object.values(progress).every((p) => p.s === 4)); assert.ok(sets <= Math.ceil(total / size) + 4, size + ": " + sets + " set / " + total);
+    assert.ok(Object.values(progress).every((p) => p.s === 4)); assert.ok(sets <= L.setCount(total, size) + 1, size + ": " + sets + " set / " + total);
   }
+});
+test("set nào cũng có nhiều từ: còn mục mới thì ít nhất 2 mục mới, không có set cuối chỉ một câu", () => {
+  for (const size of [10, 20, 30]) for (let run = 0; run < 5; run++) {
+    const progress = {}, st = state0(); let first = true;
+    for (let k = 0; k < 60; k++) {
+      const plan = planOf(progress, st); if (!plan.questions) break;
+      const fresh = plan.fresh.length, { order } = runSet(progress, st, size, 1), ids = new Set(order.map((t) => t.id)), news = new Set(order.filter((t) => t.type === "intro").map((t) => t.id));
+      assert.ok(news.size >= Math.min(2, fresh), size + ": " + news.size + " từ mới"); assert.ok(ids.size >= (first ? 3 : 4), size + ": set chỉ " + ids.size + " từ"); first = false;
+    }
+  }
+  assert.deepEqual([0, 1, 20, 26, 27, 46, 47].map((n) => L.setCount(n, 20)), [0, 1, 1, 1, 2, 2, 3]);
+  const almost = Object.fromEntries(items.slice(0, 2).map((x) => [x.id, { s: 3, p: 3, k: { typeMeaning: 2, typeListen: 1 } }])), st = { daily: { n: 10 } };
+  assert.equal(L.tailSet(planOf(almost, st), 20).length, 2); assert.equal(L.tailSet(planOf(mixed(), st), 20).length, 0);
+  assert.deepEqual([10, 35, 100, 5, 101, 20.5, "20", undefined].map(L.setSizeOf), [10, 35, 100, 20, 20, 20, 20, 20]);
 });
 test("trả lời sai nhiều vẫn kết thúc; ôn hết trong các set đầu", () => {
   const progress = mixed(), st = state0(); let sets = 0, reviewsDone = 0;
@@ -254,6 +276,7 @@ test("hết hạn mức từ mới và không còn việc thì set rỗng", () =
 test("band đã học: che tiến độ, bỏ đánh dấu thì trở lại", () => {
   assert.deepEqual(L.knownBands("5.0"), ["3.0-3.5", "4.0-4.5", "5.0"]);
   assert.deepEqual(L.knownBands(null), []);
+  assert.deepEqual(L.knownBands(["6.0-6.5", "3.0-3.5", "lạ"]), ["3.0-3.5", "6.0-6.5"]);
   const raw = { a: { s: 4, st: 1, due: T }, b: { s: 2, p: 1, x: 1 }, c: { s: 0, p: 0, x: 1 } };
   const copy = structuredClone(raw), e = L.effectiveProgress(raw, ["a", "b", "c", "d"]);
   assert.deepEqual([e.a.s, e.b.s, e.c.s, e.d.s], [5, 2, 0, 5]);
@@ -282,4 +305,36 @@ test("cụm đã gộp: ẩn khỏi danh mục, tiến độ chuyển sang cụm
   const w = mergeProgress({ p1481: { s: 3, p: 2, k: { typeGap: 2 } } }); assert.deepEqual(Object.keys(w), ["w1429"]);
   assert.equal(L.needOf(byId.w1429, w.w1429, OPTS), 4); assert.ok(["typeMeaning", "typeListen"].includes(L.pickKind(byId.w1429, w.w1429, OPTS, rnd)));
   const same = { p0084: { s: 1, p: 0 } }; assert.equal(mergeProgress(same), same);
+});
+
+const wordBands = L.BANDS.map((band) => ({ band, ids: items.filter((x) => x.deck === "words" && x.band === band).map((x) => x.id) })).filter((b) => b.ids.length);
+const learner = (progress = {}, known = [], band = "3.0-3.5") => ({ progress, days: {}, settings: { known: { words: known, phrases: [] }, bands: { words: band, phrases: "3.0-3.5" } } });
+const markW = (st, targets, action) => L.markBands(st, { deck: "words", bands: wordBands, targets, action, today: T });
+test("đánh dấu band: từng band riêng, chuyển band đang học, tiến độ gốc giữ nguyên", () => {
+  const [a, b] = wordBands, st = learner({ [a.ids[0]]: { s: 2, p: 0 }, [a.ids[1]]: { s: 3, p: 0, x: 1 } });
+  const { state: d } = markW(st, [a.band], "done"); assert.deepEqual(d.settings.known, { words: [a.band], phrases: [] }); assert.equal(d.settings.bands.words, b.band);
+  assert.deepEqual(d.progress[a.ids[0]], { s: 2, p: 0 }); assert.equal(d.progress[a.ids[1]].x, undefined); assert.equal(Object.values(L.effectiveProgress(d.progress, a.ids)).filter((p) => p.s === 5).length, a.ids.length);
+  const { state: g } = markW(d, [wordBands[2].band], "done"); assert.deepEqual(g.settings.known.words, [a.band, wordBands[2].band], "đánh dấu cách quãng được"); assert.equal(g.settings.bands.words, b.band);
+  const { state: u } = markW(g, [a.band], "unmark"); assert.deepEqual(u.settings.known.words, [wordBands[2].band]); assert.equal(u.settings.bands.words, a.band); assert.equal(u.progress[a.ids[0]].s, 2);
+  const { state: r } = markW(g, [a.band], "reset"); assert.deepEqual(r.progress, {}); assert.deepEqual(r.settings.known.words, [wordBands[2].band]); assert.equal(r.settings.bands.words, a.band);
+  assert.deepEqual(st.settings.known.words, [], "không sửa trạng thái cũ");
+});
+test("đánh dấu band, ôn ở Stage 4: rải 20 mục mỗi ngày tính cả lịch đang có, mục đã ở Stage 4–5 giữ nguyên", () => {
+  const a = wordBands[0], keep = { s: 4, p: 0, st: 1, due: "2026-11-26", iv: 14, rv: T, sb: 14, df: 2 }, st = learner({ [a.ids[0]]: keep, [a.ids[1]]: { s: 5, p: 0 }, [a.ids[2]]: { s: 2, p: 1, x: 1 } }, [a.band]);
+  const { state: r, spread } = markW(st, [a.band], "review"), load = {};
+  assert.equal(spread.n, a.ids.length - 2); assert.equal(r.progress[a.ids[0]], keep); assert.equal(r.progress[a.ids[1]].s, 5); assert.equal(r.settings.known.words.length, 0);
+  for (const id of a.ids) if (r.progress[id].s === 4) load[r.progress[id].due] = (load[r.progress[id].due] || 0) + 1;
+  const days = Object.keys(load).sort(); assert.equal(days[0], "2026-11-26"); assert.equal(days.at(-1), spread.last); assert.ok(Math.max(...Object.values(load)) === 20); assert.equal(days.length, Math.ceil((a.ids.length - 1) / 20)); assert.equal(L.dueIds(r.progress, T).length, 0);
+  const late = L.applyAnswer(r.progress[a.ids.at(-1)], true, spread.last, { it: byId[a.ids.at(-1)], kind: "typeMeaning", opts: OPTS }); assert.equal(late.s, 4, "đúng một lần chưa tính là thuộc"); assert.ok(late.iv > 8);
+});
+test("hoàn tác: trả lại đúng mức và cài đặt cũ, mục đã học tiếp thì giữ", () => {
+  const a = wordBands[0], at = "2026-11-25T03:00:00.000Z", st = learner({ [a.ids[0]]: { s: 2, p: 1, k: { w2m: 1 } }, [a.ids[1]]: { s: 5, p: 0 } });
+  for (const [action, to] of [["done", undefined], ["review", 4], ["reset", 0], ["unmark", undefined]]) {
+    const { state: n } = markW(st, [a.band], action), e = JSON.parse(JSON.stringify(L.undoEntry(st, n, { text: "x", at, deck: "words", to }))), back = L.undoChange(n, e);
+    assert.deepEqual(back.state, st, action); assert.equal(back.skipped, 0);
+  }
+  const { state: n } = markW(st, [a.band], "review"), e = L.undoEntry(st, n, { text: "x", at, deck: "words", to: 4 });
+  const studied = { ...n, progress: { ...n.progress, [a.ids[5]]: { ...n.progress[a.ids[5]], last: "2026-11-25T04:00:00.000Z" }, [a.ids[6]]: { s: 5, p: 0 } } }, back = L.undoChange(studied, e);
+  assert.equal(back.skipped, 2); assert.equal(back.state.progress[a.ids[6]].s, 5); assert.equal(back.state.progress[a.ids[7]], undefined);
+  const { state: z } = markW(st, [a.band], "reset"), e0 = L.undoEntry(st, z, { text: "x", at, deck: "words", to: 0 }), again = L.undoChange({ ...z, progress: { [a.ids[0]]: { s: 1, p: 0 } } }, e0); assert.equal(again.state.progress[a.ids[0]].s, 1); assert.equal(again.state.progress[a.ids[1]].s, 5);
 });

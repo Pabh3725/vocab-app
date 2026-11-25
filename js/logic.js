@@ -105,9 +105,10 @@ export function setLevel(level, today) {
   if (level === LEARNED) return markLearned();
   return { s: level, p: 0 };
 }
-// Các band thấp hơn hoặc bằng band đã học của một loại nội dung.
-export function knownBands(upTo) {
-  const i = BANDS.indexOf(upTo);
+// Các band đã đánh dấu học xong, theo thứ tự. Bản cũ chỉ lưu một mốc "đã học đến band".
+export function knownBands(known) {
+  if (Array.isArray(known)) return BANDS.filter((b) => known.includes(b));
+  const i = BANDS.indexOf(known);
   return i < 0 ? [] : BANDS.slice(0, i + 1);
 }
 // Tiến độ thực dùng: band đã đánh dấu coi là học xong, trừ mục người học tự chọn mức (x).
@@ -122,6 +123,54 @@ export function clearOverrides(progress, ids) {
   const out = { ...progress };
   for (const id of ids) if (out[id] && out[id].x) { const { x, ...rest } = out[id]; if (rest.s === 0) delete out[id]; else out[id] = rest; }
   return out;
+}
+
+// ---------- Đánh dấu cả band ----------
+export const SPREAD = 20; // số mục ôn mỗi ngày khi đưa cả band vào Stage 4
+// Đưa các mục chưa tới Stage 4 vào Stage 4, rải đều từ ngày mai; tính cả lịch ôn đang có.
+export function spreadReview(progress, ids, today) {
+  const out = { ...progress }, load = {};
+  for (const id in progress) if (progress[id].s === 4) load[progress[id].due] = (load[progress[id].due] || 0) + 1;
+  let n = 0, day = addDays(today, 1);
+  for (const id of ids) {
+    if (out[id] && out[id].s >= 4) continue;
+    while ((load[day] || 0) >= SPREAD) day = addDays(day, 1);
+    out[id] = { ...markKnown(today), due: day }; load[day] = (load[day] || 0) + 1; n++;
+  }
+  return { progress: out, n, last: n ? day : null };
+}
+// action: done (coi là xong) · review (ôn ở Stage 4) · reset (về chưa học) · unmark (bỏ đánh dấu, tiến độ cũ trở lại).
+// bands: mọi band của loại nội dung [{ band, ids }]; targets: tên các band được chọn.
+export function markBands(state, { deck, bands, targets, action, today }) {
+  const ids = bands.filter((b) => targets.includes(b.band)).flatMap((b) => b.ids), { settings } = state;
+  const old = knownBands(settings.known[deck]), known = BANDS.filter((b) => (action === "done" && targets.includes(b)) || (old.includes(b) && !targets.includes(b)));
+  let progress = state.progress, spread = null;
+  if (action === "done") progress = clearOverrides(progress, ids);
+  else if (action === "review") { spread = spreadReview(progress, ids, today); progress = spread.progress; }
+  else if (action === "reset") { progress = { ...progress }; for (const id of ids) delete progress[id]; }
+  // Band đang học: xong thì sang band kế chưa học, học lại thì về band đó.
+  const cur = settings.bands[deck], names = bands.map((b) => b.band);
+  let band = cur;
+  if (action === "reset" || action === "unmark") band = names.find((b) => targets.includes(b)) || cur;
+  else if (targets.includes(cur)) { const open = names.filter((b) => !known.includes(b) && !targets.includes(b)); band = open.find((b) => names.indexOf(b) > names.indexOf(cur)) || open[0] || cur; }
+  return { state: { ...state, progress, settings: { ...settings, known: { ...settings.known, [deck]: known }, bands: { ...settings.bands, [deck]: band } } }, spread };
+}
+// Ghi lại một lần đánh dấu để hoàn tác: mức cũ của từng mục và cài đặt cũ. to: Stage các mục được đưa tới.
+export function undoEntry(before, after, { text, at, deck, to }) {
+  const prev = {};
+  for (const id of new Set([...Object.keys(before.progress), ...Object.keys(after.progress)])) if (before.progress[id] !== after.progress[id]) prev[id] = before.progress[id] || 0;
+  return { text, at, to, prev, ...(deck ? { deck, known: before.settings.known[deck], band: before.settings.bands[deck] } : {}) };
+}
+// Mục đã học tiếp sau lần đánh dấu thì giữ nguyên, đếm vào skipped.
+export function undoChange(state, e) {
+  const progress = { ...state.progress }; let skipped = 0;
+  for (const id in e.prev) {
+    const cur = progress[id];
+    if ((cur && cur.last && cur.last > e.at) || (e.to !== undefined && (cur ? cur.s : 0) !== e.to)) { skipped++; continue; }
+    if (e.prev[id]) progress[id] = e.prev[id]; else delete progress[id];
+  }
+  const s = state.settings;
+  return { skipped, state: { ...state, progress, settings: e.deck ? { ...s, known: { ...s.known, [e.deck]: e.known }, bands: { ...s.bands, [e.deck]: e.band } } : s } };
 }
 
 // ---------- Điểm Stage 2–3 ----------
@@ -326,7 +375,7 @@ export function distractors(it, pool, rnd, n = 3) {
 // ---------- Dạng câu hỏi ----------
 export function stageKinds(it, stage, { canListen }) {
   if (stage === 2) return isFrame(it) ? ["w2m", "m2w", ...(frameCloze(it) ? ["frame"] : [])]
-    : ["w2m", "m2w", ...(canListen ? ["listen"] : []), ...(cloze(it) ? ["blank"] : [])];
+    : ["w2m", "m2w", ...(canListen ? ["listen"] : []), ...(!isWord(it) && cloze(it) ? ["blank"] : [])]; // từ vựng không điền câu
   if (isWord(it)) return ["typeMeaning", ...(canListen ? ["typeListen"] : [])];
   return [...(gapSpots(it).length ? ["typeGap"] : []), phraseGroup(it) !== "A" && arrangeUnits(it) ? "arrange" : "typeMeaning"];
 }
@@ -339,8 +388,11 @@ export function pickKind(it, pr, opts, rnd, avoid) {
 }
 
 // ---------- Kế hoạch hôm nay và các set ----------
-export const SET_SIZES = [10, 20, 30, 40, 50];
-const SET = { reviewShare: 0.4, newShare: 0.3, newCap: 0.2, perItem: 3, perItemMax: 6 };
+export const SET_SIZE = { min: 10, max: 100, step: 5, usual: 20 };
+export const setSizeOf = (n) => (Number.isInteger(n) && n >= SET_SIZE.min && n <= SET_SIZE.max ? n : SET_SIZE.usual);
+const SET = { reviewShare: 0.4, newShare: 0.45, newCap: 0.25, practiceMin: 0.15, perItem: 2, perItemMax: 6, tail: 0.3 };
+// Phần còn lại nhỏ hơn tail thì gộp vào set trước, để không có set cuối chỉ vài câu.
+export const setCount = (questions, size) => (questions ? Math.max(1, Math.ceil(questions / size - SET.tail)) : 0);
 
 export function newLeft(daily, newPerDay) { return Math.max(0, newPerDay - (daily ? daily.n || 0 : 0)); }
 
@@ -380,31 +432,39 @@ export function mix(lists) {
 // Một set gồm tối đa `size` thẻ / câu (chưa kể câu hỏi lại): ôn, luyện và mục mới trộn đều.
 // Ôn được khoảng 40% để các set đầu đã ôn xong phần lớn; phần dư chuyển cho nhóm còn việc.
 export function buildSet(plan, size) {
+  const all = setCount(plan.questions, size) === 1;
+  if (all) size = plan.questions;
   // Mỗi set chỉ một phrasal verb mới cho mỗi động từ, để khỏi lẫn (get up / get off).
   const verbs = new Set(), newIds = [...plan.started, ...plan.fresh].filter((id) => { const v = plan.verb[id]; if (!v) return true; if (verbs.has(v)) return false; verbs.add(v); return true; });
   let nNew = Math.min(newIds.length, Math.max(1, Math.round(size * SET.newShare / 3)));
-  let nRev = Math.min(plan.due.length, Math.round(size * SET.reviewShare));
+  // Đang có mục cần luyện thì chừa chỗ cho luyện.
+  const keep = plan.practice.length ? nNew * 3 + Math.round(size * SET.practiceMin) : 0;
+  let nRev = all ? plan.due.length : Math.max(0, Math.min(plan.due.length, Math.round(size * SET.reviewShare), size - keep));
   const rounds = (ids, cap, room) => {
     const out = [];
-    for (let k = 0; k < cap && out.length < room; k++) for (const id of ids) if (out.length < room && k < Math.min(cap, plan.need[id])) out.push(id);
+    for (let k = 0; k < cap && out.length < room; k++) { const was = out.length; for (const id of ids) if (out.length < room && k < plan.need[id]) out.push(id); if (out.length === was) break; }
     return out;
   };
   const room = () => Math.max(0, size - nNew * 3 - nRev);
   let prac = rounds(plan.practice, SET.perItem, room());
   nRev += Math.min(plan.due.length - nRev, room() - prac.length);
-  prac = rounds(plan.practice, SET.perItemMax, room());
-  const cap = Math.max(2, Math.round(size * SET.newCap));
+  prac = rounds(plan.practice, all ? Infinity : SET.perItemMax, room());
+  const cap = Math.max(3, Math.round(size * SET.newCap));
   while (nNew < Math.min(newIds.length, cap) && room() - prac.length >= 3) nNew++;
   const fresh = newIds.slice(0, nNew);
   // Còn chỗ thì luyện tiếp chính các mục vừa giới thiệu.
   const extra = []; let left = room() - prac.length;
-  for (let k = 0; k < SET.perItem && left > 0; k++) for (const id of fresh) if (left > 0) { extra.push({ id, type: "practice" }); left--; }
+  for (let k = 0; k < SET.perItemMax && left > 0; k++) for (const id of fresh) if (left > 0) { extra.push({ id, type: "practice" }); left--; }
   return mix([
     plan.due.slice(0, nRev).map((id) => ({ id, type: "review" })),
     prac.map((id) => ({ id, type: "practice" })),
     [...fresh.map((id) => ({ id, type: "intro" })), ...["w2m", "m2w"].flatMap((mode) => fresh.map((id) => ({ id, type: "stage1", mode }))), ...extra],
   ]);
 }
+
+// Học xong set mà trong ngày chỉ còn vài câu (do trả lời sai) thì học nốt luôn.
+export const TAILS = 3;
+export const tailSet = (plan, size) => (plan.questions <= size * SET.tail ? buildSet(plan, size) : []);
 
 // Luyện riêng một danh sách: không đổi điểm và lịch ôn.
 export const FREE = { items: 20 };

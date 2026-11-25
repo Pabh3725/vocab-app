@@ -1,5 +1,8 @@
 import * as L from "./logic.js";
 import * as store from "./store.js";
+import { call } from "./api.js";
+import { openAccount, dropAccount, undoKey } from "./sync.js";
+import { Login, ImportPrompt, Message, AccountCard, SyncNotice } from "./account-ui.js";
 
 const { useState, useEffect, useMemo, useRef } = React;
 const html = htm.bind(React.createElement);
@@ -66,6 +69,10 @@ const LEVELS = [
   [4, "Biết rõ", "Ôn lại sau " + L.markKnown("2026-01-01").iv + " ngày, Stage 4"],
   [5, "Đã thuộc", "Học xong, không cần ôn"],
 ];
+const KNOW_LEVELS = [
+  [4, "Có, ôn ở Stage 4", "Hỏi lại sau " + L.markKnown("2026-01-01").iv + " ngày cho chắc"],
+  [5, "Không, coi như đã xong", "Không hỏi lại nữa"],
+];
 const GROUPS = [["active", "Đang học", "c-violet"], ["review", "Đang ôn", "c-pink"], ["done", "Đã xong", "c-mint"], ["new", "Chưa học", "c-slate"], ["all", "Tất cả", "c-blue"]];
 const GROUP_EMPTY = { new: "Bạn đã gặp hết các mục.", active: "Không có mục nào đang học.", review: "Chưa có mục nào vào ôn dài hạn.", done: "Chưa có mục nào đã xong." };
 const TOPIC_VI = { family: "Gia đình", city: "Thành phố", nature: "Thiên nhiên", travel: "Du lịch", health: "Sức khoẻ", shopping: "Mua sắm", food: "Ăn uống", leisure: "Giải trí", education: "Giáo dục", work: "Công việc", technology: "Công nghệ", body: "Cơ thể", emotion: "Cảm xúc", home: "Nhà cửa", time: "Thời gian", transport: "Giao thông", sport: "Thể thao", animals: "Động vật", daily: "Hằng ngày", mixed: "Tổng hợp", environment: "Môi trường", society: "Xã hội", media: "Truyền thông", personality: "Tính cách", science: "Khoa học", general: "Từ thông dụng", linking: "Từ nối", economy: "Kinh tế", culture: "Văn hoá", academic: "Học thuật", government: "Nhà nước", opinion: "Quan điểm", abstract: "Khái niệm trừu tượng", "phrasal verbs": "Phrasal verb", urban: "Đô thị", arts: "Nghệ thuật", collocation: "Collocation", "sentence frames": "Mẫu câu", "functional expressions": "Câu giao tiếp", "prepositional phrases": "Cụm giới từ", "fixed expressions": "Cụm cố định", idioms: "Thành ngữ" };
@@ -89,7 +96,7 @@ function makeCatalog(items) {
     }
   }
   const idsUpTo = (deck, upTo) => {
-    const set = new Set(L.knownBands(upTo));
+    const set = new Set(L.knownBands(upTo)); // một mốc "đến band" hoặc danh sách band
     return bands[deck].filter((b) => set.has(b.band)).flatMap((b) => b.ids);
   };
   return { items, byId, bands, idsUpTo, topicsOf: (deck, band) => topics[deck + "|" + band] };
@@ -100,13 +107,14 @@ const SCREENS = ["home", "learn", "progress", "words", "settings", "session", "r
 const readHash = () => { const h = location.hash.slice(1); return SCREENS.includes(h) ? h : "home"; };
 
 // ---------- App ----------
-function App({ cat }) {
-  const [data, setData] = useState(() => store.load());
+function App({ cat, account, onSignOut, onDeleted }) {
+  const [data, setData] = useState(() => account.load());
   const [tab, setTabState] = useState(() => { const h = readHash(); return h === "session" || h === "result" ? "home" : h; });
   const [theme, setTheme] = useState(() => store.getPref("va-theme", "system"));
   const [result, setResult] = useState(null);
   const [tasks, setTasks] = useState(null);
-  const [toast, setToast] = useState(null);
+  const [toast, setToast] = useState(null); // chữ, hoặc { text, undo: true }
+  const [undos, setUndos] = useState(() => store.getPref(undoKey(account.user.id), []));
   const [day, setDay] = useState(today);
   const { state, ok } = data;
 
@@ -132,7 +140,7 @@ function App({ cat }) {
   const update = (fn) => {
     const next = fn(latest.current);
     latest.current = next;
-    setData({ state: next, ok: store.save(next) });
+    setData({ state: next, ok: account.save(next) });
   };
   const effOf = (s) => L.effectiveProgress(s.progress, Object.keys(DECKS).flatMap((d) => cat.idsUpTo(d, s.settings.known[d])));
   const cache = useRef({});
@@ -141,14 +149,15 @@ function App({ cat }) {
     if (c.p !== s.progress || c.k !== s.settings.known) cache.current = { p: s.progress, k: s.settings.known, v: effOf(s) };
     return cache.current.v;
   };
-  useEffect(() => store.onOtherTab(() => { const d = store.load(); latest.current = d.state; setData(d); }), []);
+  // Bản mới từ máy chủ hoặc từ tab khác.
+  useEffect(() => account.onChange((next) => { latest.current = next; setData((d) => ({ ...d, state: next })); setUndos(store.getPref(undoKey(account.user.id), [])); }), []);
   useEffect(() => {
     const root = document.documentElement;
     if (theme === "system") root.removeAttribute("data-theme"); else root.setAttribute("data-theme", theme);
     store.setPref("va-theme", theme);
   }, [theme]);
   useEffect(() => { window.scrollTo(0, 0); }, [tab]);
-  useEffect(() => { if (!toast) return; const t = setTimeout(() => setToast(null), 2800); return () => clearTimeout(t); }, [toast]);
+  useEffect(() => { if (!toast) return; const t = setTimeout(() => setToast(null), toast.undo ? 7000 : 2800); return () => clearTimeout(t); }, [toast]);
   useEffect(() => {
     const check = () => setDay(today());
     document.addEventListener("visibilitychange", check);
@@ -164,16 +173,33 @@ function App({ cat }) {
   const tstates = useMemo(() => L.topicStates(topics, progress), [topics, progress]);
   const setSettings = (patch) => update((s) => ({ ...s, settings: { ...s.settings, ...patch } }));
   const setBand = (b) => update((s) => ({ ...s, settings: { ...s.settings, bands: { ...s.settings.bands, [s.settings.deck]: b } } }));
-  // Đánh dấu đã học đến band nào: chuyển sang band kế tiếp để học.
+  // Một lần đánh dấu: ghi lại để hoàn tác được, kể cả sau khi tải lại trang.
+  const saveUndos = (list) => { setUndos(list); store.setPref(undoKey(account.user.id), list); };
+  const act = (text, fn, meta) => {
+    let before, after; update((s) => (after = fn((before = s))));
+    const e = L.undoEntry(before, after, { text, at: new Date().toISOString(), ...meta });
+    const list = [...store.getPref(undoKey(account.user.id), []), e].slice(-10);
+    while (list.length > 1 && JSON.stringify(list).length > 6e5) list.shift();
+    saveUndos(list); setToast({ text, undo: true });
+  };
+  const undo = () => {
+    const list = store.getPref(undoKey(account.user.id), undos), e = list[list.length - 1]; if (!e) return;
+    let r; update((s) => (r = L.undoChange(s, e)).state);
+    saveUndos(list.slice(0, -1));
+    setToast("Đã hoàn tác" + (r.skipped ? ", " + nf(r.skipped) + " mục đã học tiếp nên giữ nguyên" : ""));
+  };
+  // Màn chào: đánh dấu đã học đến band nào.
   const setKnown = (d, upTo) => update((s) => {
-    const marked = L.knownBands(upTo), list = cat.bands[d], next = list.find((b) => !marked.includes(b.band)) || list[list.length - 1];
-    const cur = s.settings.bands[d];
-    const move = marked.includes(cur) || L.knownBands(s.settings.known[d]).includes(L.BANDS[L.BANDS.indexOf(cur) - 1]);
-    return {
-      ...s, progress: L.clearOverrides(s.progress, cat.idsUpTo(d, upTo)),
-      settings: { ...s.settings, known: { ...s.settings.known, [d]: upTo }, bands: { ...s.settings.bands, [d]: move ? next.band : cur } },
-    };
+    const all = L.markBands(s, { deck: d, bands: cat.bands[d], targets: L.BANDS, action: "unmark", today: today() }).state;
+    return upTo ? L.markBands(all, { deck: d, bands: cat.bands[d], targets: L.knownBands(upTo), action: "done", today: today() }).state : all;
   });
+  const markBand = (d, targets, action) => {
+    const name = DECKS[d] + " band " + (targets.length > 1 ? bandLabel(targets[0]) + " đến " : "") + bandLabel(targets[targets.length - 1]);
+    const run = (s) => L.markBands(s, { deck: d, bands: cat.bands[d], targets, action, today: today() });
+    const { spread } = run(latest.current);
+    const text = { done: "coi là đã xong", unmark: "bỏ đánh dấu, tiến độ cũ trở lại", reset: "về chưa học", review: spread && (spread.n ? "ôn " + nf(spread.n) + " mục, rải trong " + nf(L.daysBetween(today(), spread.last)) + " ngày" : "không còn mục nào cần đưa vào Stage 4") }[action];
+    act(name + ": " + text, (s) => run(s).state, { deck: d, to: { review: 4, reset: 0 }[action] });
+  };
   const bumpDay = (days, patch) => { const t = today(), d = days[t] || { n: 0, a: 0 }; return { ...days, [t]: { n: d.n + (patch.n || 0), a: d.a + (patch.a || 0) } }; };
   const logDay = (patch) => update((s) => ({ ...s, days: bumpDay(s.days, patch) }));
   const setItem = (id, fn, dayPatch) => update((s) => {
@@ -185,7 +211,10 @@ function App({ cat }) {
     };
   });
   // Người học tự chọn mức cho một mục; mức này thắng cả band đã đánh dấu.
-  const chooseLevel = (id, level, dayPatch) => setItem(id, () => ({ ...L.setLevel(level, today()), x: 1 }), dayPatch);
+  const chooseLevel = (id, level, name, dayPatch) => act(cat.byId[id].text + ": " + name, (s) => ({
+    ...s, progress: { ...s.progress, [id]: { ...L.setLevel(level, today()), x: 1 } }, days: dayPatch ? bumpDay(s.days, dayPatch) : s.days,
+  }), { to: level });
+  const onReset = () => { setUndos([]); setTab("home", true); setToast("Tài khoản đã về mặc định, chưa học gì"); };
 
   const counts = useMemo(() => {
     const c = { 0: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, known: 0 };
@@ -194,10 +223,10 @@ function App({ cat }) {
   }, [progress]);
   const due = useMemo(() => L.dueIds(progress, day).filter((id) => cat.byId[id]).length, [progress, day]);
   const streak = useMemo(() => L.streak(state.days, day), [state.days, day]);
-  const setSize = L.SET_SIZES.includes(state.settings.setSize) ? state.settings.setSize : 20;
+  const setSize = L.setSizeOf(state.settings.setSize);
   const planNow = () => L.dayPlan({ progress: getProgress(), topics, today: today(), daily: latest.current.days[today()], newPerDay, byId: cat.byId, opts: listenOpts() });
   const work = useMemo(planNow, [progress, topics, day, state.days, newPerDay, listenOff]);
-  const plan = { due, fresh: work.fresh.length, practice: counts[1] + counts[2] + counts[3], questions: work.questions, sets: Math.ceil(work.questions / setSize) };
+  const plan = { due, fresh: work.fresh.length, practice: counts[1] + counts[2] + counts[3], questions: work.questions, sets: L.setCount(work.questions, setSize) };
   plan.any = plan.questions > 0;
 
   const open = (list) => { setTasks(list); setTab("session", tab === "result"); };
@@ -207,15 +236,15 @@ function App({ cat }) {
   };
   const startFree = (ids) => open(L.buildFreeSession(ids, Math.random));
 
-  const props = { cat, state, progress, deck, band, bands, known, tstates, setSettings, setBand, setKnown, chooseLevel, setItem, setTab, theme, setTheme, streak, counts, plan, newPerDay, setSize, startSession, startFree, setToast, day, saveOk: ok };
-  if (!state.settings.welcomed) return html`<div className="app solo"><main><${Welcome} ...${props} /></main></div>`;
+  const props = { cat, account, onSignOut, onDeleted, state, progress, deck, band, bands, known, tstates, setSettings, setBand, setKnown, markBand, undos, undo, onReset, chooseLevel, setItem, setTab, theme, setTheme, streak, counts, plan, newPerDay, setSize, startSession, startFree, setToast, day, saveOk: ok };
+  if (!state.settings.welcomed) return html`<div className="app solo"><main><${Welcome} ...${props} /></main>${toast && html`<div className="toast" role="status">${toast.text || toast}</div>`}</div>`;
   let screen;
   if (tab === "home") screen = html`<${Home} ...${props} />`;
   else if (tab === "learn") screen = html`<${Learn} ...${props} />`;
   else if (tab === "progress") screen = html`<${Progress} ...${props} />`;
   else if (tab === "words") screen = html`<${Words} ...${props} />`;
   else if (tab === "settings") screen = html`<${Settings} ...${props} />`;
-  else if (tab === "session") screen = html`<${Session} cat=${cat} initial=${tasks} getProgress=${getProgress} setItem=${setItem} chooseLevel=${chooseLevel} logDay=${logDay} setToast=${setToast}
+  else if (tab === "session") screen = html`<${Session} cat=${cat} initial=${tasks} getProgress=${getProgress} setItem=${setItem} chooseLevel=${chooseLevel} logDay=${logDay} setToast=${setToast} tail=${() => L.tailSet(planNow(), setSize)}
     onExit=${() => setTab("home", true)} onFinish=${(r) => { setResult(r); setTab("result", true); }} />`;
   else screen = html`<${Result} ...${props} result=${result} />`;
 
@@ -229,7 +258,7 @@ function App({ cat }) {
         </button>`)}
     </div></nav>`}
     <main key=${tab}>${screen}</main>
-    ${toast && html`<div className="toast" role="status">${toast}</div>`}
+    ${toast && html`<div className="toast" role="status">${toast.text || toast}${toast.undo && html`<button onClick=${undo}>Hoàn tác</button>`}</div>`}
   </div>`;
 }
 
@@ -245,7 +274,7 @@ function StageTiles({ cat, counts }) {
   </div>`;
 }
 function SaveNotice({ saveOk }) {
-  return saveOk ? null : html`<p className="notice" role="alert">Trình duyệt không cho lưu tiến độ (chế độ riêng tư hoặc hết bộ nhớ). Kết quả học sẽ mất khi đóng trang.</p>`;
+  return saveOk ? null : html`<p className="notice" role="alert">Trình duyệt không cho lưu tiến độ (chế độ riêng tư hoặc hết bộ nhớ). Phần chưa gửi lên tài khoản sẽ mất khi đóng trang.</p>`;
 }
 function Seg({ value, onChange, options, label }) {
   return html`<div className="seg" style=${{ gridTemplateColumns: "repeat(" + options.length + ", 1fr)" }} role="group" aria-label=${label}>
@@ -262,17 +291,54 @@ function BandPicker({ deck, band, bands, known, setBand }) {
       <b>${bandLabel(b.band)}</b><span>${marked.includes(b.band) ? "✓ đã học" : nf(b.total) + " " + unit(deck)}</span></button>`)}
   </div>`;
 }
-// Đã học đến band nào
-function KnownPicker({ deck, cat, known, setKnown, setToast }) {
-  const pick = (v) => {
-    setKnown(deck, v);
-    if (setToast) setToast(v ? nf(cat.idsUpTo(deck, v).length) + " " + unit(deck) + " được tính là đã xong" : "Đã bỏ đánh dấu, tiến độ cũ được giữ nguyên");
-  };
+// Màn chào: đã học đến band nào
+function KnownPicker({ deck, cat, known, setKnown }) {
+  const marked = L.knownBands(known[deck]);
   return html`<label className="pickline"><span><b>${DECKS[deck]}</b></span>
-    <select className="field" value=${known[deck] || ""} onChange=${(e) => pick(e.target.value || null)} aria-label=${"Đã học " + DECKS[deck].toLowerCase() + " đến band"}>
+    <select className="field" value=${marked[marked.length - 1] || ""} onChange=${(e) => setKnown(deck, e.target.value || null)} aria-label=${"Đã học " + DECKS[deck].toLowerCase() + " đến band"}>
       <option value="">Chưa học band nào</option>
       ${cat.bands[deck].map((b) => html`<option key=${b.band} value=${b.band}>Đã học đến ${bandLabel(b.band)}</option>`)}
     </select></label>`;
+}
+// Cài đặt: đánh dấu từng band đã học hay chưa
+function BandManager({ cat, progress, known, deck: curDeck, markBand, undos, undo }) {
+  const [deck, setDeck] = useState(curDeck);
+  const [edit, setEdit] = useState(null);
+  const marked = L.knownBands(known[deck]);
+  const rows = useMemo(() => cat.bands[deck].map((b) => {
+    const n = { new: 0, active: 0, review: 0, done: 0 };
+    for (const id of b.ids) n[L.groupOf(progress[id] ? progress[id].s : 0)]++;
+    return { ...b, n };
+  }), [deck, progress]);
+  const text = (b) => (marked.includes(b.band) ? "Đánh dấu đã xong" : b.n.new === b.total ? "Chưa học" : b.n.done === b.total ? "Đã xong" : GROUPS.filter(([k]) => b.n[k]).map(([k, name]) => nf(b.n[k]) + " " + name.toLowerCase()).join(" · "));
+  const last = undos[undos.length - 1];
+  return html`<section className="card stack"><h2>Band đã học</h2>
+    <p className="muted small">Chọn một band để đánh dấu đã học, cho ôn ở Stage 4 hoặc đưa về chưa học.</p>
+    <${Seg} value=${deck} onChange=${setDeck} options=${Object.entries(DECKS)} label="Loại nội dung để đánh dấu" />
+    <div className="bandlist">${rows.map((b) => html`<button key=${b.band} className=${marked.includes(b.band) ? "on" : ""} onClick=${() => setEdit(b)}>
+      <b>${bandLabel(b.band)}</b><span className="grow"><span className="num small">${nf(b.total)} ${unit(deck)}</span><span className="muted tiny num">${text(b)}</span></span><${Icon} name="chevron" size=${18} /></button>`)}</div>
+    ${last && html`<div className="undoline"><p className="small"><span className="muted">Lần đánh dấu gần nhất</span><br />${last.text}</p><button className="btn btn-secondary mini" onClick=${undo}><${Icon} name="refresh" size=${16} /> Hoàn tác</button></div>`}
+    ${edit && html`<${BandSheet} deck=${deck} b=${edit} rows=${rows} marked=${marked} onClose=${() => setEdit(null)} onPick=${(targets, action) => { markBand(deck, targets, action); setEdit(null); }} />`}
+  </section>`;
+}
+function BandSheet({ deck, b, rows, marked, onPick, onClose }) {
+  const [below, setBelow] = useState(false);
+  const i = rows.findIndex((x) => x.band === b.band), list = below ? rows.slice(0, i + 1) : [b], targets = list.map((x) => x.band);
+  const sum = (k) => list.reduce((a, x) => a + x.n[k], 0), u = unit(deck);
+  const isMarked = targets.some((x) => marked.includes(x)), todo = list.reduce((a, x) => a + (marked.includes(x.band) ? x.total : x.n.new + x.n.active), 0);
+  const touched = list.some((x) => marked.includes(x.band) || x.n.new < x.total);
+  const acts = [
+    targets.some((x) => !marked.includes(x)) && ["done", "c-mint", "Đã học xong, không ôn", "Không hỏi lại. Tiến độ cũ được giữ"],
+    todo > 0 && ["review", "c-pink", "Đã học, ôn ở Stage 4", "Khoảng " + nf(todo) + " " + u + ", rải " + L.SPREAD + " mục mỗi ngày (" + nf(Math.ceil(todo / L.SPREAD)) + " ngày)"],
+    isMarked && ["unmark", "c-violet", "Bỏ đánh dấu", "Trở lại tiến độ trước khi đánh dấu"],
+    touched && ["reset", "c-slate", "Đưa về chưa học", "Xoá tiến độ của " + (below ? "các band này" : "band này") + ", học lại từ đầu"],
+  ].filter(Boolean);
+  return html`<${Sheet} label=${"Band " + bandLabel(b.band)} title=${DECKS[deck] + " · band " + bandLabel(b.band)} onClose=${onClose}>
+    ${i > 0 && html`<${Seg} value=${below} onChange=${setBelow} options=${[[false, "Chỉ band này"], [true, "Cả band thấp hơn"]]} label="Áp dụng cho" />`}
+    <p className="muted small num">${nf(list.reduce((a, x) => a + x.total, 0))} ${u}: ${nf(sum("done"))} đã xong · ${nf(sum("review"))} đang ôn · ${nf(sum("active"))} đang học · ${nf(sum("new"))} chưa học</p>
+    <div className="levels">${acts.map(([k, c, name, desc]) => html`<button key=${k} className=${"level " + c} onClick=${() => onPick(targets, k)}><b>${name}</b><span>${desc}</span></button>`)}</div>
+    <p className="muted tiny">Đánh dấu nhầm thì bấm Hoàn tác.</p>
+  </${Sheet}>`;
 }
 function Stars({ n }) {
   return html`<span className="tstars" role="img" aria-label=${n + " trên 3 sao"}>${[0, 1, 2].map((i) => html`<span key=${i} className=${i < n ? "" : "off"}><${Icon} name="star" size=${18} fill="currentColor" /></span>`)}</span>`;
@@ -313,8 +379,8 @@ function Welcome(p) {
     <div className="stack" style=${{ gap: 6 }}><p className="eyebrow">Vocab App</p><h1>Chào bạn! Bạn đã học đến đâu?</h1>
       <p className="muted">Phần đã học sẽ được tính là xong và không hỏi lại. Đổi lúc nào cũng được trong Cài đặt.</p></div>
     <section className="card stack">
-      <${KnownPicker} ...${p} deck="words" setToast=${null} />
-      <${KnownPicker} ...${p} deck="phrases" setToast=${null} />
+      <${KnownPicker} ...${p} deck="words" />
+      <${KnownPicker} ...${p} deck="phrases" />
     </section>
     <section className="card stack"><p className="label">Muốn học trước</p><${DeckPicker} ...${p} /></section>
     <section className="card stack"><p className="label">Số mục mới mỗi ngày</p>
@@ -335,7 +401,7 @@ function Home(p) {
       <div><p className="eyebrow">${cap(new Date(y, m - 1, d).toLocaleDateString("vi", { weekday: "long", day: "numeric", month: "long" }))}</p><h1>${studied ? "Hôm nay bạn học tốt lắm!" : "Chào bạn, học một chút nhé?"}</h1></div>
       <div className="row"><button className="btn" disabled=${!plan.any} onClick=${startSession}>${cta}</button><${ThemeButton} theme=${theme} setTheme=${setTheme} /></div>
     </div>
-    <${SaveNotice} saveOk=${p.saveOk} />
+    <${SaveNotice} saveOk=${p.saveOk} /><${SyncNotice} account=${p.account} />
     <p className="muted num">${plan.any ? "Hôm nay còn khoảng " + nf(plan.questions) + " câu, chia " + nf(plan.sets) + " set (mỗi set " + setSize + " câu)" : "Bạn đã xong mọi câu của hôm nay."}</p>
     <section className="today" aria-label="Hôm nay">
       ${[["c-blue", "Cần ôn", plan.due, "Trộn vào các set"], ["c-pink", "Đang học", plan.practice, "Stage 1 đến Stage 3"], ["c-mint", "Mục mới", plan.fresh, "Còn lại hôm nay"]].map(([c, t, n, desc]) => html`
@@ -386,7 +452,7 @@ function Learn(p) {
       <div className="stack" style=${{ marginTop: 14 }}>
       ${[
         ["Stage 1", "Giới thiệu", "Xem thẻ, nghe, 2 câu hỏi nghĩa. Không tính điểm."],
-        ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ, nghe, điền câu; khung thì chọn khung cho câu. Mỗi dạng đủ 2 điểm."],
+        ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ, nghe. Cụm từ thêm điền câu; khung thì chọn khung cho câu. Mỗi dạng đủ 2 điểm."],
         ["Stage 3", "Viết lại", "Từ vựng: nghĩa → gõ từ, nghe → gõ từ. Cụm từ: gõ từ còn thiếu, gõ cả cụm hoặc xếp từ. Mỗi dạng đủ 2 điểm."],
         ["Stage 4", "Ôn dài hạn (FSRS 90%)", "Hẹn ôn khi bạn còn nhớ khoảng 90%, cách tối đa 90 ngày. Hỏi như Stage 3. Sai thì ôn lại sớm hơn. Đúng ở lần ôn 90 ngày là đã xong."],
       ].map(([s, t, d]) => html`<div key=${s} className="row" style=${{ alignItems: "flex-start" }}>
@@ -425,18 +491,35 @@ function Progress({ cat, progress, deck, bands, known, counts, streak, setTab, s
   </div>`;
 }
 
-// Chọn mức cho một mục
-function LevelSheet({ it, level, levels, onPick, onClose }) {
+// Bảng trượt từ dưới lên
+function Sheet({ label, title, onClose, children }) {
   useEffect(() => { const k = (e) => { if (e.key === "Escape") onClose(); }; window.addEventListener("keydown", k); return () => window.removeEventListener("keydown", k); }, []);
   return html`<${React.Fragment}><div className="scrim" onClick=${onClose}></div>
-  <div className="sheet neutral" role="dialog" aria-modal="true" aria-label=${"Mức của " + it.text}>
-    <div className="row between"><h3>${it.text}</h3><button className="icon-btn" aria-label="Đóng" onClick=${onClose} ref=${(el) => { if (el && !el.dataset.f) { el.dataset.f = 1; el.focus(); } }}><${Icon} name="x" /></button></div>
-    <p className="muted small">${it.vi}</p>
-    <div className="levels">${levels.map(([n, name, desc]) => html`<button key=${n} className=${"level " + STAGE_COLORS[n] + (level === n ? " on" : "")} aria-pressed=${level === n} onClick=${() => onPick(n, name)}><b>${name}</b><span>${desc}</span></button>`)}</div>
+  <div className="sheet neutral" role="dialog" aria-modal="true" aria-label=${label}>
+    <div className="row between"><h3>${title}</h3><button className="icon-btn" aria-label="Đóng" onClick=${onClose} ref=${(el) => { if (el && !el.dataset.f) { el.dataset.f = 1; el.focus(); } }}><${Icon} name="x" /></button></div>
+    ${children}
   </div></${React.Fragment}>`;
 }
+function Levels({ levels, level, onPick }) {
+  return html`<div className="levels">${levels.map(([n, name, desc]) => html`<button key=${n} className=${"level " + STAGE_COLORS[n] + (level === n ? " on" : "")} aria-pressed=${level === n} onClick=${() => onPick(n, name)}><b>${name}</b><span>${desc}</span></button>`)}</div>`;
+}
+// Chọn mức cho một mục
+function LevelSheet({ it, level, onPick, onClose }) {
+  return html`<${Sheet} label=${"Mức của " + it.text} title=${it.text} onClose=${onClose}>
+    <p className="muted small">${it.vi}</p><${Levels} levels=${[[0, "Chưa học", "Bỏ tiến độ của mục này"], ...LEVELS]} level=${level} onPick=${onPick} />
+  </${Sheet}>`;
+}
+// "Tôi đã biết": có ôn tiếp ở Stage 4 không
+function KnowSheet({ it, onPick, onClose }) {
+  return html`<${Sheet} label=${"Đã biết " + it.text} title=${it.text} onClose=${onClose}>
+    <p><b>Bạn muốn ôn tiếp ở Stage 4 không?</b></p>
+    <${Levels} levels=${KNOW_LEVELS} onPick=${(n) => onPick(n, LEVELS[n - 1][1])} />
+    <p className="muted small">Chưa chắc lắm?</p>
+    <${Levels} levels=${LEVELS.slice(1, 3)} onPick=${onPick} />
+  </${Sheet}>`;
+}
 
-function Words({ cat, progress, deck: curDeck, chooseLevel, startFree, setToast }) {
+function Words({ cat, progress, chooseLevel, startFree }) {
   const [f, setFState] = useState({ q: "", deck: "all", band: "all", st: "active" });
   const [limit, setLimit] = useState(50);
   const [edit, setEdit] = useState(null);
@@ -480,11 +563,21 @@ function Words({ cat, progress, deck: curDeck, chooseLevel, startFree, setToast 
       </div>`; })}
     </section>`}
     ${list.length > limit && html`<button className="btn btn-secondary" onClick=${() => setLimit(limit + 100)}>Xem thêm</button>`}
-    ${edit && html`<${LevelSheet} it=${edit} level=${stageOf(edit.id)} levels=${[[0, "Chưa học", "Bỏ tiến độ của mục này"], ...LEVELS]} onClose=${() => setEdit(null)}
-      onPick=${(n, name) => { if (n !== stageOf(edit.id)) { chooseLevel(edit.id, n); setToast(edit.text + ": " + name); } setEdit(null); }} />`}
+    ${edit && html`<${LevelSheet} it=${edit} level=${stageOf(edit.id)} onClose=${() => setEdit(null)}
+      onPick=${(n, name) => { if (n !== stageOf(edit.id)) chooseLevel(edit.id, n, name); setEdit(null); }} />`}
   </div>`;
 }
 
+function SetSize({ value, onChange }) {
+  const { min, max, step } = L.SET_SIZE, [text, setText] = useState(null);
+  const set = (n) => { setText(null); if (Number.isFinite(n)) onChange(Math.min(max, Math.max(min, Math.round(n)))); };
+  return html`<div className="stepper">
+    <button className="icon-btn" aria-label="Giảm số câu" disabled=${value <= min} onClick=${() => set(value - step)}>−</button>
+    <input className="num" type="text" inputMode="numeric" maxLength="3" aria-label="Số câu mỗi set" value=${text ?? value} onFocus=${(e) => e.target.select()}
+      onInput=${(e) => setText(e.target.value.replace(/\D/g, ""))} onBlur=${() => text !== null && set(text ? Number(text) : value)} onKeyDown=${(e) => e.key === "Enter" && e.target.blur()} />
+    <button className="icon-btn" aria-label="Tăng số câu" disabled=${value >= max} onClick=${() => set(value + step)}>+</button>
+  </div>`;
+}
 function Settings(p) {
   const { deck, band, bands, progress, setSettings, newPerDay, setSize, theme, setTheme } = p;
   const b = bands.find((x) => x.band === band);
@@ -492,9 +585,7 @@ function Settings(p) {
   return html`<div className="screen">
     <h1>Cài đặt</h1>
     <${SaveNotice} saveOk=${p.saveOk} />
-    <section className="card stack"><h2>Tôi đã học đến</h2>
-      <p className="muted small">Các band này được tính là đã xong, không hỏi lại. Bỏ đánh dấu thì tiến độ cũ trở lại.</p>
-      <${KnownPicker} ...${p} deck="words" /><${KnownPicker} ...${p} deck="phrases" /></section>
+    <${BandManager} ...${p} />
     <section className="card stack"><h2>Đang học</h2><${DeckPicker} ...${p} /><${BandPicker} ...${p} /></section>
     <section className="card stack">
       <h2 className="center">Số mục mới mỗi ngày</h2>
@@ -508,18 +599,19 @@ function Settings(p) {
         <div className="tint c-mint"><b className="num">≈ ${nf(Math.ceil(left / newPerDay))} ngày</b><span className="muted small">để gặp hết band ${bandLabel(band)}</span></div>
       </div>
     </section>
-    <section className="card stack"><h2>Số câu mỗi set</h2>
-      <${Seg} value=${setSize} onChange=${(n) => setSettings({ setSize: n })} options=${L.SET_SIZES.map((n) => [n, String(n)])} label="Số câu mỗi set" />
-      <p className="muted small">Tính cả thẻ giới thiệu, chưa kể câu hỏi lại. Việc trong ngày được chia đều thành các set này.</p></section>
+    <section className="card stack">
+      <h2 className="center">Số câu mỗi set</h2>
+      <${SetSize} value=${setSize} onChange=${(n) => setSettings({ setSize: n })} />
+      <p className="muted small center">Từ ${L.SET_SIZE.min} đến ${L.SET_SIZE.max} câu. Tính cả thẻ giới thiệu, chưa kể câu hỏi lại. Set cuối ngày có thể dài hơn một chút để học nốt.</p></section>
     <section className="card stack"><h2>Giao diện</h2>
       <${Seg} value=${theme} onChange=${setTheme} options=${[["system", "Theo máy", "monitor"], ["light", "Sáng", "sun"], ["dark", "Tối", "moon"]]} label="Giao diện" /></section>
-    <p className="banner">Tiến độ lưu trong trình duyệt này. Xoá dữ liệu trình duyệt sẽ mất tiến độ.</p>
+    <${AccountCard} account=${p.account} onSignOut=${p.onSignOut} onDeleted=${p.onDeleted} onReset=${p.onReset} setToast=${p.setToast} />
   </div>`;
 }
 
 // ---------- Buổi học ----------
-function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setToast, onExit, onFinish }) {
-  const run = useRef({ pos: 0, shown: 0, last: {}, lastKind: {}, moves: [], right: 0, total: 0, ids: new Set() });
+function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setToast, tail, onExit, onFinish }) {
+  const run = useRef({ pos: 0, shown: 0, last: {}, lastKind: {}, moves: [], right: 0, total: 0, ids: new Set(), tails: 0 });
   // Biến một task thành câu hỏi cụ thể; bỏ task không còn hợp Stage hiện tại.
   const pickNext = (tasks) => {
     const opts = listenOpts();
@@ -547,9 +639,11 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
 
   const go = (list) => {
     R.last[q.id] = R.pos; R.pos++;
-    const n = pickNext(list);
+    const free = initial.every((t) => t.type === "free");
+    let n = pickNext(list);
+    if (!n.q && !free && R.tails < L.TAILS) { R.tails++; n = pickNext(tail()); }
     setFeedback(null);
-    if (!n.q) onFinish({ right: R.right, total: R.total, moves: R.moves, words: R.ids.size, free: initial.every((t) => t.type === "free") });
+    if (!n.q) onFinish({ right: R.right, total: R.total, moves: R.moves, words: R.ids.size, free });
     else setCur(n);
   };
   useEffect(() => { if (!q) onFinish({ right: 0, total: 0, moves: [], words: 0 }); }, []);
@@ -559,9 +653,8 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
   const isNew = () => { const p = getProgress()[q.id]; return !p || p.s === 0; };
   const startNew = () => { if (isNew()) setItem(q.id, L.startItem, { n: 1 }); go(cur.list); };
   const pickLevel = (n, name) => {
-    chooseLevel(q.id, n, { n: isNew() ? 1 : 0, a: 1 });
+    chooseLevel(q.id, n, name, { n: isNew() ? 1 : 0, a: 1 });
     R.moves.push({ text: q.it.text, to: STAGE_NAMES[n] });
-    setToast(q.it.text + ": " + name);
     go(cur.list.filter((t) => t.id !== q.id));
   };
   const skipListen = () => {
@@ -599,7 +692,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
     setFeedback({ ok, note, canLearn: q.type === "review" && next.s === 4 });
   };
   const learned = () => {
-    setItem(q.id, L.markLearned);
+    chooseLevel(q.id, L.LEARNED, "Đã thuộc");
     R.moves.push({ text: q.it.text, to: STAGE_NAMES[5] });
     go(cur.list.filter((t) => t.id !== q.id));
   };
@@ -677,7 +770,7 @@ function Intro({ it, onNext, onLevel }) {
     </div>
     <button className="btn" onClick=${onNext}>Tiếp tục</button>
     <button className="btn btn-secondary" onClick=${() => setChoose(true)}>Tôi đã biết ${it.deck === "words" ? "từ" : "cụm"} này…</button>
-    ${choose && html`<${LevelSheet} it=${it} levels=${LEVELS.slice(1)} onPick=${onLevel} onClose=${() => setChoose(false)} />`}
+    ${choose && html`<${KnowSheet} it=${it} onPick=${onLevel} onClose=${() => setChoose(false)} />`}
   </div>`;
 }
 function Meaning({ it }) {
@@ -787,13 +880,65 @@ function Result({ result, streak, tstates, deck, plan, startSession, setTab }) {
   </div>`;
 }
 
+// ---------- Tài khoản ----------
+const deviceId = (() => {
+  let d = store.getPref("va-device", null);
+  if (!d) { d = "d-" + Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, "0")).join(""); store.setPref("va-device", d); }
+  return d;
+})();
+function Root({ cat }) {
+  const [view, setView] = useState({ name: "start" });
+  const ref = useRef(null); // tài khoản đang mở
+  const show = (name, extra) => setView({ name, ...extra });
+  const leave = () => { if (ref.current) ref.current.close(); ref.current = null; };
+  const toLogin = (note, username) => { leave(); history.replaceState(null, "", location.pathname); show("login", { note, username }); };
+
+  const enter = async (user) => {
+    leave(); store.setPref("va-user", user);
+    const acc = (ref.current = openAccount({ user, device: deviceId, storage: localStorageSafe, call }));
+    acc.onStatus((s) => { if (s.kind === "signed_out" && ref.current === acc) toLogin("Phiên đăng nhập đã hết hạn. Đăng nhập lại để tiếp tục, tiến độ trên máy vẫn còn.", user.username); });
+    const old = !store.getPref("va-legacy-done", false) && !store.getPref("va-legacy-skip:" + user.id, false) ? store.legacyState() : null;
+    if (!acc.known() || old) {
+      // Máy mới: phải tải tiến độ về trước, để không ghi đè cài đặt trên tài khoản.
+      show("loading"); const ok = await acc.sync();
+      if (ref.current !== acc) return;
+      if (!ok && !acc.known()) return show("retry", { user });
+      if (ok && old) return show("import", { acc, old });
+    } else acc.sync();
+    show("app", { acc });
+  };
+  useEffect(() => {
+    const user = store.getPref("va-user", null);
+    if (user && user.id) enter(user);
+    else call("GET", "me").then((r) => (r.status === 200 ? enter(r.body.user) : show("login", r.status === 401 ? {} : { note: "Máy chủ đang bận. Thử lại sau ít phút." })), () => show("login", { note: "Không kết nối được. Cần có mạng để đăng nhập." }));
+    const acc = () => ref.current, idle = () => acc() && Date.now() - acc().status().at > 30000;
+    const on = { online: () => acc() && acc().sync(), focus: () => idle() && acc().sync(), storage: (e) => { if (e.key === "va-user") location.reload(); else if (acc()) acc().storageEvent(e); } };
+    const vis = () => { if (!acc()) return; if (document.visibilityState === "hidden") { if (acc().pending()) acc().sync(); } else on.focus(); };
+    for (const k in on) window.addEventListener(k, on[k]);
+    document.addEventListener("visibilitychange", vis);
+    return () => { for (const k in on) window.removeEventListener(k, on[k]); document.removeEventListener("visibilitychange", vis); };
+  }, []);
+
+  const forget = () => { const id = ref.current && ref.current.user.id; leave(); if (id) dropAccount(localStorageSafe, id); store.dropPref("va-user"); };
+  if (view.name === "app") return html`<${App} key=${view.acc.user.id} cat=${cat} account=${view.acc}
+    onSignOut=${async () => { await call("POST", "signout"); forget(); toLogin(); }} onDeleted=${() => { forget(); toLogin("Đã xoá tài khoản."); }} />`;
+  if (view.name === "import") return html`<${ImportPrompt} old=${view.old} username=${view.acc.user.username}
+    onImport=${() => { view.acc.importState(view.old); store.setPref("va-legacy-done", true); view.acc.sync(); show("app", { acc: view.acc }); }}
+    onSkip=${() => { store.setPref("va-legacy-skip:" + view.acc.user.id, true); show("app", { acc: view.acc }); }} />`;
+  if (view.name === "login") return html`<${Login} key=${view.note || ""} note=${view.note} username=${view.username} onUser=${enter} />`;
+  if (view.name === "retry") return html`<${Message} title="Chưa tải được tiến độ" text="Không kết nối được máy chủ. Kiểm tra mạng rồi thử lại." action="Thử lại" onAction=${() => enter(view.user)} second="Đăng nhập tài khoản khác" onSecond=${() => { forget(); toLogin(); }} />`;
+  return html`<p className="loading">${view.name === "loading" ? "Đang tải tiến độ…" : "Đang mở…"}</p>`;
+}
+// Trình duyệt chặn lưu: vẫn học được, tiến độ gửi thẳng lên tài khoản.
+const localStorageSafe = { getItem: (k) => localStorage.getItem(k), setItem: (k, v) => localStorage.setItem(k, v), removeItem: (k) => localStorage.removeItem(k) };
+
 // ---------- Khởi động ----------
 const root = ReactDOM.createRoot(document.getElementById("root"));
 async function boot() {
   const get = async (u) => { const r = await fetch(u); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); };
   try {
     const [w, p] = await Promise.all([get("data/vocab.json"), get("data/phrases.json")]);
-    root.render(html`<${App} cat=${makeCatalog(L.normalizeItems(w, p))} />`);
+    root.render(html`<${Root} cat=${makeCatalog(L.normalizeItems(w, p))} />`);
   } catch (e) {
     console.error(e);
     root.render(html`<div className="loading"><p>Không tải được dữ liệu. Kiểm tra mạng rồi thử lại.</p><br /><button className="btn" onClick=${boot}>Thử lại</button></div>`);

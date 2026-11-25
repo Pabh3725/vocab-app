@@ -6,8 +6,16 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 ## Người dùng
 
-- 1.0: ai mở web cũng dùng được; tiến độ lưu trong trình duyệt, chưa có tài khoản.
-- Sau 1.0: tài khoản, đồng bộ nhiều thiết bị.
+- Phải đăng nhập; mỗi tài khoản có tiến độ, lịch ôn, chuỗi ngày và cài đặt riêng. Đăng ký cần **mã mời**.
+
+## Tài khoản và đồng bộ
+
+- Username + mật khẩu, không email. Quên mật khẩu: người quản lý chạy `npm run reset-password`. Hướng dẫn cài đặt: `HUONG-DAN-TAI-KHOAN.md`.
+- Lưu ngay trong máy rồi gửi lên sau vài giây; mất mạng khi đang mở app vẫn học tiếp, có mạng thì gửi bù.
+- Hai máy cùng sửa một mục: bản trả lời mới hơn thắng. Số câu mỗi ngày cộng theo thiết bị.
+- Tiến độ từ trước khi có tài khoản: hỏi một lần, lấy bên tiến xa hơn; bản cũ trên máy giữ lại.
+- **Học lại từ đầu:** đưa tài khoản về mặc định (chưa học gì) trên mọi máy, cần có mạng. Máy giữ một bản sao để khôi phục tới khi đăng xuất hoặc đặt lại lần nữa.
+- Đăng xuất thì xoá dữ liệu tài khoản khỏi máy sau khi đã gửi xong.
 
 ## Từ vựng
 
@@ -28,9 +36,9 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 ## Các Stage
 
 - **Stage 1 — Giới thiệu:** thẻ từ + nút nghe, rồi **2 câu hỏi nghĩa** (không tính điểm).
-  - Nút **"Tôi đã biết từ này"** cho chọn mức: Biết sơ (Stage 2), Biết nghĩa, chưa viết được (Stage 3), Biết rõ (Stage 4, ôn lại sau 8 ngày), Đã thuộc (học xong).
+  - Nút **"Tôi đã biết từ này"** hỏi có ôn tiếp ở Stage 4 không: có (ôn lại sau 8 ngày) hoặc không (học xong). Chưa chắc thì chọn Biết sơ (Stage 2) hay Biết nghĩa, chưa viết được (Stage 3).
 - Stage 2 và 3: **mỗi dạng câu đủ 2 điểm** (đúng +1, sai −1, từ 0 đến 2) thì qua Stage. Mục hay máy không hỏi được dạng nào thì bỏ dạng đó. Gõ đúng từ / cụm khác cùng nghĩa thì cho gõ lại, không trừ điểm.
-- **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ, nghe → chọn từ, điền từ vào câu. Khung có "…": cụm → nghĩa, nghĩa → cụm, chọn khung cho câu ví dụ.
+- **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ, nghe → chọn từ; cụm từ thêm điền cụm vào câu (từ vựng không có câu điền ở Stage nào). Khung có "…": cụm → nghĩa, nghĩa → cụm, chọn khung cho câu ví dụ.
 - **Stage 3 — Viết lại:**
   - Từ vựng: nghĩa → gõ từ, nghe → gõ từ.
   - Cụm ngắn (đến 4 từ): gõ từ còn thiếu, nghĩa → gõ cả cụm.
@@ -47,14 +55,19 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 ## Cấp độ đã học
 
-- **Đã học đến band nào** (riêng từ vựng và cụm từ): các band đó tính là đã học xong, không ôn. Tiến độ gốc không bị xoá; bỏ đánh dấu là trở lại.
+- Màn chào hỏi đã học đến band nào (riêng từ vựng và cụm từ). Sau đó đánh dấu **từng band** trong Cài đặt, hoặc band đó và mọi band thấp hơn:
+  - **Đã học xong, không ôn:** không hỏi lại. Tiến độ gốc không bị xoá; **bỏ đánh dấu** là trở lại.
+  - **Đã học, ôn ở Stage 4:** mục chưa tới Stage 4 vào Stage 4, rải 20 mục mỗi ngày từ ngày mai.
+  - **Đưa về chưa học:** xoá tiến độ của band.
+- **Hoàn tác** 10 lần đánh dấu gần nhất (band và từng mục) trên máy đang dùng; mục đã học tiếp sau đó thì giữ nguyên.
 - **Mức từng mục:** đổi bất cứ lúc nào trong Kho từ; mức tự chọn thắng band đã đánh dấu.
 - **Kho từ:** lọc theo mức, band, loại; "Luyện" tối đa 20 mục trong danh sách đã lọc, không đổi điểm và lịch ôn.
 
 ## Buổi học
 
-- Mọi việc còn lại trong ngày (ôn đến hạn, luyện Stage 2–3, mục mới) chia thành các **set**; số câu mỗi set chọn trong Cài đặt (10 / 20 / 30 / 40 / 50).
+- Mọi việc còn lại trong ngày (ôn đến hạn, luyện Stage 2–3, mục mới) chia thành các **set**; số câu mỗi set tự đặt trong Cài đặt (10–100, mặc định 20).
 - Mỗi set trộn đều ba loại; phần ôn tối đa khoảng 40% để ôn xong ở các set đầu.
+- Còn mục mới thì mỗi set giới thiệu từ 2 mục mới trở lên; luyện rải trên nhiều mục. Phần cuối ngày còn ít (dưới khoảng 30% set) thì gộp vào set trước, không để set chỉ một hai câu.
 - Mỗi set chỉ giới thiệu một phrasal verb mới cho mỗi động từ.
 - Cùng một từ không hỏi 2 lần liền nhau (cách ít nhất 3 câu); trả lời sai thì hỏi lại sau 3–5 câu.
 
@@ -71,6 +84,6 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 ## Ngoài phạm vi 1.0
 
-Tài khoản · database server · AI · mức kỹ lưỡng · ngữ pháp, đọc, viết, nói · app điện thoại · bảng xếp hạng.
+AI · mức kỹ lưỡng · ngữ pháp, đọc, viết, nói · app điện thoại · bảng xếp hạng.
 
 Cụm từ (phrasal verb, collocation, cụm nối ý, thành ngữ) đã vào 1.0, học riêng với từ vựng. Chỉ mục `approved` hiện cho người học.
