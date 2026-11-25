@@ -112,3 +112,23 @@ test("ôn trước; cùng từ cách ≥ 3 câu; hỏi lại sau 3–5 câu", ()
 test("hết hạn mức từ mới thì không thêm từ mới", () => {
   assert.equal(simulate({}, 1, { daily: { n: 10 } }).length, 0);
 });
+
+test("band đã học: che tiến độ, bỏ đánh dấu thì trở lại", () => {
+  assert.deepEqual(L.knownBands("5.0"), ["3.0-3.5", "4.0-4.5", "5.0"]);
+  assert.deepEqual(L.knownBands(null), []);
+  const raw = { a: { s: 4, st: 1, due: T }, b: { s: 2, p: 1, x: 1 }, c: { s: 0, p: 0, x: 1 } };
+  const copy = structuredClone(raw), e = L.effectiveProgress(raw, ["a", "b", "c", "d"]);
+  assert.deepEqual([e.a.s, e.b.s, e.c.s, e.d.s], [5, 2, 0, 5]);
+  assert.deepEqual(L.dueIds(e, T), []);
+  assert.deepEqual(raw, copy);
+  assert.deepEqual(L.clearOverrides(raw, ["b", "c"]), { a: raw.a, b: { s: 2, p: 1 } });
+});
+test("mức từng từ; mức 0 vẫn là từ mới", () => {
+  assert.deepEqual([0, 1, 2, 3, 4, 5].map((n) => L.setLevel(n, T).s), [0, 1, 2, 3, 4, 5]);
+  assert.equal(L.setLevel(4, T).due, "2026-12-01");
+  assert.deepEqual(L.nextNewIds([{ ids: ["a", "b", "c"] }], { a: { s: 0 }, b: { s: 1 } }, 5), ["a", "c"]);
+});
+test("luyện riêng: tối đa 20 mục, không trùng", () => {
+  const t = L.buildFreeSession(items.slice(0, 50).map((x) => x.id), rnd);
+  assert.equal(t.length, 20); assert.equal(new Set(t.map((x) => x.id)).size, 20);
+});

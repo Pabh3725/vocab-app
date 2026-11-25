@@ -71,6 +71,32 @@ export const finishIntro = () => ({ s: 2, p: 0 });
 export const markKnown = (today) => ({ s: 4, p: 0, st: KNOWN_STEP, due: addDays(today, INTERVALS[KNOWN_STEP]) });
 export const markLearned = () => ({ s: LEARNED, p: 0 });
 
+// ---------- Cấp độ người học tự chọn ----------
+// Mức của một mục: 0 chưa học, 1–3 vào Stage tương ứng, 4 biết rõ (ôn sau 6 ngày), 5 đã thuộc.
+export function setLevel(level, today) {
+  if (level === 4) return markKnown(today);
+  if (level === LEARNED) return markLearned();
+  return { s: level, p: 0 };
+}
+// Các band thấp hơn hoặc bằng band đã học của một loại nội dung.
+export function knownBands(upTo) {
+  const i = BANDS.indexOf(upTo);
+  return i < 0 ? [] : BANDS.slice(0, i + 1);
+}
+// Tiến độ thực dùng: band đã đánh dấu coi là học xong, trừ mục người học tự chọn mức (x).
+// Không sửa tiến độ gốc, nên bỏ đánh dấu là trở lại như cũ.
+export function effectiveProgress(progress, knownIds) {
+  const out = { ...progress };
+  for (const id of knownIds) if (!(progress[id] && progress[id].x)) out[id] = { s: LEARNED, p: 0, known: true };
+  return out;
+}
+// Đánh dấu lại band thì bỏ cờ tự chọn của các mục trong band đó.
+export function clearOverrides(progress, ids) {
+  const out = { ...progress };
+  for (const id of ids) if (out[id] && out[id].x) { const { x, ...rest } = out[id]; if (rest.s === 0) delete out[id]; else out[id] = rest; }
+  return out;
+}
+
 export function applyAnswer(pr, ok, today) {
   if (pr.s === 2 || pr.s === 3) {
     const p = Math.max(0, pr.p + (ok ? 1 : -1));
@@ -189,7 +215,7 @@ export function newLeft(daily, newPerDay) { return Math.max(0, newPerDay - (dail
 // Mục mới lấy từ chủ đề đang mở của band; hết chủ đề thì sang chủ đề kế.
 export function nextNewIds(topics, progress, n) {
   const out = [];
-  for (const t of topics) for (const id of t.ids) { if (out.length >= n) return out; if (!progress[id]) out.push(id); }
+  for (const t of topics) for (const id of t.ids) { if (out.length >= n) return out; if (!progress[id] || progress[id].s === 0) out.push(id); }
   return out;
 }
 
@@ -206,6 +232,16 @@ export function buildSession({ progress, topics, today, daily, newPerDay, has })
   for (const id of [...intro, ...fresh]) tasks.push({ id, type: "intro" });
   for (const mode of ["w2m", "m2w"]) for (const id of [...intro, ...fresh]) tasks.push({ id, type: "stage1", mode });
   return tasks;
+}
+
+// Luyện riêng một danh sách: không đổi điểm và lịch ôn.
+export const FREE = { items: 20 };
+export function buildFreeSession(ids, rnd) {
+  return shuffle(ids, rnd).slice(0, FREE.items).map((id) => ({ id, type: "free" }));
+}
+export function pickFreeKind(it, opts, rnd) {
+  const kinds = [...stageKinds(it, 2, opts), ...stageKinds(it, 3, opts)];
+  return kinds[Math.floor(rnd() * kinds.length)];
 }
 
 // Chọn câu kế: hỏi lại đến lượt trước, rồi theo thứ tự; cùng một mục cách ít nhất MIN_GAP câu khi còn mục khác.
