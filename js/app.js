@@ -766,20 +766,18 @@ function WordHead({ it }) {
 }
 function Intro({ it, onNext, onLevel }) {
   const [choose, setChoose] = useState(false);
-  const [shown, setShown] = useState({ meaning: false, example: false });
-  const all = shown.meaning && shown.example;
-  const panel = (key, label, content) => html`<button className=${"reveal" + (shown[key] ? "" : " hidden")} onClick=${() => setShown((s) => ({ ...s, [key]: true }))} aria-expanded=${shown[key]}>
-    <p className="eyebrow" style=${{ marginBottom: 4 }}>${label}</p>
-    <div className="content" aria-hidden=${!shown[key]}>${content}</div>
-    ${!shown[key] && html`<span className="cover"><span className="row" style=${{ gap: 6 }}><${Icon} name="eye" size=${18} /> Chạm để xem</span></span>`}
-  </button>`;
+  const [shown, setShown] = useState(false); // chạm một lần hiện cả nghĩa và ví dụ
   return html`<div className="stack" style=${{ gap: 18 }}>
     <div className="frame ask">
       <div className="tint c-blue"><div className="row"><span className="pill">Stage 1 · ${it.deck === "words" ? "từ mới" : "cụm từ mới"}</span></div><${WordHead} it=${it} /></div>
       <div className="panels">
-      ${panel("meaning", "Nghĩa", html`<p style=${{ fontSize: 24, fontWeight: 600 }}>${it.vi}</p>`)}
-      ${panel("example", "Ví dụ", html`<${React.Fragment}><p style=${{ fontSize: 17, fontWeight: 500 }}>${it.en}</p><p className="muted small">${it.exVi}</p></${React.Fragment}>`)}
-      ${!all && html`<button className="link" onClick=${() => setShown({ meaning: true, example: true })}>Hiện tất cả</button>`}
+      <button className=${"reveal" + (shown ? "" : " hidden")} onClick=${() => setShown(true)} aria-expanded=${shown}>
+        <div className="content stack" aria-hidden=${!shown}>
+          <div><p className="eyebrow">Nghĩa</p><p style=${{ fontSize: 24, fontWeight: 600 }}>${it.vi}</p></div>
+          <div><p className="eyebrow">Ví dụ</p><p style=${{ fontSize: 17, fontWeight: 500 }}>${it.en}</p><p className="muted small">${it.exVi}</p></div>
+        </div>
+        ${!shown && html`<span className="cover"><span className="row" style=${{ gap: 6 }}><${Icon} name="eye" size=${18} /> Chạm để xem nghĩa và ví dụ</span></span>`}
+      </button>
       </div>
     </div>
     <button className="btn" onClick=${onNext}>Tiếp tục</button>
