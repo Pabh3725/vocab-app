@@ -26,7 +26,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 ## Band và chủ đề
 
-- Người học **chọn band** để học từ mới; đổi band lúc nào cũng được. Từ đến hạn ôn ở mọi band vẫn được ôn.
+- Người học **chọn band** để học từ mới; đổi band lúc nào cũng được. Mục đến hạn ôn ở mọi band cùng loại vẫn được ôn.
 - Trong mỗi band, từ chia theo **chủ đề**; chủ đề **mở khoá lần lượt**: gặp hết từ của chủ đề đang mở thì mở chủ đề tiếp theo.
 - Chủ đề dưới 15 từ gộp vào nhóm "Mixed"; chủ đề trên 60 từ tách thành phần 1, 2, 3…
 - Thành tựu:
@@ -65,7 +65,8 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 ## Buổi học
 
-- Mọi việc còn lại trong ngày (ôn đến hạn, luyện Stage 2–3, mục mới) chia thành các **set**; số câu mỗi set tự đặt trong Cài đặt (10–100, mặc định 20).
+- Mỗi **loại (từ vựng / cụm từ) + band** là một lộ trình riêng: luyện và mục mới lấy đúng band đang chọn, ôn đến hạn lấy mọi band cùng loại. Từ vựng và cụm từ không trộn vào nhau. Số mục mới mỗi ngày tính riêng từng lộ trình. Lộ trình khác đang học dở hiện ở Trang chủ và màn Học để chuyển sang.
+- Việc còn lại trong ngày của lộ trình (ôn đến hạn, luyện Stage 2–3, mục mới) chia thành các **set**; số câu mỗi set tự đặt trong Cài đặt (10–100, mặc định 20).
 - Mỗi set trộn đều ba loại; phần ôn tối đa khoảng 40% để ôn xong ở các set đầu.
 - Còn mục mới thì mỗi set giới thiệu từ 2 mục mới trở lên; luyện rải trên nhiều mục. Phần cuối ngày còn ít (dưới khoảng 30% set) thì gộp vào set trước, không để set chỉ một hai câu.
 - Mỗi set chỉ giới thiệu một phrasal verb mới cho mỗi động từ.

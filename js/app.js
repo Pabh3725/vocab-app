@@ -203,16 +203,16 @@ function App({ cat, account, onSignOut, onDeleted }) {
   const bumpDay = (days, patch) => { const t = today(), d = days[t] || { n: 0, a: 0 }; return { ...days, [t]: { n: d.n + (patch.n || 0), a: d.a + (patch.a || 0) } }; };
   const logDay = (patch) => update((s) => ({ ...s, days: bumpDay(s.days, patch) }));
   const setItem = (id, fn, dayPatch) => update((s) => {
-    const prev = s.progress[id], next = fn(prev);
+    const prev = s.progress[id], next = L.carry(prev, fn(prev), today());
     return {
       ...s,
-      progress: { ...s.progress, [id]: prev && prev.x ? { ...next, x: 1 } : next },
+      progress: { ...s.progress, [id]: dayPatch && dayPatch.n ? { ...next, nd: today() } : next },
       days: dayPatch ? bumpDay(s.days, dayPatch) : s.days,
     };
   });
   // Người học tự chọn mức cho một mục; mức này thắng cả band đã đánh dấu.
   const chooseLevel = (id, level, name, dayPatch) => act(cat.byId[id].text + ": " + name, (s) => ({
-    ...s, progress: { ...s.progress, [id]: { ...L.setLevel(level, today()), x: 1 } }, days: dayPatch ? bumpDay(s.days, dayPatch) : s.days,
+    ...s, progress: { ...s.progress, [id]: { ...L.carry(s.progress[id], L.setLevel(level, today()), today()), x: 1, ...(dayPatch && dayPatch.n ? { nd: today() } : {}) } }, days: dayPatch ? bumpDay(s.days, dayPatch) : s.days,
   }), { to: level });
   const onReset = () => { setUndos([]); setTab("home", true); setToast("Tài khoản đã về mặc định, chưa học gì"); };
 
@@ -224,19 +224,22 @@ function App({ cat, account, onSignOut, onDeleted }) {
   const due = useMemo(() => L.dueIds(progress, day).filter((id) => cat.byId[id]).length, [progress, day]);
   const streak = useMemo(() => L.streak(state.days, day), [state.days, day]);
   const setSize = L.setSizeOf(state.settings.setSize);
-  const planNow = () => L.dayPlan({ progress: getProgress(), topics, today: today(), daily: latest.current.days[today()], newPerDay, byId: cat.byId, opts: listenOpts() });
+  const pathIds = bands.find((b) => b.band === band).ids;
+  const planNow = () => L.dayPlan({ progress: getProgress(), topics, today: today(), daily: { n: L.newToday(latest.current.progress, pathIds, today()) }, newPerDay, byId: cat.byId, opts: listenOpts(), deck, band });
   const work = useMemo(planNow, [progress, topics, day, state.days, newPerDay, listenOff]);
-  const plan = { due, fresh: work.fresh.length, practice: counts[1] + counts[2] + counts[3], questions: work.questions, sets: L.setCount(work.questions, setSize) };
+  const others = useMemo(() => L.otherPaths({ progress, byId: cat.byId, today: day, deck, bands: { ...state.settings.bands, [deck]: band } }), [progress, day, deck, band, state.settings.bands]);
+  const setPath = (d, b) => update((s) => ({ ...s, settings: { ...s.settings, deck: d, bands: { ...s.settings.bands, [d]: b } } }));
+  const plan = { due: work.due.length, fresh: work.fresh.length, practice: work.started.length + work.practice.length, questions: work.questions, sets: L.setCount(work.questions, setSize) };
   plan.any = plan.questions > 0;
 
   const open = (list) => { setTasks(list); setTab("session", tab === "result"); };
   const startSession = () => {
     const list = L.buildSet(planNow(), setSize);
-    if (list.length) open(list); else setToast("Hôm nay đã xong. Muốn học thêm, tăng số mục mới hoặc đổi band.");
+    if (list.length) open(list); else setToast("Lộ trình này hôm nay đã xong. Muốn học thêm, chọn band khác hoặc tăng số mục mới.");
   };
   const startFree = (ids) => open(L.buildFreeSession(ids, Math.random));
 
-  const props = { cat, account, onSignOut, onDeleted, state, progress, deck, band, bands, known, tstates, setSettings, setBand, setKnown, markBand, undos, undo, onReset, chooseLevel, setItem, setTab, theme, setTheme, streak, counts, plan, newPerDay, setSize, startSession, startFree, setToast, day, saveOk: ok };
+  const props = { cat, account, onSignOut, onDeleted, state, progress, deck, band, bands, known, tstates, setSettings, setBand, setKnown, markBand, undos, undo, onReset, chooseLevel, setItem, setTab, theme, setTheme, streak, counts, plan, others, setPath, newPerDay, setSize, startSession, startFree, setToast, day, saveOk: ok };
   if (!state.settings.welcomed) return html`<div className="app solo"><main><${Welcome} ...${props} /></main>${toast && html`<div className="toast" role="status">${toast.text || toast}</div>`}</div>`;
   let screen;
   if (tab === "home") screen = html`<${Home} ...${props} />`;
@@ -362,6 +365,14 @@ function TopicPath({ deck, tstates, plan, startSession }) {
   </ol>
   ${tstates.length > 6 && html`<button className="btn btn-secondary" aria-expanded=${all} onClick=${() => setAll(!all)}>${all ? "Thu gọn" : "Xem cả " + tstates.length + " chủ đề"}</button>`}</div>`;
 }
+// Các lộ trình khác đang học dở: bấm để chuyển sang
+function OtherPaths({ others, setPath, setTab }) {
+  if (!others.length) return null;
+  return html`<section className="card stack"><h2>Lộ trình khác đang học</h2>
+    <div className="bandlist">${others.map((o) => html`<button key=${o.deck + o.band} onClick=${() => { setPath(o.deck, o.band); setTab("learn"); window.scrollTo(0, 0); }}>
+      <span className="grow"><b>${DECKS[o.deck]} · Band ${bandLabel(o.band)}</b><span className="muted tiny num">${[o.active && nf(o.active) + " đang học", o.due && nf(o.due) + " cần ôn"].filter(Boolean).join(" · ")}</span></span><${Icon} name="chevron" size=${18} /></button>`)}</div>
+  </section>`;
+}
 function ThemeButton({ theme, setTheme }) {
   const next = theme === "system" ? "light" : theme === "light" ? "dark" : "system";
   const name = { system: "theo máy", light: "sáng", dark: "tối" };
@@ -402,9 +413,9 @@ function Home(p) {
       <div className="row"><button className="btn" disabled=${!plan.any} onClick=${startSession}>${cta}</button><${ThemeButton} theme=${theme} setTheme=${setTheme} /></div>
     </div>
     <${SaveNotice} saveOk=${p.saveOk} /><${SyncNotice} account=${p.account} />
-    <p className="muted num">${plan.any ? "Hôm nay còn khoảng " + nf(plan.questions) + " câu, chia " + nf(plan.sets) + " set (mỗi set " + setSize + " câu)" : "Bạn đã xong mọi câu của hôm nay."}</p>
+    <p className="muted num">${DECKS[deck]} · Band ${bandLabel(band)}: ${plan.any ? "hôm nay còn khoảng " + nf(plan.questions) + " câu, chia " + nf(plan.sets) + " set (mỗi set " + setSize + " câu)" : "bạn đã xong mọi câu của hôm nay."}</p>
     <section className="today" aria-label="Hôm nay">
-      ${[["c-blue", "Cần ôn", plan.due, "Trộn vào các set"], ["c-pink", "Đang học", plan.practice, "Stage 1 đến Stage 3"], ["c-mint", "Mục mới", plan.fresh, "Còn lại hôm nay"]].map(([c, t, n, desc]) => html`
+      ${[["c-blue", "Cần ôn", plan.due, "Trộn vào các set"], ["c-pink", "Đang học", plan.practice, "Stage 1 đến Stage 3 của band"], ["c-mint", "Mục mới", plan.fresh, "Còn lại hôm nay của band"]].map(([c, t, n, desc]) => html`
         <div key=${t} className="frame"><div className=${"tint " + c}><span className="pill">${t}</span><div><span className="big num">${nf(n)}</span><p className="small desc">${desc}</p></div></div></div>`)}
     </section>
     <div className="cols">
@@ -424,25 +435,28 @@ function Home(p) {
       </div>
     </section>
     </div>
+    <${OtherPaths} ...${p} />
     <section className="card stack"><div className="row between"><h2>Từ của bạn</h2><span className="count num">${nf(cat.items.length)}</span></div><${StageTiles} cat=${cat} counts=${counts} /></section>
   </div>`;
 }
 
 function Learn(p) {
-  const { plan, deck, tstates, startSession, setSize } = p;
+  const { plan, deck, band, tstates, startSession, setSize } = p;
   return html`<div className="screen">
     <h1>Học</h1>
     <section className="card stack"><h2>Nội dung và band</h2><${DeckPicker} ...${p} /><${BandPicker} ...${p} /></section>
     <section className="card stack">
       <div className="row between"><h2>Kế hoạch hôm nay</h2><span className="count num">${nf(plan.sets)} set</span></div>
+      <p><span className="chip c-violet">${DECKS[deck]} · Band ${bandLabel(band)}</span></p>
       <p className="muted small num">Khoảng ${nf(plan.questions)} thẻ và câu hỏi, mỗi set ${setSize} câu, trộn đều ba phần dưới đây.</p>
       <div className="steps">
-        <div className="step c-blue"><span className="n">1</span><div><b>Ôn mục đến hạn</b><p className="muted small">${plan.due} mục cần ôn, nhiều hơn ở các set đầu</p></div></div>
-        <div className="step c-pink"><span className="n">2</span><div><b>Luyện Stage 2–3</b><p className="muted small">${plan.practice} mục đang học, học bao nhiêu set cũng được</p></div></div>
-        <div className="step c-mint"><span className="n">3</span><div><b>Mục mới</b><p className="muted small">Còn ${plan.fresh} mục mới hôm nay</p></div></div>
+        <div className="step c-blue"><span className="n">1</span><div><b>Ôn mục đến hạn</b><p className="muted small">${plan.due} ${unit(deck)} cần ôn ở mọi band, nhiều hơn ở các set đầu</p></div></div>
+        <div className="step c-pink"><span className="n">2</span><div><b>Luyện Stage 2–3</b><p className="muted small">${plan.practice} ${unit(deck)} đang học ở band này, học bao nhiêu set cũng được</p></div></div>
+        <div className="step c-mint"><span className="n">3</span><div><b>Mục mới</b><p className="muted small">Còn ${plan.fresh} ${unit(deck)} mới hôm nay ở band này</p></div></div>
       </div>
       <button className="btn" disabled=${!plan.any} onClick=${startSession}>${plan.any ? "Bắt đầu học" : "Hôm nay đã xong"}</button>
     </section>
+    <${OtherPaths} ...${p} />
     <section className="stack">
       <div className="row between"><h2>Lộ trình chủ đề</h2><span className="count num">${tstates.filter((t) => t.status === "done").length} / ${tstates.length} xong</span></div>
       <p className="muted small">1 sao: gặp hết · 2 sao: tất cả vào Stage 4 · 3 sao: học xong hết</p>
@@ -588,7 +602,7 @@ function Settings(p) {
     <${BandManager} ...${p} />
     <section className="card stack"><h2>Đang học</h2><${DeckPicker} ...${p} /><${BandPicker} ...${p} /></section>
     <section className="card stack">
-      <h2 className="center">Số mục mới mỗi ngày</h2>
+      <h2 className="center">Số mục mới mỗi ngày</h2><p className="muted small center">Tính riêng cho từng band của từ vựng và cụm từ</p>
       <div className="stepper">
         <button className="icon-btn" aria-label="Giảm" disabled=${newPerDay <= 5} onClick=${() => setSettings({ newPerDay: Math.max(5, newPerDay - 5) })}>−</button>
         <b className="num" aria-live="polite">${newPerDay}</b>
@@ -858,7 +872,7 @@ function TypeQ({ q, it, cat, locked, onAnswer, onNoListen }) {
   </form>`;
 }
 
-function Result({ result, streak, tstates, deck, plan, startSession, setTab }) {
+function Result({ result, streak, tstates, deck, band, plan, startSession, setTab }) {
   const acc = result.total ? Math.round(result.right / result.total * 100) : null;
   const stars = acc === null || acc >= 90 ? 3 : acc >= 70 ? 2 : 1;
   const cur = tstates.find((t) => t.status === "current");
@@ -875,7 +889,7 @@ function Result({ result, streak, tstates, deck, plan, startSession, setTab }) {
         : result.moves.map((m, i) => html`<div key=${i} className="move"><span style=${{ color: "var(--mint-st)", display: "inline-grid" }}><${Icon} name="arrowUp" /></span><b className="grow">${m.text}</b><span className=${"chip " + stageColorOf(m.to)}>${m.to}</span></div>`)}
     </section>`}
     ${cur && !result.free && html`<section className="frame"><div className="tint c-violet"><div><p className="small">Chủ đề đang học</p><h3>${topicLabel(cur.name)}</h3></div><${Dots} value=${cur.seen / cur.total} /><p className="small num">${cur.seen} / ${cur.total} ${unit(deck)} đã gặp</p></div></section>`}
-    ${plan.any && html`<p className="center muted num">Hôm nay còn khoảng ${nf(plan.questions)} câu, ${nf(plan.sets)} set</p><button className="btn" onClick=${startSession}>Học set tiếp</button>`}
+    ${plan.any && html`<p className="center muted num">${DECKS[deck]} · Band ${bandLabel(band)}: còn khoảng ${nf(plan.questions)} câu, ${nf(plan.sets)} set</p><button className="btn" onClick=${startSession}>Học set tiếp</button>`}
     <button className="btn btn-secondary" onClick=${() => setTab("home", true)}>Về trang chủ</button>
   </div>`;
 }
