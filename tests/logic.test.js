@@ -52,12 +52,64 @@ test("tiến độ cũ ở Stage 2–3 giữ Stage, điểm chia vào các dạn
     assert.equal(L.applyAnswer({ s, p }, false, T, { it: word, kind: kinds[0], opts: OPTS }).s, s);
   }
 });
-test("cụm từ giữ luật cũ: 5 điểm bất kể dạng", () => {
-  const ans = (p, ok) => L.applyAnswer(p, ok, T, { it: phrase, kind: "w2m", opts: OPTS });
-  let p = ans(L.finishIntro(), false); assert.deepEqual(p, { s: 2, p: 0 });
-  for (let i = 0; i < 5; i++) p = ans(p, true); assert.deepEqual(p, { s: 3, p: 0 });
-  for (let i = 0; i < 5; i++) p = ans(p, true); assert.equal(p.s, 4);
-  assert.ok(L.stageKinds(phrase, 3, OPTS).includes("arrange"));
+const phrases = items.filter((x) => x.deck === "phrases"), P = (t) => phrases.find((x) => x.text === t);
+test("cụm từ: chia nhóm và dạng câu", () => {
+  const n = { A: 0, B: 0, C: 0 }; for (const x of phrases) n[L.phraseGroup(x)]++;
+  assert.deepEqual(n, { A: 3465, B: 1164, C: 701 });
+  for (const x of phrases) for (const opts of [OPTS, MUTE]) {
+    const k2 = L.stageKinds(x, 2, opts), k3 = L.stageKinds(x, 3, opts), g = L.phraseGroup(x);
+    assert.ok(k2.length >= 2 && k3.length >= 1 && new Set([...k2, ...k3]).size === k2.length + k3.length, x.text);
+    if (g === "C") assert.ok(!k2.includes("listen") && !k2.includes("blank")); else assert.ok(!k2.includes("frame"));
+    if (g === "A") assert.ok(k3.includes("typeMeaning") && !k3.includes("arrange")); if (g === "B") assert.deepEqual(k3, ["typeGap", "arrange"], x.text);
+    for (const st of [0, 6]) assert.ok(k3.includes(L.pickKind(x, { s: 4, st }, opts, rnd)));
+  }
+  assert.ok(phrases.filter((x) => L.isFrame(x) && L.frameCloze(x)).length >= 690);
+});
+test("cụm từ: mỗi dạng 2 điểm, qua hết tới Stage 4", () => {
+  for (const x of [phrase, phrases.find((y) => L.phraseGroup(y) === "B"), phrases.find((y) => L.isFrame(y) && L.frameCloze(y) && L.arrangeUnits(y))]) {
+    let p = L.finishIntro(), n = 0; const total = L.needOf(x, p, OPTS);
+    while (p.s < 4 && n < 100) { p = L.applyAnswer(p, true, T, { it: x, kind: L.pickKind(x, p, OPTS, rnd), opts: OPTS }); n++; }
+    assert.equal(n, total, x.text); assert.equal(p.iv, 3);
+  }
+  assert.equal(L.needOf(P("lose confidence"), undefined, OPTS), 15);
+});
+test("gõ từ còn thiếu: ghép lại đúng cụm; phrasal verb che tiểu từ", () => {
+  for (const x of phrases) { if (!L.gapSpots(x).length) continue; for (let i = 0; i < 3; i++) {
+    const g = L.pickGap(x, rnd); assert.equal(g.before + g.answer + g.after, x.text.split(/\s+/).join(" ")); assert.ok(/\p{L}/u.test(g.answer), x.text);
+    assert.ok(L.isCorrectGap(x, g.answer.toUpperCase(), g)); assert.ok(L.isCorrectGap(x, x.text, g)); assert.ok(!L.isCorrectGap(x, "zzz", g)); } }
+  const g = L.pickGap(P("get up"), rnd); assert.equal(g.answer, "up"); assert.ok(g.particle);
+  assert.equal(L.pickGap(P("lose confidence"), () => 0.9).answer, "confidence");
+});
+test("xếp từ: đủ ô, ghép lại đúng, khung giữ chỗ …", () => {
+  for (const x of phrases) { const a = L.arrangeUnits(x); if (!a) continue;
+    assert.equal(a.pattern.filter((v) => !v).length, a.units.length);
+    let i = 0; const full = a.pattern.map((v) => v || a.units[i++]).join(" "); assert.equal(L.normalizeAnswer(full), L.normalizeAnswer(x.text)); }
+});
+test("khung trong câu ví dụ: ghép lại đúng câu, phần che đúng là khung", () => {
+  for (const x of phrases.filter(L.isFrame)) { const f = L.frameCloze(x); if (!f) continue;
+    assert.equal(f.map((v) => v.text).join(""), x.en); assert.ok(f.some((v) => v.gap) && f.some((v) => !v.gap));
+    assert.equal(L.normalizeAnswer(f.filter((v) => v.gap).map((v) => v.text).join(" ")).replace(/['’]/g, "'"), L.normalizeAnswer(x.text).replace(/[,]/g, ""), x.text); }
+});
+test("phrasal verb tách rời vẫn có câu điền", () => {
+  const c = L.cloze(P("put away")); assert.deepEqual([c.answer.toLowerCase(), c.answer2], ["put", "away"]); assert.match(c.mid, /toys/);
+});
+test("chấm cụm từ: co rút, sb, one's; không chấp nhận sai từ", () => {
+  const ok = (text, v) => L.isCorrectTyped({ deck: "phrases", text }, v);
+  assert.ok(ok("I'm afraid so", "I am afraid so")); assert.ok(ok("I do not mind", "I don't mind")); assert.ok(ok("be out of one's depth", "be out of my depth")); assert.ok(ok("tell somebody off", "tell sb off")); assert.ok(ok("Let's go", "let us go"));
+  assert.ok(!ok("lose confidence", "lose confident")); assert.ok(!ok("get up", "get off")); assert.ok(!ok("in my view", "in your view")); assert.ok(!L.isCorrectTyped({ deck: "words", text: "sb" }, "somebody"));
+});
+test("đáp án nhiễu của cụm: 3 cái, khác nghĩa, có cụm dễ nhầm", () => {
+  let near = 0, pv = 0;
+  phrases.filter((_, i) => i % 9 === 0).forEach((x) => { const d = L.distractors(x, items, rnd); assert.equal(d.length, 3, x.text); assert.equal(new Set([x.text, ...d.map((y) => y.text)]).size, 4);
+    assert.ok(d.every((y) => L.isFrame(y) === L.isFrame(x)), x.text);
+    if (x.pos === "phrasal verb") { pv++; const e = (y) => { const w = L.normalizeAnswer(y.text).split(" "); return [w[0], w.at(-1)]; }; if (d.some((y) => e(y)[0] === e(x)[0] || e(y)[1] === e(x)[1])) near++; } });
+  assert.ok(near / pv > 0.9, near + "/" + pv);
+});
+test("mỗi set chỉ một phrasal verb mới cho mỗi động từ; vẫn học hết", () => {
+  const get = phrases.filter((x) => x.pos === "phrasal verb" && x.text.startsWith("get ")).slice(0, 6), topics = [{ name: "t", ids: get.map((x) => x.id) }];
+  const plan = L.dayPlan({ progress: {}, topics, today: T, daily: null, newPerDay: 10, byId, opts: OPTS });
+  const set = L.buildSet(plan, 30); assert.equal(set.filter((t) => t.type === "intro").length, 1);
+  assert.equal(plan.fresh.length, 6);
 });
 test("gõ đúng từ khác cùng nghĩa thì không chấm", () => {
   const a = items.find((x) => x.deck === "words" && x.text === "for example"), b = items.find((x) => x.deck === "words" && x.text === "for instance");
@@ -114,7 +166,7 @@ test("streak", () => {
 
 test("cloze ghép lại đúng câu gốc; đa số từ có cloze", () => {
   let n = 0;
-  for (const it of items) { const c = L.cloze(it); if (c) { n++; assert.equal((c.before + c.answer + c.after).length, it.en.length); assert.ok(L.isCorrectTyped(it, c.answer, c.answer)); } }
+  for (const it of items) { const c = L.cloze(it); if (c) { n++; assert.equal((c.before + c.answer + (c.mid || "") + (c.answer2 || "") + c.after).length, it.en.length); } }
   assert.ok(n > 8000, "cloze " + n); console.log("cloze", n, "/", items.length);
 });
 test("mọi mục đều có dạng câu hỏi ở Stage 2 và 3, và 3 đáp án nhiễu", () => {

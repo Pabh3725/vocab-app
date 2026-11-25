@@ -236,6 +236,9 @@ details.card[open] summary::after { content: "−"; }
 .tile:disabled { visibility: hidden; }
 .tile.word, .slot.word { width: auto; min-width: 48px; height: 46px; padding: 0 14px; font-size: 17px; }
 .slots .slot.word:not(.filled) { display: none; }
+.slots.framed .slot.word:not(.filled) { display: grid; }
+.slot.fixed { border-color: transparent; width: auto; min-width: 20px; height: 46px; }
+.gapline { font-weight: 600; overflow-wrap: anywhere; }
 .hint { font-size: 14px; color: var(--muted); }
 
 .scrim { position: fixed; inset: 0; background: rgba(10, 12, 20, .45); z-index: 19; }
