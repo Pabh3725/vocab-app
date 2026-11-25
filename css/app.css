@@ -202,6 +202,11 @@ details.card[open] summary::after { content: "−"; }
 .stepper { display: flex; align-items: center; gap: 16px; justify-content: center; }
 .stepper b { font-size: 44px; line-height: 1.1; min-width: 84px; text-align: center; letter-spacing: -.02em; }
 .stepper input { font-family: inherit; font-size: 44px; font-weight: 700; line-height: 1.1; width: 112px; height: 60px; text-align: center; letter-spacing: -.02em; color: inherit; background: none; border: 1px solid var(--line); border-radius: 16px; }
+.perdays { display: grid; gap: 10px; }
+.perday { align-items: center; text-align: center; gap: 12px; }
+.perday .stepper input { width: 96px; }
+@media (max-width: 360px) { .perday .stepper { gap: 8px; } .perday .stepper input { width: 80px; font-size: 36px; } }
+@media (min-width: 720px) { .perdays { grid-template-columns: 1fr 1fr; } }
 .stepper .icon-btn { width: 52px; height: 52px; font-size: 24px; }
 .estimates { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .estimates .tint { gap: 0; }
