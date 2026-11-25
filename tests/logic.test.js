@@ -338,3 +338,21 @@ test("hoàn tác: trả lại đúng mức và cài đặt cũ, mục đã học
   assert.equal(back.skipped, 2); assert.equal(back.state.progress[a.ids[6]].s, 5); assert.equal(back.state.progress[a.ids[7]], undefined);
   const { state: z } = markW(st, [a.band], "reset"), e0 = L.undoEntry(st, z, { text: "x", at, deck: "words", to: 0 }), again = L.undoChange({ ...z, progress: { [a.ids[0]]: { s: 1, p: 0 } } }, e0); assert.equal(again.state.progress[a.ids[0]].s, 1); assert.equal(again.state.progress[a.ids[1]].s, 5);
 });
+
+test("mỗi loại + band là một lộ trình: set chỉ gồm mục của lộ trình đó, ôn lấy mọi band cùng loại", () => {
+  const of = (deck, band) => items.filter((x) => x.deck === deck && x.band === band).map((x) => x.id), progress = {};
+  for (const [d, b] of [["words", "3.0-3.5"], ["words", "5.0"], ["phrases", "3.0-3.5"]]) { const ids = of(d, b); ids.slice(0, 5).forEach((id) => (progress[id] = { s: 2, p: 0, nd: T })); ids.slice(5, 8).forEach((id) => (progress[id] = { s: 4, p: 0, st: 1, due: T })); }
+  const plan = (deck, band) => L.dayPlan({ progress, topics: L.buildTopics(items.filter((x) => x.deck === deck && x.band === band)), today: T, daily: { n: L.newToday(progress, of(deck, band), T) }, newPerDay: 10, byId, opts: OPTS, deck, band });
+  const seen = [];
+  for (const [deck, band, due] of [["words", "3.0-3.5", 6], ["words", "5.0", 6], ["words", "7.5", 6], ["phrases", "3.0-3.5", 3], ["phrases", "4.0-4.5", 3]]) {
+    const p = plan(deck, band), has = progress[of(deck, band)[0]] ? 5 : 0, set = L.buildSet(p, 20);
+    assert.equal(p.due.length, due); assert.equal(p.practice.length, has); assert.equal(p.fresh.length, 10 - has, "mục mới tính riêng từng lộ trình");
+    for (const t of set) { assert.equal(byId[t.id].deck, deck); if (t.type !== "review") assert.equal(byId[t.id].band, band); }
+    if (deck === "words") for (const t of set) assert.ok(!L.stageKinds(byId[t.id], 2, OPTS).includes("blank"));
+    seen.push([...new Set(set.filter((t) => t.type !== "review").map((t) => t.id))].sort().join());
+  }
+  assert.equal(new Set(seen).size, 5, "đổi loại hay band thì set khác nhau");
+  const o = L.otherPaths({ progress, byId, today: T, deck: "words", bands: { words: "3.0-3.5", phrases: "4.0-4.5" } });
+  assert.deepEqual(o, [{ deck: "words", band: "5.0", active: 5, due: 0 }, { deck: "phrases", band: "3.0-3.5", active: 5, due: 0 }, { deck: "phrases", band: "4.0-4.5", active: 0, due: 3 }]);
+  assert.deepEqual(L.carry({ s: 1, x: 1, nd: T }, { s: 2, p: 0 }, T), { s: 2, p: 0, x: 1, nd: T }); assert.deepEqual(L.carry({ s: 1, nd: "2026-11-24" }, { s: 2, p: 0 }, T), { s: 2, p: 0 }); assert.deepEqual(L.carry(undefined, L.startItem(), T), { s: 1, p: 0 });
+});

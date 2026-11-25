@@ -403,10 +403,16 @@ export function nextNewIds(topics, progress, n) {
   return out;
 }
 
-// Mọi việc còn lại hôm nay. questions: số thẻ và câu nếu từ giờ đều trả lời đúng.
-export function dayPlan({ progress, topics, today, daily, newPerDay, byId, opts }) {
-  const ids = Object.keys(progress).filter((id) => byId[id]);
-  const due = dueIds(progress, today).filter((id) => byId[id]);
+// Số mục mới đã gặp hôm nay trong một danh sách (nd: ngày gặp lần đầu).
+export const newToday = (progress, ids, today) => ids.reduce((n, id) => n + (progress[id] && progress[id].nd === today ? 1 : 0), 0);
+// Mục đổi tiến độ thì giữ cờ tự chọn mức (x); ngày gặp lần đầu chỉ cần trong chính ngày đó.
+export const carry = (prev, next, today) => ({ ...next, ...(prev && prev.x ? { x: 1 } : {}), ...(prev && prev.nd === today ? { nd: today } : {}) });
+
+// Mọi việc còn lại hôm nay của một lộ trình (loại nội dung + band). questions: số thẻ và câu nếu từ giờ đều trả lời đúng.
+// Luyện và mục mới lấy đúng band; mục đến hạn ôn lấy mọi band của loại đó.
+export function dayPlan({ progress, topics, today, daily, newPerDay, byId, opts, deck, band }) {
+  const mine = (id) => byId[id] && (!deck || byId[id].deck === deck), ids = Object.keys(progress).filter((id) => mine(id) && (!band || byId[id].band === band));
+  const due = dueIds(progress, today).filter(mine);
   const started = ids.filter((id) => progress[id].s === 1);
   const last = (id) => progress[id].last || "";
   const practice = ids.filter((id) => progress[id].s === 2 || progress[id].s === 3).sort((a, b) => (last(a) < last(b) ? -1 : last(a) > last(b) ? 1 : 0));
@@ -416,6 +422,18 @@ export function dayPlan({ progress, topics, today, daily, newPerDay, byId, opts 
   const verb = {};
   for (const id of [...started, ...fresh]) if (byId[id].pos === "phrasal verb") verb[id] = byId[id].text.split(" ")[0].toLowerCase();
   return { due, started, practice, fresh, need, verb, questions: due.length + Object.values(need).reduce((a, n) => a + n, 0) };
+}
+
+// Các lộ trình khác còn việc: { deck, band, active, due }. Mục đến hạn của loại kia tính vào band đang chọn của loại đó.
+export function otherPaths({ progress, byId, today, deck, bands }) {
+  const m = {}, at = (d, b) => (m[d + "|" + b] ||= { deck: d, band: b, active: 0, due: 0 });
+  for (const id in progress) {
+    const it = byId[id], p = progress[id]; if (!it) continue;
+    if (p.s >= 1 && p.s <= 3) at(it.deck, it.band).active++;
+    else if (p.s === 4 && p.due <= today && it.deck !== deck) at(it.deck, bands[it.deck]).due++;
+  }
+  delete m[deck + "|" + bands[deck]];
+  return Object.values(m).sort((a, b) => (a.deck === b.deck ? BANDS.indexOf(a.band) - BANDS.indexOf(b.band) : a.deck === deck ? -1 : 1));
 }
 
 // Trộn nhiều danh sách cho đều, giữ thứ tự trong từng danh sách.
