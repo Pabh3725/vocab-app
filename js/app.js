@@ -650,6 +650,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
   const [feedback, setFeedback] = useState(null);
   const [confirmExit, setConfirmExit] = useState(false);
   const [know, setKnow] = useState(false); // đang hỏi "Tôi đã biết"
+  const [shown, setShown] = useState(false); // thẻ giới thiệu: đã mở nghĩa và ví dụ
   const R = run.current, q = cur.q;
 
   const go = (list) => {
@@ -659,11 +660,11 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
     const free = initial.every((t) => t.type === "free");
     let n = pickNext(list);
     if (!n.q && !free && R.tails < L.TAILS) { R.tails++; n = pickNext(tail()); }
-    setFeedback(null); setKnow(false);
+    setFeedback(null); setKnow(false); setShown(false);
     if (!n.q) onFinish({ right: R.right, total: R.total, moves: R.moves, words: R.ids.size, free });
     else setCur(n);
   };
-  // Enter / Space: qua thẻ tiếp theo. Nút đang chọn bằng Tab thì vẫn bấm nút đó.
+  // Enter / Space: thẻ giới thiệu thì mở nghĩa trước, rồi qua thẻ tiếp theo. Nút đang chọn bằng Tab thì vẫn bấm nút đó.
   const onKey = useRef(null);
   useEffect(() => { const k = (e) => onKey.current && onKey.current(e); window.addEventListener("keydown", k); return () => window.removeEventListener("keydown", k); }, []);
   useEffect(() => { if (!q) onFinish({ right: 0, total: 0, moves: [], words: 0 }); }, []);
@@ -725,12 +726,12 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
     const b = document.activeElement && document.activeElement.closest("button");
     if ((!feedback && q.kind !== "intro") || (b && !b.dataset.next)) return;
     e.preventDefault();
-    if (feedback) go(cur.list); else startNew();
+    if (feedback) go(cur.list); else if (!shown) setShown(true); else startNew();
   };
   // Bấm chuột xong thì bỏ chọn nút, để Enter / Space không bấm lại nút đó.
   const unfocus = (e) => { const b = e.detail > 0 && e.target.closest("button"); if (b && b === document.activeElement) b.blur(); };
   let body;
-  if (q.kind === "intro") body = html`<${Intro} it=${q.it} onNext=${startNew} onKnow=${qp.onKnow} />`;
+  if (q.kind === "intro") body = html`<${Intro} it=${q.it} shown=${shown} onShow=${() => setShown(true)} onNext=${startNew} onKnow=${qp.onKnow} />`;
   else if (q.kind === "arrange") body = html`<${Arrange} ...${qp} />`;
   else if (q.kind === "typeMeaning" || q.kind === "typeGap" || q.kind === "typeListen") body = html`<${TypeQ} ...${qp} />`;
   else body = html`<${MCQ} ...${qp} />`;
@@ -782,13 +783,12 @@ function WordHead({ it }) {
     </div>
   </div>`;
 }
-function Intro({ it, onNext, onKnow }) {
-  const [shown, setShown] = useState(false); // chạm một lần hiện cả nghĩa và ví dụ
+function Intro({ it, shown, onShow, onNext, onKnow }) {
   return html`<div className="stack" style=${{ gap: 18 }}>
     <div className="frame ask">
       <div className="tint c-blue"><div className="cardtop"><span className="pill">Stage 1 · ${it.deck === "words" ? "từ mới" : "cụm từ mới"}</span><${KnowButton} it=${it} onKnow=${onKnow} /></div><${WordHead} it=${it} /></div>
       <div className="panels">
-      <button className=${"reveal" + (shown ? "" : " hidden")} onClick=${() => setShown(true)} aria-expanded=${shown}>
+      <button className=${"reveal" + (shown ? "" : " hidden")} data-next="1" onClick=${onShow} aria-expanded=${shown}>
         <div className="content stack" aria-hidden=${!shown}>
           <div><p className="eyebrow">Nghĩa</p><p style=${{ fontSize: 24, fontWeight: 600 }}>${it.vi}</p></div>
           <div><p className="eyebrow">Ví dụ</p><p style=${{ fontSize: 17, fontWeight: 500 }}>${it.en}</p><p className="muted small">${it.exVi}</p></div>

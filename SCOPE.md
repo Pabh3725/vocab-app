@@ -70,7 +70,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 - Mỗi set trộn đều ba loại; phần ôn tối đa khoảng 40% để ôn xong ở các set đầu.
 - Còn mục mới thì mỗi set giới thiệu từ 2 mục mới trở lên; luyện rải trên nhiều mục. Phần cuối ngày còn ít (dưới khoảng 30% set) thì gộp vào set trước, không để set chỉ một hai câu.
 - Mỗi set chỉ giới thiệu một phrasal verb mới cho mỗi động từ.
-- Enter hoặc Space: qua thẻ tiếp theo (ở thẻ giới thiệu và sau khi trả lời).
+- Enter hoặc Space: ở thẻ giới thiệu, lần đầu mở nghĩa và ví dụ, lần sau qua thẻ; sau khi trả lời thì qua thẻ tiếp theo.
 - Thứ tự thẻ ngẫu nhiên, không xoay vòng: mục mới giới thiệu rải dần, ưu tiên đổi dạng câu và không lặp lại cặp từ đã đi liền nhau.
 - Cùng một từ không hỏi 2 lần liền nhau (cách ít nhất 3 câu, câu đầu sau thẻ giới thiệu 2 câu); trả lời sai thì hỏi lại sau 3–5 câu.
 - Cuối set chỉ còn một từ thì chen câu luyện thêm, không tính điểm, của từ khác đã gặp trong set (tối đa 8 câu mỗi set).
