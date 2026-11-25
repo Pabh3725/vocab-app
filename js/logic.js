@@ -184,13 +184,15 @@ export function kindPoints(pr, kinds) {
 }
 const missing = (points) => Object.values(points).reduce((a, n) => a + KIND_POINTS - n, 0);
 // Số câu đúng còn thiếu để mục lên Stage 4 (tính cả thẻ giới thiệu và 2 câu Stage 1).
-export function needOf(it, pr, opts) {
+// firstDay: ngày đầu gặp mục, chỉ tính tới hết Stage 2.
+export function needOf(it, pr, opts, firstDay = false) {
   const s = pr ? pr.s : 0;
   if (s >= 4) return 0;
   const full = (st) => stageKinds(it, st, opts).length * KIND_POINTS;
-  if (s < 2) return 3 + full(2) + full(3);
+  const later = firstDay ? 0 : full(3);
+  if (s < 2) return 3 + full(2) + later;
   const left = missing(kindPoints(pr, stageKinds(it, s, opts)));
-  return Math.max(1, left) + (s === 2 ? full(3) : 0);
+  return Math.max(1, left) + (s === 2 ? later : 0);
 }
 
 // q = { it, kind, opts }: câu vừa trả lời, cần cho Stage 2–3.
@@ -411,6 +413,10 @@ export const newToday = (progress, ids, today) => ids.reduce((n, id) => n + (pro
 // Mục đổi tiến độ thì giữ cờ tự chọn mức (x); ngày gặp lần đầu chỉ cần trong chính ngày đó.
 export const carry = (prev, next, today) => ({ ...next, ...(prev && prev.x ? { x: 1 } : {}), ...(prev && prev.nd === today ? { nd: today } : {}) });
 
+// Ngày đầu chỉ học Stage 1 và 2: mục lên Stage 3 ngay trong ngày gặp lần đầu thì chờ tới hôm sau.
+export const waiting = (pr, today) => !!pr && pr.s === 3 && pr.nd === today;
+export const asksPractice = (pr, today) => pr.s === 2 || (pr.s === 3 && !waiting(pr, today));
+
 // Mọi việc còn lại hôm nay của một lộ trình (loại nội dung + band). questions: số thẻ và câu nếu từ giờ đều trả lời đúng.
 // Luyện và mục mới lấy đúng band; mục đến hạn ôn lấy mọi band của loại đó.
 export function dayPlan({ progress, topics, today, daily, newPerDay, byId, opts, deck, band }) {
@@ -418,13 +424,13 @@ export function dayPlan({ progress, topics, today, daily, newPerDay, byId, opts,
   const due = dueIds(progress, today).filter(mine);
   const started = ids.filter((id) => progress[id].s === 1);
   const last = (id) => progress[id].last || "";
-  const practice = ids.filter((id) => progress[id].s === 2 || progress[id].s === 3).sort((a, b) => (last(a) < last(b) ? -1 : last(a) > last(b) ? 1 : 0));
+  const practice = ids.filter((id) => asksPractice(progress[id], today)).sort((a, b) => (last(a) < last(b) ? -1 : last(a) > last(b) ? 1 : 0));
   const fresh = nextNewIds(topics, progress, newLeft(daily, newPerDay)).filter((id) => byId[id]);
   const need = {};
-  for (const id of [...started, ...practice, ...fresh]) need[id] = needOf(byId[id], progress[id], opts);
+  for (const id of [...started, ...practice, ...fresh]) need[id] = needOf(byId[id], progress[id], opts, !progress[id] || progress[id].s === 0 || progress[id].nd === today);
   const verb = {};
   for (const id of [...started, ...fresh]) if (byId[id].pos === "phrasal verb") verb[id] = byId[id].text.split(" ")[0].toLowerCase();
-  return { due, started, practice, fresh, need, verb, questions: due.length + Object.values(need).reduce((a, n) => a + n, 0) };
+  return { due, started, practice, fresh, need, verb, waiting: ids.filter((id) => waiting(progress[id], today)).length, questions: due.length + Object.values(need).reduce((a, n) => a + n, 0) };
 }
 
 // Các lộ trình khác còn việc: { deck, band, active, due }. Mục đến hạn của loại kia tính vào band đang chọn của loại đó.
@@ -432,7 +438,7 @@ export function otherPaths({ progress, byId, today, deck, bands }) {
   const m = {}, at = (d, b) => (m[d + "|" + b] ||= { deck: d, band: b, active: 0, due: 0 });
   for (const id in progress) {
     const it = byId[id], p = progress[id]; if (!it) continue;
-    if (p.s >= 1 && p.s <= 3) at(it.deck, it.band).active++;
+    if (p.s >= 1 && p.s <= 3 && !waiting(p, today)) at(it.deck, it.band).active++;
     else if (p.s === 4 && p.due <= today && it.deck !== deck) at(it.deck, bands[it.deck]).due++;
   }
   delete m[deck + "|" + bands[deck]];
@@ -488,7 +494,7 @@ export function buildSet(plan, size, rnd = () => 0) {
   const fresh = newIds.slice(0, nNew);
   // Còn chỗ thì luyện tiếp chính các mục vừa giới thiệu.
   const extra = []; let left = room() - prac.length;
-  for (let k = 0; k < SET.perItemMax && left > 0; k++) for (const id of fresh) if (left > 0) { extra.push(id); left--; }
+  for (let k = 0; k < SET.perItemMax && left > 0; k++) for (const id of fresh) if (left > 0 && k < plan.need[id] - 3) { extra.push(id); left--; }
   return mix([
     jitter(plan.due.slice(0, nRev), rnd).map((id) => ({ id, type: "review" })),
     prac.map((id) => ({ id, type: "practice" })),

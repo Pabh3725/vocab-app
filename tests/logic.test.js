@@ -203,13 +203,13 @@ function runSet(progress, st, size, accuracy) {
   while (tasks.length && pos < 3000) {
     const i = L.nextTaskIndex(tasks, pos, last), t = tasks[i], it = byId[t.id], pr = progress[t.id] || { s: 0, p: 0 };
     tasks = tasks.filter((_, k) => k !== i);
-    if (t.type === "intro" ? pr.s > 1 : t.type === "stage1" ? pr.s !== 1 : t.type === "practice" ? pr.s !== 2 && pr.s !== 3 : pr.s !== 4) continue;
+    if (t.type === "intro" ? pr.s > 1 : t.type === "stage1" ? pr.s !== 1 : t.type === "practice" ? !L.asksPractice(pr, T) : pr.s !== 4) continue;
     order.push(t);
-    if (t.type === "intro") { if (pr.s === 0) { progress[t.id] = L.startItem(); st.daily.n++; } }
+    if (t.type === "intro") { if (pr.s === 0) { progress[t.id] = { ...L.startItem(), nd: T }; st.daily.n++; } }
     else {
       const ok = rnd() < accuracy;
-      if (t.type === "stage1") { if (ok && !tasks.some((x) => x.id === t.id && x.type === "stage1")) progress[t.id] = L.finishIntro(); }
-      else if (!(t.type === "review" && t.retry)) { const kind = (lastKind[t.id] = L.pickKind(it, pr, OPTS, rnd, lastKind[t.id])); progress[t.id] = { ...L.applyAnswer(pr, ok, T, { it, kind, opts: OPTS }), last: String(1e6 + st.clock++) }; }
+      if (t.type === "stage1") { if (ok && !tasks.some((x) => x.id === t.id && x.type === "stage1")) progress[t.id] = L.carry(pr, L.finishIntro(), T); }
+      else if (!(t.type === "review" && t.retry)) { const kind = (lastKind[t.id] = L.pickKind(it, pr, OPTS, rnd, lastKind[t.id])); progress[t.id] = L.carry(pr, { ...L.applyAnswer(pr, ok, T, { it, kind, opts: OPTS }), last: String(1e6 + st.clock++) }, T); }
       if (!ok) tasks = L.addRetry(tasks, t, pos);
     }
     last[t.id] = pos++;
@@ -242,7 +242,7 @@ test("cả ngày qua nhiều set: số câu đúng như kế hoạch, học hế
     const progress = mixed(), st = state0(), total = planOf(progress, st).questions; let n = 0, sets = 0;
     while (planOf(progress, st).questions > 0 && sets < 400) { const before = planOf(progress, st).questions, r = runSet(progress, st, size, 1); assert.ok(r.order.length <= size * 1.3); assert.ok(r.order.length > 0); assert.equal(planOf(progress, st).questions, before - r.order.length); n += r.order.length; sets++; }
     assert.equal(n, total); assert.equal(st.daily.n, 10);
-    assert.ok(Object.values(progress).every((p) => p.s === 4)); assert.ok(sets <= L.setCount(total, size) + 1, size + ": " + sets + " set / " + total);
+    assert.ok(Object.values(progress).every((p) => p.s === (p.nd ? 3 : 4)), "mục mới dừng ở Stage 3, mục cũ tới Stage 4"); assert.equal(planOf(progress, st).waiting, 10); assert.ok(sets <= L.setCount(total, size) + 1, size + ": " + sets + " set / " + total);
   }
 });
 test("set nào cũng có nhiều từ: còn mục mới thì ít nhất 2 mục mới, không có set cuối chỉ một câu", () => {
@@ -377,4 +377,18 @@ test("trộn thẻ: không xoay vòng, thẻ mới rải ra, ít lặp cặp, cu
   const t = { id: "a", type: "practice" };
   assert.equal(L.fillerId(t, ["a", "b", "c"], 10, { a: 9, b: 8, c: 5 }, rnd), "c"); assert.equal(L.fillerId(t, ["a", "b"], 10, { a: 6, b: 2 }, rnd), null); assert.equal(L.fillerId(t, ["a"], 10, { a: 9 }, rnd), null);
   for (let i = 0; i < 40; i++) assert.notEqual(L.pickKind(word, { s: 2, p: 0 }, OPTS, rnd, "w2m", "m2w"), "m2w");
+});
+
+test("ngày đầu chỉ Stage 1 và 2, hôm sau học Stage 3; từ và cụm như nhau", () => {
+  const next = "2026-11-26";
+  for (const x of [word, phrase]) {
+    const plan = (progress, day, n = 1) => L.dayPlan({ progress, topics: [{ name: "a", ids: [x.id] }], today: day, daily: { n: 0 }, newPerDay: n, byId, opts: OPTS });
+    const first = plan({}, T); assert.equal(first.questions, 3 + L.stageKinds(x, 2, OPTS).length * 2);
+    let p = { ...L.finishIntro(), nd: T }, n = 0; while (p.s === 2 && n++ < 50) p = L.carry(p, L.applyAnswer(p, true, T, { it: x, kind: L.pickKind(x, p, OPTS, rnd), opts: OPTS }), T);
+    assert.deepEqual([p.s, p.nd], [3, T]); assert.ok(L.waiting(p, T)); assert.deepEqual([plan({ [x.id]: p }, T).questions, plan({ [x.id]: p }, T).waiting], [0, 1]); assert.equal(L.buildSet(plan({ [x.id]: p }, T), 20).length, 0);
+    assert.equal(plan({ [x.id]: p }, next).questions, L.stageKinds(x, 3, OPTS).length * 2); assert.equal(plan({ [x.id]: p }, next).waiting, 0);
+    p = L.carry(p, L.applyAnswer(p, true, next, { it: x, kind: L.pickKind(x, p, OPTS, rnd), opts: OPTS }), next); assert.equal(p.nd, undefined);
+    assert.equal(plan({ [x.id]: { s: 3, p: 0 } }, T).waiting, 0, "mục ở Stage 3 sẵn vẫn học"); assert.ok(plan({ [x.id]: { s: 2, p: 0 } }, T).questions > plan({ [x.id]: { s: 2, p: 0, nd: T } }, T).questions);
+    assert.deepEqual(L.otherPaths({ progress: { [x.id]: { s: 3, p: 0, nd: T } }, byId, today: T, deck: "words", bands: { words: "8.0+", phrases: "8.0+" } }), []);
+  }
 });

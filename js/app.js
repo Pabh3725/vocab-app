@@ -226,7 +226,7 @@ function App({ cat, account, onSignOut, onDeleted }) {
   const others = useMemo(() => L.otherPaths({ progress, byId: cat.byId, today: day, deck, bands: { ...state.settings.bands, [deck]: band } }), [progress, day, deck, band, state.settings.bands]);
   const setPerDay = (d, n) => update((s) => ({ ...s, settings: { ...s.settings, perDay: { ...s.settings.perDay, [d]: n } } }));
   const setPath = (d, b) => update((s) => ({ ...s, settings: { ...s.settings, deck: d, bands: { ...s.settings.bands, [d]: b } } }));
-  const plan = { due: work.due.length, fresh: work.fresh.length, practice: work.started.length + work.practice.length, questions: work.questions, sets: L.setCount(work.questions, setSize) };
+  const plan = { due: work.due.length, fresh: work.fresh.length, practice: work.started.length + work.practice.length, waiting: work.waiting, questions: work.questions, sets: L.setCount(work.questions, setSize) };
   plan.any = plan.questions > 0;
 
   const open = (list) => { setTasks(list); setTab("session", tab === "result"); };
@@ -411,7 +411,7 @@ function Home(p) {
       <div className="row"><button className="btn" disabled=${!plan.any} onClick=${startSession}>${cta}</button><${ThemeButton} theme=${theme} setTheme=${setTheme} /></div>
     </div>
     <${SaveNotice} saveOk=${p.saveOk} /><${SyncNotice} account=${p.account} />
-    <p className="muted num">${DECKS[deck]} · Band ${bandLabel(band)}: ${plan.any ? "hôm nay còn khoảng " + nf(plan.questions) + " câu, chia " + nf(plan.sets) + " set (mỗi set " + setSize + " câu)" : "bạn đã xong mọi câu của hôm nay."}</p>
+    <p className="muted num">${DECKS[deck]} · Band ${bandLabel(band)}: ${plan.any ? "hôm nay còn khoảng " + nf(plan.questions) + " câu, chia " + nf(plan.sets) + " set (mỗi set " + setSize + " câu)" : "bạn đã xong mọi câu của hôm nay."}${plan.waiting > 0 && " " + nf(plan.waiting) + " " + unit(deck) + " đã xong Stage 2, ngày mai học Stage 3."}</p>
     <section className="today" aria-label="Hôm nay">
       ${[["c-blue", "Cần ôn", plan.due, "Trộn vào các set"], ["c-pink", "Đang học", plan.practice, "Stage 1 đến Stage 3 của band"], ["c-mint", "Mục mới", plan.fresh, "Còn lại hôm nay của band"]].map(([c, t, n, desc]) => html`
         <div key=${t} className="frame"><div className=${"tint " + c}><span className="pill">${t}</span><div><span className="big num">${nf(n)}</span><p className="small desc">${desc}</p></div></div></div>`)}
@@ -449,7 +449,7 @@ function Learn(p) {
       <p className="muted small num">Khoảng ${nf(plan.questions)} thẻ và câu hỏi, mỗi set ${setSize} câu, trộn đều ba phần dưới đây.</p>
       <div className="steps">
         <div className="step c-blue"><span className="n">1</span><div><b>Ôn mục đến hạn</b><p className="muted small">${plan.due} ${unit(deck)} cần ôn ở mọi band, nhiều hơn ở các set đầu</p></div></div>
-        <div className="step c-pink"><span className="n">2</span><div><b>Luyện Stage 2–3</b><p className="muted small">${plan.practice} ${unit(deck)} đang học ở band này, học bao nhiêu set cũng được</p></div></div>
+        <div className="step c-pink"><span className="n">2</span><div><b>Luyện Stage 2–3</b><p className="muted small">${plan.practice} ${unit(deck)} đang học ở band này${plan.waiting > 0 && ", " + nf(plan.waiting) + " " + unit(deck) + " chờ ngày mai học Stage 3"}</p></div></div>
         <div className="step c-mint"><span className="n">3</span><div><b>Mục mới</b><p className="muted small">Còn ${plan.fresh} ${unit(deck)} mới hôm nay ở band này</p></div></div>
       </div>
       <button className="btn" disabled=${!plan.any} onClick=${startSession}>${plan.any ? "Bắt đầu học" : "Hôm nay đã xong"}</button>
@@ -463,9 +463,9 @@ function Learn(p) {
     <details className="card"><summary><h2>Các Stage hoạt động thế nào?</h2></summary>
       <div className="stack" style=${{ marginTop: 14 }}>
       ${[
-        ["Stage 1", "Giới thiệu", "Xem thẻ, nghe, 2 câu hỏi nghĩa. Không tính điểm."],
+        ["Stage 1", "Giới thiệu", "Xem thẻ, nghe, 2 câu hỏi nghĩa. Không tính điểm. Ngày đầu học Stage 1 và 2."],
         ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ, nghe. Cụm từ thêm điền câu; khung thì chọn khung cho câu. Mỗi dạng đủ 2 điểm."],
-        ["Stage 3", "Viết lại", "Từ vựng: nghĩa → gõ từ, nghe → gõ từ. Cụm từ: gõ từ còn thiếu, gõ cả cụm hoặc xếp từ. Mỗi dạng đủ 2 điểm."],
+        ["Stage 3", "Viết lại", "Từ hôm sau ngày gặp lần đầu. Từ vựng: nghĩa → gõ từ, nghe → gõ từ. Cụm từ: gõ từ còn thiếu, gõ cả cụm hoặc xếp từ. Mỗi dạng đủ 2 điểm."],
         ["Stage 4", "Ôn dài hạn (FSRS 90%)", "Hẹn ôn khi bạn còn nhớ khoảng 90%, cách tối đa 90 ngày. Hỏi như Stage 3. Sai thì ôn lại sớm hơn. Đúng ở lần ôn 90 ngày là đã xong."],
       ].map(([s, t, d]) => html`<div key=${s} className="row" style=${{ alignItems: "flex-start" }}>
           <span className=${"chip " + stageColorOf(s)}>${s}</span><div><b>${t}</b><p className="muted small">${d}</p></div>
@@ -628,16 +628,16 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
       const i = L.nextTaskIndex(list, R.pos, R.last, how);
       const t = list[i];
       const it = cat.byId[t.id], pr = getProgress()[t.id] || { s: 0, p: 0 };
-      const asks = t.type === "free" || (t.type === "practice" ? pr.s === 2 || pr.s === 3 : t.type === "review" ? pr.s === 4 : pr.s === 1);
+      const asks = t.type === "free" || (t.type === "practice" ? L.asksPractice(pr, today()) : t.type === "review" ? pr.s === 4 : pr.s === 1);
       if (asks && R.fills < L.FILLS) {
         const ids = [...R.ids].filter((id) => ((getProgress()[id] || {}).s || 0) >= 2), f = L.fillerId(t, ids, R.pos, R.last, Math.random);
-        if (f) { R.fills++; return { q: { id: f, type: "free", fill: true, it: cat.byId[f], kind: L.pickKind(cat.byId[f], { ...getProgress()[f], s: Math.min(4, getProgress()[f].s) }, opts, Math.random, R.lastKind[f], R.prevKind), stage: getProgress()[f].s }, list }; }
+        if (f) { R.fills++; return { q: { id: f, type: "free", fill: true, it: cat.byId[f], kind: L.pickKind(cat.byId[f], L.waiting(getProgress()[f], today()) ? { s: 2, p: 0 } : { ...getProgress()[f], s: Math.min(4, getProgress()[f].s) }, opts, Math.random, R.lastKind[f], R.prevKind), stage: getProgress()[f].s }, list }; }
       }
       list = list.filter((_, k) => k !== i);
       if (t.type === "intro") { if (pr.s <= 1) return { q: { ...t, it, kind: "intro", stage: 1 }, list }; continue; }
       if (t.type === "stage1") { if (pr.s === 1) return { q: { ...t, it, kind: t.mode, stage: 1 }, list }; continue; }
       if (t.type === "free") return { q: { ...t, it, kind: L.pickFreeKind(it, opts, Math.random, R.prevKind), stage: pr.s }, list };
-      if (t.type === "practice") { if (pr.s !== 2 && pr.s !== 3) continue; }
+      if (t.type === "practice") { if (!L.asksPractice(pr, today())) continue; }
       else if (pr.s !== 4) continue;
       const kind = L.pickKind(it, pr, opts, Math.random, R.lastKind[t.id], R.prevKind);
       R.lastKind[t.id] = kind;
@@ -708,7 +708,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
         note = next.s === L.LEARNED ? "Đã xong!" : "Ôn lại sau " + next.iv + " ngày.";
         if (next.s === L.LEARNED) R.moves.push({ text: q.it.text, to: STAGE_NAMES[5] });
       } else if (next.s !== pr.s) {
-        note = "Đủ điểm, lên " + STAGE_NAMES[next.s] + "!" + (next.s === 4 ? " Ôn lại sau " + next.iv + " ngày." : "");
+        note = "Đủ điểm, lên " + STAGE_NAMES[next.s] + "!" + (next.s === 4 ? " Ôn lại sau " + next.iv + " ngày." : L.waiting(L.carry(pr, next, today()), today()) ? " Ngày mai học tiếp." : "");
         R.moves.push({ text: q.it.text, to: STAGE_NAMES[next.s] });
       } else note = (ok ? "+1 điểm" : "−1 điểm") + " · " + KIND_NAMES[q.kind] + ": " + next.k[q.kind] + "/" + L.KIND_POINTS;
     }
