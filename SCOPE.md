@@ -29,15 +29,17 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 - **Stage 1 — Giới thiệu:** thẻ từ + nút nghe, rồi **2 câu hỏi nghĩa** (không tính điểm).
   - Nút **"Tôi đã biết từ này"** cho chọn mức: Biết sơ (Stage 2), Biết nghĩa, chưa viết được (Stage 3), Biết rõ (Stage 4, ôn lại sau 8 ngày), Đã thuộc (học xong).
-- **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ, nghe → chọn từ, điền từ vào câu.
-  - Từ vựng: **mỗi dạng câu đủ 2 điểm** (đúng +1, sai −1, từ 0 đến 2) thì qua Stage 3. Mục hay máy không hỏi được dạng nào thì bỏ dạng đó.
-  - Cụm từ: luật cũ, tổng **5 điểm**.
-- **Stage 3 — Viết lại từ:**
-  - Từ vựng: nghĩa → gõ từ, nghe → gõ từ; **mỗi dạng đủ 2 điểm** thì qua Stage 4. Gõ đúng từ khác cùng nghĩa thì cho gõ lại, không trừ điểm.
-  - Cụm từ: luật cũ (sắp xếp, nghĩa → gõ, gõ vào câu), tổng **5 điểm**.
+- Stage 2 và 3: **mỗi dạng câu đủ 2 điểm** (đúng +1, sai −1, từ 0 đến 2) thì qua Stage. Mục hay máy không hỏi được dạng nào thì bỏ dạng đó. Gõ đúng từ / cụm khác cùng nghĩa thì cho gõ lại, không trừ điểm.
+- **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ, nghe → chọn từ, điền từ vào câu. Khung có "…": cụm → nghĩa, nghĩa → cụm, chọn khung cho câu ví dụ.
+- **Stage 3 — Viết lại:**
+  - Từ vựng: nghĩa → gõ từ, nghe → gõ từ.
+  - Cụm ngắn (đến 4 từ): gõ từ còn thiếu, nghĩa → gõ cả cụm.
+  - Cụm dài (từ 5 từ): gõ từ còn thiếu, xếp từ thành cụm.
+  - Khung có "…": gõ từ còn thiếu, xếp từ thành khung (khung chỉ 1–2 từ: gõ).
+  - Gõ từ còn thiếu che một từ nội dung; phrasal verb che tiểu từ.
 - Stage 2 và 3 không giới hạn theo ngày.
 - **Stage 4 — Ôn dài hạn:** **FSRS 90%**, cách tối đa **90 ngày**; luôn đúng thì ôn sau 3 → 14 → 57 → 90 ngày.
-  - Từ vựng hỏi như Stage 3, không trắc nghiệm; cụm từ vẫn lẫn trắc nghiệm và viết.
+  - Hỏi như Stage 3, không trắc nghiệm.
   - Ôn sai: FSRS rút ngắn khoảng cách, ôn lại sớm.
   - Tiến độ theo mốc cũ giữ nguyên ngày ôn, lần ôn kế chuyển sang FSRS.
   - Đúng ở lần ôn 90 ngày, hoặc bấm **"Đã thuộc"**: **Đã xong**.
@@ -53,6 +55,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 - Mọi việc còn lại trong ngày (ôn đến hạn, luyện Stage 2–3, mục mới) chia thành các **set**; số câu mỗi set chọn trong Cài đặt (10 / 20 / 30 / 40 / 50).
 - Mỗi set trộn đều ba loại; phần ôn tối đa khoảng 40% để ôn xong ở các set đầu.
+- Mỗi set chỉ giới thiệu một phrasal verb mới cho mỗi động từ.
 - Cùng một từ không hỏi 2 lần liền nhau (cách ít nhất 3 câu); trả lời sai thì hỏi lại sau 3–5 câu.
 
 ## Cài đặt

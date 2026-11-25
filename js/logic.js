@@ -3,8 +3,8 @@ import * as F from "./fsrs.js";
 
 export const BANDS = ["3.0-3.5", "4.0-4.5", "5.0", "6.0-6.5", "7.0+", "7.5", "8.0+"];
 const OLD_INTERVALS = [1, 3, 6, 10, 15, 25, 40]; // mốc cố định của Stage 4 trước khi dùng FSRS
-export const POINTS_TO_PASS = 5; // cụm từ: tổng điểm để qua Stage 2, 3
-export const KIND_POINTS = 2; // từ vựng: điểm mỗi dạng câu ở Stage 2, 3
+const OLD_POINTS = 5; // luật cũ: tổng điểm để qua Stage 2, 3 (bản cũ đọc p < 5)
+export const KIND_POINTS = 2; // điểm mỗi dạng câu ở Stage 2, 3
 export const LEARNED = 5;
 export const MIN_GAP = 3; // số câu tối thiểu giữa 2 lần hỏi cùng một từ
 
@@ -125,8 +125,7 @@ export function clearOverrides(progress, ids) {
 }
 
 // ---------- Điểm Stage 2–3 ----------
-// Từ vựng: mỗi dạng câu cần KIND_POINTS điểm, lưu ở k = { dạng: điểm }; p là tổng (bản cũ đọc p).
-// Cụm từ: vẫn luật cũ, đủ POINTS_TO_PASS điểm bất kể dạng câu.
+// Mỗi dạng câu cần KIND_POINTS điểm, lưu ở k = { dạng: điểm }; p là tổng (bản cũ đọc p).
 export const isWord = (it) => it.deck === "words";
 // Điểm từng dạng; tiến độ cũ chỉ có p thì chia lần lượt cho các dạng, luôn chừa ít nhất 1 điểm.
 export function kindPoints(pr, kinds) {
@@ -139,26 +138,21 @@ const missing = (points) => Object.values(points).reduce((a, n) => a + KIND_POIN
 export function needOf(it, pr, opts) {
   const s = pr ? pr.s : 0;
   if (s >= 4) return 0;
-  const full = (st) => (isWord(it) ? stageKinds(it, st, opts).length * KIND_POINTS : POINTS_TO_PASS);
+  const full = (st) => stageKinds(it, st, opts).length * KIND_POINTS;
   if (s < 2) return 3 + full(2) + full(3);
-  const left = isWord(it) ? missing(kindPoints(pr, stageKinds(it, s, opts))) : POINTS_TO_PASS - pr.p;
+  const left = missing(kindPoints(pr, stageKinds(it, s, opts)));
   return Math.max(1, left) + (s === 2 ? full(3) : 0);
 }
 
-// q = { it, kind, opts }: câu vừa trả lời, cần cho Stage 2–3 của từ vựng.
+// q = { it, kind, opts }: câu vừa trả lời, cần cho Stage 2–3.
 export function applyAnswer(pr, ok, today, q) {
   if (pr.s === 2 || pr.s === 3) {
-    const up = () => (pr.s === 2 ? { s: 3, p: 0 } : startReview(today));
-    if (isWord(q.it)) {
-      const kinds = stageKinds(q.it, pr.s, q.opts), pts = kindPoints(pr, kinds);
-      pts[q.kind] = Math.min(KIND_POINTS, Math.max(0, (pts[q.kind] || 0) + (ok ? 1 : -1)));
-      if (ok && kinds.every((k) => pts[k] >= KIND_POINTS)) return up();
-      // Giữ điểm của dạng tạm không hỏi được (vd. máy đang không nghe được).
-      const k = { ...pr.k, ...pts };
-      return { s: pr.s, p: Math.min(POINTS_TO_PASS - 1, Object.values(k).reduce((x, n) => x + n, 0)), k };
-    }
-    const p = Math.max(0, pr.p + (ok ? 1 : -1));
-    return p < POINTS_TO_PASS ? { s: pr.s, p } : up();
+    const kinds = stageKinds(q.it, pr.s, q.opts), pts = kindPoints(pr, kinds);
+    pts[q.kind] = Math.min(KIND_POINTS, Math.max(0, (pts[q.kind] || 0) + (ok ? 1 : -1)));
+    if (ok && kinds.every((k) => pts[k] >= KIND_POINTS)) return pr.s === 2 ? { s: 3, p: 0 } : startReview(today);
+    // Giữ điểm của dạng tạm không hỏi được (vd. máy đang không nghe được).
+    const k = { ...pr.k, ...pts };
+    return { s: pr.s, p: Math.min(OLD_POINTS - 1, Object.values(k).reduce((x, n) => x + n, 0)), k };
   }
   if (pr.s === 4) {
     const f = fsrsOf(pr);
@@ -212,27 +206,92 @@ function findCloze(it) {
   const text = it.text.replace(/[.?!]+$/, "");
   const re = new RegExp("(?<![\\p{L}\\p{N}'-])" + text.split(/\s+/).map(formsOf).join("\\s+") + "(?![\\p{L}\\p{N}-])", "iu");
   const m = re.exec(it.en.replace(/[’‘]/g, "'"));
-  if (!m) return null;
+  if (!m) return it.pos === "phrasal verb" ? splitCloze(it) : null;
   const before = it.en.slice(0, m.index), after = it.en.slice(m.index + m[0].length);
   if (!/[\p{L}]/u.test(before + after)) return null; // ví dụ chỉ là chính cụm từ
   return { before, answer: m[0], after };
 }
-export function isCorrectTyped(it, value, surface) {
-  const v = normalizeAnswer(value);
-  return !!v && (v === normalizeAnswer(it.text) || (!!surface && v === normalizeAnswer(surface)));
+// Phrasal verb bị tách: "put your toys away" → che cả "put" và "away".
+function splitCloze(it) {
+  const [verb, part, more] = it.text.split(/\s+/);
+  if (!part || more) return null;
+  const m = new RegExp("(?<![\\p{L}\\p{N}'-])(" + formsOf(verb) + ")((?:\\s+[\\p{L}'-]+){1,4}\\s+)(" + esc(part) + ")(?![\\p{L}\\p{N}-])", "iu").exec(it.en.replace(/[’‘]/g, "'"));
+  if (!m) return null;
+  const cut = it.en.slice(m.index, m.index + m[0].length), tail = cut.length - m[3].length;
+  return { before: it.en.slice(0, m.index), answer: cut.slice(0, m[1].length), mid: cut.slice(m[1].length, tail), answer2: cut.slice(tail), after: it.en.slice(m.index + m[0].length) };
 }
+
+// ---------- Cụm từ ----------
+// Nhóm A: ngắn (đến 4 từ) · B: dài (từ 5 từ) · C: khung có "...".
+const DOTS = /\.\.\.|…/;
+const fixedWords = (it) => it.text.split(/\s+/).filter((t) => !DOTS.test(t));
+export const phraseGroup = (it) => (isFrame(it) ? "C" : fixedWords(it).length >= 5 ? "B" : "A");
+const bare = (t) => t.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+const PARTICLES = new Set("up down in out on off over away back through around round about along across by for to with into after at of forward apart together ahead behind from against upon without under aside onto".split(" "));
+const SMALL = new Set("a an the of to in on at for with by from and or be is are am was were as it its it's my your one's i i'm you we they he she that this there there's do does not".split(" "));
+// Các vị trí có thể che trong cụm: tiểu từ của phrasal verb, hoặc từ mang nội dung.
+export function gapSpots(it) {
+  const t = it.text.split(/\s+/), spots = t.map((w, i) => ({ i, w: bare(w).toLowerCase() })).filter((x) => x.w && !DOTS.test(t[x.i]));
+  if (spots.length < 2) return isFrame(it) ? spots.map((x) => x.i) : [];
+  if (it.pos === "phrasal verb") { const p = spots.filter((x) => x.i > 0 && PARTICLES.has(x.w)); if (p.length) return p.slice(0, 2).map((x) => x.i); }
+  const key = spots.filter((x) => !SMALL.has(x.w) && x.w.length > 2);
+  return (key.length ? key : spots).map((x) => x.i);
+}
+export function pickGap(it, rnd) {
+  const t = it.text.split(/\s+/), spots = gapSpots(it), i = spots[Math.floor(rnd() * spots.length)], answer = bare(t[i]), at = t[i].indexOf(answer);
+  const before = [...t.slice(0, i), ""].join(" ") + t[i].slice(0, at), after = t[i].slice(at + answer.length) + ["", ...t.slice(i + 1)].join(" ");
+  // Tiểu từ chỉ gợi ý số chữ cái: cho chữ đầu là gần như lộ đáp án.
+  return { before, answer, after, particle: it.pos === "phrasal verb" && PARTICLES.has(answer.toLowerCase()) };
+}
+// Khung trong câu ví dụ: [{ text, gap }]; null nếu ví dụ không chứa đúng khung.
+const frameCache = new WeakMap();
+export function frameCloze(it) {
+  if (!frameCache.has(it)) frameCache.set(it, findFrame(it));
+  return frameCache.get(it);
+}
+function findFrame(it) {
+  if (!isFrame(it)) return null;
+  const parts = it.text.split(DOTS).map(bare).filter(Boolean);
+  if (!parts.length) return null;
+  const en = it.en.replace(/[’‘]/g, "'"), lit = (p) => "((?<![\\p{L}\\p{N}])" + p.replace(/[’‘]/g, "'").split(/\s+/).map(esc).join("\\s+") + "(?![\\p{L}\\p{N}]))";
+  const m = new RegExp(parts.map(lit).join("(.*?)"), "iu").exec(en);
+  if (!m) return null;
+  const out = []; let at = m.index;
+  const push = (text, gap) => { if (text) out.push({ text, gap }); };
+  push(it.en.slice(0, at), false);
+  for (let i = 1; i < m.length; i++) { push(it.en.slice(at, at + m[i].length), i % 2 === 1); at += m[i].length; }
+  push(it.en.slice(at), false);
+  return out.some((x) => !x.gap && /\p{L}/u.test(x.text)) ? out : null;
+}
+
+// Chấm cụm từ rộng hơn: I'm / I am, somebody / sb, one's / my / his...
+function looseText(s) {
+  return normalizeAnswer(s).replace(/\b(somebody|someone)\b/g, "sb").replace(/\bsomething\b/g, "sth")
+    .replace(/\b(?:cannot|can not)\b/g, "can't").replace(/\bwill not\b/g, "won't").replace(/\b(do|does|did|is|are|was|were|has|have|had|would|could|should) not\b/g, "$1n't")
+    .replace(/\bi am\b/g, "i'm").replace(/\b(you|we|they) are\b/g, "$1're").replace(/\b(it|that|what|there|he|she|here|who|where|how) is\b/g, "$1's")
+    .replace(/\b(i|you|he|she|it|we|they) will\b/g, "$1'll").replace(/\b(i|you|he|she|it|we|they) would\b/g, "$1'd").replace(/\b(i|you|we|they) have\b/g, "$1've").replace(/\blet us\b/g, "let's");
+}
+function sameText(it, value, target) {
+  const v = normalizeAnswer(value), t = normalizeAnswer(target);
+  if (!v) return false;
+  if (v === t || isWord(it)) return v === t;
+  const a = looseText(value), b = looseText(target);
+  return a === b || (/\bone's\b/.test(b) && a.replace(/\b(my|your|his|her|our|their|its)\b/g, "one's") === b);
+}
+export const isCorrectTyped = (it, value) => sameText(it, value, it.text);
+// Gõ từ còn thiếu: chỉ từ đó, hoặc gõ lại cả cụm.
+export const isCorrectGap = (it, value, gap) => normalizeAnswer(value) === normalizeAnswer(gap.answer) || sameText(it, value, it.text);
+
 // Từ khác có cùng nghĩa tiếng Việt mà người học gõ đúng (vd. for example / for instance); null nếu không.
 export function sameMeaning(it, value, pool) {
   const v = normalizeAnswer(value), vi = it.vi.trim().toLowerCase();
   return (v && pool.find((x) => x.id !== it.id && x.deck === it.deck && x.vi.trim().toLowerCase() === vi && normalizeAnswer(x.text) === v && v !== normalizeAnswer(it.text))) || null;
 }
-// Đơn vị để sắp xếp: chữ cái (từ đơn) hoặc từng từ (cụm ≥ 3 từ). null nếu không hợp.
+// Xếp từ thành cụm hoặc khung: pattern = từng ô, "…" là chỗ có sẵn của khung, null là ô phải xếp; units = các từ.
 export function arrangeUnits(it) {
-  const words = it.text.split(/\s+/);
-  if (words.length >= 3) return words.length <= 12 ? { units: words, sep: " " } : null;
-  if (words.length === 2) return null;
-  const letters = [...it.text];
-  return letters.length >= 3 && letters.length <= 14 && new Set(letters).size > 1 ? { units: letters, sep: "" } : null;
+  const t = it.text.split(/\s+/), pattern = t.map((x) => (DOTS.test(x) ? "…" : null));
+  const units = t.filter((x) => !DOTS.test(x)).map((x, i) => { const w = x.replace(/[.,?!;:]+$/, ""); return i || /^I\b/.test(w) ? w : w.charAt(0).toLowerCase() + w.slice(1); });
+  return units.length >= 3 && units.length <= 16 ? { units, pattern } : null;
 }
 export function shuffle(list, rnd) {
   const a = list.slice();
@@ -251,7 +310,13 @@ export function distractors(it, pool, rnd, n = 3) {
       texts.add(t); s.forEach((x) => used.add(x)); out.push(c);
     }
   };
-  const same = pool.filter((c) => c.deck === it.deck && c.band === it.band);
+  // Cụm từ: hai đáp án dễ nhầm cùng động từ / từ đầu hoặc cùng tiểu từ / từ cuối.
+  if (!isWord(it)) {
+    const ends = (x) => { const w = normalizeAnswer(x.text).split(" "); return [w[0], w[w.length - 1]]; }, [a, b] = ends(it);
+    const near = pool.filter((c) => { if (c.deck !== it.deck || c.pos !== it.pos || isFrame(c) !== isFrame(it)) return false; const [x, y] = ends(c); return x === a || y === b; });
+    const all = n; n = 2; take(near); n = all;
+  }
+  const same = pool.filter((c) => c.deck === it.deck && c.band === it.band && (isWord(it) || isFrame(c) === isFrame(it)));
   take(same.filter((c) => c.pos === it.pos));
   if (out.length < n) take(same);
   if (out.length < n) take(pool.filter((c) => c.deck === it.deck));
@@ -260,22 +325,15 @@ export function distractors(it, pool, rnd, n = 3) {
 
 // ---------- Dạng câu hỏi ----------
 export function stageKinds(it, stage, { canListen }) {
-  const cz = cloze(it);
-  if (stage === 2) return ["w2m", "m2w", ...(canListen && !isFrame(it) ? ["listen"] : []), ...(cz ? ["blank"] : [])];
+  if (stage === 2) return isFrame(it) ? ["w2m", "m2w", ...(frameCloze(it) ? ["frame"] : [])]
+    : ["w2m", "m2w", ...(canListen ? ["listen"] : []), ...(cloze(it) ? ["blank"] : [])];
   if (isWord(it)) return ["typeMeaning", ...(canListen ? ["typeListen"] : [])];
-  const kinds = [...(arrangeUnits(it) ? ["arrange"] : []), ...(cz ? ["typeBlank"] : [])];
-  if (!isFrame(it) || !kinds.length) kinds.push("typeMeaning");
-  return kinds;
+  return [...(gapSpots(it).length ? ["typeGap"] : []), phraseGroup(it) !== "A" && arrangeUnits(it) ? "arrange" : "typeMeaning"];
 }
 export function pickKind(it, pr, opts, rnd, avoid) {
-  let kinds;
-  if (isWord(it)) {
-    kinds = stageKinds(it, Math.min(pr.s, 3), opts); // Stage 4 hỏi như Stage 3
-    const pts = pr.s < 4 && kindPoints(pr, kinds), lack = pts ? kinds.filter((k) => pts[k] < KIND_POINTS) : [];
-    if (lack.length) kinds = lack;
-  } else kinds = pr.s === 4
-    ? (pr.st < 2 ? stageKinds(it, 2, opts) : [...stageKinds(it, 2, opts), ...stageKinds(it, 3, opts)])
-    : stageKinds(it, pr.s, opts);
+  let kinds = stageKinds(it, Math.min(pr.s, 3), opts); // Stage 4 hỏi như Stage 3
+  const pts = pr.s < 4 && kindPoints(pr, kinds), lack = pts ? kinds.filter((k) => pts[k] < KIND_POINTS) : [];
+  if (lack.length) kinds = lack;
   if (kinds.length > 1 && avoid) kinds = kinds.filter((k) => k !== avoid);
   return kinds[Math.floor(rnd() * kinds.length)];
 }
@@ -303,7 +361,9 @@ export function dayPlan({ progress, topics, today, daily, newPerDay, byId, opts 
   const fresh = nextNewIds(topics, progress, newLeft(daily, newPerDay)).filter((id) => byId[id]);
   const need = {};
   for (const id of [...started, ...practice, ...fresh]) need[id] = needOf(byId[id], progress[id], opts);
-  return { due, started, practice, fresh, need, questions: due.length + Object.values(need).reduce((a, n) => a + n, 0) };
+  const verb = {};
+  for (const id of [...started, ...fresh]) if (byId[id].pos === "phrasal verb") verb[id] = byId[id].text.split(" ")[0].toLowerCase();
+  return { due, started, practice, fresh, need, verb, questions: due.length + Object.values(need).reduce((a, n) => a + n, 0) };
 }
 
 // Trộn nhiều danh sách cho đều, giữ thứ tự trong từng danh sách.
@@ -320,7 +380,8 @@ export function mix(lists) {
 // Một set gồm tối đa `size` thẻ / câu (chưa kể câu hỏi lại): ôn, luyện và mục mới trộn đều.
 // Ôn được khoảng 40% để các set đầu đã ôn xong phần lớn; phần dư chuyển cho nhóm còn việc.
 export function buildSet(plan, size) {
-  const newIds = [...plan.started, ...plan.fresh];
+  // Mỗi set chỉ một phrasal verb mới cho mỗi động từ, để khỏi lẫn (get up / get off).
+  const verbs = new Set(), newIds = [...plan.started, ...plan.fresh].filter((id) => { const v = plan.verb[id]; if (!v) return true; if (verbs.has(v)) return false; verbs.add(v); return true; });
   let nNew = Math.min(newIds.length, Math.max(1, Math.round(size * SET.newShare / 3)));
   let nRev = Math.min(plan.due.length, Math.round(size * SET.reviewShare));
   const rounds = (ids, cap, room) => {
