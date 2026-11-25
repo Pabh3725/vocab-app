@@ -59,7 +59,7 @@ test("chặn gửi từ trang khác, JSON hỏng, đường dẫn lạ, chưa đ
 test("đồng bộ: ghi, đọc phần mới, bản mới hơn thắng, xoá", async () => {
   const b = await signup("sync_1", "5.5.5.1"), it = (id, s, at) => ({ id, d: s === null ? null : { s, p: 0 }, at });
   let r = await push(b, { items: [it("w001", 2, 100), it("p0001", 1, 100)], days: [{ day: "2026-11-25", n: 2, a: 9 }], settings: { v: { newPerDay: 5 }, at: 50 } });
-  assert.equal(r.status, 200); assert.equal(r.body.rev, 1); assert.equal(r.body.items.length, 2); assert.deepEqual(r.body.settings, { v: { newPerDay: 5 }, at: 50 });
+  assert.equal(r.status, 200); assert.equal(r.body.rev, 1); assert.equal(r.body.items.length, 2); assert.deepEqual(r.body.settings, { v: { newPerDay: 5 }, at: 50, ats: { newPerDay: 50 } });
   r = await push(b, { since: 1 }); assert.deepEqual([r.body.rev, r.body.items, r.body.days, r.body.settings], [1, [], [], null]);
   r = await push(b, { since: 1, device: DEV2, items: [it("w001", 4, 90), it("p0001", null, 120)] });
   assert.equal(r.body.rev, 2); assert.deepEqual(r.body.items, [{ id: "p0001", d: null, at: 120 }], "bản cũ hơn không ghi đè");
@@ -67,6 +67,17 @@ test("đồng bộ: ghi, đọc phần mới, bản mới hơn thắng, xoá", a
   r = await push(b, { since: 0, device: DEV2, days: [{ day: "2026-11-25", n: 1, a: 4 }] });
   assert.deepEqual(r.body.days.map((x) => [x.device, x.n, x.a]).sort(), [[DEV, 2, 9], [DEV2, 1, 4]]);
   r = await push(b, { since: 0, days: [{ day: "2026-11-25", n: 1, a: 3 }] }); assert.deepEqual(r.body.days.find((x) => x.device === DEV).a, 9, "số đếm không lùi");
+});
+test("cài đặt gộp theo từng ô; máy chạy bản cũ gửi cả gói vẫn được; ô lạ bị từ chối", async () => {
+  const b = await signup("o_cai_dat", "5.5.5.2"), v = { newPerDay: 10, setSize: 20, known: { words: [], phrases: [] } }, send = (settings) => push(b, { settings });
+  await send({ v, at: 10 });
+  await send({ v: { ...v, newPerDay: 25 }, at: 20, ats: { newPerDay: 20 } });
+  let r = (await send({ v: { ...v, setSize: 40, known: { words: ["5.0"], phrases: [] } }, at: 15, ats: { setSize: 15, "known.words": 15 } })).body.settings;
+  assert.deepEqual(r.v, { newPerDay: 25, setSize: 40, known: { words: ["5.0"], phrases: [] } }); assert.deepEqual([r.ats.newPerDay, r.ats.setSize, r.ats["known.words"], r.ats["known.phrases"]], [20, 15, 15, 10]);
+  r = (await send({ v: { ...v, setSize: 99 }, at: 12, ats: { setSize: 12 } })).body.settings; assert.equal(r.v.setSize, 40, "ô cũ hơn không ghi đè");
+  r = (await send({ v: { ...v, newPerDay: 5 }, at: 18 })).body.settings; assert.deepEqual([r.v.newPerDay, r.v.setSize, r.v.known.words], [25, 20, []], "gói cũ: từng ô theo thời điểm chung");
+  for (const ats of [{ "__proto__.x": 1 }, { "a.b.c": 1 }, { setSize: -1 }, { setSize: "1" }, [], "x"]) assert.equal((await send({ v, at: 99, ats })).status, 400, JSON.stringify(ats));
+  await send({ v: { constructor: { name: "x" }, newPerDay: 30 }, at: 200, ats: { "constructor.name": 200, newPerDay: 200 } }); assert.equal(Object.name, "Object"); assert.equal((await push(b, {})).body.settings.v.newPerDay, 30);
 });
 test("mỗi tài khoản chỉ thấy dữ liệu của mình", async () => {
   const a = await signup("rieng_a", "6.6.6.1"), b = await signup("rieng_b", "6.6.6.2");

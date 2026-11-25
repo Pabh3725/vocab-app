@@ -1,13 +1,15 @@
 // Tiến độ của một tài khoản: lưu ngay trong máy, gửi lên máy chủ sau. Mất mạng vẫn học tiếp, có mạng thì gửi bù.
 // Đặt lại từ đầu: máy chủ tăng epoch, máy nào còn epoch cũ thì xoá bản trong máy (giữ một bản sao để khôi phục).
-// meta: rev đã tải tới đâu · ats thời điểm sửa từng mục · dirty mục chưa gửi · devs số câu mỗi ngày theo thiết bị.
+// meta: rev đã tải tới đâu · ats thời điểm sửa từng mục · dirty mục chưa gửi · devs số câu mỗi ngày theo thiết bị
+// · sats thời điểm sửa từng ô cài đặt (chưa có thì theo setAt) · sdirty ô cài đặt chưa gửi.
 import { EMPTY, upgrade } from "./store.js";
 import { mergeProgress, score } from "./merged.js";
+import { flatten, unflatten, changedPaths } from "./settings.js";
 
 const dataKey = (id) => "vocab-app-v1:" + id, metaKey = (id) => "vocab-app-sync:" + id, backupKey = (id) => "va-backup:" + id;
 export const undoKey = (id) => "va-undo:" + id;
 const BATCH = 1500, WAIT = 4000, RETRY = 30000;
-const freshMeta = () => ({ rev: 0, ats: {}, dirty: {}, devs: {}, ddays: {}, setAt: 0, setDirty: false, epoch: 0 });
+const freshMeta = () => ({ rev: 0, ats: {}, dirty: {}, devs: {}, ddays: {}, setAt: 0, sats: {}, sdirty: {}, epoch: 0 });
 
 export function dropAccount(storage, id) { for (const k of [dataKey(id), metaKey(id), backupKey(id), undoKey(id)]) try { storage.removeItem(k); } catch (e) {} }
 
@@ -27,6 +29,8 @@ export function openAccount({ user, device, storage, call, now = Date.now, setTi
       last = d && d.progress && typeof d.progress === "object" ? upgrade(d) : { ...EMPTY };
     }
     if (!meta || (m !== null && m !== rawMeta)) { rawMeta = m; try { meta = { ...freshMeta(), ...(m ? JSON.parse(m) : {}) }; } catch (e) { meta = freshMeta(); } }
+    // Bản cũ chỉ ghi "cài đặt chưa gửi", không biết ô nào: coi như mọi ô.
+    if (meta.setDirty) { for (const p of flatten(last.settings).keys()) meta.sdirty[p] ??= meta.setAt; delete meta.setDirty; }
   }
   // Ghi meta trước: nếu dừng giữa chừng thì cùng lắm gửi thừa, không gửi thiếu.
   function write() {
@@ -47,17 +51,14 @@ export function openAccount({ user, device, storage, call, now = Date.now, setTi
       const mine = (meta.devs[d] ||= {})[device] || [0, 0];
       meta.devs[d][device] = [Math.max(0, mine[0] + (q.n || 0) - (p.n || 0)), Math.max(0, mine[1] + (q.a || 0) - (p.a || 0))]; meta.ddays[d] = 1;
     }
-    if (prev.settings !== next.settings) { meta.setAt = Math.max(now(), meta.setAt + 1); meta.setDirty = true; }
+    if (prev.settings !== next.settings) for (const p of changedPaths(prev.settings, next.settings)) meta.sdirty[p] = meta.sats[p] = Math.max(now(), (meta.sats[p] ?? meta.setAt) + 1);
   }
-  // Chỉ lấy ô cài đặt vừa đổi (bands, known: theo từng loại nội dung), ô khác theo bản mới nhất.
+  // Chỉ lấy ô cài đặt vừa đổi, ô khác theo bản mới nhất.
   function mergeSettings(prev, next, base) {
-    if (prev === next) return base;
-    const out = { ...base };
-    for (const k in next) if (prev[k] !== next[k]) {
-      const nested = next[k] && typeof next[k] === "object" && !Array.isArray(next[k]);
-      out[k] = nested ? { ...base[k], ...Object.fromEntries(Object.entries(next[k]).filter(([d, v]) => !prev[k] || prev[k][d] !== v)) } : next[k];
-    }
-    return out;
+    const paths = changedPaths(prev, next); if (!paths.length) return base;
+    const from = flatten(next), out = flatten(base);
+    for (const p of paths) out.set(p, from.get(p));
+    return unflatten(out);
   }
   function rebase(prev, next, base) {
     const progress = { ...base.progress }, days = { ...base.days };
@@ -69,7 +70,7 @@ export function openAccount({ user, device, storage, call, now = Date.now, setTi
     }
     return { progress, days, settings: mergeSettings(prev.settings, next.settings, base.settings) };
   }
-  const pending = () => Object.keys(meta.dirty).length + Object.keys(meta.ddays).length + (meta.setDirty ? 1 : 0);
+  const pending = () => Object.keys(meta.dirty).length + Object.keys(meta.ddays).length + (Object.keys(meta.sdirty).length ? 1 : 0);
   function tell(kind) { status = { kind, at: kind === "ok" ? now() : status.at, pending: pending() }; for (const f of watchers) f(status); }
   function later(ms = WAIT) { if (closed) return; clearTimer(timer); timer = setTimer(() => { sync(); }, ms); }
 
@@ -101,10 +102,16 @@ export function openAccount({ user, device, storage, call, now = Date.now, setTi
       const t = dayTotal(x.day), cur = days[x.day];
       if (!cur || cur.n !== t.n || cur.a !== t.a) { if (days === last.days) days = { ...days }; days[x.day] = t; }
     }
-    if (sent.settings && meta.setAt === sent.settings.at) meta.setDirty = false;
-    if (res.settings && !(meta.setDirty && meta.setAt >= res.settings.at)) {
-      meta.setAt = Math.max(meta.setAt, res.settings.at); meta.setDirty = false;
-      if (JSON.stringify(settings) !== JSON.stringify(res.settings.v)) settings = upgrade({ progress: {}, days: {}, settings: res.settings.v }).settings;
+    if (sent.settings) for (const p in sent.settings.ats) if (meta.sdirty[p] === sent.settings.ats[p]) delete meta.sdirty[p];
+    if (res.settings) {
+      const out = flatten(settings), ats = res.settings.ats || {};
+      for (const [p, v] of flatten(res.settings.v)) {
+        const at = ats[p] ?? res.settings.at;
+        if (meta.sdirty[p] && meta.sdirty[p] >= at) continue; // máy này mới hơn, sẽ gửi sau
+        delete meta.sdirty[p]; meta.sats[p] = Math.max(meta.sats[p] || 0, at); out.set(p, v);
+      }
+      const v = upgrade({ progress: {}, days: {}, settings: unflatten(out) }).settings;
+      if (changedPaths(settings, v).length) settings = v;
     }
     const merged = mergeProgress(progress);
     if (merged !== progress) { for (const id of new Set([...Object.keys(progress), ...Object.keys(merged)])) if (progress[id] !== merged[id]) stamp(id); progress = merged; }
@@ -116,7 +123,7 @@ export function openAccount({ user, device, storage, call, now = Date.now, setTi
   function payload() {
     const items = Object.keys(meta.dirty).slice(0, BATCH).map((id) => ({ id, d: last.progress[id] || null, at: meta.dirty[id] }));
     const days = Object.keys(meta.ddays).slice(0, BATCH).map((day) => { const [n, a] = (meta.devs[day] || {})[device] || [0, 0]; return { day, n, a }; });
-    return { user: user.id, device, epoch: meta.epoch, since: meta.rev, items, days, settings: meta.setDirty ? { v: last.settings, at: meta.setAt } : null };
+    return { user: user.id, device, epoch: meta.epoch, since: meta.rev, items, days, settings: Object.keys(meta.sdirty).length ? { v: last.settings, at: Math.max(...Object.values(meta.sdirty)), ats: { ...meta.sdirty } } : null };
   }
   // Gửi phần chưa gửi và lấy phần mới. Trả true nếu đã khớp với máy chủ.
   function sync(opts) {
