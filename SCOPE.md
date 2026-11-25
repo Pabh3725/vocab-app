@@ -12,7 +12,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 - Username + mật khẩu, không email. Quên mật khẩu: người quản lý chạy `npm run reset-password`. Hướng dẫn cài đặt: `HUONG-DAN-TAI-KHOAN.md`.
 - Lưu ngay trong máy rồi gửi lên sau vài giây; mất mạng khi đang mở app vẫn học tiếp, có mạng thì gửi bù.
-- Hai máy cùng sửa một mục: bản trả lời mới hơn thắng. Số câu mỗi ngày cộng theo thiết bị.
+- Hai máy cùng sửa một mục: bản trả lời mới hơn thắng. Số câu mỗi ngày cộng theo thiết bị. Cài đặt gộp theo từng ô: ô nào đổi sau thì thắng.
 - Tiến độ từ trước khi có tài khoản: hỏi một lần, lấy bên tiến xa hơn; bản cũ trên máy giữ lại.
 - **Học lại từ đầu:** đưa tài khoản về mặc định (chưa học gì) trên mọi máy, cần có mạng. Máy giữ một bản sao để khôi phục tới khi đăng xuất hoặc đặt lại lần nữa.
 - Đăng xuất thì xoá dữ liệu tài khoản khỏi máy sau khi đã gửi xong.

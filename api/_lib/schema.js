@@ -21,6 +21,7 @@ create table if not exists attempts (key text primary key, started bigint not nu
 create table if not exists learners (
   user_id uuid primary key references users (id) on delete cascade, rev bigint not null default 0, settings jsonb, settings_at bigint not null default 0, settings_rev bigint not null default 0);
 alter table learners add column if not exists epoch integer not null default 0;
+alter table learners add column if not exists settings_ats jsonb;
 create table if not exists learner_items (
   user_id uuid not null references users (id) on delete cascade, item_id text not null, data jsonb, at bigint not null, rev bigint not null, primary key (user_id, item_id));
 create index if not exists learner_items_rev_idx on learner_items (user_id, rev);
@@ -35,7 +36,7 @@ export async function ensureSchema(pool) {
   try {
     await c.query("begin");
     await c.query("select pg_advisory_xact_lock(720431)");
-    const { rows } = await c.query("select 1 from information_schema.columns where table_schema = 'public' and table_name = 'learners' and column_name = 'epoch'");
+    const { rows } = await c.query("select 1 from information_schema.columns where table_schema = 'public' and table_name = 'learners' and column_name = 'settings_ats'");
     if (!rows.length) for (const sql of SCHEMA.split(";").map((s) => s.trim()).filter(Boolean)) await c.query(sql);
     await c.query("commit");
   } catch (e) { await c.query("rollback").catch(() => {}); throw e; } finally { c.release(); }
