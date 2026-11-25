@@ -1,4 +1,6 @@
 // Lưu tiến độ trong trình duyệt (localStorage).
+import { mergeProgress } from "./merged.js";
+
 const KEY = "vocab-app-v1";
 export const EMPTY = { progress: {}, days: {}, settings: { deck: "words", bands: { words: "3.0-3.5", phrases: "3.0-3.5" }, known: { words: null, phrases: null }, newPerDay: 10, setSize: 20, welcomed: false } };
 
@@ -6,7 +8,7 @@ export const EMPTY = { progress: {}, days: {}, settings: { deck: "words", bands:
 function upgrade(d) {
   const s = d.settings || {}, b = s.band || "3.0-3.5";
   return {
-    progress: d.progress, days: d.days || {},
+    progress: mergeProgress(d.progress), days: d.days || {},
     settings: {
       ...EMPTY.settings, welcomed: Object.keys(d.progress).length > 0, ...s,
       bands: { words: b, phrases: b, ...s.bands }, known: { ...EMPTY.settings.known, ...s.known },
