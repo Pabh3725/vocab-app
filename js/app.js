@@ -134,9 +134,9 @@ function App({ cat, account, onSignOut, onDeleted }) {
   // Luôn tính từ bản mới nhất rồi lưu ngay.
   const latest = useRef(state);
   const update = (fn) => {
-    const next = fn(latest.current);
-    latest.current = next;
-    setData({ state: next, ok: account.save(next) });
+    latest.current = fn(latest.current);
+    const ok = account.save(latest.current); // có thể gộp với thay đổi của tab khác, onChange đã cập nhật latest
+    setData({ state: latest.current, ok });
   };
   const effOf = (s) => L.effectiveProgress(s.progress, Object.keys(DECKS).flatMap((d) => cat.idsUpTo(d, s.settings.known[d])));
   const cache = useRef({});
