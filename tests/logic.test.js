@@ -48,10 +48,10 @@ test("từ vựng: hỏi dạng còn thiếu điểm trước", () => {
 test("từ vựng không có câu điền vào câu ở Stage 2, 3, 4 và luyện thêm; điểm cũ của dạng này không chặn lên Stage", () => {
   for (const x of items.filter((x) => x.deck === "words")) for (const st of [2, 3, 4]) assert.ok(!L.stageKinds(x, st, OPTS).includes("blank"), x.text);
   for (let i = 0; i < 60; i++) assert.notEqual(L.pickFreeKind(word, OPTS, rnd), "blank");
-  assert.equal(L.needOf(word, undefined, OPTS), 13); assert.equal(L.needOf(word, undefined, MUTE), 9);
+  assert.equal(L.needOf(word, undefined, OPTS), 11); assert.equal(L.needOf(word, undefined, MUTE), 7);
   const old = { s: 2, p: 4, k: { w2m: 2, m2w: 2, listen: 1, blank: 0 } };
   assert.deepEqual(L.applyAnswer(old, true, T, { it: word, kind: "listen", opts: OPTS }), { s: 3, p: 0 });
-  assert.ok(phrases.some((x) => L.stageKinds(x, 2, OPTS).includes("blank")), "cụm từ giữ câu điền");
+  assert.ok(phrases.every((x) => !L.stageKinds(x, 2, OPTS).includes("blank") && !L.stageKinds(x, 4, OPTS).includes("blank")) && phrases.filter((x) => L.stageKinds(x, 3, OPTS).includes("blank")).length > 4300, "cụm từ điền câu ở Stage 3, không ở Stage 2 và 4");
 });
 test("tiến độ cũ ở Stage 2–3 giữ Stage, điểm chia vào các dạng, chưa tự qua", () => {
   for (const s of [2, 3]) for (let p = 0; p < 5; p++) {
@@ -68,8 +68,8 @@ test("cụm từ: chia nhóm và dạng câu", () => {
     const k2 = L.stageKinds(x, 2, opts), k3 = L.stageKinds(x, 3, opts), g = L.phraseGroup(x);
     assert.ok(k2.length >= 2 && k3.length >= 1 && new Set([...k2, ...k3]).size === k2.length + k3.length, x.text);
     if (g === "C") assert.ok(!k2.includes("listen") && !k2.includes("blank")); else assert.ok(!k2.includes("frame"));
-    if (g === "A") assert.ok(k3.includes("typeMeaning") && !k3.includes("arrange")); if (g === "B") assert.deepEqual(k3, ["typeGap", "arrange"], x.text);
-    for (const st of [0, 6]) assert.ok(k3.includes(L.pickKind(x, { s: 4, st }, opts, rnd)));
+    if (g === "A") assert.ok(k3.includes("typeMeaning") && !k3.includes("arrange")); if (g === "B") assert.deepEqual(k3.filter((k) => k !== "blank"), ["typeGap", "arrange"], x.text);
+    for (const st of [0, 6]) { const k = L.pickKind(x, { s: 4, st }, opts, rnd); assert.ok(k3.includes(k) && k !== "blank"); }
   }
   assert.ok(phrases.filter((x) => L.isFrame(x) && L.frameCloze(x)).length >= 660);
 });
@@ -79,7 +79,7 @@ test("cụm từ: mỗi dạng 2 điểm, qua hết tới Stage 4", () => {
     while (p.s < 4 && n < 100) { p = L.applyAnswer(p, true, T, { it: x, kind: L.pickKind(x, p, OPTS, rnd), opts: OPTS }); n++; }
     assert.equal(n, total, x.text); assert.equal(p.iv, 3);
   }
-  assert.equal(L.needOf(P("lose confidence"), undefined, OPTS), 15);
+  assert.equal(L.needOf(P("lose confidence"), undefined, OPTS), 11);
 });
 test("gõ từ còn thiếu: ghép lại đúng cụm; phrasal verb che tiểu từ", () => {
   for (const x of phrases) { if (!L.gapSpots(x).length) continue; for (let i = 0; i < 3; i++) {
@@ -203,13 +203,12 @@ function runSet(progress, st, size, accuracy) {
   while (tasks.length && pos < 3000) {
     const i = L.nextTaskIndex(tasks, pos, last), t = tasks[i], it = byId[t.id], pr = progress[t.id] || { s: 0, p: 0 };
     tasks = tasks.filter((_, k) => k !== i);
-    if (t.type === "intro" ? pr.s > 1 : t.type === "stage1" ? pr.s !== 1 : t.type === "practice" ? !L.asksPractice(pr, T) : pr.s !== 4) continue;
+    if (t.type === "intro" ? pr.s > 1 : t.type === "practice" ? !L.asksPractice(pr, T) : pr.s !== 4) continue;
     order.push(t);
-    if (t.type === "intro") { if (pr.s === 0) { progress[t.id] = { ...L.startItem(), nd: T }; st.daily.n++; } }
+    if (t.type === "intro") { progress[t.id] = { ...L.finishIntro(), nd: T }; st.daily.n++; }
     else {
       const ok = rnd() < accuracy;
-      if (t.type === "stage1") { if (ok && !tasks.some((x) => x.id === t.id && x.type === "stage1")) progress[t.id] = L.carry(pr, L.finishIntro(), T); }
-      else if (!(t.type === "review" && t.retry)) { const kind = (lastKind[t.id] = L.pickKind(it, pr, OPTS, rnd, lastKind[t.id])); progress[t.id] = L.carry(pr, { ...L.applyAnswer(pr, ok, T, { it, kind, opts: OPTS }), last: String(1e6 + st.clock++) }, T); }
+      if (!(t.type === "review" && t.retry)) { const kind = (lastKind[t.id] = L.pickKind(it, pr, OPTS, rnd, lastKind[t.id])); progress[t.id] = L.carry(pr, { ...L.applyAnswer(pr, ok, T, { it, kind, opts: OPTS }), last: String(1e6 + st.clock++) }, T); }
       if (!ok) tasks = L.addRetry(tasks, t, pos);
     }
     last[t.id] = pos++;
@@ -228,14 +227,14 @@ test("mọi cỡ set: không quá cỡ đã chọn, đủ cả ôn, luyện, m�
   for (const size of SIZES) {
     const progress = mixed(), tasks = L.buildSet(planOf(progress, state0()), size);
     assert.equal(tasks.length, size);
-    const kind = (t) => (t.type === "review" ? "r" : t.type === "practice" ? "p" : "n"), halves = [tasks.slice(0, size / 2), tasks.slice(size / 2)].map((h) => h.map(kind));
+    const kind = (t) => (t.type === "review" ? "r" : progress[t.id] ? "p" : "n"), halves = [tasks.slice(0, size / 2), tasks.slice(size / 2)].map((h) => h.map(kind));
     for (const k of ["r", "p", "n"]) { const [x, y] = halves.map((h) => h.filter((v) => v === k).length); assert.ok(x + y >= 2, size + k); assert.ok(Math.abs(x - y) <= 2, size + k + x + "/" + y); }
   }
 });
 test("set đầu tiên của người mới: thẻ trước câu hỏi, rồi luyện Stage 2 cho đủ set", () => {
   const { order, planned } = runSet({}, state0(), 20, 1);
   assert.equal(planned, 20); assert.equal(new Set(order.map((t) => t.id)).size, 5);
-  for (const id of new Set(order.map((t) => t.id))) assert.deepEqual(order.filter((t) => t.id === id).slice(0, 3).map((t) => t.mode || t.type), ["intro", "w2m", "m2w"]);
+  for (const id of new Set(order.map((t) => t.id))) assert.deepEqual(order.filter((t) => t.id === id).slice(0, 2).map((t) => t.type + (t.first ? "1" : "")), ["intro", "practice1"]);
 });
 test("cả ngày qua nhiều set: số câu đúng như kế hoạch, học hết tới Stage 4, không giới hạn ngày", () => {
   for (const size of SIZES) {
@@ -362,12 +361,12 @@ test("trộn thẻ: không xoay vòng, thẻ mới rải ra, ít lặp cặp, cu
   for (let run = 0; run < 40; run++) {
     const tasks0 = L.buildSet(planOf({}, state0()), 20, rnd), sizes = {};
     for (const t of tasks0) sizes[t.type] = (sizes[t.type] || 0) + 1;
-    assert.deepEqual(sizes, { intro: 5, stage1: 10, practice: 5 });
+    assert.deepEqual(sizes, { intro: 5, practice: 15 });
     let tasks = tasks0, pos = 0, prev = null, streak = 0; const last = {}, pairs = new Set(), step = {};
     while (tasks.length) {
       const i = L.nextTaskIndex(tasks, pos, last, { rnd, prev, pairs, styleOf }), t = tasks[i]; tasks = tasks.filter((_, k) => k !== i);
       streak = t.type === "intro" ? streak + 1 : 0; assert.ok(streak <= 4, "thẻ mới liền nhau " + streak);
-      const at = t.type === "intro" ? 0 : t.mode === "w2m" ? 1 : t.mode === "m2w" ? 2 : 3; assert.ok(at >= (step[t.id] || 0), "đúng thứ tự trong một mục"); step[t.id] = at;
+      const at = t.type === "intro" ? 0 : t.first ? 1 : 2; assert.ok(at >= (step[t.id] || 0), "đúng thứ tự trong một mục"); step[t.id] = at;
       if (prev) { n++; assert.notEqual(prev.id, t.id); if (pairs.has(prev.id + ">" + t.id)) repeat++; pairs.add(prev.id + ">" + t.id); }
       last[t.id] = pos++; prev = t;
     }
@@ -383,7 +382,7 @@ test("ngày đầu chỉ Stage 1 và 2, hôm sau học Stage 3; từ và cụm n
   const next = "2026-11-26";
   for (const x of [word, phrase]) {
     const plan = (progress, day, n = 1) => L.dayPlan({ progress, topics: [{ name: "a", ids: [x.id] }], today: day, daily: { n: 0 }, newPerDay: n, byId, opts: OPTS });
-    const first = plan({}, T); assert.equal(first.questions, 3 + L.stageKinds(x, 2, OPTS).length * 2);
+    const first = plan({}, T); assert.equal(first.questions, 1 + L.stageKinds(x, 2, OPTS).length * 2);
     let p = { ...L.finishIntro(), nd: T }, n = 0; while (p.s === 2 && n++ < 50) p = L.carry(p, L.applyAnswer(p, true, T, { it: x, kind: L.pickKind(x, p, OPTS, rnd), opts: OPTS }), T);
     assert.deepEqual([p.s, p.nd], [3, T]); assert.ok(L.waiting(p, T)); assert.deepEqual([plan({ [x.id]: p }, T).questions, plan({ [x.id]: p }, T).waiting], [0, 1]); assert.equal(L.buildSet(plan({ [x.id]: p }, T), 20).length, 0);
     assert.equal(plan({ [x.id]: p }, next).questions, L.stageKinds(x, 3, OPTS).length * 2); assert.equal(plan({ [x.id]: p }, next).waiting, 0);
@@ -391,4 +390,17 @@ test("ngày đầu chỉ Stage 1 và 2, hôm sau học Stage 3; từ và cụm n
     assert.equal(plan({ [x.id]: { s: 3, p: 0 } }, T).waiting, 0, "mục ở Stage 3 sẵn vẫn học"); assert.ok(plan({ [x.id]: { s: 2, p: 0 } }, T).questions > plan({ [x.id]: { s: 2, p: 0, nd: T } }, T).questions);
     assert.deepEqual(L.otherPaths({ progress: { [x.id]: { s: 3, p: 0, nd: T } }, byId, today: T, deck: "words", bands: { words: "8.0+", phrases: "8.0+" } }), []);
   }
+});
+
+test("Stage 1 chỉ có thẻ giới thiệu; cụm từ không có câu nghe; câu đầu tiên hỏi nghĩa", () => {
+  for (const deck of ["words", "phrases"]) {
+    const band = "4.0-4.5", topics = L.buildTopics(items.filter((x) => x.deck === deck && x.band === band)), plan = L.dayPlan({ progress: {}, topics, today: T, daily: { n: 0 }, newPerDay: 10, byId, opts: OPTS, deck, band });
+    assert.ok(L.buildSet(plan, 20, rnd).every((t) => t.type === "intro" || t.type === "practice"));
+    for (const id of plan.fresh) assert.equal(plan.need[id], 1 + L.stageKinds(byId[id], 2, OPTS).length * 2);
+  }
+  for (const x of phrases) for (const st of [2, 3]) assert.ok(!L.stageKinds(x, st, OPTS).some((k) => k === "listen" || k === "typeListen"), x.text);
+  assert.ok(L.stageKinds(word, 2, OPTS).includes("listen"));
+  for (let i = 0; i < 40; i++) { assert.equal(L.pickKind(word, L.finishIntro(), OPTS, rnd, undefined, "w2m"), "w2m"); assert.notEqual(L.pickKind(word, L.finishIntro(), OPTS, rnd, "w2m"), "w2m"); }
+  assert.deepEqual([...new Set(phrases.map((x) => L.needOf(x, undefined, OPTS)))].sort((a, b) => a - b), [9, 11]);
+  const old = { s: 2, p: 4, k: { w2m: 2, m2w: 2, listen: 1, blank: 1 } }; assert.equal(L.applyAnswer(old, true, T, { it: phrase, kind: "blank", opts: OPTS }).s, 3, "điểm câu nghe cũ của cụm không chặn lên Stage");
 });

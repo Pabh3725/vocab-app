@@ -35,15 +35,16 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 ## Các Stage
 
-- **Stage 1 — Giới thiệu:** thẻ từ + nút nghe, rồi **2 câu hỏi nghĩa** (không tính điểm).
+- **Stage 1 — Giới thiệu:** chỉ xem thẻ (nghĩa, ví dụ, nút nghe), không có câu hỏi; xem xong vào Stage 2.
 - Nút **"Tôi đã biết từ này"** ở góc trên bên phải mọi thẻ (Stage 1 đến 4, trước và sau khi trả lời), hỏi có ôn tiếp ở Stage 4 không: có (ôn lại sau 8 ngày; từ đang ôn thì tính là đúng hoặc giữ lịch vừa hẹn) hoặc không (học xong). Cả hai đều bỏ từ khỏi các set đang học. Mức Biết sơ, Biết nghĩa chọn trong Kho từ.
 - Stage 2 và 3: **mỗi dạng câu đủ 2 điểm** (đúng +1, sai −1, từ 0 đến 2) thì qua Stage. Mục hay máy không hỏi được dạng nào thì bỏ dạng đó. Gõ đúng từ / cụm khác cùng nghĩa thì cho gõ lại, không trừ điểm.
-- **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ, nghe → chọn từ; cụm từ thêm điền cụm vào câu (từ vựng không có câu điền ở Stage nào). Khung có "…": cụm → nghĩa, nghĩa → cụm, chọn khung cho câu ví dụ.
+- **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ; từ vựng thêm nghe → chọn từ; cụm từ không có câu nghe; khung có "…" thêm chọn khung cho câu ví dụ. Câu đầu tiên sau thẻ giới thiệu luôn hỏi nghĩa.
 - **Stage 3 — Viết lại:**
   - Từ vựng: nghĩa → gõ từ, nghe → gõ từ.
   - Cụm ngắn (đến 4 từ): gõ từ còn thiếu, nghĩa → gõ cả cụm.
   - Cụm dài (từ 5 từ): gõ từ còn thiếu, xếp từ thành cụm.
   - Khung có "…": gõ từ còn thiếu, xếp từ thành khung (khung chỉ 1–2 từ: gõ).
+  - Cụm ngắn và cụm dài thêm **điền cụm vào câu ví dụ** (chọn 1 trong 4).
   - Gõ từ còn thiếu che một từ nội dung; phrasal verb che tiểu từ.
 - **Ngày gặp lần đầu chỉ học Stage 1 và 2** (từ vựng và cụm từ): đủ điểm Stage 2 thì chờ, hôm sau mới học Stage 3. Ngoài ra không giới hạn theo ngày. "Tôi đã biết" vẫn vào Stage 4 hoặc xong ngay.
 - **Stage 4 — Ôn dài hạn:** **FSRS 90%**, cách tối đa **90 ngày**; luôn đúng thì ôn sau 3 → 14 → 57 → 90 ngày.

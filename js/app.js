@@ -463,10 +463,10 @@ function Learn(p) {
     <details className="card"><summary><h2>Các Stage hoạt động thế nào?</h2></summary>
       <div className="stack" style=${{ marginTop: 14 }}>
       ${[
-        ["Stage 1", "Giới thiệu", "Xem thẻ, nghe, 2 câu hỏi nghĩa. Không tính điểm. Ngày đầu học Stage 1 và 2."],
-        ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ, nghe. Cụm từ thêm điền câu; khung thì chọn khung cho câu. Mỗi dạng đủ 2 điểm."],
-        ["Stage 3", "Viết lại", "Từ hôm sau ngày gặp lần đầu. Từ vựng: nghĩa → gõ từ, nghe → gõ từ. Cụm từ: gõ từ còn thiếu, gõ cả cụm hoặc xếp từ. Mỗi dạng đủ 2 điểm."],
-        ["Stage 4", "Ôn dài hạn (FSRS 90%)", "Hẹn ôn khi bạn còn nhớ khoảng 90%, cách tối đa 90 ngày. Hỏi như Stage 3. Sai thì ôn lại sớm hơn. Đúng ở lần ôn 90 ngày là đã xong."],
+        ["Stage 1", "Giới thiệu", "Xem thẻ: nghĩa, ví dụ, phát âm. Ngày đầu học Stage 1 và 2."],
+        ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ. Từ vựng thêm nghe; khung thì chọn khung cho câu. Mỗi dạng đủ 2 điểm."],
+        ["Stage 3", "Viết lại", "Từ hôm sau ngày gặp lần đầu. Từ vựng: nghĩa → gõ từ, nghe → gõ từ. Cụm từ: điền câu, gõ từ còn thiếu, gõ cả cụm hoặc xếp từ. Mỗi dạng đủ 2 điểm."],
+        ["Stage 4", "Ôn dài hạn (FSRS 90%)", "Hẹn ôn khi bạn còn nhớ khoảng 90%, cách tối đa 90 ngày. Hỏi như Stage 3, không trắc nghiệm. Sai thì ôn lại sớm hơn. Đúng ở lần ôn 90 ngày là đã xong."],
       ].map(([s, t, d]) => html`<div key=${s} className="row" style=${{ alignItems: "flex-start" }}>
           <span className=${"chip " + stageColorOf(s)}>${s}</span><div><b>${t}</b><p className="muted small">${d}</p></div>
         </div>`)}
@@ -620,7 +620,7 @@ function Settings(p) {
 function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setToast, tail, onExit, onFinish }) {
   const run = useRef({ pos: 0, shown: 0, last: {}, lastKind: {}, moves: [], right: 0, total: 0, ids: new Set(), tails: 0, fills: 0, pairs: new Set(), prev: null, prevKind: null });
   // Biến một task thành câu hỏi cụ thể; bỏ task không còn hợp Stage hiện tại.
-  const styleOf = (t) => { const s = (getProgress()[t.id] || {}).s; return t.type === "intro" ? "thẻ" : t.type === "stage1" || s === 2 ? "chọn" : "gõ"; };
+  const styleOf = (t) => { const s = (getProgress()[t.id] || {}).s; return t.type === "intro" ? "thẻ" : s === 2 || !s || s === 1 ? "chọn" : "gõ"; };
   const pickNext = (tasks) => {
     const opts = listenOpts(), R = run.current, how = { rnd: Math.random, prev: R.prev, pairs: R.pairs, styleOf };
     let list = tasks;
@@ -628,14 +628,13 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
       const i = L.nextTaskIndex(list, R.pos, R.last, how);
       const t = list[i];
       const it = cat.byId[t.id], pr = getProgress()[t.id] || { s: 0, p: 0 };
-      const asks = t.type === "free" || (t.type === "practice" ? L.asksPractice(pr, today()) : t.type === "review" ? pr.s === 4 : pr.s === 1);
+      const asks = t.type === "free" || (t.type === "practice" ? L.asksPractice(pr, today()) : t.type === "review" && pr.s === 4);
       if (asks && R.fills < L.FILLS) {
         const ids = [...R.ids].filter((id) => ((getProgress()[id] || {}).s || 0) >= 2), f = L.fillerId(t, ids, R.pos, R.last, Math.random);
         if (f) { R.fills++; return { q: { id: f, type: "free", fill: true, it: cat.byId[f], kind: L.pickKind(cat.byId[f], L.waiting(getProgress()[f], today()) ? { s: 2, p: 0 } : { ...getProgress()[f], s: Math.min(4, getProgress()[f].s) }, opts, Math.random, R.lastKind[f], R.prevKind), stage: getProgress()[f].s }, list }; }
       }
       list = list.filter((_, k) => k !== i);
       if (t.type === "intro") { if (pr.s <= 1) return { q: { ...t, it, kind: "intro", stage: 1 }, list }; continue; }
-      if (t.type === "stage1") { if (pr.s === 1) return { q: { ...t, it, kind: t.mode, stage: 1 }, list }; continue; }
       if (t.type === "free") return { q: { ...t, it, kind: L.pickFreeKind(it, opts, Math.random, R.prevKind), stage: pr.s }, list };
       if (t.type === "practice") { if (!L.asksPractice(pr, today())) continue; }
       else if (pr.s !== 4) continue;
@@ -671,7 +670,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
   R.ids.add(q.id);
 
   const isNew = () => { const p = getProgress()[q.id]; return !p || p.s === 0; };
-  const startNew = () => { if (isNew()) setItem(q.id, L.startItem, { n: 1 }); go(cur.list); };
+  const startNew = () => { setItem(q.id, L.finishIntro, { n: isNew() ? 1 : 0 }); R.moves.push({ text: q.it.text, to: "Stage 2" }); go(cur.list); };
   // Chọn "đã biết, ôn ở Stage 4": mục đang ôn thì tính là đúng, hoặc giữ lịch nếu vừa trả lời hay luyện thêm.
   const knowNext = () => {
     const pr = getProgress()[q.id];
@@ -696,10 +695,6 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
     if (q.type === "free") {
       note = "Luyện thêm, điểm và lịch ôn giữ nguyên.";
       logDay({ a: 1 });
-    } else if (q.stage === 1) {
-      note = "Stage 1 không tính điểm.";
-      const more = list.some((t) => t.id === q.id && t.type === "stage1");
-      if (ok && !more) { next = L.finishIntro(); R.moves.push({ text: q.it.text, to: "Stage 2" }); note += " Chuyển sang Stage 2!"; }
     } else if (q.type === "review" && q.retry) {
       note = "Câu hỏi lại, lịch ôn giữ nguyên.";
     } else {
