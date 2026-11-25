@@ -28,14 +28,19 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 ## Các Stage
 
 - **Stage 1 — Giới thiệu:** thẻ từ + nút nghe, rồi **2 câu hỏi nghĩa** (không tính điểm).
-  - Nút **"Tôi đã biết từ này"** cho chọn mức: Biết sơ (Stage 2), Biết nghĩa, chưa viết được (Stage 3), Biết rõ (Stage 4, bắt đầu ở mốc 6 ngày), Đã thuộc (học xong).
+  - Nút **"Tôi đã biết từ này"** cho chọn mức: Biết sơ (Stage 2), Biết nghĩa, chưa viết được (Stage 3), Biết rõ (Stage 4, ôn lại sau 8 ngày), Đã thuộc (học xong).
 - **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ, nghe → chọn từ, điền từ vào câu.
-  - Đúng +1, sai −1 (không âm). Đủ **5 điểm** thì qua Stage 3.
-- **Stage 3 — Viết lại từ:** sắp xếp chữ cái, nghĩa → gõ từ, gõ từ vào câu.
-  - Đủ **5 điểm** thì qua Stage 4.
-- **Stage 4 — Ôn dài hạn:** ôn sau **1 → 3 → 6 → 10 → 15 → 25 → 40 ngày**.
-  - Ôn sai: lùi 2 mốc.
-  - Đúng ở mốc 40 ngày, hoặc bấm **"Đã thuộc"**: **Đã xong**.
+  - Từ vựng: **mỗi dạng câu đủ 2 điểm** (đúng +1, sai −1, từ 0 đến 2) thì qua Stage 3. Mục hay máy không hỏi được dạng nào thì bỏ dạng đó.
+  - Cụm từ: luật cũ, tổng **5 điểm**.
+- **Stage 3 — Viết lại từ:**
+  - Từ vựng: nghĩa → gõ từ, nghe → gõ từ; **mỗi dạng đủ 2 điểm** thì qua Stage 4. Gõ đúng từ khác cùng nghĩa thì cho gõ lại, không trừ điểm.
+  - Cụm từ: luật cũ (sắp xếp, nghĩa → gõ, gõ vào câu), tổng **5 điểm**.
+- Stage 2 và 3 không giới hạn theo ngày.
+- **Stage 4 — Ôn dài hạn:** **FSRS 90%**, cách tối đa **90 ngày**; luôn đúng thì ôn sau 3 → 14 → 57 → 90 ngày.
+  - Từ vựng hỏi như Stage 3, không trắc nghiệm; cụm từ vẫn lẫn trắc nghiệm và viết.
+  - Ôn sai: FSRS rút ngắn khoảng cách, ôn lại sớm.
+  - Tiến độ theo mốc cũ giữ nguyên ngày ôn, lần ôn kế chuyển sang FSRS.
+  - Đúng ở lần ôn 90 ngày, hoặc bấm **"Đã thuộc"**: **Đã xong**.
   - Từ đã học xong có thể đưa về học lại.
 
 ## Cấp độ đã học
@@ -46,13 +51,14 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 ## Buổi học
 
-- Ôn từ đến hạn trước, rồi mới học từ mới.
+- Mọi việc còn lại trong ngày (ôn đến hạn, luyện Stage 2–3, mục mới) chia thành các **set**; số câu mỗi set chọn trong Cài đặt (10 / 20 / 30 / 40 / 50).
+- Mỗi set trộn đều ba loại; phần ôn tối đa khoảng 40% để ôn xong ở các set đầu.
 - Cùng một từ không hỏi 2 lần liền nhau (cách ít nhất 3 câu); trả lời sai thì hỏi lại sau 3–5 câu.
 
 ## Cài đặt
 
 - **Từ vựng** hoặc **Cụm từ**.
-- **Band** đang học và **số từ mới mỗi ngày**.
+- **Band** đang học, **số từ mới mỗi ngày** và **số câu mỗi set**.
 - Hiện kèm ước lượng **thời gian học mỗi ngày** và **số ngày để xong một band**.
 
 ## Trang tiến độ

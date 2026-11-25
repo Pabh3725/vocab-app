@@ -1,8 +1,10 @@
 // Luật học: hàm thuần, không đọc đồng hồ, không đụng trình duyệt.
+import * as F from "./fsrs.js";
+
 export const BANDS = ["3.0-3.5", "4.0-4.5", "5.0", "6.0-6.5", "7.0+", "7.5", "8.0+"];
-export const INTERVALS = [1, 3, 6, 10, 15, 25, 40];
-export const KNOWN_STEP = 2; // "Tôi đã biết từ này" bắt đầu ở mốc 6 ngày
-export const POINTS_TO_PASS = 5;
+const OLD_INTERVALS = [1, 3, 6, 10, 15, 25, 40]; // mốc cố định của Stage 4 trước khi dùng FSRS
+export const POINTS_TO_PASS = 5; // cụm từ: tổng điểm để qua Stage 2, 3
+export const KIND_POINTS = 2; // từ vựng: điểm mỗi dạng câu ở Stage 2, 3
 export const LEARNED = 5;
 export const MIN_GAP = 3; // số câu tối thiểu giữa 2 lần hỏi cùng một từ
 
@@ -65,16 +67,39 @@ export function topicStates(topics, progress) {
   });
 }
 
-// ---------- Tiến độ một mục: { s: stage, p: điểm, st: mốc, due: ngày ôn } ----------
+export function daysBetween(a, b) {
+  const t = (k) => { const [y, m, d] = k.split("-").map(Number); return Date.UTC(y, m - 1, d); };
+  return Math.round((t(b) - t(a)) / 864e5);
+}
+
+// ---------- Tiến độ một mục: { s: stage, p: điểm } ----------
+// Stage 4 thêm: due ngày ôn, iv khoảng cách đã hẹn, rv ngày ôn gần nhất, sb độ bền, df độ khó (FSRS),
+// và st: mốc cũ gần nhất với iv, để tab còn mở bản cũ đọc được và để chọn dạng câu.
 // Nhóm lọc trong Kho từ: mỗi mục thuộc đúng một nhóm.
 export const groupOf = (stage) => (!stage ? "new" : stage <= 3 ? "active" : stage === 4 ? "review" : "done");
 export const startItem = () => ({ s: 1, p: 0 });
 export const finishIntro = () => ({ s: 2, p: 0 });
-export const markKnown = (today) => ({ s: 4, p: 0, st: KNOWN_STEP, due: addDays(today, INTERVALS[KNOWN_STEP]) });
+function stage4(f, today) {
+  return { s: 4, p: 0, st: Math.max(0, OLD_INTERVALS.findLastIndex((n) => n <= f.days)), due: addDays(today, f.days), iv: f.days, rv: today, sb: f.s, df: f.d };
+}
+export const startReview = (today) => stage4(F.first(F.GOOD), today);
+export const markKnown = (today) => stage4(F.first(F.EASY), today);
+// Trạng thái FSRS của một mục Stage 4. Mục lưu theo mốc cũ: lấy khoảng cách cũ làm độ bền, giữ nguyên ngày ôn.
+export function fsrsOf(pr) {
+  if (pr.sb > 0 && pr.df > 0 && pr.rv && pr.iv > 0) return { s: pr.sb, d: pr.df, rv: pr.rv, iv: pr.iv };
+  const iv = OLD_INTERVALS[pr.st] || OLD_INTERVALS[0];
+  return { s: iv, d: F.initDifficulty(F.GOOD), rv: addDays(pr.due, -iv), iv };
+}
+// Các lần ôn khi luôn trả lời đúng và đúng hẹn.
+export function reviewChain() {
+  let f = F.first(F.GOOD); const out = [f.days];
+  while (f.days < F.MAX_DAYS) { f = F.review(f, true, f.days); out.push(f.days); }
+  return out;
+}
 export const markLearned = () => ({ s: LEARNED, p: 0 });
 
 // ---------- Cấp độ người học tự chọn ----------
-// Mức của một mục: 0 chưa học, 1–3 vào Stage tương ứng, 4 biết rõ (ôn sau 6 ngày), 5 đã thuộc.
+// Mức của một mục: 0 chưa học, 1–3 vào Stage tương ứng, 4 biết rõ (FSRS Easy), 5 đã thuộc.
 export function setLevel(level, today) {
   if (level === 4) return markKnown(today);
   if (level === LEARNED) return markLearned();
@@ -99,16 +124,46 @@ export function clearOverrides(progress, ids) {
   return out;
 }
 
-export function applyAnswer(pr, ok, today) {
+// ---------- Điểm Stage 2–3 ----------
+// Từ vựng: mỗi dạng câu cần KIND_POINTS điểm, lưu ở k = { dạng: điểm }; p là tổng (bản cũ đọc p).
+// Cụm từ: vẫn luật cũ, đủ POINTS_TO_PASS điểm bất kể dạng câu.
+export const isWord = (it) => it.deck === "words";
+// Điểm từng dạng; tiến độ cũ chỉ có p thì chia lần lượt cho các dạng, luôn chừa ít nhất 1 điểm.
+export function kindPoints(pr, kinds) {
+  const out = Object.fromEntries(kinds.map((k) => [k, pr.k ? Math.min(KIND_POINTS, pr.k[k] || 0) : 0]));
+  if (!pr.k) for (let left = Math.min(pr.p || 0, kinds.length * KIND_POINTS - 1), i = 0; left > 0; left--, i++) out[kinds[i % kinds.length]]++;
+  return out;
+}
+const missing = (points) => Object.values(points).reduce((a, n) => a + KIND_POINTS - n, 0);
+// Số câu đúng còn thiếu để mục lên Stage 4 (tính cả thẻ giới thiệu và 2 câu Stage 1).
+export function needOf(it, pr, opts) {
+  const s = pr ? pr.s : 0;
+  if (s >= 4) return 0;
+  const full = (st) => (isWord(it) ? stageKinds(it, st, opts).length * KIND_POINTS : POINTS_TO_PASS);
+  if (s < 2) return 3 + full(2) + full(3);
+  const left = isWord(it) ? missing(kindPoints(pr, stageKinds(it, s, opts))) : POINTS_TO_PASS - pr.p;
+  return Math.max(1, left) + (s === 2 ? full(3) : 0);
+}
+
+// q = { it, kind, opts }: câu vừa trả lời, cần cho Stage 2–3 của từ vựng.
+export function applyAnswer(pr, ok, today, q) {
   if (pr.s === 2 || pr.s === 3) {
+    const up = () => (pr.s === 2 ? { s: 3, p: 0 } : startReview(today));
+    if (isWord(q.it)) {
+      const kinds = stageKinds(q.it, pr.s, q.opts), pts = kindPoints(pr, kinds);
+      pts[q.kind] = Math.min(KIND_POINTS, Math.max(0, (pts[q.kind] || 0) + (ok ? 1 : -1)));
+      if (ok && kinds.every((k) => pts[k] >= KIND_POINTS)) return up();
+      // Giữ điểm của dạng tạm không hỏi được (vd. máy đang không nghe được).
+      const k = { ...pr.k, ...pts };
+      return { s: pr.s, p: Math.min(POINTS_TO_PASS - 1, Object.values(k).reduce((x, n) => x + n, 0)), k };
+    }
     const p = Math.max(0, pr.p + (ok ? 1 : -1));
-    if (p < POINTS_TO_PASS) return { s: pr.s, p };
-    return pr.s === 2 ? { s: 3, p: 0 } : { s: 4, p: 0, st: 0, due: addDays(today, INTERVALS[0]) };
+    return p < POINTS_TO_PASS ? { s: pr.s, p } : up();
   }
   if (pr.s === 4) {
-    if (ok && pr.st >= INTERVALS.length - 1) return markLearned();
-    const st = ok ? pr.st + 1 : Math.max(0, pr.st - 2);
-    return { s: 4, p: 0, st, due: addDays(today, INTERVALS[st]) };
+    const f = fsrsOf(pr);
+    if (ok && f.iv >= F.MAX_DAYS) return markLearned();
+    return stage4(F.review(f, ok, daysBetween(f.rv, today)), today);
   }
   return pr;
 }
@@ -147,7 +202,12 @@ function formsOf(w) {
   return "(?:" + f.join("|") + ")";
 }
 // Tìm đúng chỗ của từ trong câu ví dụ; null nếu không tìm thấy thì không ra bài điền câu.
+const clozeCache = new WeakMap(); // tách câu khá chậm, mà kế hoạch hôm nay hỏi lại sau mỗi câu trả lời
 export function cloze(it) {
+  if (!clozeCache.has(it)) clozeCache.set(it, findCloze(it));
+  return clozeCache.get(it);
+}
+function findCloze(it) {
   if (isFrame(it)) return null;
   const text = it.text.replace(/[.?!]+$/, "");
   const re = new RegExp("(?<![\\p{L}\\p{N}'-])" + text.split(/\s+/).map(formsOf).join("\\s+") + "(?![\\p{L}\\p{N}-])", "iu");
@@ -160,6 +220,11 @@ export function cloze(it) {
 export function isCorrectTyped(it, value, surface) {
   const v = normalizeAnswer(value);
   return !!v && (v === normalizeAnswer(it.text) || (!!surface && v === normalizeAnswer(surface)));
+}
+// Từ khác có cùng nghĩa tiếng Việt mà người học gõ đúng (vd. for example / for instance); null nếu không.
+export function sameMeaning(it, value, pool) {
+  const v = normalizeAnswer(value), vi = it.vi.trim().toLowerCase();
+  return (v && pool.find((x) => x.id !== it.id && x.deck === it.deck && x.vi.trim().toLowerCase() === vi && normalizeAnswer(x.text) === v && v !== normalizeAnswer(it.text))) || null;
 }
 // Đơn vị để sắp xếp: chữ cái (từ đơn) hoặc từng từ (cụm ≥ 3 từ). null nếu không hợp.
 export function arrangeUnits(it) {
@@ -197,20 +262,27 @@ export function distractors(it, pool, rnd, n = 3) {
 export function stageKinds(it, stage, { canListen }) {
   const cz = cloze(it);
   if (stage === 2) return ["w2m", "m2w", ...(canListen && !isFrame(it) ? ["listen"] : []), ...(cz ? ["blank"] : [])];
+  if (isWord(it)) return ["typeMeaning", ...(canListen ? ["typeListen"] : [])];
   const kinds = [...(arrangeUnits(it) ? ["arrange"] : []), ...(cz ? ["typeBlank"] : [])];
   if (!isFrame(it) || !kinds.length) kinds.push("typeMeaning");
   return kinds;
 }
 export function pickKind(it, pr, opts, rnd, avoid) {
-  let kinds = pr.s === 4
+  let kinds;
+  if (isWord(it)) {
+    kinds = stageKinds(it, Math.min(pr.s, 3), opts); // Stage 4 hỏi như Stage 3
+    const pts = pr.s < 4 && kindPoints(pr, kinds), lack = pts ? kinds.filter((k) => pts[k] < KIND_POINTS) : [];
+    if (lack.length) kinds = lack;
+  } else kinds = pr.s === 4
     ? (pr.st < 2 ? stageKinds(it, 2, opts) : [...stageKinds(it, 2, opts), ...stageKinds(it, 3, opts)])
     : stageKinds(it, pr.s, opts);
   if (kinds.length > 1 && avoid) kinds = kinds.filter((k) => k !== avoid);
   return kinds[Math.floor(rnd() * kinds.length)];
 }
 
-// ---------- Buổi học ----------
-export const SESSION = { reviews: 20, practice: 8, perPractice: 3, newItems: 5 };
+// ---------- Kế hoạch hôm nay và các set ----------
+export const SET_SIZES = [10, 20, 30, 40, 50];
+const SET = { reviewShare: 0.4, newShare: 0.3, newCap: 0.2, perItem: 3, perItemMax: 6 };
 
 export function newLeft(daily, newPerDay) { return Math.max(0, newPerDay - (daily ? daily.n || 0 : 0)); }
 
@@ -221,19 +293,56 @@ export function nextNewIds(topics, progress, n) {
   return out;
 }
 
-export function buildSession({ progress, topics, today, daily, newPerDay, has }) {
-  const tasks = [];
-  for (const id of dueIds(progress, today).filter(has).slice(0, SESSION.reviews)) tasks.push({ id, type: "review" });
-  const active = Object.keys(progress).filter((id) => has(id) && progress[id].s >= 1 && progress[id].s <= 3);
-  const intro = active.filter((id) => progress[id].s === 1).slice(0, SESSION.newItems);
-  const practice = active.filter((id) => progress[id].s > 1)
-    .sort((a, b) => (progress[a].last || "") < (progress[b].last || "") ? -1 : (progress[a].last || "") > (progress[b].last || "") ? 1 : 0)
-    .slice(0, SESSION.practice);
-  for (let k = 0; k < SESSION.perPractice; k++) for (const id of practice) tasks.push({ id, type: "practice" });
-  const fresh = nextNewIds(topics, progress, Math.min(SESSION.newItems - intro.length, newLeft(daily, newPerDay)));
-  for (const id of [...intro, ...fresh]) tasks.push({ id, type: "intro" });
-  for (const mode of ["w2m", "m2w"]) for (const id of [...intro, ...fresh]) tasks.push({ id, type: "stage1", mode });
-  return tasks;
+// Mọi việc còn lại hôm nay. questions: số thẻ và câu nếu từ giờ đều trả lời đúng.
+export function dayPlan({ progress, topics, today, daily, newPerDay, byId, opts }) {
+  const ids = Object.keys(progress).filter((id) => byId[id]);
+  const due = dueIds(progress, today).filter((id) => byId[id]);
+  const started = ids.filter((id) => progress[id].s === 1);
+  const last = (id) => progress[id].last || "";
+  const practice = ids.filter((id) => progress[id].s === 2 || progress[id].s === 3).sort((a, b) => (last(a) < last(b) ? -1 : last(a) > last(b) ? 1 : 0));
+  const fresh = nextNewIds(topics, progress, newLeft(daily, newPerDay)).filter((id) => byId[id]);
+  const need = {};
+  for (const id of [...started, ...practice, ...fresh]) need[id] = needOf(byId[id], progress[id], opts);
+  return { due, started, practice, fresh, need, questions: due.length + Object.values(need).reduce((a, n) => a + n, 0) };
+}
+
+// Trộn nhiều danh sách cho đều, giữ thứ tự trong từng danh sách.
+export function mix(lists) {
+  const took = lists.map(() => 0), out = [];
+  for (let n = lists.reduce((a, l) => a + l.length, 0); n > 0; n--) {
+    let best = -1;
+    lists.forEach((l, i) => { if (took[i] < l.length && (best < 0 || (took[i] + 0.5) / l.length < (took[best] + 0.5) / lists[best].length)) best = i; });
+    out.push(lists[best][took[best]++]);
+  }
+  return out;
+}
+
+// Một set gồm tối đa `size` thẻ / câu (chưa kể câu hỏi lại): ôn, luyện và mục mới trộn đều.
+// Ôn được khoảng 40% để các set đầu đã ôn xong phần lớn; phần dư chuyển cho nhóm còn việc.
+export function buildSet(plan, size) {
+  const newIds = [...plan.started, ...plan.fresh];
+  let nNew = Math.min(newIds.length, Math.max(1, Math.round(size * SET.newShare / 3)));
+  let nRev = Math.min(plan.due.length, Math.round(size * SET.reviewShare));
+  const rounds = (ids, cap, room) => {
+    const out = [];
+    for (let k = 0; k < cap && out.length < room; k++) for (const id of ids) if (out.length < room && k < Math.min(cap, plan.need[id])) out.push(id);
+    return out;
+  };
+  const room = () => Math.max(0, size - nNew * 3 - nRev);
+  let prac = rounds(plan.practice, SET.perItem, room());
+  nRev += Math.min(plan.due.length - nRev, room() - prac.length);
+  prac = rounds(plan.practice, SET.perItemMax, room());
+  const cap = Math.max(2, Math.round(size * SET.newCap));
+  while (nNew < Math.min(newIds.length, cap) && room() - prac.length >= 3) nNew++;
+  const fresh = newIds.slice(0, nNew);
+  // Còn chỗ thì luyện tiếp chính các mục vừa giới thiệu.
+  const extra = []; let left = room() - prac.length;
+  for (let k = 0; k < SET.perItem && left > 0; k++) for (const id of fresh) if (left > 0) { extra.push({ id, type: "practice" }); left--; }
+  return mix([
+    plan.due.slice(0, nRev).map((id) => ({ id, type: "review" })),
+    prac.map((id) => ({ id, type: "practice" })),
+    [...fresh.map((id) => ({ id, type: "intro" })), ...["w2m", "m2w"].flatMap((mode) => fresh.map((id) => ({ id, type: "stage1", mode }))), ...extra],
+  ]);
 }
 
 // Luyện riêng một danh sách: không đổi điểm và lịch ôn.

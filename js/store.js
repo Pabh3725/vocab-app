@@ -1,6 +1,6 @@
 // Lưu tiến độ trong trình duyệt (localStorage).
 const KEY = "vocab-app-v1";
-export const EMPTY = { progress: {}, days: {}, settings: { deck: "words", bands: { words: "3.0-3.5", phrases: "3.0-3.5" }, known: { words: null, phrases: null }, newPerDay: 10, welcomed: false } };
+export const EMPTY = { progress: {}, days: {}, settings: { deck: "words", bands: { words: "3.0-3.5", phrases: "3.0-3.5" }, known: { words: null, phrases: null }, newPerDay: 10, setSize: 20, welcomed: false } };
 
 // Cài đặt cũ chỉ có một band chung; ai đã học thì không hỏi lại màn chào.
 function upgrade(d) {
