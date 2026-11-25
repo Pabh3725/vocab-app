@@ -12,7 +12,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 ## Từ vựng
 
 - Tự chọn từ và tự soạn nội dung. Bản 1.0 có khoảng **5200 từ** và **5300 cụm từ**.
-- Mỗi từ có: từ, IPA, từ loại, nghĩa tiếng Việt, 1 câu ví dụ (Anh + Việt), band.
+- Mỗi từ có: từ, IPA (từ và cụm từ bổ sung sau để trống), từ loại, nghĩa tiếng Việt, 1 câu ví dụ (Anh + Việt), band.
 - Chia theo 7 band: 3.0–3.5 / 4.0–4.5 / 5.0 / 6.0–6.5 / 7.0+ / 7.5 / 8.0+ (từ vựng hiện có đến 7.5; cụm từ có đủ 7 band).
 - Nghĩa và câu ví dụ tự viết, không chép nguyên văn từ điển hay sách IELTS.
 
@@ -45,6 +45,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 ## Cài đặt
 
+- **Từ vựng** hoặc **Cụm từ**.
 - **Band** đang học và **số từ mới mỗi ngày**.
 - Hiện kèm ước lượng **thời gian học mỗi ngày** và **số ngày để xong một band**.
 
@@ -57,4 +58,4 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 Tài khoản · database server · AI · mức kỹ lưỡng · ngữ pháp, đọc, viết, nói · app điện thoại · bảng xếp hạng.
 
-Sau 1.0: mở rộng sang phrasal verb, collocation, cụm nối ý, thành ngữ.
+Cụm từ (phrasal verb, collocation, cụm nối ý, thành ngữ) đã vào 1.0, học riêng với từ vựng. Chỉ mục `approved` hiện cho người học.
