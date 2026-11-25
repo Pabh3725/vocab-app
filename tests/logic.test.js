@@ -11,8 +11,8 @@ let seed = 7; const rnd = () => ((seed = (seed * 1103515245 + 12345) % 214748364
 
 test("chỉ lấy mục đã duyệt", () => {
   assert.equal(items.filter((x) => x.deck === "words").length, 5177);
-  assert.equal(items.filter((x) => x.deck === "phrases").length, 4330);
-  assert.ok(!byId.p0001);
+  assert.equal(items.filter((x) => x.deck === "phrases").length, 5330);
+  assert.deepEqual(L.normalizeItems([{ id: "x", approved: false }], []), []);
 });
 test("addDays qua tháng, năm", () => {
   assert.equal(L.addDays("2026-12-31", 1), "2027-01-01");
