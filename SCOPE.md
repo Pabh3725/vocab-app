@@ -35,7 +35,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
   - Đủ **5 điểm** thì qua Stage 4.
 - **Stage 4 — Ôn dài hạn:** ôn sau **1 → 3 → 6 → 10 → 15 → 25 → 40 ngày**.
   - Ôn sai: lùi 2 mốc.
-  - Đúng ở mốc 40 ngày, hoặc bấm **"Đã thuộc"**: **Đã học xong**.
+  - Đúng ở mốc 40 ngày, hoặc bấm **"Đã thuộc"**: **Đã xong**.
   - Từ đã học xong có thể đưa về học lại.
 
 ## Cấp độ đã học
