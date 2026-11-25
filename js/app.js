@@ -230,7 +230,7 @@ function App({ cat, account, onSignOut, onDeleted }) {
 
   const open = (list) => { setTasks(list); setTab("session", tab === "result"); };
   const startSession = () => {
-    const list = L.buildSet(planNow(), setSize);
+    const list = L.buildSet(planNow(), setSize, Math.random);
     if (list.length) open(list); else setToast("Lộ trình này hôm nay đã xong. Muốn học thêm, chọn band khác hoặc tăng số mục mới.");
   };
   const startFree = (ids) => open(L.buildFreeSession(ids, Math.random));
@@ -243,7 +243,7 @@ function App({ cat, account, onSignOut, onDeleted }) {
   else if (tab === "progress") screen = html`<${Progress} ...${props} />`;
   else if (tab === "words") screen = html`<${Words} ...${props} />`;
   else if (tab === "settings") screen = html`<${Settings} ...${props} />`;
-  else if (tab === "session") screen = html`<${Session} cat=${cat} initial=${tasks} getProgress=${getProgress} setItem=${setItem} chooseLevel=${chooseLevel} logDay=${logDay} setToast=${setToast} tail=${() => L.tailSet(planNow(), setSize)}
+  else if (tab === "session") screen = html`<${Session} cat=${cat} initial=${tasks} getProgress=${getProgress} setItem=${setItem} chooseLevel=${chooseLevel} logDay=${logDay} setToast=${setToast} tail=${() => L.tailSet(planNow(), setSize, Math.random)}
     onExit=${() => setTab("home", true)} onFinish=${(r) => { setResult(r); setTab("result", true); }} />`;
   else screen = html`<${Result} ...${props} result=${result} />`;
 
@@ -595,7 +595,6 @@ function Settings(p) {
     <h1>Cài đặt</h1>
     <${SaveNotice} saveOk=${p.saveOk} />
     <${BandManager} ...${p} />
-    <section className="card stack"><h2>Đang học</h2><${DeckPicker} ...${p} /><${BandPicker} ...${p} /></section>
     <section className="card stack">
       <h2 className="center">Số mục mới mỗi ngày</h2><p className="muted small center">Tính riêng cho từng band của từ vựng và cụm từ</p>
       <div className="stepper">
@@ -605,7 +604,7 @@ function Settings(p) {
       </div>
       <div className="estimates">
         <div className="tint c-blue"><b className="num">≈ ${L.minutesPerDay(newPerDay)} phút</b><span className="muted small">mỗi ngày</span></div>
-        <div className="tint c-mint"><b className="num">≈ ${nf(Math.ceil(left / newPerDay))} ngày</b><span className="muted small">để gặp hết band ${bandLabel(band)}</span></div>
+        <div className="tint c-mint"><b className="num">≈ ${nf(Math.ceil(left / newPerDay))} ngày</b><span className="muted small">để gặp hết ${DECKS[deck].toLowerCase()} band ${bandLabel(band)}</span></div>
       </div>
     </section>
     <section className="card stack">
@@ -620,23 +619,29 @@ function Settings(p) {
 
 // ---------- Buổi học ----------
 function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setToast, tail, onExit, onFinish }) {
-  const run = useRef({ pos: 0, shown: 0, last: {}, lastKind: {}, moves: [], right: 0, total: 0, ids: new Set(), tails: 0 });
+  const run = useRef({ pos: 0, shown: 0, last: {}, lastKind: {}, moves: [], right: 0, total: 0, ids: new Set(), tails: 0, fills: 0, pairs: new Set(), prev: null, prevKind: null });
   // Biến một task thành câu hỏi cụ thể; bỏ task không còn hợp Stage hiện tại.
+  const styleOf = (t) => { const s = (getProgress()[t.id] || {}).s; return t.type === "intro" ? "thẻ" : t.type === "stage1" || s === 2 ? "chọn" : "gõ"; };
   const pickNext = (tasks) => {
-    const opts = listenOpts();
+    const opts = listenOpts(), R = run.current, how = { rnd: Math.random, prev: R.prev, pairs: R.pairs, styleOf };
     let list = tasks;
     while (list.length) {
-      const i = L.nextTaskIndex(list, run.current.pos, run.current.last);
+      const i = L.nextTaskIndex(list, R.pos, R.last, how);
       const t = list[i];
-      list = list.filter((_, k) => k !== i);
       const it = cat.byId[t.id], pr = getProgress()[t.id] || { s: 0, p: 0 };
+      const asks = t.type === "free" || (t.type === "practice" ? pr.s === 2 || pr.s === 3 : t.type === "review" ? pr.s === 4 : pr.s === 1);
+      if (asks && R.fills < L.FILLS) {
+        const ids = [...R.ids].filter((id) => ((getProgress()[id] || {}).s || 0) >= 2), f = L.fillerId(t, ids, R.pos, R.last, Math.random);
+        if (f) { R.fills++; return { q: { id: f, type: "free", fill: true, it: cat.byId[f], kind: L.pickKind(cat.byId[f], { ...getProgress()[f], s: Math.min(4, getProgress()[f].s) }, opts, Math.random, R.lastKind[f], R.prevKind), stage: getProgress()[f].s }, list }; }
+      }
+      list = list.filter((_, k) => k !== i);
       if (t.type === "intro") { if (pr.s <= 1) return { q: { ...t, it, kind: "intro", stage: 1 }, list }; continue; }
       if (t.type === "stage1") { if (pr.s === 1) return { q: { ...t, it, kind: t.mode, stage: 1 }, list }; continue; }
-      if (t.type === "free") return { q: { ...t, it, kind: L.pickFreeKind(it, opts, Math.random), stage: pr.s }, list };
+      if (t.type === "free") return { q: { ...t, it, kind: L.pickFreeKind(it, opts, Math.random, R.prevKind), stage: pr.s }, list };
       if (t.type === "practice") { if (pr.s !== 2 && pr.s !== 3) continue; }
       else if (pr.s !== 4) continue;
-      const kind = L.pickKind(it, pr, opts, Math.random, run.current.lastKind[t.id]);
-      run.current.lastKind[t.id] = kind;
+      const kind = L.pickKind(it, pr, opts, Math.random, R.lastKind[t.id], R.prevKind);
+      R.lastKind[t.id] = kind;
       return { q: { ...t, it, kind, stage: pr.s }, list };
     }
     return { q: null, list };
@@ -649,6 +654,8 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
 
   const go = (list) => {
     R.last[q.id] = R.pos; R.pos++;
+    if (R.prev) R.pairs.add(R.prev.id + ">" + q.id);
+    R.prev = { id: q.id, type: q.type }; R.prevKind = q.kind;
     const free = initial.every((t) => t.type === "free");
     let n = pickNext(list);
     if (!n.q && !free && R.tails < L.TAILS) { R.tails++; n = pickNext(tail()); }
@@ -656,6 +663,9 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
     if (!n.q) onFinish({ right: R.right, total: R.total, moves: R.moves, words: R.ids.size, free });
     else setCur(n);
   };
+  // Enter / Space: qua thẻ tiếp theo. Nút đang chọn bằng Tab thì vẫn bấm nút đó.
+  const onKey = useRef(null);
+  useEffect(() => { const k = (e) => onKey.current && onKey.current(e); window.addEventListener("keydown", k); return () => window.removeEventListener("keydown", k); }, []);
   useEffect(() => { if (!q) onFinish({ right: 0, total: 0, moves: [], words: 0 }); }, []);
   if (!q) return null;
   R.ids.add(q.id);
@@ -703,21 +713,29 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
       } else note = (ok ? "+1 điểm" : "−1 điểm") + " · " + KIND_NAMES[q.kind] + ": " + next.k[q.kind] + "/" + L.KIND_POINTS;
     }
     if (q.type !== "free") setItem(q.id, () => next, { a: 1 });
-    if (!ok) { const { it, kind, stage, ...task } = q; list = L.addRetry(list, task, R.pos); note += " Sẽ hỏi lại sau vài câu."; }
+    if (!ok && !q.fill) { const { it, kind, stage, ...task } = q; list = L.addRetry(list, task, R.pos); note += " Sẽ hỏi lại sau vài câu."; }
     setCur({ q, list });
     setFeedback({ ok, note });
   };
   const total = R.pos + 1 + cur.list.length;
   const pct = Math.round((R.pos + (feedback ? 1 : 0)) / total * 100);
-  const qp = { q, it: q.it, cat, locked: !!feedback || confirmExit || know, answered: !!feedback, onAnswer: answer, onNoListen: skipListen };
-  const knowText = "Tôi đã biết " + (q.it.deck === "words" ? "từ" : "cụm") + " này…";
+  const qp = { q, it: q.it, cat, locked: !!feedback || confirmExit || know, answered: !!feedback, onKnow: () => setKnow(true), onAnswer: answer, onNoListen: skipListen };
+  onKey.current = (e) => {
+    if ((e.key !== "Enter" && e.key !== " ") || e.repeat || e.isComposing || e.ctrlKey || e.metaKey || e.altKey || know || confirmExit) return;
+    const b = document.activeElement && document.activeElement.closest("button");
+    if ((!feedback && q.kind !== "intro") || (b && !b.dataset.next)) return;
+    e.preventDefault();
+    if (feedback) go(cur.list); else startNew();
+  };
+  // Bấm chuột xong thì bỏ chọn nút, để Enter / Space không bấm lại nút đó.
+  const unfocus = (e) => { const b = e.detail > 0 && e.target.closest("button"); if (b && b === document.activeElement) b.blur(); };
   let body;
-  if (q.kind === "intro") body = html`<${Intro} it=${q.it} onNext=${startNew} />`;
+  if (q.kind === "intro") body = html`<${Intro} it=${q.it} onNext=${startNew} onKnow=${qp.onKnow} />`;
   else if (q.kind === "arrange") body = html`<${Arrange} ...${qp} />`;
   else if (q.kind === "typeMeaning" || q.kind === "typeGap" || q.kind === "typeListen") body = html`<${TypeQ} ...${qp} />`;
   else body = html`<${MCQ} ...${qp} />`;
 
-  return html`<div className="screen session">
+  return html`<div className="screen session" onClick=${unfocus}>
     <div className="topbar">
       <button className="icon-btn" aria-label="Thoát buổi học" onClick=${() => setConfirmExit(true)}><${Icon} name="x" /></button>
       <${Dots} value=${pct / 100} color=${STAGE_COLORS[q.stage]} role="progressbar" aria-label="Tiến độ buổi học" aria-valuemin="0" aria-valuemax="100" aria-valuenow=${pct} />
@@ -725,7 +743,6 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
     </div>
     <div key=${R.pos + "-" + R.shown} className="stack" style=${{ gap: 18, animation: "enter .25s ease" }}>
       ${body}
-      ${!feedback && html`<button className="btn btn-secondary" onClick=${() => setKnow(true)}>${knowText}</button>`}
     </div>
     ${know && html`<${KnowSheet} title=${feedback || q.kind === "intro" || q.kind === "w2m" ? q.it.text : q.it.deck === "words" ? "Từ này" : "Cụm này"} next=${knowNext()} onPick=${pickLevel} onClose=${() => setKnow(false)} />`}
     ${feedback && !confirmExit && !know && html`<div className=${"sheet " + (feedback.ok ? "ok" : "bad")} role="status">
@@ -733,8 +750,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
       <p><b>${q.it.text}</b> <span className="ipa">${q.it.ipa}</span> — ${q.it.vi}</p>
       <p className="small">${q.it.en}<br /><span className="muted">${q.it.exVi}</span></p>
       <p className="small" style=${{ fontWeight: 600 }}>${feedback.note}</p>
-      <button className="btn" onClick=${() => go(cur.list)} ref=${(el) => el && el.focus()}>Tiếp tục</button>
-      <button className="link" onClick=${() => setKnow(true)}>${knowText}</button>
+      <button className="btn" data-next="1" onClick=${() => go(cur.list)} ref=${(el) => el && el.focus()}>Tiếp tục</button>
     </div>`}
     ${confirmExit && html`<div className="sheet neutral" role="dialog" aria-label="Thoát buổi học">
       <h3>Thoát buổi học?</h3>
@@ -746,9 +762,12 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
 }
 
 // Thẻ câu hỏi: màu theo Stage của mục.
-function Ask({ q, label, children }) {
+function KnowButton({ it, onKnow }) {
+  return html`<button type="button" className="knowbtn" aria-label=${"Tôi đã biết " + (it.deck === "words" ? "từ" : "cụm") + " này"} onClick=${onKnow}><${Icon} name="check" size=${16} />Tôi đã biết</button>`;
+}
+function Ask({ q, label, onKnow, children }) {
   return html`<div className="frame ask"><div className=${"tint " + STAGE_COLORS[q.stage]}>
-    <div className="row wrap" style=${{ gap: 6 }}><span className="pill">${STAGE_NAMES[q.stage]}${q.type === "review" ? " · ôn" : q.type === "free" ? " · luyện thêm" : ""}</span>${q.retry && html`<span className="pill"><${Icon} name="refresh" size=${14} />Hỏi lại</span>`}</div>
+    <div className="cardtop"><div className="row wrap" style=${{ gap: 6 }}><span className="pill">${STAGE_NAMES[q.stage]}${q.type === "review" ? " · ôn" : q.type === "free" ? " · luyện thêm" : ""}</span>${q.retry && html`<span className="pill"><${Icon} name="refresh" size=${14} />Hỏi lại</span>`}</div><${KnowButton} it=${q.it} onKnow=${onKnow} /></div>
     <p className="small">${label}</p>
     ${children}
   </div></div>`;
@@ -763,11 +782,11 @@ function WordHead({ it }) {
     </div>
   </div>`;
 }
-function Intro({ it, onNext }) {
+function Intro({ it, onNext, onKnow }) {
   const [shown, setShown] = useState(false); // chạm một lần hiện cả nghĩa và ví dụ
   return html`<div className="stack" style=${{ gap: 18 }}>
     <div className="frame ask">
-      <div className="tint c-blue"><div className="row"><span className="pill">Stage 1 · ${it.deck === "words" ? "từ mới" : "cụm từ mới"}</span></div><${WordHead} it=${it} /></div>
+      <div className="tint c-blue"><div className="cardtop"><span className="pill">Stage 1 · ${it.deck === "words" ? "từ mới" : "cụm từ mới"}</span><${KnowButton} it=${it} onKnow=${onKnow} /></div><${WordHead} it=${it} /></div>
       <div className="panels">
       <button className=${"reveal" + (shown ? "" : " hidden")} onClick=${() => setShown(true)} aria-expanded=${shown}>
         <div className="content stack" aria-hidden=${!shown}>
@@ -790,7 +809,7 @@ function Blank({ it, cz }) {
 function FrameBlank({ it }) {
   return html`<div><p className="sentence">${L.frameCloze(it).map((x, i) => (x.gap ? html`<span key=${i} className="blank"> </span>` : x.text))}</p><p className="muted small" style=${{ marginTop: 6 }}>${it.exVi}</p></div>`;
 }
-function MCQ({ q, it, cat, locked, answered, onAnswer, onNoListen }) {
+function MCQ({ q, it, cat, locked, answered, onKnow, onAnswer, onNoListen }) {
   const [picked, setPicked] = useState(null);
   const options = useMemo(() => L.shuffle([it, ...L.distractors(it, cat.items, Math.random)], Math.random), []);
   const showVi = q.kind === "w2m";
@@ -808,7 +827,7 @@ function MCQ({ q, it, cat, locked, answered, onAnswer, onNoListen }) {
   else if (q.kind === "frame") prompt = html`<${FrameBlank} it=${it} />`;
   else prompt = html`<${Blank} it=${it} cz=${L.cloze(it)} />`;
   return html`<div className="stack" style=${{ gap: 18 }}>
-    <${Ask} q=${q} label=${{ w2m: "Chọn nghĩa đúng", m2w: it.deck === "words" ? "Chọn từ đúng" : "Chọn cụm đúng", listen: "Nghe và chọn", blank: "Điền vào chỗ trống", frame: "Chọn khung cho câu" }[q.kind]}>${prompt}</${Ask}>
+    <${Ask} q=${q} onKnow=${onKnow} label=${{ w2m: "Chọn nghĩa đúng", m2w: it.deck === "words" ? "Chọn từ đúng" : "Chọn cụm đúng", listen: "Nghe và chọn", blank: "Điền vào chỗ trống", frame: "Chọn khung cho câu" }[q.kind]}>${prompt}</${Ask}>
     <div className="options">
       ${options.map((o, i) => {
         const right = o.id === it.id, cls = answered ? (right ? " ok" : o.id === picked ? " bad" : "") : "";
@@ -821,13 +840,13 @@ function MCQ({ q, it, cat, locked, answered, onAnswer, onNoListen }) {
     ${q.kind === "listen" && !locked && html`<button className="link" onClick=${onNoListen}>Không nghe được</button>`}
   </div>`;
 }
-function Arrange({ q, it, locked, onAnswer }) {
+function Arrange({ q, it, locked, onKnow, onAnswer }) {
   const { units, pattern } = useMemo(() => L.arrangeUnits(it), []);
   const tiles = useMemo(() => { let s = units; for (let i = 0; i < 20 && s.join() === units.join(); i++) s = L.shuffle(units, Math.random); return s; }, []);
   const [picked, setPicked] = useState([]);
   let n = -1; // ô thứ mấy trong các ô phải xếp
   return html`<div className="stack" style=${{ gap: 18 }}>
-    <${Ask} q=${q} label=${L.isFrame(it) ? "Xếp từ thành khung" : "Xếp từ thành cụm"}><${Meaning} it=${it} /></${Ask}>
+    <${Ask} q=${q} onKnow=${onKnow} label=${L.isFrame(it) ? "Xếp từ thành khung" : "Xếp từ thành cụm"}><${Meaning} it=${it} /></${Ask}>
     <div className=${"slots " + STAGE_COLORS[q.stage] + (L.isFrame(it) ? " framed" : "")} aria-label="Câu trả lời">
       ${pattern.map((x, k) => { if (x) return html`<span key=${k} className="slot fixed">…</span>`; n++; const i = n, has = picked[i] !== undefined; return html`<button key=${k} className=${"slot word" + (has ? " filled" : "")} disabled=${locked || !has}
         aria-label=${has ? "Bỏ " + tiles[picked[i]] : "Ô trống"} onClick=${() => setPicked((p) => p.filter((_, j) => j !== i))}>${has ? tiles[picked[i]] : ""}</button>`; })}
@@ -839,7 +858,7 @@ function Arrange({ q, it, locked, onAnswer }) {
     <button className="link" disabled=${locked} onClick=${() => setPicked([])}>Xoá hết</button>
   </div>`;
 }
-function TypeQ({ q, it, cat, locked, onAnswer, onNoListen }) {
+function TypeQ({ q, it, cat, locked, onKnow, onAnswer, onNoListen }) {
   const listen = q.kind === "typeListen";
   const [val, setVal] = useState("");
   const [other, setOther] = useState("");
@@ -857,7 +876,7 @@ function TypeQ({ q, it, cat, locked, onAnswer, onNoListen }) {
     setCls(ok ? "ok" : "bad"); onAnswer(ok);
   };
   return html`<form className="stack" style=${{ gap: 18 }} onSubmit=${check}>
-    <${Ask} q=${q} label=${listen ? "Nghe và gõ từ" : gap ? "Gõ từ còn thiếu" : it.deck === "words" ? "Gõ tiếng Anh" : "Gõ cả cụm"}>${listen ? html`<button type="button" className="speak big" aria-label="Nghe lại" onClick=${() => speak(it.text)}><${Icon} name="speaker" size=${40} /></button>` : gap ? html`<${Meaning} it=${it} /><p className="sentence gapline">${gap.before}<span className="blank"> </span>${gap.after}</p>` : html`<${Meaning} it=${it} />`}</${Ask}>
+    <${Ask} q=${q} onKnow=${onKnow} label=${listen ? "Nghe và gõ từ" : gap ? "Gõ từ còn thiếu" : it.deck === "words" ? "Gõ tiếng Anh" : "Gõ cả cụm"}>${listen ? html`<button type="button" className="speak big" aria-label="Nghe lại" onClick=${() => speak(it.text)}><${Icon} name="speaker" size=${40} /></button>` : gap ? html`<${Meaning} it=${it} /><p className="sentence gapline">${gap.before}<span className="blank"> </span>${gap.after}</p>` : html`<${Meaning} it=${it} />`}</${Ask}>
     <input className=${"field answer " + cls} value=${val} onInput=${(e) => setVal(e.target.value)} readOnly=${locked} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck="false" aria-label="Câu trả lời" placeholder="Gõ ở đây…" autoFocus />
     <p className="hint">${gap && gap.particle ? "" : "Bắt đầu bằng \"" + target[0] + "\" · "}${words > 1 ? words + " từ" : L.normalizeAnswer(target).length + " chữ cái"}</p>
     ${other && !locked && html`<p className="notice info" role="status">"${other}" đúng nghĩa, nhưng đang hỏi ${it.deck === "words" ? "từ" : "cụm"} khác. Gõ lại nhé, không bị trừ điểm.</p>`}

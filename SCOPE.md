@@ -36,7 +36,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 ## Các Stage
 
 - **Stage 1 — Giới thiệu:** thẻ từ + nút nghe, rồi **2 câu hỏi nghĩa** (không tính điểm).
-- Nút **"Tôi đã biết từ này"** có ở mọi thẻ (Stage 1 đến 4, trước và sau khi trả lời), hỏi có ôn tiếp ở Stage 4 không: có (ôn lại sau 8 ngày; từ đang ôn thì tính là đúng hoặc giữ lịch vừa hẹn) hoặc không (học xong). Cả hai đều bỏ từ khỏi các set đang học. Mức Biết sơ, Biết nghĩa chọn trong Kho từ.
+- Nút **"Tôi đã biết từ này"** ở góc trên bên phải mọi thẻ (Stage 1 đến 4, trước và sau khi trả lời), hỏi có ôn tiếp ở Stage 4 không: có (ôn lại sau 8 ngày; từ đang ôn thì tính là đúng hoặc giữ lịch vừa hẹn) hoặc không (học xong). Cả hai đều bỏ từ khỏi các set đang học. Mức Biết sơ, Biết nghĩa chọn trong Kho từ.
 - Stage 2 và 3: **mỗi dạng câu đủ 2 điểm** (đúng +1, sai −1, từ 0 đến 2) thì qua Stage. Mục hay máy không hỏi được dạng nào thì bỏ dạng đó. Gõ đúng từ / cụm khác cùng nghĩa thì cho gõ lại, không trừ điểm.
 - **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ, nghe → chọn từ; cụm từ thêm điền cụm vào câu (từ vựng không có câu điền ở Stage nào). Khung có "…": cụm → nghĩa, nghĩa → cụm, chọn khung cho câu ví dụ.
 - **Stage 3 — Viết lại:**
@@ -70,12 +70,14 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 - Mỗi set trộn đều ba loại; phần ôn tối đa khoảng 40% để ôn xong ở các set đầu.
 - Còn mục mới thì mỗi set giới thiệu từ 2 mục mới trở lên; luyện rải trên nhiều mục. Phần cuối ngày còn ít (dưới khoảng 30% set) thì gộp vào set trước, không để set chỉ một hai câu.
 - Mỗi set chỉ giới thiệu một phrasal verb mới cho mỗi động từ.
-- Cùng một từ không hỏi 2 lần liền nhau (cách ít nhất 3 câu); trả lời sai thì hỏi lại sau 3–5 câu.
+- Enter hoặc Space: qua thẻ tiếp theo (ở thẻ giới thiệu và sau khi trả lời).
+- Thứ tự thẻ ngẫu nhiên, không xoay vòng: mục mới giới thiệu rải dần, ưu tiên đổi dạng câu và không lặp lại cặp từ đã đi liền nhau.
+- Cùng một từ không hỏi 2 lần liền nhau (cách ít nhất 3 câu, câu đầu sau thẻ giới thiệu 2 câu); trả lời sai thì hỏi lại sau 3–5 câu.
+- Cuối set chỉ còn một từ thì chen câu luyện thêm, không tính điểm, của từ khác đã gặp trong set (tối đa 8 câu mỗi set).
 
 ## Cài đặt
 
-- **Từ vựng** hoặc **Cụm từ**.
-- **Band** đang học, **số từ mới mỗi ngày** và **số câu mỗi set**.
+- **Band đã học**, **số mục mới mỗi ngày** và **số câu mỗi set**. Chọn từ vựng / cụm từ và band đang học ở màn Học.
 - Hiện kèm ước lượng **thời gian học mỗi ngày** và **số ngày để xong một band**.
 
 ## Trang tiến độ

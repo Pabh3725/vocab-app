@@ -379,11 +379,12 @@ export function stageKinds(it, stage, { canListen }) {
   if (isWord(it)) return ["typeMeaning", ...(canListen ? ["typeListen"] : [])];
   return [...(gapSpots(it).length ? ["typeGap"] : []), phraseGroup(it) !== "A" && arrangeUnits(it) ? "arrange" : "typeMeaning"];
 }
-export function pickKind(it, pr, opts, rnd, avoid) {
+// avoid: dạng vừa hỏi mục này; prevKind: dạng của câu ngay trước (tránh nếu còn dạng khác).
+export function pickKind(it, pr, opts, rnd, avoid, prevKind) {
   let kinds = stageKinds(it, Math.min(pr.s, 3), opts); // Stage 4 hỏi như Stage 3
   const pts = pr.s < 4 && kindPoints(pr, kinds), lack = pts ? kinds.filter((k) => pts[k] < KIND_POINTS) : [];
   if (lack.length) kinds = lack;
-  if (kinds.length > 1 && avoid) kinds = kinds.filter((k) => k !== avoid);
+  for (const x of [avoid, prevKind]) if (x && kinds.length > 1) kinds = kinds.filter((k) => k !== x);
   return kinds[Math.floor(rnd() * kinds.length)];
 }
 
@@ -447,9 +448,22 @@ export function mix(lists) {
   return out;
 }
 
+// Xáo nhẹ: mục vẫn quanh chỗ cũ (mục lâu chưa hỏi ở phía trước) nhưng không còn thứ tự cố định.
+const jitter = (list, rnd) => list.map((x, i) => [i + rnd() * Math.max(3, list.length * 0.6), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
+// Mục mới giới thiệu rải dần; mỗi mục: thẻ, hỏi nghĩa, hỏi từ, rồi luyện thêm, khoảng cách tăng dần.
+const NEW_AT = [0, 3, 7, 12, 17, 22, 27, 32, 37], NEW_STEP = 2;
+function spaceNew(ids, extra) {
+  const out = [];
+  ids.forEach((id, i) => {
+    const mine = [{ id, type: "intro" }, { id, type: "stage1", mode: "w2m" }, { id, type: "stage1", mode: "m2w" }, ...extra.filter((x) => x === id).map(() => ({ id, type: "practice" }))];
+    mine.forEach((t, k) => out.push([i * NEW_STEP + NEW_AT[k], t]));
+  });
+  return out.sort((a, b) => a[0] - b[0]).map((x) => x[1]);
+}
+
 // Một set gồm tối đa `size` thẻ / câu (chưa kể câu hỏi lại): ôn, luyện và mục mới trộn đều.
 // Ôn được khoảng 40% để các set đầu đã ôn xong phần lớn; phần dư chuyển cho nhóm còn việc.
-export function buildSet(plan, size) {
+export function buildSet(plan, size, rnd = () => 0) {
   const all = setCount(plan.questions, size) === 1;
   if (all) size = plan.questions;
   // Mỗi set chỉ một phrasal verb mới cho mỗi động từ, để khỏi lẫn (get up / get off).
@@ -460,7 +474,7 @@ export function buildSet(plan, size) {
   let nRev = all ? plan.due.length : Math.max(0, Math.min(plan.due.length, Math.round(size * SET.reviewShare), size - keep));
   const rounds = (ids, cap, room) => {
     const out = [];
-    for (let k = 0; k < cap && out.length < room; k++) { const was = out.length; for (const id of ids) if (out.length < room && k < plan.need[id]) out.push(id); if (out.length === was) break; }
+    for (let k = 0; k < cap && out.length < room; k++) { const was = out.length; for (const id of ids) if (out.length < room && k < plan.need[id]) out.push(id); out.push(...jitter(out.splice(was), rnd)); if (out.length === was) break; }
     return out;
   };
   const room = () => Math.max(0, size - nNew * 3 - nRev);
@@ -472,39 +486,51 @@ export function buildSet(plan, size) {
   const fresh = newIds.slice(0, nNew);
   // Còn chỗ thì luyện tiếp chính các mục vừa giới thiệu.
   const extra = []; let left = room() - prac.length;
-  for (let k = 0; k < SET.perItemMax && left > 0; k++) for (const id of fresh) if (left > 0) { extra.push({ id, type: "practice" }); left--; }
+  for (let k = 0; k < SET.perItemMax && left > 0; k++) for (const id of fresh) if (left > 0) { extra.push(id); left--; }
   return mix([
-    plan.due.slice(0, nRev).map((id) => ({ id, type: "review" })),
+    jitter(plan.due.slice(0, nRev), rnd).map((id) => ({ id, type: "review" })),
     prac.map((id) => ({ id, type: "practice" })),
-    [...fresh.map((id) => ({ id, type: "intro" })), ...["w2m", "m2w"].flatMap((mode) => fresh.map((id) => ({ id, type: "stage1", mode }))), ...extra],
+    spaceNew(fresh, extra),
   ]);
 }
 
 // Học xong set mà trong ngày chỉ còn vài câu (do trả lời sai) thì học nốt luôn.
 export const TAILS = 3;
-export const tailSet = (plan, size) => (plan.questions <= size * SET.tail ? buildSet(plan, size) : []);
+export const tailSet = (plan, size, rnd) => (plan.questions <= size * SET.tail ? buildSet(plan, size, rnd) : []);
 
 // Luyện riêng một danh sách: không đổi điểm và lịch ôn.
 export const FREE = { items: 20 };
 export function buildFreeSession(ids, rnd) {
   return shuffle(ids, rnd).slice(0, FREE.items).map((id) => ({ id, type: "free" }));
 }
-export function pickFreeKind(it, opts, rnd) {
-  const kinds = [...stageKinds(it, 2, opts), ...stageKinds(it, 3, opts)];
+export function pickFreeKind(it, opts, rnd, prevKind) {
+  const all = [...stageKinds(it, 2, opts), ...stageKinds(it, 3, opts)], other = all.filter((k) => k !== prevKind), kinds = other.length ? other : all;
   return kinds[Math.floor(rnd() * kinds.length)];
 }
 
-// Chọn câu kế: hỏi lại đến lượt trước, rồi theo thứ tự; cùng một mục cách ít nhất MIN_GAP câu khi còn mục khác.
+// Chọn câu kế: hỏi lại đến lượt trước; còn lại chọn ngẫu nhiên trong vài câu đầu hàng để không đoán được từ kế tiếp,
+// ưu tiên khác kiểu với câu trước và không lặp lại cặp từ đã đi liền nhau. Cùng một mục cách ít nhất MIN_GAP câu
+// (câu đầu sau thẻ giới thiệu: 2) khi còn mục khác.
+// Mục còn nhiều câu được ưu tiên, để cuối set không còn toàn một mục.
 // lastAsked[id] = vị trí lần hỏi gần nhất; notBefore = vị trí sớm nhất của câu hỏi lại.
-export function nextTaskIndex(tasks, pos, lastAsked) {
+const PICK = { window: 5, order: 0.15, style: 0.6, pair: 1.2, left: 0.15 };
+export function nextTaskIndex(tasks, pos, lastAsked, { rnd = () => 0, prev = null, pairs = new Set(), styleOf = null } = {}) {
+  const gap = (t) => (t.type === "stage1" && t.mode === "w2m" && !t.retry ? MIN_GAP - 1 : MIN_GAP);
   const ready = (t) => (t.notBefore === undefined || t.notBefore <= pos)
-    && (lastAsked[t.id] === undefined || pos - lastAsked[t.id] > MIN_GAP);
-  const first = {};
-  tasks.forEach((t, i) => { if (first[t.id] === undefined) first[t.id] = i; });
+    && (lastAsked[t.id] === undefined || pos - lastAsked[t.id] > gap(t));
+  const first = {}, left = {};
+  tasks.forEach((t, i) => { if (first[t.id] === undefined) first[t.id] = i; left[t.id] = (left[t.id] || 0) + 1; });
   const ok = (t, i) => ready(t) && first[t.id] === i; // giữ thứ tự trong cùng một mục
-  let i = tasks.findIndex((t, k) => t.notBefore !== undefined && ok(t, k));
-  if (i < 0) i = tasks.findIndex(ok);
-  if (i >= 0) return i;
+  const retry = tasks.findIndex((t, k) => t.notBefore !== undefined && ok(t, k));
+  if (retry >= 0) return retry;
+  let pick = -1, low = Infinity, n = 0;
+  for (let i = 0; i < tasks.length && n < PICK.window; i++) {
+    if (!ok(tasks[i], i)) continue;
+    const t = tasks[i], cost = rnd() + n * PICK.order - left[t.id] * PICK.left + (prev && styleOf && styleOf(t) === styleOf(prev) ? PICK.style : 0) + (prev && pairs.has(prev.id + ">" + t.id) ? PICK.pair : 0);
+    if (cost < low) { low = cost; pick = i; }
+    n++;
+  }
+  if (pick >= 0) return pick;
   let best = -1, age = -Infinity; // không đủ mục để giãn: lấy mục lâu chưa hỏi nhất
   tasks.forEach((t, k) => {
     if (first[t.id] !== k) return;
@@ -512,6 +538,15 @@ export function nextTaskIndex(tasks, pos, lastAsked) {
     if (a > age) { age = a; best = k; }
   });
   return best;
+}
+// Câu sắp hỏi quá sát lần trước của chính mục đó (cuối set chỉ còn một mục): chọn mục khác đã gặp trong set
+// để chen một câu luyện thêm, không tính điểm. null nếu không cần hoặc không có mục nào.
+export const FILLS = 8; // tối đa mỗi set
+export function fillerId(task, ids, pos, lastAsked, rnd) {
+  const near = (id) => lastAsked[id] !== undefined && pos - lastAsked[id] <= 2;
+  if (!near(task.id)) return null;
+  const list = ids.filter((id) => id !== task.id && !near(id));
+  return list.length ? list[Math.floor(rnd() * list.length)] : null;
 }
 // Trả lời sai: hỏi lại sau 4 câu, đứng trước các câu khác của cùng mục.
 export function addRetry(tasks, task, pos) {

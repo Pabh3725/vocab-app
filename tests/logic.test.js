@@ -356,3 +356,25 @@ test("mỗi loại + band là một lộ trình: set chỉ gồm mục của l�
   assert.deepEqual(o, [{ deck: "words", band: "5.0", active: 5, due: 0 }, { deck: "phrases", band: "3.0-3.5", active: 5, due: 0 }, { deck: "phrases", band: "4.0-4.5", active: 0, due: 3 }]);
   assert.deepEqual(L.carry({ s: 1, x: 1, nd: T }, { s: 2, p: 0 }, T), { s: 2, p: 0, x: 1, nd: T }); assert.deepEqual(L.carry({ s: 1, nd: "2026-11-24" }, { s: 2, p: 0 }, T), { s: 2, p: 0 }); assert.deepEqual(L.carry(undefined, L.startItem(), T), { s: 1, p: 0 });
 });
+
+test("trộn thẻ: không xoay vòng, thẻ mới rải ra, ít lặp cặp, cuối set không hỏi liền một mục", () => {
+  const styleOf = (t) => t.type; let repeat = 0, n = 0;
+  for (let run = 0; run < 40; run++) {
+    const tasks0 = L.buildSet(planOf({}, state0()), 20, rnd), sizes = {};
+    for (const t of tasks0) sizes[t.type] = (sizes[t.type] || 0) + 1;
+    assert.deepEqual(sizes, { intro: 5, stage1: 10, practice: 5 });
+    let tasks = tasks0, pos = 0, prev = null, streak = 0; const last = {}, pairs = new Set(), step = {};
+    while (tasks.length) {
+      const i = L.nextTaskIndex(tasks, pos, last, { rnd, prev, pairs, styleOf }), t = tasks[i]; tasks = tasks.filter((_, k) => k !== i);
+      streak = t.type === "intro" ? streak + 1 : 0; assert.ok(streak <= 4, "thẻ mới liền nhau " + streak);
+      const at = t.type === "intro" ? 0 : t.mode === "w2m" ? 1 : t.mode === "m2w" ? 2 : 3; assert.ok(at >= (step[t.id] || 0), "đúng thứ tự trong một mục"); step[t.id] = at;
+      if (prev) { n++; assert.notEqual(prev.id, t.id); if (pairs.has(prev.id + ">" + t.id)) repeat++; pairs.add(prev.id + ">" + t.id); }
+      last[t.id] = pos++; prev = t;
+    }
+  }
+  assert.ok(repeat / n < 0.4, "cặp lặp " + repeat / n);
+  const orders = new Set(Array.from({ length: 10 }, () => L.buildSet(planOf(mixed(), state0()), 30, rnd).map((t) => t.id).join())); assert.ok(orders.size >= 9, "mỗi lần một thứ tự");
+  const t = { id: "a", type: "practice" };
+  assert.equal(L.fillerId(t, ["a", "b", "c"], 10, { a: 9, b: 8, c: 5 }, rnd), "c"); assert.equal(L.fillerId(t, ["a", "b"], 10, { a: 6, b: 2 }, rnd), null); assert.equal(L.fillerId(t, ["a"], 10, { a: 9 }, rnd), null);
+  for (let i = 0; i < 40; i++) assert.notEqual(L.pickKind(word, { s: 2, p: 0 }, OPTS, rnd, "w2m", "m2w"), "m2w");
+});
