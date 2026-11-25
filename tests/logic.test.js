@@ -12,7 +12,7 @@ let seed = 7; const rnd = () => ((seed = (seed * 1103515245 + 12345) % 214748364
 
 test("chỉ lấy mục đã duyệt", () => {
   assert.equal(items.filter((x) => x.deck === "words").length, 5177);
-  assert.equal(items.filter((x) => x.deck === "phrases").length, 5261);
+  assert.equal(items.filter((x) => x.deck === "phrases").length, 5246);
   assert.deepEqual(L.normalizeItems([{ id: "x", approved: false }], []), []);
 });
 test("addDays qua tháng, năm", () => {
@@ -56,7 +56,7 @@ test("tiến độ cũ ở Stage 2–3 giữ Stage, điểm chia vào các dạn
 const phrases = items.filter((x) => x.deck === "phrases"), P = (t) => phrases.find((x) => x.text === t);
 test("cụm từ: chia nhóm và dạng câu", () => {
   const n = { A: 0, B: 0, C: 0 }; for (const x of phrases) n[L.phraseGroup(x)]++;
-  assert.deepEqual(n, { A: 3430, B: 1150, C: 681 });
+  assert.deepEqual(n, { A: 3425, B: 1149, C: 672 });
   for (const x of phrases) for (const opts of [OPTS, MUTE]) {
     const k2 = L.stageKinds(x, 2, opts), k3 = L.stageKinds(x, 3, opts), g = L.phraseGroup(x);
     assert.ok(k2.length >= 2 && k3.length >= 1 && new Set([...k2, ...k3]).size === k2.length + k3.length, x.text);
@@ -64,7 +64,7 @@ test("cụm từ: chia nhóm và dạng câu", () => {
     if (g === "A") assert.ok(k3.includes("typeMeaning") && !k3.includes("arrange")); if (g === "B") assert.deepEqual(k3, ["typeGap", "arrange"], x.text);
     for (const st of [0, 6]) assert.ok(k3.includes(L.pickKind(x, { s: 4, st }, opts, rnd)));
   }
-  assert.ok(phrases.filter((x) => L.isFrame(x) && L.frameCloze(x)).length >= 670);
+  assert.ok(phrases.filter((x) => L.isFrame(x) && L.frameCloze(x)).length >= 660);
 });
 test("cụm từ: mỗi dạng 2 điểm, qua hết tới Stage 4", () => {
   for (const x of [phrase, phrases.find((y) => L.phraseGroup(y) === "B"), phrases.find((y) => L.isFrame(y) && L.frameCloze(y) && L.arrangeUnits(y))]) {
@@ -278,5 +278,8 @@ test("cụm đã gộp: ẩn khỏi danh mục, tiến độ chuyển sang cụm
   assert.deepEqual(mergeProgress({ p1031: { s: 4, p: 0, iv: 14 }, p0001: { s: 1, p: 0 } }), { p0084: { s: 4, p: 0, iv: 14 }, p0001: { s: 1, p: 0 } });
   assert.deepEqual(mergeProgress({ p1031: { s: 2, p: 1 }, p0084: { s: 3, p: 0 } }), { p0084: { s: 3, p: 0 } });
   assert.deepEqual(mergeProgress({ p1031: { s: 5, p: 0 }, p0084: { s: 3, p: 0 } }), { p0084: { s: 5, p: 0 } });
+  // Cụm trùng với từ vựng: tiến độ sang từ, học tiếp được dù dạng câu khác nhau.
+  const w = mergeProgress({ p1481: { s: 3, p: 2, k: { typeGap: 2 } } }); assert.deepEqual(Object.keys(w), ["w1429"]);
+  assert.equal(L.needOf(byId.w1429, w.w1429, OPTS), 4); assert.ok(["typeMeaning", "typeListen"].includes(L.pickKind(byId.w1429, w.w1429, OPTS, rnd)));
   const same = { p0084: { s: 1, p: 0 } }; assert.equal(mergeProgress(same), same);
 });

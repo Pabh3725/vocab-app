@@ -2961,7 +2961,7 @@ w2959,in spite of,/ɪn ˈspaɪt əv/,preposition,mặc dù,"In spite of the rain
 w2960,on account of,/ɒn əˈkaʊnt əv/,preposition,"vì, bởi vì",The flight was delayed on account of bad weather.,Chuyến bay bị hoãn vì thời tiết xấu.,6.0-6.5,6.0,6.5,linking,true
 w2961,provided that,/prəˈvaɪdɪd ðæt/,conjunction,"miễn là, với điều kiện",You can borrow my bike provided that you return it today.,Bạn có thể mượn xe miễn là trả trong hôm nay.,6.0-6.5,6.0,6.5,linking,true
 w2962,as long as,/əz ˈlɒŋ əz/,conjunction,miễn là,You will improve as long as you practise every day.,Bạn sẽ tiến bộ miễn là luyện tập mỗi ngày.,5.0,5.0,5.0,linking,true
-w2963,in the long run,/ɪn ðə ˈlɒŋ rʌn/,phrase,về lâu dài,Saving money now will help you in the long run.,Tiết kiệm tiền bây giờ sẽ giúp bạn về lâu dài.,6.0-6.5,6.0,6.5,linking,true
+w2963,in the long run,/ɪn ðə ˈlɒŋ rʌn/,phrase,về lâu dài,Saving money now will help you in the long run.,Tiết kiệm tiền bây giờ sẽ giúp bạn về lâu dài.,5.0,5.0,5.0,linking,true
 w2964,by and large,/ˌbaɪ ənd ˈlɑːdʒ/,phrase,nhìn chung,"By and large, the trip was a success.","Nhìn chung, chuyến đi đã thành công.",6.0-6.5,6.0,6.5,linking,true
 w2965,to a large extent,/tə ə ˈlɑːdʒ ɪkˈstent/,phrase,"ở mức độ lớn, phần lớn",I agree with this opinion to a large extent.,Tôi đồng ý phần lớn với ý kiến này.,6.0-6.5,6.0,6.5,linking,true
 w2966,to some extent,/tə ˈsʌm ɪkˈstent/,phrase,ở một mức độ nào đó,"To some extent, technology makes us lazy.","Ở một mức độ nào đó, công nghệ khiến ta lười biếng.",6.0-6.5,6.0,6.5,linking,true
@@ -3190,7 +3190,7 @@ w3188,cognitive development,/ˌkɒɡnətɪv dɪˈveləpmənt/,noun,sự phát tr
 w3189,emotional intelligence,/ɪˌməʊʃənl ɪnˈtelɪdʒəns/,noun,trí tuệ cảm xúc,Leaders need high emotional intelligence.,Người lãnh đạo cần trí tuệ cảm xúc cao.,7.0+,7.0,7.0,education,true
 w3190,soft skills,/ˈsɒft skɪlz/,noun,kỹ năng mềm,Employers value soft skills such as teamwork.,Nhà tuyển dụng coi trọng kỹ năng mềm như làm việc nhóm.,6.0-6.5,6.0,6.5,education,true
 w3191,hard skills,/ˈhɑːd skɪlz/,noun,kỹ năng cứng (chuyên môn),Coding and accounting are hard skills.,Lập trình và kế toán là kỹ năng cứng.,7.0+,7.0,7.0,education,true
-w3192,learning curve,/ˈlɜːnɪŋ kɜːv/,noun,"quá trình làm quen, học hỏi",The new software has a steep learning curve.,Phần mềm mới cần nhiều thời gian làm quen.,7.0+,7.0,7.0,education,true
+w3192,learning curve,/ˈlɜːnɪŋ kɜːv/,noun,"quá trình làm quen, học hỏi",The new software has a steep learning curve.,Phần mềm mới cần nhiều thời gian làm quen.,6.0-6.5,6.0,6.5,education,true
 w3193,academic rigour,/ˌækədemɪk ˈrɪɡə(r)/,noun,sự chặt chẽ học thuật,The programme is known for its academic rigour.,Chương trình nổi tiếng với sự chặt chẽ học thuật.,7.0+,7.0,7.0,education,true
 w3194,critical reasoning,/ˌkrɪtɪkl ˈriːzənɪŋ/,noun,lập luận phản biện,The test measures critical reasoning.,Bài thi đánh giá khả năng lập luận phản biện.,7.0+,7.0,7.0,education,true
 w3195,problem-solving skills,/ˈprɒbləm ˌsɒlvɪŋ skɪlz/,noun,kỹ năng giải quyết vấn đề,Group projects develop problem-solving skills.,Dự án nhóm phát triển kỹ năng giải quyết vấn đề.,5.0,5.0,5.0,education,true

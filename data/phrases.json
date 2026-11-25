@@ -8457,7 +8457,7 @@
   "band_min": 5.0,
   "band_max": 5.0,
   "topic": "opinion",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p0565",
@@ -17187,7 +17187,7 @@
   "band_min": 5.0,
   "band_max": 5.0,
   "topic": "functional expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1147",
@@ -18417,7 +18417,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "idioms",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1229",
@@ -22107,7 +22107,7 @@
   "band_min": 3.0,
   "band_max": 3.5,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1475",
@@ -22122,7 +22122,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1476",
@@ -22212,7 +22212,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1482",
@@ -22272,7 +22272,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1486",
@@ -22347,7 +22347,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "sentence frames",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1491",
@@ -23067,7 +23067,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "idioms",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1539",
@@ -26127,7 +26127,7 @@
   "band_min": 4.0,
   "band_max": 4.5,
   "topic": "functional expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1743",
@@ -26307,7 +26307,7 @@
   "band_min": 5.0,
   "band_max": 5.0,
   "topic": "functional expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1755",
@@ -26322,7 +26322,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "functional expressions",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p1756",
@@ -30702,7 +30702,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2048",
@@ -32307,7 +32307,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "collocation",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2155",
@@ -43872,7 +43872,7 @@
   "band_min": 6.0,
   "band_max": 6.5,
   "topic": "idioms",
-  "approved": true
+  "approved": false
  },
  {
   "id": "p2926",
