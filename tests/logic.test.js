@@ -69,7 +69,8 @@ test("cụm từ: chia nhóm và dạng câu", () => {
     assert.ok(k2.length >= 2 && k3.length >= 1 && new Set([...k2, ...k3]).size === k2.length + k3.length, x.text);
     if (g === "C") assert.ok(!k2.includes("listen") && !k2.includes("blank")); else assert.ok(!k2.includes("frame"));
     if (g === "A") assert.ok(k3.includes("typeMeaning") && !k3.includes("arrange")); if (g === "B") assert.deepEqual(k3.filter((k) => k !== "blank"), ["typeGap", "arrange"], x.text);
-    for (const st of [0, 6]) { const k = L.pickKind(x, { s: 4, st }, opts, rnd); assert.ok(k3.includes(k) && k !== "blank"); }
+    for (const st of [0, 6]) { const k = L.pickKind(x, { s: 4, st }, opts, rnd); assert.ok((k3.includes(k) || k === "typeBlank") && k !== "blank"); }
+    assert.equal(L.stageKinds(x, 4, opts).includes("typeBlank"), !!L.cloze(x), x.text);
   }
   assert.ok(phrases.filter((x) => L.isFrame(x) && L.frameCloze(x)).length >= 190);
 });
@@ -86,7 +87,12 @@ test("gõ từ còn thiếu: ghép lại đúng cụm; phrasal verb che tiểu t
     const g = L.pickGap(x, rnd); assert.equal(g.before + g.answer + g.after, x.text.split(/\s+/).join(" ")); assert.ok(/\p{L}/u.test(g.answer), x.text);
     assert.ok(L.isCorrectGap(x, g.answer.toUpperCase(), g)); assert.ok(L.isCorrectGap(x, x.text, g)); assert.ok(!L.isCorrectGap(x, "zzz", g)); } }
   const g = L.pickGap(P("get up"), rnd); assert.equal(g.answer, "up"); assert.ok(g.particle);
-  assert.equal(L.pickGap(P("build trust"), () => 0.9).answer, "trust");
+  // Collocation che từ đi kèm đứng trước, không che từ chính.
+  assert.equal(L.pickGap(P("build trust"), () => 0.9).answer, "build"); assert.equal(L.pickGap(P("heavy traffic"), () => 0.9).answer, "heavy");
+  // Gõ cụm vào câu ở Stage 4: đúng dạng trong câu hoặc dạng gốc; phrasal verb bị tách gõ hai phần.
+  const gm = P("get married"), cg = L.cloze(gm); assert.equal(L.blankAnswer(cg), "got married");
+  assert.ok(L.isCorrectBlank(gm, "Got married", cg) && L.isCorrectBlank(gm, "get married", cg) && !L.isCorrectBlank(gm, "got", cg));
+  const pa = P("put away"), cp = L.cloze(pa); assert.ok(L.isCorrectBlank(pa, "put away", cp) && !L.isCorrectBlank(pa, "away", cp));
 });
 test("xếp từ: đủ ô, ghép lại đúng, khung giữ chỗ …", () => {
   for (const x of phrases) { const a = L.arrangeUnits(x); if (!a) continue;

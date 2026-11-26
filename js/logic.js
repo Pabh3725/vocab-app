@@ -296,6 +296,8 @@ export function gapSpots(it) {
   if (spots.length < 2) return isFrame(it) ? spots.map((x) => x.i) : [];
   if (it.pos === "phrasal verb") { const p = spots.filter((x) => x.i > 0 && PARTICLES.has(x.w)); if (p.length) return p.slice(0, 2).map((x) => x.i); }
   const key = spots.filter((x) => !SMALL.has(x.w) && x.w.length > 2);
+  // Collocation: che từ đi kèm đứng trước (make / raise / heavy...), từ chính thì nghĩa tiếng Việt đã lộ.
+  if (it.pos === "collocation" && key.length > 1) return [key[0].i];
   return (key.length ? key : spots).map((x) => x.i);
 }
 export function pickGap(it, rnd) {
@@ -342,6 +344,9 @@ function sameText(it, value, target) {
 export const isCorrectTyped = (it, value) => sameText(it, value, it.text);
 // Gõ từ còn thiếu: chỉ từ đó, hoặc gõ lại cả cụm.
 export const isCorrectGap = (it, value, gap) => normalizeAnswer(value) === normalizeAnswer(gap.answer) || sameText(it, value, it.text);
+// Gõ cụm vào câu ví dụ: đúng dạng trong câu (took a photo; put … away) hoặc dạng gốc của cụm.
+export const blankAnswer = (cz) => cz.answer + (cz.answer2 ? " " + cz.answer2 : "");
+export const isCorrectBlank = (it, value, cz) => normalizeAnswer(value) === normalizeAnswer(blankAnswer(cz)) || sameText(it, value, it.text);
 
 // Từ khác có cùng nghĩa tiếng Việt mà người học gõ đúng (vd. for example / for instance); null nếu không.
 export function sameMeaning(it, value, pool) {
@@ -390,7 +395,7 @@ export function stageKinds(it, stage, { canListen }) {
     : ["w2m", "m2w", ...(isWord(it) && canListen ? ["listen"] : [])];
   if (isWord(it)) return ["typeMeaning", ...(canListen ? ["typeListen"] : [])];
   return [...(gapSpots(it).length ? ["typeGap"] : []), phraseGroup(it) !== "A" && arrangeUnits(it) ? "arrange" : "typeMeaning",
-    ...(stage === 3 && cloze(it) ? ["blank"] : [])]; // điền câu chỉ ở Stage 3; Stage 4 không trắc nghiệm
+    ...(cloze(it) ? [stage === 3 ? "blank" : "typeBlank"] : [])]; // điền câu: trắc nghiệm ở Stage 3, tự gõ ở Stage 4
 }
 // avoid: dạng vừa hỏi mục này; prevKind: dạng của câu ngay trước (tránh nếu còn dạng khác).
 export function pickKind(it, pr, opts, rnd, avoid, prevKind) {
