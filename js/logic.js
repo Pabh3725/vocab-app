@@ -1,7 +1,12 @@
 // Luật học: hàm thuần, không đọc đồng hồ, không đụng trình duyệt.
 import * as F from "./fsrs.js";
 
-export const BANDS = ["3.0-3.5", "4.0-4.5", "5.0", "6.0-6.5", "7.0+", "7.5", "8.0+"];
+// Band theo loại nội dung. Từ vựng đổi sang bộ band mới ngày 26/11/2026, cụm từ giữ bộ cũ.
+const OLD_BANDS = ["3.0-3.5", "4.0-4.5", "5.0", "6.0-6.5", "7.0+", "7.5", "8.0+"];
+export const BANDS = { words: ["4.0-5.0", "5.0-6.0", "6.0-6.5", "6.5-7.0", "7.0-7.5", "7.5-8.0", "8.0+"], phrases: OLD_BANDS };
+// Tên band từ vựng cũ đổi sang band mới nhận phần lớn số từ của nó; band 3.0-3.5 đã xoá.
+const WORD_RENAME = { "3.0-3.5": null, "4.0-4.5": "4.0-5.0", "5.0": "5.0-6.0", "7.0+": "6.5-7.0", "7.5": "7.0-7.5" };
+export const renameBand = (deck, b) => (deck === "words" && Object.hasOwn(WORD_RENAME, b) ? WORD_RENAME[b] : b);
 const OLD_INTERVALS = [1, 3, 6, 10, 15, 25, 40]; // mốc cố định của Stage 4 trước khi dùng FSRS
 const OLD_POINTS = 5; // luật cũ: tổng điểm để qua Stage 2, 3 (bản cũ đọc p < 5)
 export const KIND_POINTS = 2; // điểm mỗi dạng câu ở Stage 2, 3
@@ -108,10 +113,14 @@ export function setLevel(level, today) {
   return { s: level, p: 0 };
 }
 // Các band đã đánh dấu học xong, theo thứ tự. Bản cũ chỉ lưu một mốc "đã học đến band".
-export function knownBands(known) {
-  if (Array.isArray(known)) return BANDS.filter((b) => known.includes(b));
-  const i = BANDS.indexOf(known);
-  return i < 0 ? [] : BANDS.slice(0, i + 1);
+export function knownBands(known, deck) {
+  const list = BANDS[deck];
+  if (!Array.isArray(known)) {
+    const from = list.includes(known) ? list : OLD_BANDS, i = from.indexOf(known);
+    known = i < 0 ? [] : from.slice(0, i + 1);
+  }
+  const names = known.map((b) => renameBand(deck, b));
+  return list.filter((b) => names.includes(b));
 }
 // Tiến độ thực dùng: band đã đánh dấu coi là học xong, trừ mục người học tự chọn mức (x).
 // Không sửa tiến độ gốc, nên bỏ đánh dấu là trở lại như cũ.
@@ -145,7 +154,7 @@ export function spreadReview(progress, ids, today) {
 // bands: mọi band của loại nội dung [{ band, ids }]; targets: tên các band được chọn.
 export function markBands(state, { deck, bands, targets, action, today }) {
   const ids = bands.filter((b) => targets.includes(b.band)).flatMap((b) => b.ids), { settings } = state;
-  const old = knownBands(settings.known[deck]), known = BANDS.filter((b) => (action === "done" && targets.includes(b)) || (old.includes(b) && !targets.includes(b)));
+  const old = knownBands(settings.known[deck], deck), known = BANDS[deck].filter((b) => (action === "done" && targets.includes(b)) || (old.includes(b) && !targets.includes(b)));
   let progress = state.progress, spread = null;
   if (action === "done") progress = clearOverrides(progress, ids);
   else if (action === "review") { spread = spreadReview(progress, ids, today); progress = spread.progress; }
@@ -446,7 +455,7 @@ export function otherPaths({ progress, byId, today, deck, bands }) {
     else if (p.s === 4 && p.due <= today && it.deck !== deck) at(it.deck, bands[it.deck]).due++;
   }
   delete m[deck + "|" + bands[deck]];
-  return Object.values(m).sort((a, b) => (a.deck === b.deck ? BANDS.indexOf(a.band) - BANDS.indexOf(b.band) : a.deck === deck ? -1 : 1));
+  return Object.values(m).sort((a, b) => (a.deck === b.deck ? BANDS[a.deck].indexOf(a.band) - BANDS[b.deck].indexOf(b.band) : a.deck === deck ? -1 : 1));
 }
 
 // Trộn nhiều danh sách cho đều, giữ thứ tự trong từng danh sách.
