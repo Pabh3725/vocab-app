@@ -42,7 +42,7 @@ function Icon({ name, size = 22, fill = "none", label }) {
 const canListen = "speechSynthesis" in window;
 let listenOff = false; // người học bấm "Không nghe được": bỏ dạng nghe tới khi tải lại trang
 const listenOpts = () => ({ canListen: canListen && !listenOff });
-const KIND_NAMES = { w2m: "Từ → nghĩa", m2w: "Nghĩa → từ", listen: "Nghe → chọn từ", blank: "Điền câu", typeMeaning: "Nghĩa → gõ từ", typeListen: "Nghe → gõ từ", frame: "Chọn khung", typeGap: "Gõ từ còn thiếu", arrange: "Xếp từ" };
+const KIND_NAMES = { w2m: "Từ → nghĩa", m2w: "Nghĩa → từ", listen: "Nghe → chọn từ", blank: "Điền câu", typeBlank: "Gõ cụm vào câu", typeMeaning: "Nghĩa → gõ từ", typeListen: "Nghe → gõ từ", frame: "Chọn khung", typeGap: "Gõ từ còn thiếu", arrange: "Xếp từ" };
 function speak(text) {
   try {
     window.speechSynthesis.cancel();
@@ -731,7 +731,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
   let body;
   if (q.kind === "intro") body = html`<${Intro} it=${q.it} shown=${shown} onShow=${() => setShown(true)} onNext=${startNew} onKnow=${qp.onKnow} />`;
   else if (q.kind === "arrange") body = html`<${Arrange} ...${qp} />`;
-  else if (q.kind === "typeMeaning" || q.kind === "typeGap" || q.kind === "typeListen") body = html`<${TypeQ} ...${qp} />`;
+  else if (q.kind === "typeMeaning" || q.kind === "typeGap" || q.kind === "typeBlank" || q.kind === "typeListen") body = html`<${TypeQ} ...${qp} />`;
   else body = html`<${MCQ} ...${qp} />`;
 
   return html`<div className="screen session" onClick=${unfocus}>
@@ -862,19 +862,20 @@ function TypeQ({ q, it, cat, locked, onKnow, onAnswer, onNoListen }) {
   const [other, setOther] = useState("");
   const [cls, setCls] = useState("");
   const gap = useMemo(() => (q.kind === "typeGap" ? L.pickGap(it, Math.random) : null), []);
-  const target = gap ? gap.answer : it.text, words = L.normalizeAnswer(target).split(" ").length;
+  const cz = q.kind === "typeBlank" ? L.cloze(it) : null;
+  const target = gap ? gap.answer : cz ? L.blankAnswer(cz) : it.text, words = L.normalizeAnswer(target).split(" ").length;
   useEffect(() => { if (listen) speak(it.text); }, []);
   const check = (e) => {
     e.preventDefault();
     if (!val.trim() || locked) return;
     // Gõ đúng một từ khác cùng nghĩa: báo để gõ lại, không chấm.
-    const full = gap ? gap.before + val + gap.after : val, ok = gap ? L.isCorrectGap(it, val, gap) : L.isCorrectTyped(it, val);
+    const full = gap ? gap.before + val + gap.after : val, ok = gap ? L.isCorrectGap(it, val, gap) : cz ? L.isCorrectBlank(it, val, cz) : L.isCorrectTyped(it, val);
     const same = !ok && !listen && L.sameMeaning(it, full, cat.items);
     if (same) { setOther(same.text); setVal(""); return; }
     setCls(ok ? "ok" : "bad"); onAnswer(ok);
   };
   return html`<form className="stack" style=${{ gap: 18 }} onSubmit=${check}>
-    <${Ask} q=${q} onKnow=${onKnow} label=${listen ? "Nghe và gõ từ" : gap ? "Gõ từ còn thiếu" : it.deck === "words" ? "Gõ tiếng Anh" : "Gõ cả cụm"}>${listen ? html`<button type="button" className="speak big" aria-label="Nghe lại" onClick=${() => speak(it.text)}><${Icon} name="speaker" size=${40} /></button>` : gap ? html`<${Meaning} it=${it} /><p className="sentence gapline">${gap.before}<span className="blank"> </span>${gap.after}</p>` : html`<${Meaning} it=${it} />`}</${Ask}>
+    <${Ask} q=${q} onKnow=${onKnow} label=${listen ? "Nghe và gõ từ" : gap ? "Gõ từ còn thiếu" : cz ? "Gõ cụm vào chỗ trống" : it.deck === "words" ? "Gõ tiếng Anh" : "Gõ cả cụm"}>${listen ? html`<button type="button" className="speak big" aria-label="Nghe lại" onClick=${() => speak(it.text)}><${Icon} name="speaker" size=${40} /></button>` : gap ? html`<${Meaning} it=${it} /><p className="sentence gapline">${gap.before}<span className="blank"> </span>${gap.after}</p>` : cz ? html`<${Blank} it=${it} cz=${cz} />` : html`<${Meaning} it=${it} />`}</${Ask}>
     <input className=${"field answer " + cls} value=${val} onInput=${(e) => setVal(e.target.value)} readOnly=${locked} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck="false" aria-label="Câu trả lời" placeholder="Gõ ở đây…" autoFocus />
     <p className="hint">${gap && gap.particle ? "" : "Bắt đầu bằng \"" + target[0] + "\" · "}${words > 1 ? words + " từ" : L.normalizeAnswer(target).length + " chữ cái"}</p>
     ${other && !locked && html`<p className="notice info" role="status">"${other}" đúng nghĩa, nhưng đang hỏi ${it.deck === "words" ? "từ" : "cụm"} khác. Gõ lại nhé, không bị trừ điểm.</p>`}
