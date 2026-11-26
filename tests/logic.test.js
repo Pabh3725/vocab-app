@@ -364,6 +364,10 @@ test("mỗi loại + band là một lộ trình: set chỉ gồm mục của l�
   assert.deepEqual(L.carry({ s: 1, x: 1, nd: T }, { s: 2, p: 0 }, T), { s: 2, p: 0, x: 1, nd: T }); assert.deepEqual(L.carry({ s: 1, nd: "2026-11-24" }, { s: 2, p: 0 }, T), { s: 2, p: 0 }); assert.deepEqual(L.carry(undefined, L.startItem(), T), { s: 1, p: 0 });
 });
 
+test("câu chèn giãn set không lấy mục đã xong (vừa chọn \"Tôi đã biết\" → không học nữa)", () => {
+  const progress = { a: { s: 2, p: 0 }, b: { s: 4, due: T }, c: { s: 5, p: 0 }, d: { s: 1, p: 0 } };
+  assert.deepEqual(L.fillerPool(["a", "b", "c", "d", "e"], progress), ["a", "b"]);
+});
 test("trộn thẻ: không xoay vòng, thẻ mới rải ra, ít lặp cặp, cuối set không hỏi liền một mục", () => {
   const styleOf = (t) => t.type; let repeat = 0, n = 0;
   seed = 1; // cố định, không phụ thuộc các test trước; hiếm khi (~0,25% mỗi set) cuối set vẫn hỏi liền một mục

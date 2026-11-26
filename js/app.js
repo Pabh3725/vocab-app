@@ -631,7 +631,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
       const it = cat.byId[t.id], pr = getProgress()[t.id] || { s: 0, p: 0 };
       const asks = t.type === "free" || (t.type === "practice" ? L.asksPractice(pr, today()) : t.type === "review" && pr.s === 4);
       if (asks && R.fills < L.FILLS) {
-        const ids = [...R.ids].filter((id) => ((getProgress()[id] || {}).s || 0) >= 2), f = L.fillerId(t, ids, R.pos, R.last, Math.random);
+        const ids = L.fillerPool([...R.ids], getProgress()), f = L.fillerId(t, ids, R.pos, R.last, Math.random);
         if (f) { R.fills++; return { q: { id: f, type: "free", fill: true, it: cat.byId[f], kind: L.pickKind(cat.byId[f], L.waiting(getProgress()[f], today()) ? { s: 2, p: 0 } : { ...getProgress()[f], s: Math.min(4, getProgress()[f].s) }, opts, Math.random, R.lastKind[f], R.prevKind), stage: getProgress()[f].s }, list }; }
       }
       list = list.filter((_, k) => k !== i);
