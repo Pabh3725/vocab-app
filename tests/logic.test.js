@@ -12,7 +12,7 @@ let seed = 7; const rnd = () => ((seed = (seed * 1103515245 + 12345) % 214748364
 
 test("chỉ lấy mục đã duyệt", () => {
   assert.equal(items.filter((x) => x.deck === "words").length, 4450);
-  assert.equal(items.filter((x) => x.deck === "phrases").length, 5246);
+  assert.equal(items.filter((x) => x.deck === "phrases").length, 1766);
   assert.deepEqual(L.normalizeItems([{ id: "x", approved: false }], []), []);
 });
 test("addDays qua tháng, năm", () => {
@@ -51,7 +51,7 @@ test("từ vựng không có câu điền vào câu ở Stage 2, 3, 4 và luyệ
   assert.equal(L.needOf(word, undefined, OPTS), 11); assert.equal(L.needOf(word, undefined, MUTE), 7);
   const old = { s: 2, p: 4, k: { w2m: 2, m2w: 2, listen: 1, blank: 0 } };
   assert.deepEqual(L.applyAnswer(old, true, T, { it: word, kind: "listen", opts: OPTS }), { s: 3, p: 0 });
-  assert.ok(phrases.every((x) => !L.stageKinds(x, 2, OPTS).includes("blank") && !L.stageKinds(x, 4, OPTS).includes("blank")) && phrases.filter((x) => L.stageKinds(x, 3, OPTS).includes("blank")).length > 4300, "cụm từ điền câu ở Stage 3, không ở Stage 2 và 4");
+  assert.ok(phrases.every((x) => !L.stageKinds(x, 2, OPTS).includes("blank") && !L.stageKinds(x, 4, OPTS).includes("blank")) && phrases.filter((x) => L.stageKinds(x, 3, OPTS).includes("blank")).length > 1400, "cụm từ điền câu ở Stage 3, không ở Stage 2 và 4");
 });
 test("tiến độ cũ ở Stage 2–3 giữ Stage, điểm chia vào các dạng, chưa tự qua", () => {
   for (const s of [2, 3]) for (let p = 0; p < 5; p++) {
@@ -63,7 +63,7 @@ test("tiến độ cũ ở Stage 2–3 giữ Stage, điểm chia vào các dạn
 const phrases = items.filter((x) => x.deck === "phrases"), P = (t) => phrases.find((x) => x.text === t);
 test("cụm từ: chia nhóm và dạng câu", () => {
   const n = { A: 0, B: 0, C: 0 }; for (const x of phrases) n[L.phraseGroup(x)]++;
-  assert.deepEqual(n, { A: 3425, B: 1149, C: 672 });
+  assert.deepEqual(n, { A: 1422, B: 150, C: 194 });
   for (const x of phrases) for (const opts of [OPTS, MUTE]) {
     const k2 = L.stageKinds(x, 2, opts), k3 = L.stageKinds(x, 3, opts), g = L.phraseGroup(x);
     assert.ok(k2.length >= 2 && k3.length >= 1 && new Set([...k2, ...k3]).size === k2.length + k3.length, x.text);
@@ -71,7 +71,7 @@ test("cụm từ: chia nhóm và dạng câu", () => {
     if (g === "A") assert.ok(k3.includes("typeMeaning") && !k3.includes("arrange")); if (g === "B") assert.deepEqual(k3.filter((k) => k !== "blank"), ["typeGap", "arrange"], x.text);
     for (const st of [0, 6]) { const k = L.pickKind(x, { s: 4, st }, opts, rnd); assert.ok(k3.includes(k) && k !== "blank"); }
   }
-  assert.ok(phrases.filter((x) => L.isFrame(x) && L.frameCloze(x)).length >= 660);
+  assert.ok(phrases.filter((x) => L.isFrame(x) && L.frameCloze(x)).length >= 190);
 });
 test("cụm từ: mỗi dạng 2 điểm, qua hết tới Stage 4", () => {
   for (const x of [phrase, phrases.find((y) => L.phraseGroup(y) === "B"), phrases.find((y) => L.isFrame(y) && L.frameCloze(y) && L.arrangeUnits(y))]) {
@@ -79,14 +79,14 @@ test("cụm từ: mỗi dạng 2 điểm, qua hết tới Stage 4", () => {
     while (p.s < 4 && n < 100) { p = L.applyAnswer(p, true, T, { it: x, kind: L.pickKind(x, p, OPTS, rnd), opts: OPTS }); n++; }
     assert.equal(n, total, x.text); assert.equal(p.iv, 3);
   }
-  assert.equal(L.needOf(P("lose confidence"), undefined, OPTS), 11);
+  assert.equal(L.needOf(P("build trust"), undefined, OPTS), 11);
 });
 test("gõ từ còn thiếu: ghép lại đúng cụm; phrasal verb che tiểu từ", () => {
   for (const x of phrases) { if (!L.gapSpots(x).length) continue; for (let i = 0; i < 3; i++) {
     const g = L.pickGap(x, rnd); assert.equal(g.before + g.answer + g.after, x.text.split(/\s+/).join(" ")); assert.ok(/\p{L}/u.test(g.answer), x.text);
     assert.ok(L.isCorrectGap(x, g.answer.toUpperCase(), g)); assert.ok(L.isCorrectGap(x, x.text, g)); assert.ok(!L.isCorrectGap(x, "zzz", g)); } }
   const g = L.pickGap(P("get up"), rnd); assert.equal(g.answer, "up"); assert.ok(g.particle);
-  assert.equal(L.pickGap(P("lose confidence"), () => 0.9).answer, "confidence");
+  assert.equal(L.pickGap(P("build trust"), () => 0.9).answer, "trust");
 });
 test("xếp từ: đủ ô, ghép lại đúng, khung giữ chỗ …", () => {
   for (const x of phrases) { const a = L.arrangeUnits(x); if (!a) continue;
@@ -153,7 +153,7 @@ test("daysBetween qua tháng, năm, đổi giờ", () => {
 });
 
 test("chủ đề: không mất mục, dưới 60 mục, không chủ đề nhỏ ngoài mixed", () => {
-  for (const deck of ["words", "phrases"]) for (const band of L.BANDS[deck]) {
+  for (const deck of ["words", "phrases"]) for (const band of L.BANDS) {
     const list = items.filter((x) => x.deck === deck && x.band === band);
     const ts = L.buildTopics(list);
     assert.deepEqual(ts.flatMap((t) => t.ids).sort(), list.map((x) => x.id).sort());
@@ -175,7 +175,7 @@ test("streak", () => {
 test("cloze ghép lại đúng câu gốc; đa số từ có cloze", () => {
   let n = 0;
   for (const it of items) { const c = L.cloze(it); if (c) { n++; assert.equal((c.before + c.answer + (c.mid || "") + (c.answer2 || "") + c.after).length, it.en.length); } }
-  assert.ok(n > 8000, "cloze " + n); console.log("cloze", n, "/", items.length);
+  assert.ok(n > 5800, "cloze " + n); console.log("cloze", n, "/", items.length);
 });
 test("mọi mục đều có dạng câu hỏi ở Stage 2 và 3, và 3 đáp án nhiễu", () => {
   for (const it of items) for (const canListen of [true, false]) {
@@ -273,14 +273,13 @@ test("hết hạn mức từ mới và không còn việc thì set rỗng", () =
 });
 
 test("band đã học: che tiến độ, bỏ đánh dấu thì trở lại", () => {
-  assert.deepEqual(L.knownBands("5.0", "phrases"), ["3.0-3.5", "4.0-4.5", "5.0"]);
-  assert.deepEqual(L.knownBands(null, "words"), []);
-  assert.deepEqual(L.knownBands(["6.0-6.5", "3.0-3.5", "lạ"], "phrases"), ["3.0-3.5", "6.0-6.5"]);
-  // Từ vựng: tên band cũ đổi sang bộ mới, 3.0-3.5 đã xoá; tên mới giữ nguyên.
-  assert.deepEqual(L.knownBands("5.0", "words"), ["4.0-5.0", "5.0-6.0"]);
-  assert.deepEqual(L.knownBands("6.0-6.5", "words"), ["4.0-5.0", "5.0-6.0", "6.0-6.5"]);
-  assert.deepEqual(L.knownBands(["3.0-3.5", "7.0+", "7.5", "8.0+"], "words"), ["6.5-7.0", "7.0-7.5", "8.0+"]);
-  assert.deepEqual(L.knownBands(["7.0-7.5", "4.0-5.0"], "words"), ["4.0-5.0", "7.0-7.5"]);
+  assert.deepEqual(L.knownBands("6.5-7.0"), ["4.0-5.0", "5.0-6.0", "6.0-6.5", "6.5-7.0"]);
+  assert.deepEqual(L.knownBands(null), []);
+  assert.deepEqual(L.knownBands(["7.0-7.5", "4.0-5.0", "lạ"]), ["4.0-5.0", "7.0-7.5"]);
+  // Tên band cũ đổi sang bộ mới, 3.0-3.5 không còn.
+  assert.deepEqual(L.knownBands("5.0"), ["4.0-5.0", "5.0-6.0"]);
+  assert.deepEqual(L.knownBands("6.0-6.5"), ["4.0-5.0", "5.0-6.0", "6.0-6.5"]);
+  assert.deepEqual(L.knownBands(["3.0-3.5", "7.0+", "7.5", "8.0+"]), ["6.5-7.0", "7.0-7.5", "8.0+"]);
   const raw = { a: { s: 4, st: 1, due: T }, b: { s: 2, p: 1, x: 1 }, c: { s: 0, p: 0, x: 1 } };
   const copy = structuredClone(raw), e = L.effectiveProgress(raw, ["a", "b", "c", "d"]);
   assert.deepEqual([e.a.s, e.b.s, e.c.s, e.d.s], [5, 2, 0, 5]);
@@ -303,7 +302,9 @@ test("nhóm lọc Kho từ: mỗi Stage thuộc đúng một nhóm", () => {
   assert.deepEqual([undefined, 0, 1, 2, 3, 4, 5].map(L.groupOf), ["new", "new", "active", "active", "active", "review", "done"]);
 });
 test("cụm đã gộp: ẩn khỏi danh mục, tiến độ chuyển sang cụm giữ lại", () => {
-  for (const [a, b] of Object.entries(MERGED)) { assert.ok(!byId[a], a); assert.ok(byId[b], b); }
+  // Đích gộp có thể đang ẩn (approved = false) sau khi lọc cụm từ; tiến độ vẫn chuyển sang đó.
+  const raw = new Set([...read("vocab.json"), ...read("phrases.json")].map((x) => x.id));
+  for (const [a, b] of Object.entries(MERGED)) { assert.ok(!byId[a], a); assert.ok(raw.has(b), b); }
   assert.deepEqual(mergeProgress({ p1031: { s: 4, p: 0, iv: 14 }, p0001: { s: 1, p: 0 } }), { p0084: { s: 4, p: 0, iv: 14 }, p0001: { s: 1, p: 0 } });
   assert.deepEqual(mergeProgress({ p1031: { s: 2, p: 1 }, p0084: { s: 3, p: 0 } }), { p0084: { s: 3, p: 0 } });
   assert.deepEqual(mergeProgress({ p1031: { s: 5, p: 0 }, p0084: { s: 3, p: 0 } }), { p0084: { s: 5, p: 0 } });
@@ -313,8 +314,8 @@ test("cụm đã gộp: ẩn khỏi danh mục, tiến độ chuyển sang cụm
   const same = { p0084: { s: 1, p: 0 } }; assert.equal(mergeProgress(same), same);
 });
 
-const wordBands = L.BANDS.words.map((band) => ({ band, ids: items.filter((x) => x.deck === "words" && x.band === band).map((x) => x.id) })).filter((b) => b.ids.length);
-const learner = (progress = {}, known = [], band = "4.0-5.0") => ({ progress, days: {}, settings: { known: { words: known, phrases: [] }, bands: { words: band, phrases: "3.0-3.5" } } });
+const wordBands = L.BANDS.map((band) => ({ band, ids: items.filter((x) => x.deck === "words" && x.band === band).map((x) => x.id) })).filter((b) => b.ids.length);
+const learner = (progress = {}, known = [], band = "4.0-5.0") => ({ progress, days: {}, settings: { known: { words: known, phrases: [] }, bands: { words: band, phrases: "4.0-5.0" } } });
 const markW = (st, targets, action) => L.markBands(st, { deck: "words", bands: wordBands, targets, action, today: T });
 test("đánh dấu band: từng band riêng, chuyển band đang học, tiến độ gốc giữ nguyên", () => {
   const [a, b] = wordBands, st = learner({ [a.ids[0]]: { s: 2, p: 0 }, [a.ids[1]]: { s: 3, p: 0, x: 1 } });
@@ -347,10 +348,10 @@ test("hoàn tác: trả lại đúng mức và cài đặt cũ, mục đã học
 
 test("mỗi loại + band là một lộ trình: set chỉ gồm mục của lộ trình đó, ôn lấy mọi band cùng loại", () => {
   const of = (deck, band) => items.filter((x) => x.deck === deck && x.band === band).map((x) => x.id), progress = {};
-  for (const [d, b] of [["words", "4.0-5.0"], ["words", "5.0-6.0"], ["phrases", "3.0-3.5"]]) { const ids = of(d, b); ids.slice(0, 5).forEach((id) => (progress[id] = { s: 2, p: 0, nd: T })); ids.slice(5, 8).forEach((id) => (progress[id] = { s: 4, p: 0, st: 1, due: T })); }
+  for (const [d, b] of [["words", "4.0-5.0"], ["words", "5.0-6.0"], ["phrases", "4.0-5.0"]]) { const ids = of(d, b); ids.slice(0, 5).forEach((id) => (progress[id] = { s: 2, p: 0, nd: T })); ids.slice(5, 8).forEach((id) => (progress[id] = { s: 4, p: 0, st: 1, due: T })); }
   const plan = (deck, band) => L.dayPlan({ progress, topics: L.buildTopics(items.filter((x) => x.deck === deck && x.band === band)), today: T, daily: { n: L.newToday(progress, of(deck, band), T) }, newPerDay: 10, byId, opts: OPTS, deck, band });
   const seen = [];
-  for (const [deck, band, due] of [["words", "4.0-5.0", 6], ["words", "5.0-6.0", 6], ["words", "7.0-7.5", 6], ["phrases", "3.0-3.5", 3], ["phrases", "4.0-4.5", 3]]) {
+  for (const [deck, band, due] of [["words", "4.0-5.0", 6], ["words", "5.0-6.0", 6], ["words", "7.0-7.5", 6], ["phrases", "4.0-5.0", 3], ["phrases", "5.0-6.0", 3]]) {
     const p = plan(deck, band), has = progress[of(deck, band)[0]] ? 5 : 0, set = L.buildSet(p, 20);
     assert.equal(p.due.length, due); assert.equal(p.practice.length, has); assert.equal(p.fresh.length, 10 - has, "mục mới tính riêng từng lộ trình");
     for (const t of set) { assert.equal(byId[t.id].deck, deck); if (t.type !== "review") assert.equal(byId[t.id].band, band); }
@@ -358,8 +359,8 @@ test("mỗi loại + band là một lộ trình: set chỉ gồm mục của l�
     seen.push([...new Set(set.filter((t) => t.type !== "review").map((t) => t.id))].sort().join());
   }
   assert.equal(new Set(seen).size, 5, "đổi loại hay band thì set khác nhau");
-  const o = L.otherPaths({ progress, byId, today: T, deck: "words", bands: { words: "4.0-5.0", phrases: "4.0-4.5" } });
-  assert.deepEqual(o, [{ deck: "words", band: "5.0-6.0", active: 5, due: 0 }, { deck: "phrases", band: "3.0-3.5", active: 5, due: 0 }, { deck: "phrases", band: "4.0-4.5", active: 0, due: 3 }]);
+  const o = L.otherPaths({ progress, byId, today: T, deck: "words", bands: { words: "4.0-5.0", phrases: "5.0-6.0" } });
+  assert.deepEqual(o, [{ deck: "words", band: "5.0-6.0", active: 5, due: 0 }, { deck: "phrases", band: "4.0-5.0", active: 5, due: 0 }, { deck: "phrases", band: "5.0-6.0", active: 0, due: 3 }]);
   assert.deepEqual(L.carry({ s: 1, x: 1, nd: T }, { s: 2, p: 0 }, T), { s: 2, p: 0, x: 1, nd: T }); assert.deepEqual(L.carry({ s: 1, nd: "2026-11-24" }, { s: 2, p: 0 }, T), { s: 2, p: 0 }); assert.deepEqual(L.carry(undefined, L.startItem(), T), { s: 1, p: 0 });
 });
 
@@ -402,7 +403,7 @@ test("ngày đầu chỉ Stage 1 và 2, hôm sau học Stage 3; từ và cụm n
 
 test("Stage 1 chỉ có thẻ giới thiệu; cụm từ không có câu nghe; câu đầu tiên hỏi nghĩa", () => {
   for (const deck of ["words", "phrases"]) {
-    const band = deck === "words" ? "4.0-5.0" : "4.0-4.5", topics = L.buildTopics(items.filter((x) => x.deck === deck && x.band === band)), plan = L.dayPlan({ progress: {}, topics, today: T, daily: { n: 0 }, newPerDay: 10, byId, opts: OPTS, deck, band });
+    const band = "4.0-5.0", topics = L.buildTopics(items.filter((x) => x.deck === deck && x.band === band)), plan = L.dayPlan({ progress: {}, topics, today: T, daily: { n: 0 }, newPerDay: 10, byId, opts: OPTS, deck, band });
     assert.ok(L.buildSet(plan, 20, rnd).every((t) => t.type === "intro" || t.type === "practice"));
     for (const id of plan.fresh) assert.equal(plan.need[id], 1 + L.stageKinds(byId[id], 2, OPTS).length * 2);
   }

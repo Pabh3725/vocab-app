@@ -19,12 +19,12 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 ## Từ vựng
 
-- Tự chọn từ và tự soạn nội dung. Bản 1.0 có khoảng **5200 từ** và **5300 cụm từ**.
+- Tự chọn từ và tự soạn nội dung. Hiện có **4.450 từ** và **1.766 cụm từ** (lọc ngày 26/11/2026 từ 5.246 cụm).
 - Mỗi từ có: từ, IPA (từ và cụm từ bổ sung sau để trống), từ loại, nghĩa tiếng Việt, 1 câu ví dụ (Anh + Việt), band.
-- Chia theo 7 band, mỗi loại một bộ:
-  - Từ vựng (4.450 từ, xếp lại 26/11/2026): 4.0–5.0 / 5.0–6.0 / 6.0–6.5 / 6.5–7.0 / 7.0–7.5 / 7.5–8.0 / 8.0+. Tiêu chí: 4.0–5.0 từ đời thường (A2–B1); 5.0–6.0 từ chủ đề IELTS phổ biến (B1–B2); 6.0–6.5 từ trừu tượng thông dụng (B2); 6.5–7.0 từ học thuật, từ nối trang trọng (B2–C1); 7.0–7.5 học thuật ít gặp (C1); 7.5–8.0 tần suất thấp, nhiều sắc thái (C1–C2); 8.0+ hiếm, chuyên ngành (C2). Band 3.0–3.5 cũ đã xoá.
-  - Cụm từ: 3.0–3.5 / 4.0–4.5 / 5.0 / 6.0–6.5 / 7.0+ / 7.5 / 8.0+ (chưa xếp lại).
-  - Cài đặt cũ của từ vựng tự chuyển tên band: 4.0–4.5 → 4.0–5.0, 5.0 → 5.0–6.0, 7.0+ → 6.5–7.0, 7.5 → 7.0–7.5; 3.0–3.5 bỏ (band đang học về 4.0–5.0). Tiến độ của từ đã xoá bỏ qua.
+- Chia theo 7 band, dùng chung cho từ vựng và cụm từ (xếp lại 26/11/2026): 4.0–5.0 / 5.0–6.0 / 6.0–6.5 / 6.5–7.0 / 7.0–7.5 / 7.5–8.0 / 8.0+.
+  - Tiêu chí: 4.0–5.0 đời thường (A2–B1); 5.0–6.0 chủ đề IELTS phổ biến (B1–B2); 6.0–6.5 trừu tượng thông dụng (B2); 6.5–7.0 học thuật, nối ý trang trọng (B2–C1); 7.0–7.5 học thuật ít gặp (C1); 7.5–8.0 tần suất thấp, nhiều sắc thái (C1–C2); 8.0+ hiếm, chuyên sâu (C2).
+  - Từ vựng: 4.450 từ, band 3.0–3.5 cũ đã xoá. Cụm từ: 1.766 cụm, chỉ giữ cụm hay gặp và cần cho IELTS; bỏ câu khung dài, cụm quá dài, biến thể lặp của cùng một động từ (giữ 1–2 cụm tiêu biểu), cụm quá hiển nhiên và cụm học thuật hiếm. Cụm bị loại để `approved = false` (vẫn còn trong file, mở lại được). Band 3.0–3.5 cũ lọc chung rồi dồn vào 4.0–5.0.
+  - Cài đặt cũ tự chuyển tên band: 4.0–4.5 → 4.0–5.0, 5.0 → 5.0–6.0, 7.0+ → 6.5–7.0, 7.5 → 7.0–7.5; 3.0–3.5 bỏ khỏi "đã học" (band đang học về 4.0–5.0). Tiến độ của từ đã xoá bỏ qua.
 - Nghĩa và câu ví dụ tự viết, không chép nguyên văn từ điển hay sách IELTS.
 
 ## Band và chủ đề
