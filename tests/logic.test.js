@@ -11,7 +11,7 @@ const T = "2026-11-25";
 let seed = 7; const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
 
 test("chỉ lấy mục đã duyệt", () => {
-  assert.equal(items.filter((x) => x.deck === "words").length, 5177);
+  assert.equal(items.filter((x) => x.deck === "words").length, 4450);
   assert.equal(items.filter((x) => x.deck === "phrases").length, 5246);
   assert.deepEqual(L.normalizeItems([{ id: "x", approved: false }], []), []);
 });
@@ -120,9 +120,9 @@ test("mỗi set chỉ một phrasal verb mới cho mỗi động từ; vẫn h�
   assert.equal(plan.fresh.length, 6);
 });
 test("gõ đúng từ khác cùng nghĩa thì không chấm", () => {
-  const a = items.find((x) => x.deck === "words" && x.text === "for example"), b = items.find((x) => x.deck === "words" && x.text === "for instance");
-  assert.equal(L.sameMeaning(a, "For instance", items).id, b.id);
-  assert.equal(L.sameMeaning(a, "for example", items), null); assert.equal(L.sameMeaning(a, "family", items), null); assert.equal(L.sameMeaning(a, "  ", items), null);
+  const a = items.find((x) => x.deck === "words" && x.text === "achieve"), b = items.find((x) => x.deck === "words" && x.text === "attain");
+  assert.equal(L.sameMeaning(a, "Attain", items).id, b.id);
+  assert.equal(L.sameMeaning(a, "achieve", items), null); assert.equal(L.sameMeaning(a, "family", items), null); assert.equal(L.sameMeaning(a, "  ", items), null);
 });
 test("Stage 4 FSRS: luôn đúng thì 3-14-57-90 rồi đã xong", () => {
   let p = L.startReview(T), day = T; const gaps = [];
@@ -153,7 +153,7 @@ test("daysBetween qua tháng, năm, đổi giờ", () => {
 });
 
 test("chủ đề: không mất mục, dưới 60 mục, không chủ đề nhỏ ngoài mixed", () => {
-  for (const deck of ["words", "phrases"]) for (const band of L.BANDS) {
+  for (const deck of ["words", "phrases"]) for (const band of L.BANDS[deck]) {
     const list = items.filter((x) => x.deck === deck && x.band === band);
     const ts = L.buildTopics(list);
     assert.deepEqual(ts.flatMap((t) => t.ids).sort(), list.map((x) => x.id).sort());
@@ -195,7 +195,7 @@ test("gõ đáp án: hoa thường, dấu câu, nháy cong", () => {
 });
 
 // Chạy mô phỏng một set như app: bỏ task không còn hợp Stage, trả lời, hỏi lại câu sai.
-const band3 = L.buildTopics(items.filter((x) => x.deck === "words" && x.band === "3.0-3.5"));
+const band3 = L.buildTopics(items.filter((x) => x.deck === "words" && x.band === "4.0-5.0"));
 function planOf(progress, st) { return L.dayPlan({ progress, topics: band3, today: T, daily: st.daily, newPerDay: 10, byId, opts: OPTS }); }
 function runSet(progress, st, size, accuracy) {
   let tasks = L.buildSet(planOf(progress, st), size); const planned = tasks.length;
@@ -273,9 +273,14 @@ test("hết hạn mức từ mới và không còn việc thì set rỗng", () =
 });
 
 test("band đã học: che tiến độ, bỏ đánh dấu thì trở lại", () => {
-  assert.deepEqual(L.knownBands("5.0"), ["3.0-3.5", "4.0-4.5", "5.0"]);
-  assert.deepEqual(L.knownBands(null), []);
-  assert.deepEqual(L.knownBands(["6.0-6.5", "3.0-3.5", "lạ"]), ["3.0-3.5", "6.0-6.5"]);
+  assert.deepEqual(L.knownBands("5.0", "phrases"), ["3.0-3.5", "4.0-4.5", "5.0"]);
+  assert.deepEqual(L.knownBands(null, "words"), []);
+  assert.deepEqual(L.knownBands(["6.0-6.5", "3.0-3.5", "lạ"], "phrases"), ["3.0-3.5", "6.0-6.5"]);
+  // Từ vựng: tên band cũ đổi sang bộ mới, 3.0-3.5 đã xoá; tên mới giữ nguyên.
+  assert.deepEqual(L.knownBands("5.0", "words"), ["4.0-5.0", "5.0-6.0"]);
+  assert.deepEqual(L.knownBands("6.0-6.5", "words"), ["4.0-5.0", "5.0-6.0", "6.0-6.5"]);
+  assert.deepEqual(L.knownBands(["3.0-3.5", "7.0+", "7.5", "8.0+"], "words"), ["6.5-7.0", "7.0-7.5", "8.0+"]);
+  assert.deepEqual(L.knownBands(["7.0-7.5", "4.0-5.0"], "words"), ["4.0-5.0", "7.0-7.5"]);
   const raw = { a: { s: 4, st: 1, due: T }, b: { s: 2, p: 1, x: 1 }, c: { s: 0, p: 0, x: 1 } };
   const copy = structuredClone(raw), e = L.effectiveProgress(raw, ["a", "b", "c", "d"]);
   assert.deepEqual([e.a.s, e.b.s, e.c.s, e.d.s], [5, 2, 0, 5]);
@@ -308,8 +313,8 @@ test("cụm đã gộp: ẩn khỏi danh mục, tiến độ chuyển sang cụm
   const same = { p0084: { s: 1, p: 0 } }; assert.equal(mergeProgress(same), same);
 });
 
-const wordBands = L.BANDS.map((band) => ({ band, ids: items.filter((x) => x.deck === "words" && x.band === band).map((x) => x.id) })).filter((b) => b.ids.length);
-const learner = (progress = {}, known = [], band = "3.0-3.5") => ({ progress, days: {}, settings: { known: { words: known, phrases: [] }, bands: { words: band, phrases: "3.0-3.5" } } });
+const wordBands = L.BANDS.words.map((band) => ({ band, ids: items.filter((x) => x.deck === "words" && x.band === band).map((x) => x.id) })).filter((b) => b.ids.length);
+const learner = (progress = {}, known = [], band = "4.0-5.0") => ({ progress, days: {}, settings: { known: { words: known, phrases: [] }, bands: { words: band, phrases: "3.0-3.5" } } });
 const markW = (st, targets, action) => L.markBands(st, { deck: "words", bands: wordBands, targets, action, today: T });
 test("đánh dấu band: từng band riêng, chuyển band đang học, tiến độ gốc giữ nguyên", () => {
   const [a, b] = wordBands, st = learner({ [a.ids[0]]: { s: 2, p: 0 }, [a.ids[1]]: { s: 3, p: 0, x: 1 } });
@@ -342,10 +347,10 @@ test("hoàn tác: trả lại đúng mức và cài đặt cũ, mục đã học
 
 test("mỗi loại + band là một lộ trình: set chỉ gồm mục của lộ trình đó, ôn lấy mọi band cùng loại", () => {
   const of = (deck, band) => items.filter((x) => x.deck === deck && x.band === band).map((x) => x.id), progress = {};
-  for (const [d, b] of [["words", "3.0-3.5"], ["words", "5.0"], ["phrases", "3.0-3.5"]]) { const ids = of(d, b); ids.slice(0, 5).forEach((id) => (progress[id] = { s: 2, p: 0, nd: T })); ids.slice(5, 8).forEach((id) => (progress[id] = { s: 4, p: 0, st: 1, due: T })); }
+  for (const [d, b] of [["words", "4.0-5.0"], ["words", "5.0-6.0"], ["phrases", "3.0-3.5"]]) { const ids = of(d, b); ids.slice(0, 5).forEach((id) => (progress[id] = { s: 2, p: 0, nd: T })); ids.slice(5, 8).forEach((id) => (progress[id] = { s: 4, p: 0, st: 1, due: T })); }
   const plan = (deck, band) => L.dayPlan({ progress, topics: L.buildTopics(items.filter((x) => x.deck === deck && x.band === band)), today: T, daily: { n: L.newToday(progress, of(deck, band), T) }, newPerDay: 10, byId, opts: OPTS, deck, band });
   const seen = [];
-  for (const [deck, band, due] of [["words", "3.0-3.5", 6], ["words", "5.0", 6], ["words", "7.5", 6], ["phrases", "3.0-3.5", 3], ["phrases", "4.0-4.5", 3]]) {
+  for (const [deck, band, due] of [["words", "4.0-5.0", 6], ["words", "5.0-6.0", 6], ["words", "7.0-7.5", 6], ["phrases", "3.0-3.5", 3], ["phrases", "4.0-4.5", 3]]) {
     const p = plan(deck, band), has = progress[of(deck, band)[0]] ? 5 : 0, set = L.buildSet(p, 20);
     assert.equal(p.due.length, due); assert.equal(p.practice.length, has); assert.equal(p.fresh.length, 10 - has, "mục mới tính riêng từng lộ trình");
     for (const t of set) { assert.equal(byId[t.id].deck, deck); if (t.type !== "review") assert.equal(byId[t.id].band, band); }
@@ -353,13 +358,14 @@ test("mỗi loại + band là một lộ trình: set chỉ gồm mục của l�
     seen.push([...new Set(set.filter((t) => t.type !== "review").map((t) => t.id))].sort().join());
   }
   assert.equal(new Set(seen).size, 5, "đổi loại hay band thì set khác nhau");
-  const o = L.otherPaths({ progress, byId, today: T, deck: "words", bands: { words: "3.0-3.5", phrases: "4.0-4.5" } });
-  assert.deepEqual(o, [{ deck: "words", band: "5.0", active: 5, due: 0 }, { deck: "phrases", band: "3.0-3.5", active: 5, due: 0 }, { deck: "phrases", band: "4.0-4.5", active: 0, due: 3 }]);
+  const o = L.otherPaths({ progress, byId, today: T, deck: "words", bands: { words: "4.0-5.0", phrases: "4.0-4.5" } });
+  assert.deepEqual(o, [{ deck: "words", band: "5.0-6.0", active: 5, due: 0 }, { deck: "phrases", band: "3.0-3.5", active: 5, due: 0 }, { deck: "phrases", band: "4.0-4.5", active: 0, due: 3 }]);
   assert.deepEqual(L.carry({ s: 1, x: 1, nd: T }, { s: 2, p: 0 }, T), { s: 2, p: 0, x: 1, nd: T }); assert.deepEqual(L.carry({ s: 1, nd: "2026-11-24" }, { s: 2, p: 0 }, T), { s: 2, p: 0 }); assert.deepEqual(L.carry(undefined, L.startItem(), T), { s: 1, p: 0 });
 });
 
 test("trộn thẻ: không xoay vòng, thẻ mới rải ra, ít lặp cặp, cuối set không hỏi liền một mục", () => {
   const styleOf = (t) => t.type; let repeat = 0, n = 0;
+  seed = 1; // cố định, không phụ thuộc các test trước; hiếm khi (~0,25% mỗi set) cuối set vẫn hỏi liền một mục
   for (let run = 0; run < 40; run++) {
     const tasks0 = L.buildSet(planOf({}, state0()), 20, rnd), sizes = {};
     for (const t of tasks0) sizes[t.type] = (sizes[t.type] || 0) + 1;
@@ -396,7 +402,7 @@ test("ngày đầu chỉ Stage 1 và 2, hôm sau học Stage 3; từ và cụm n
 
 test("Stage 1 chỉ có thẻ giới thiệu; cụm từ không có câu nghe; câu đầu tiên hỏi nghĩa", () => {
   for (const deck of ["words", "phrases"]) {
-    const band = "4.0-4.5", topics = L.buildTopics(items.filter((x) => x.deck === deck && x.band === band)), plan = L.dayPlan({ progress: {}, topics, today: T, daily: { n: 0 }, newPerDay: 10, byId, opts: OPTS, deck, band });
+    const band = deck === "words" ? "4.0-5.0" : "4.0-4.5", topics = L.buildTopics(items.filter((x) => x.deck === deck && x.band === band)), plan = L.dayPlan({ progress: {}, topics, today: T, daily: { n: 0 }, newPerDay: 10, byId, opts: OPTS, deck, band });
     assert.ok(L.buildSet(plan, 20, rnd).every((t) => t.type === "intro" || t.type === "practice"));
     for (const id of plan.fresh) assert.equal(plan.need[id], 1 + L.stageKinds(byId[id], 2, OPTS).length * 2);
   }

@@ -84,7 +84,7 @@ function makeCatalog(items) {
   for (const it of items) byId[it.id] = it;
   for (const deck of Object.keys(DECKS)) {
     bands[deck] = [];
-    for (const band of L.BANDS) {
+    for (const band of L.BANDS[deck]) {
       const list = items.filter((x) => x.deck === deck && x.band === band);
       if (!list.length) continue;
       bands[deck].push({ band, ids: list.map((x) => x.id), total: list.length });
@@ -92,7 +92,7 @@ function makeCatalog(items) {
     }
   }
   const idsUpTo = (deck, upTo) => {
-    const set = new Set(L.knownBands(upTo)); // một mốc "đến band" hoặc danh sách band
+    const set = new Set(L.knownBands(upTo, deck)); // một mốc "đến band" hoặc danh sách band
     return bands[deck].filter((b) => set.has(b.band)).flatMap((b) => b.ids);
   };
   return { items, byId, bands, idsUpTo, topicsOf: (deck, band) => topics[deck + "|" + band] };
@@ -186,8 +186,8 @@ function App({ cat, account, onSignOut, onDeleted }) {
   };
   // Màn chào: đánh dấu đã học đến band nào.
   const setKnown = (d, upTo) => update((s) => {
-    const all = L.markBands(s, { deck: d, bands: cat.bands[d], targets: L.BANDS, action: "unmark", today: today() }).state;
-    return upTo ? L.markBands(all, { deck: d, bands: cat.bands[d], targets: L.knownBands(upTo), action: "done", today: today() }).state : all;
+    const all = L.markBands(s, { deck: d, bands: cat.bands[d], targets: L.BANDS[d], action: "unmark", today: today() }).state;
+    return upTo ? L.markBands(all, { deck: d, bands: cat.bands[d], targets: L.knownBands(upTo, d), action: "done", today: today() }).state : all;
   });
   const markBand = (d, targets, action) => {
     const name = DECKS[d] + " band " + (targets.length > 1 ? bandLabel(targets[0]) + " đến " : "") + bandLabel(targets[targets.length - 1]);
@@ -285,7 +285,7 @@ function DeckPicker({ deck, setSettings }) {
   return html`<${Seg} value=${deck} onChange=${(k) => setSettings({ deck: k })} options=${Object.entries(DECKS)} label="Loại nội dung" />`;
 }
 function BandPicker({ deck, band, bands, known, setBand }) {
-  const marked = L.knownBands(known[deck]);
+  const marked = L.knownBands(known[deck], deck);
   return html`<div className="bandpick" role="group" aria-label="Band muốn học">
     ${bands.map((b) => html`<button key=${b.band} aria-pressed=${band === b.band} className=${band === b.band ? "on" : ""} onClick=${() => setBand(b.band)}>
       <b>${bandLabel(b.band)}</b><span>${marked.includes(b.band) ? "✓ đã học" : nf(b.total) + " " + unit(deck)}</span></button>`)}
@@ -293,7 +293,7 @@ function BandPicker({ deck, band, bands, known, setBand }) {
 }
 // Màn chào: đã học đến band nào
 function KnownPicker({ deck, cat, known, setKnown }) {
-  const marked = L.knownBands(known[deck]);
+  const marked = L.knownBands(known[deck], deck);
   return html`<label className="pickline"><span><b>${DECKS[deck]}</b></span>
     <select className="field" value=${marked[marked.length - 1] || ""} onChange=${(e) => setKnown(deck, e.target.value || null)} aria-label=${"Đã học " + DECKS[deck].toLowerCase() + " đến band"}>
       <option value="">Chưa học band nào</option>
@@ -304,7 +304,7 @@ function KnownPicker({ deck, cat, known, setKnown }) {
 function BandManager({ cat, progress, known, deck: curDeck, markBand, undos, undo }) {
   const [deck, setDeck] = useState(curDeck);
   const [edit, setEdit] = useState(null);
-  const marked = L.knownBands(known[deck]);
+  const marked = L.knownBands(known[deck], deck);
   const rows = useMemo(() => cat.bands[deck].map((b) => {
     const n = { new: 0, active: 0, review: 0, done: 0 };
     for (const id of b.ids) n[L.groupOf(progress[id] ? progress[id].s : 0)]++;
@@ -476,7 +476,7 @@ function Learn(p) {
 }
 
 function Progress({ cat, progress, deck, bands, known, counts, streak, setTab, setSettings }) {
-  const marked = L.knownBands(known[deck]);
+  const marked = L.knownBands(known[deck], deck);
   const rows = useMemo(() => bands.map((b) => {
     const ts = L.topicStates(cat.topicsOf(deck, b.band), progress);
     return { ...b, learned: b.ids.filter((id) => progress[id] && progress[id].s === L.LEARNED).length, stars: ts.reduce((a, t) => a + t.stars, 0), max: ts.length * 3 };
@@ -531,6 +531,9 @@ function KnowSheet({ title, next, stage4, onPick, onClose }) {
   </${Sheet}>`;
 }
 
+// Từ vựng và cụm từ có bộ band khác nhau; xem cả hai thì gộp, xếp theo mốc điểm.
+const bandEnd = (b) => parseFloat(b.split("-")[1] || b);
+const bandsFor = (deck) => (deck === "all" ? [...new Set(Object.values(L.BANDS).flat())].sort((a, b) => parseFloat(a) - parseFloat(b) || bandEnd(a) - bandEnd(b)) : L.BANDS[deck]);
 function Words({ cat, progress, chooseLevel, startFree }) {
   const [f, setFState] = useState({ q: "", deck: "all", band: "all", st: "active" });
   const [limit, setLimit] = useState(50);
@@ -547,7 +550,7 @@ function Words({ cat, progress, chooseLevel, startFree }) {
     }
     return g;
   }, [f.q, f.deck, f.band, progress]);
-  const list = groups[f.st];
+  const list = groups[f.st], bandOpts = bandsFor(f.deck);
   const ready = list.filter((x) => stageOf(x.id) >= 2).map((x) => x.id);
   return html`<div className="screen">
     <h1>Kho từ</h1>
@@ -557,9 +560,9 @@ function Words({ cat, progress, chooseLevel, startFree }) {
     </div>
     <div className="filters">
       <select className="field" value=${f.band} onChange=${(e) => setF({ band: e.target.value })} aria-label="Lọc theo band">
-        <option value="all">Mọi band</option>${L.BANDS.map((b) => html`<option key=${b} value=${b}>Band ${bandLabel(b)}</option>`)}
+        <option value="all">Mọi band</option>${bandOpts.map((b) => html`<option key=${b} value=${b}>Band ${bandLabel(b)}</option>`)}
       </select>
-      <select className="field" value=${f.deck} onChange=${(e) => setF({ deck: e.target.value })} aria-label="Lọc theo loại">
+      <select className="field" value=${f.deck} onChange=${(e) => { const deck = e.target.value; setF({ deck, ...(f.band !== "all" && !bandsFor(deck).includes(f.band) ? { band: "all" } : {}) }); }} aria-label="Lọc theo loại">
         <option value="all">Từ và cụm</option>${Object.entries(DECKS).map(([k, t]) => html`<option key=${k} value=${k}>${t}</option>`)}
       </select>
     </div>

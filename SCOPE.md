@@ -21,7 +21,10 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 - Tự chọn từ và tự soạn nội dung. Bản 1.0 có khoảng **5200 từ** và **5300 cụm từ**.
 - Mỗi từ có: từ, IPA (từ và cụm từ bổ sung sau để trống), từ loại, nghĩa tiếng Việt, 1 câu ví dụ (Anh + Việt), band.
-- Chia theo 7 band: 3.0–3.5 / 4.0–4.5 / 5.0 / 6.0–6.5 / 7.0+ / 7.5 / 8.0+; từ vựng và cụm từ đều có đủ 7 band.
+- Chia theo 7 band, mỗi loại một bộ:
+  - Từ vựng (4.450 từ, xếp lại 26/11/2026): 4.0–5.0 / 5.0–6.0 / 6.0–6.5 / 6.5–7.0 / 7.0–7.5 / 7.5–8.0 / 8.0+. Tiêu chí: 4.0–5.0 từ đời thường (A2–B1); 5.0–6.0 từ chủ đề IELTS phổ biến (B1–B2); 6.0–6.5 từ trừu tượng thông dụng (B2); 6.5–7.0 từ học thuật, từ nối trang trọng (B2–C1); 7.0–7.5 học thuật ít gặp (C1); 7.5–8.0 tần suất thấp, nhiều sắc thái (C1–C2); 8.0+ hiếm, chuyên ngành (C2). Band 3.0–3.5 cũ đã xoá.
+  - Cụm từ: 3.0–3.5 / 4.0–4.5 / 5.0 / 6.0–6.5 / 7.0+ / 7.5 / 8.0+ (chưa xếp lại).
+  - Cài đặt cũ của từ vựng tự chuyển tên band: 4.0–4.5 → 4.0–5.0, 5.0 → 5.0–6.0, 7.0+ → 6.5–7.0, 7.5 → 7.0–7.5; 3.0–3.5 bỏ (band đang học về 4.0–5.0). Tiến độ của từ đã xoá bỏ qua.
 - Nghĩa và câu ví dụ tự viết, không chép nguyên văn từ điển hay sách IELTS.
 
 ## Band và chủ đề
