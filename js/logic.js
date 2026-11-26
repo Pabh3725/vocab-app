@@ -562,6 +562,8 @@ export function nextTaskIndex(tasks, pos, lastAsked, { rnd = () => 0, prev = nul
 // Câu sắp hỏi quá sát lần trước của chính mục đó (cuối set chỉ còn một mục): chọn mục khác đã gặp trong set
 // để chen một câu luyện thêm, không tính điểm. null nếu không cần hoặc không có mục nào.
 export const FILLS = 8; // tối đa mỗi set
+// Mục chèn vào set để giãn câu: đã gặp trong set, đang học ở Stage 2–4 (mục đã xong, kể cả vừa chọn "Tôi đã biết", không hỏi lại).
+export const fillerPool = (ids, progress) => ids.filter((id) => { const s = (progress[id] || {}).s || 0; return s >= 2 && s < LEARNED; });
 export function fillerId(task, ids, pos, lastAsked, rnd) {
   const near = (id) => lastAsked[id] !== undefined && pos - lastAsked[id] <= 2;
   if (!near(task.id)) return null;
