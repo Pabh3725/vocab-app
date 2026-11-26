@@ -36,7 +36,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 ## Các Stage
 
 - **Stage 1 — Giới thiệu:** chỉ xem thẻ (nghĩa, ví dụ, nút nghe), không có câu hỏi; xem xong vào Stage 2.
-- Nút **"Tôi đã biết từ này"** ở góc trên bên phải mọi thẻ (Stage 1 đến 4, trước và sau khi trả lời), hỏi có ôn tiếp ở Stage 4 không: có (ôn lại sau 8 ngày; từ đang ôn thì tính là đúng hoặc giữ lịch vừa hẹn) hoặc không (học xong). Cả hai đều bỏ từ khỏi các set đang học. Mức Biết sơ, Biết nghĩa chọn trong Kho từ.
+- Nút **"Tôi đã biết từ này"** ở góc trên bên phải mọi thẻ (Stage 1 đến 4, trước và sau khi trả lời), hỏi có ôn tiếp ở Stage 4 không: có (vào Stage 4 và ôn ngay trong ngày, hỏi lại trong chính set đó; từ đang ôn thì tính là đúng hoặc giữ lịch vừa hẹn) hoặc không (học xong). Cả hai đều bỏ từ khỏi các set đang học. Mức Biết sơ, Biết nghĩa chọn trong Kho từ.
 - Stage 2 và 3: **mỗi dạng câu đủ 2 điểm** (đúng +1, sai −1, từ 0 đến 2) thì qua Stage. Mục hay máy không hỏi được dạng nào thì bỏ dạng đó. Gõ đúng từ / cụm khác cùng nghĩa thì cho gõ lại, không trừ điểm.
 - **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ; từ vựng thêm nghe → chọn từ; cụm từ không có câu nghe; khung có "…" thêm chọn khung cho câu ví dụ. Câu đầu tiên sau thẻ giới thiệu luôn hỏi nghĩa.
 - **Stage 3 — Viết lại:**
@@ -71,6 +71,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 - Mỗi set trộn đều ba loại; phần ôn tối đa khoảng 40% để ôn xong ở các set đầu.
 - Còn mục mới thì mỗi set giới thiệu từ 2 mục mới trở lên; luyện rải trên nhiều mục. Phần cuối ngày còn ít (dưới khoảng 30% set) thì gộp vào set trước, không để set chỉ một hai câu.
 - Mỗi set chỉ giới thiệu một phrasal verb mới cho mỗi động từ.
+- Trả lời xong (chọn đáp án, bấm Kiểm tra) thì đọc từ / cụm đó lên, trừ câu nghe.
 - Enter hoặc Space: ở thẻ giới thiệu, lần đầu mở nghĩa và ví dụ, lần sau qua thẻ; sau khi trả lời thì qua thẻ tiếp theo.
 - Thứ tự thẻ ngẫu nhiên, không xoay vòng: mục mới giới thiệu rải dần, ưu tiên đổi dạng câu và không lặp lại cặp từ đã đi liền nhau.
 - Cùng một từ không hỏi 2 lần liền nhau (cách ít nhất 3 câu, câu đầu sau thẻ giới thiệu 2 câu); trả lời sai thì hỏi lại sau 3–5 câu.

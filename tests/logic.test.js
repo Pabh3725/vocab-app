@@ -285,7 +285,9 @@ test("band đã học: che tiến độ, bỏ đánh dấu thì trở lại", ()
 });
 test("mức từng từ; mức 0 vẫn là từ mới", () => {
   assert.deepEqual([0, 1, 2, 3, 4, 5].map((n) => L.setLevel(n, T).s), [0, 1, 2, 3, 4, 5]);
-  assert.equal(L.setLevel(4, T).due, "2026-12-03");
+  assert.deepEqual([L.setLevel(4, T).due, L.setLevel(4, T).iv], [T, 8]); assert.deepEqual(L.dueIds({ a: L.knownToday(T) }, T), ["a"]);
+  const r = L.applyAnswer(L.knownToday(T), true, T, { it: word, kind: "typeMeaning", opts: OPTS }); assert.equal(r.s, 4); assert.ok(r.iv >= 8 && r.due > T, "đúng ngay hôm đó thì hẹn lần sau " + r.iv);
+  assert.ok(L.applyAnswer(L.knownToday(T), false, T, { it: word, kind: "typeMeaning", opts: OPTS }).iv < 8);
   assert.deepEqual(L.nextNewIds([{ ids: ["a", "b", "c"] }], { a: { s: 0 }, b: { s: 1 } }, 5), ["a", "c"]);
 });
 test("luyện riêng: tối đa 20 mục, không trùng", () => {

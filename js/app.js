@@ -66,7 +66,7 @@ const LEVELS = [
   [1, "Chưa biết", "Học từ đầu, Stage 1"],
   [2, "Biết sơ", "Luyện nghĩa, Stage 2"],
   [3, "Biết nghĩa, chưa viết được", "Luyện viết, Stage 3"],
-  [4, "Biết rõ", "Ôn lại sau " + L.markKnown("2026-01-01").iv + " ngày, Stage 4"],
+  [4, "Biết rõ", "Vào Stage 4, ôn ngay hôm nay"],
   [5, "Đã thuộc", "Học xong, không cần ôn"],
 ];
 const GROUPS = [["active", "Đang học", "c-violet"], ["review", "Đang ôn", "c-pink"], ["done", "Đã xong", "c-mint"], ["new", "Chưa học", "c-slate"], ["all", "Tất cả", "c-blue"]];
@@ -521,9 +521,10 @@ function LevelSheet({ it, level, onPick, onClose }) {
     <p className="muted small">${it.vi}</p><${Levels} levels=${[[0, "Chưa học", "Bỏ tiến độ của mục này"], ...LEVELS]} level=${level} onPick=${onPick} />
   </${Sheet}>`;
 }
-// "Tôi đã biết": có ôn tiếp ở Stage 4 không. next: lịch ôn nếu chọn có. title không được lộ đáp án khi chưa trả lời.
-function KnowSheet({ title, next, onPick, onClose }) {
-  const levels = [[4, "Có, ôn ở Stage 4", next.due > today() ? "Hỏi lại sau " + nf(L.daysBetween(today(), next.due)) + " ngày cho chắc" : "Giữ lịch ôn"], [5, "Không, coi như đã xong", "Không hỏi lại nữa"]];
+// "Tôi đã biết": có ôn tiếp ở Stage 4 không. next: lịch ôn nếu chọn có; stage4: mục đang ở Stage 4. title không được lộ đáp án khi chưa trả lời.
+function KnowSheet({ title, next, stage4, onPick, onClose }) {
+  const plan = !stage4 ? "Vào Stage 4, ôn ngay hôm nay" : next.due > today() ? "Hỏi lại sau " + nf(L.daysBetween(today(), next.due)) + " ngày cho chắc" : "Giữ lịch ôn";
+  const levels = [[4, "Có, ôn ở Stage 4", plan], [5, "Không, coi như đã xong", "Không hỏi lại nữa"]];
   return html`<${Sheet} label=${"Đã biết: " + title} title=${title} onClose=${onClose}>
     <p><b>Bạn muốn ôn tiếp ở Stage 4 không?</b></p>
     <${Levels} levels=${next.s === 4 ? levels : levels.slice(1)} onPick=${(n) => onPick(n, LEVELS[n - 1][1])} />
@@ -674,13 +675,15 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
   // Chọn "đã biết, ôn ở Stage 4": mục đang ôn thì tính là đúng, hoặc giữ lịch nếu vừa trả lời hay luyện thêm.
   const knowNext = () => {
     const pr = getProgress()[q.id];
-    if (q.stage !== 4) return L.markKnown(today());
+    if (q.stage !== 4) return L.knownToday(today());
     return feedback || q.retry || q.type === "free" ? pr : L.applyAnswer(pr, true, today(), { it: q.it, kind: q.kind, opts: listenOpts() });
   };
   const pickLevel = (n, name) => {
     chooseLevel(q.id, n, name, { n: isNew() ? 1 : 0, a: feedback ? 0 : 1 }, n === 4 ? knowNext() : null);
     if (n !== q.stage) R.moves.push({ text: q.it.text, to: STAGE_NAMES[n] });
-    go(cur.list.filter((t) => t.id !== q.id));
+    const rest = cur.list.filter((t) => t.id !== q.id);
+    // Vừa vào Stage 4: ôn luôn trong set này, sau vài câu.
+    go(n === 4 && q.stage !== 4 ? [{ id: q.id, type: "review", notBefore: R.pos + 1 + L.MIN_GAP }, ...rest] : rest);
   };
   const skipListen = () => {
     listenOff = true; R.shown++;
@@ -690,6 +693,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
   };
   const answer = (ok) => {
     R.total++; if (ok) R.right++;
+    if (q.kind !== "listen" && q.kind !== "typeListen") speak(q.it.text); // trả lời xong thì đọc từ, trừ câu nghe
     const pr = getProgress()[q.id];
     let next = pr, note = "", list = cur.list;
     if (q.type === "free") {
@@ -739,7 +743,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
     <div key=${R.pos + "-" + R.shown} className="stack" style=${{ gap: 18, animation: "enter .25s ease" }}>
       ${body}
     </div>
-    ${know && html`<${KnowSheet} title=${feedback || q.kind === "intro" || q.kind === "w2m" ? q.it.text : q.it.deck === "words" ? "Từ này" : "Cụm này"} next=${knowNext()} onPick=${pickLevel} onClose=${() => setKnow(false)} />`}
+    ${know && html`<${KnowSheet} stage4=${q.stage === 4} title=${feedback || q.kind === "intro" || q.kind === "w2m" ? q.it.text : q.it.deck === "words" ? "Từ này" : "Cụm này"} next=${knowNext()} onPick=${pickLevel} onClose=${() => setKnow(false)} />`}
     ${feedback && !confirmExit && !know && html`<div className=${"sheet " + (feedback.ok ? "ok" : "bad")} role="status">
       <h3><span className="pop"><${Icon} name=${feedback.ok ? "check" : "x"} size=${26} /></span>${feedback.ok ? "Chính xác!" : "Chưa đúng"}</h3>
       <p><b>${q.it.text}</b> <span className="ipa">${q.it.ipa}</span> — ${q.it.vi}</p>
