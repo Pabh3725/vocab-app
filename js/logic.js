@@ -84,6 +84,8 @@ function stage4(f, today) {
 }
 export const startReview = (today) => stage4(F.first(F.GOOD), today);
 export const markKnown = (today) => stage4(F.first(F.EASY), today);
+// Người học chọn "đã biết, ôn ở Stage 4": vào Stage 4 và ôn ngay trong ngày.
+export const knownToday = (today) => ({ ...markKnown(today), due: today });
 // Trạng thái FSRS của một mục Stage 4. Mục lưu theo mốc cũ: lấy khoảng cách cũ làm độ bền, giữ nguyên ngày ôn.
 export function fsrsOf(pr) {
   if (pr.sb > 0 && pr.df > 0 && pr.rv && pr.iv > 0) return { s: pr.sb, d: pr.df, rv: pr.rv, iv: pr.iv };
@@ -101,7 +103,7 @@ export const markLearned = () => ({ s: LEARNED, p: 0 });
 // ---------- Cấp độ người học tự chọn ----------
 // Mức của một mục: 0 chưa học, 1–3 vào Stage tương ứng, 4 biết rõ (FSRS Easy), 5 đã thuộc.
 export function setLevel(level, today) {
-  if (level === 4) return markKnown(today);
+  if (level === 4) return knownToday(today);
   if (level === LEARNED) return markLearned();
   return { s: level, p: 0 };
 }
