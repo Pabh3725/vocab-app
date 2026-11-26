@@ -226,7 +226,7 @@ function App({ cat, account, onSignOut, onDeleted }) {
   const others = useMemo(() => L.otherPaths({ progress, byId: cat.byId, today: day, deck, bands: { ...state.settings.bands, [deck]: band } }), [progress, day, deck, band, state.settings.bands]);
   const setPerDay = (d, n) => update((s) => ({ ...s, settings: { ...s.settings, perDay: { ...s.settings.perDay, [d]: n } } }));
   const setPath = (d, b) => update((s) => ({ ...s, settings: { ...s.settings, deck: d, bands: { ...s.settings.bands, [d]: b } } }));
-  const plan = { due: work.due.length, fresh: work.fresh.length, practice: work.started.length + work.practice.length, waiting: work.waiting, questions: work.questions, sets: L.setCount(work.questions, setSize) };
+  const plan = { due: work.due.length, held: work.held, cut: work.cut, fresh: work.fresh.length, practice: work.started.length + work.practice.length, waiting: work.waiting, questions: work.questions, sets: L.setCount(work.questions, setSize) };
   plan.any = plan.questions > 0;
 
   const open = (list) => { setTasks(list); setTab("session", tab === "result"); };
@@ -412,8 +412,10 @@ function Home(p) {
     </div>
     <${SaveNotice} saveOk=${p.saveOk} /><${SyncNotice} account=${p.account} />
     <p className="muted num">${DECKS[deck]} · Band ${bandLabel(band)}: ${plan.any ? "hôm nay còn khoảng " + nf(plan.questions) + " câu, chia " + nf(plan.sets) + " set (mỗi set " + setSize + " câu)" : "bạn đã xong mọi câu của hôm nay."}${plan.waiting > 0 && " " + nf(plan.waiting) + " " + unit(deck) + " đã xong Stage 2, ngày mai học Stage 3."}</p>
+    ${plan.cut && html`<p className="notice info" role="status">${plan.held ? "Còn " + nf(plan.held) + " mục đến hạn để ngày mai. Hôm nay tạm dừng mục mới để bắt kịp bài ôn." : "Đang tồn nhiều mục cần ôn nên hôm nay học nửa số mục mới."}</p>`}
     <section className="today" aria-label="Hôm nay">
-      ${[["c-blue", "Cần ôn", plan.due, "Trộn vào các set"], ["c-pink", "Đang học", plan.practice, "Stage 1 đến Stage 3 của band"], ["c-mint", "Mục mới", plan.fresh, "Còn lại hôm nay của band"]].map(([c, t, n, desc]) => html`
+      ${[["c-blue", "Cần ôn", plan.due, plan.held ? "Trộn vào các set · còn " + nf(plan.held) + " mục để ngày mai" : "Trộn vào các set"], ["c-pink", "Đang học", plan.practice, "Stage 1 đến Stage 3 của band"],
+        ["c-mint", "Mục mới", plan.fresh, plan.cut === "none" ? "Tạm dừng vì còn nhiều mục cần ôn" : plan.cut === "half" ? "Giảm một nửa vì còn nhiều mục cần ôn" : "Còn lại hôm nay của band"]].map(([c, t, n, desc]) => html`
         <div key=${t} className="frame"><div className=${"tint " + c}><span className="pill">${t}</span><div><span className="big num">${nf(n)}</span><p className="small desc">${desc}</p></div></div></div>`)}
     </section>
     <div className="cols">
@@ -466,7 +468,7 @@ function Learn(p) {
         ["Stage 1", "Giới thiệu", "Xem thẻ: nghĩa, ví dụ, phát âm. Ngày đầu học Stage 1 và 2."],
         ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ. Từ vựng thêm nghe; khung thì chọn khung cho câu. Mỗi dạng đủ 2 điểm."],
         ["Stage 3", "Viết lại", "Từ hôm sau ngày gặp lần đầu. Từ vựng: nghĩa → gõ từ, nghe → gõ từ. Cụm từ: điền câu, gõ từ còn thiếu, gõ cả cụm hoặc xếp từ. Mỗi dạng đủ 2 điểm."],
-        ["Stage 4", "Ôn dài hạn (FSRS 90%)", "Hẹn ôn khi bạn còn nhớ khoảng 90%, cách tối đa 90 ngày. Hỏi như Stage 3, không trắc nghiệm. Sai thì ôn lại sớm hơn. Đúng ở lần ôn 90 ngày là đã xong."],
+        ["Stage 4", "Ôn dài hạn (FSRS 90%)", "Hẹn ôn khi bạn còn nhớ khoảng 90%, cách tối đa 180 ngày. Hỏi như Stage 3, không trắc nghiệm; cụm từ có thêm gõ cụm vào câu. Sai thì ôn lại sớm hơn. Đúng ở lần ôn 180 ngày là đã xong. Mỗi ngày ôn tối đa 60 mục, còn lại để hôm sau."],
       ].map(([s, t, d]) => html`<div key=${s} className="row" style=${{ alignItems: "flex-start" }}>
           <span className=${"chip " + stageColorOf(s)}>${s}</span><div><b>${t}</b><p className="muted small">${d}</p></div>
         </div>`)}
@@ -860,6 +862,7 @@ function TypeQ({ q, it, cat, locked, onKnow, onAnswer, onNoListen }) {
   const listen = q.kind === "typeListen";
   const [val, setVal] = useState("");
   const [other, setOther] = useState("");
+  const [typo, setTypo] = useState(0); // 1: đang báo gần đúng; 2: đã cho gõ lại một lần
   const [cls, setCls] = useState("");
   const gap = useMemo(() => (q.kind === "typeGap" ? L.pickGap(it, Math.random) : null), []);
   const cz = q.kind === "typeBlank" ? L.cloze(it) : null;
@@ -872,12 +875,15 @@ function TypeQ({ q, it, cat, locked, onKnow, onAnswer, onNoListen }) {
     const full = gap ? gap.before + val + gap.after : val, ok = gap ? L.isCorrectGap(it, val, gap) : cz ? L.isCorrectBlank(it, val, cz) : L.isCorrectTyped(it, val);
     const same = !ok && !listen && L.sameMeaning(it, full, cat.items);
     if (same) { setOther(same.text); setVal(""); return; }
+    // Sai một chữ: cho gõ lại một lần, không trừ điểm.
+    if (!ok && !typo && L.nearMiss(val, gap ? [gap.answer] : cz ? [L.blankAnswer(cz), it.text] : [it.text], cat.items)) { setTypo(1); return; }
     setCls(ok ? "ok" : "bad"); onAnswer(ok);
   };
   return html`<form className="stack" style=${{ gap: 18 }} onSubmit=${check}>
     <${Ask} q=${q} onKnow=${onKnow} label=${listen ? "Nghe và gõ từ" : gap ? "Gõ từ còn thiếu" : cz ? "Gõ cụm vào chỗ trống" : it.deck === "words" ? "Gõ tiếng Anh" : "Gõ cả cụm"}>${listen ? html`<button type="button" className="speak big" aria-label="Nghe lại" onClick=${() => speak(it.text)}><${Icon} name="speaker" size=${40} /></button>` : gap ? html`<${Meaning} it=${it} /><p className="sentence gapline">${gap.before}<span className="blank"> </span>${gap.after}</p>` : cz ? html`<${Blank} it=${it} cz=${cz} />` : html`<${Meaning} it=${it} />`}</${Ask}>
-    <input className=${"field answer " + cls} value=${val} onInput=${(e) => setVal(e.target.value)} readOnly=${locked} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck="false" aria-label="Câu trả lời" placeholder="Gõ ở đây…" autoFocus />
+    <input className=${"field answer " + cls} value=${val} onInput=${(e) => { setVal(e.target.value); if (typo === 1) setTypo(2); }} readOnly=${locked} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck="false" aria-label="Câu trả lời" placeholder="Gõ ở đây…" autoFocus />
     <p className="hint">${gap && gap.particle ? "" : "Bắt đầu bằng \"" + target[0] + "\" · "}${words > 1 ? words + " từ" : L.normalizeAnswer(target).length + " chữ cái"}</p>
+    ${typo === 1 && !locked && html`<p className="notice info" role="status">Gần đúng rồi, có vẻ sai một chữ. Kiểm tra chính tả rồi gõ lại nhé, không bị trừ điểm.</p>`}
     ${other && !locked && html`<p className="notice info" role="status">"${other}" đúng nghĩa, nhưng đang hỏi ${it.deck === "words" ? "từ" : "cụm"} khác. Gõ lại nhé, không bị trừ điểm.</p>`}
     <button className="btn" type="submit" disabled=${!val.trim() || locked}>Kiểm tra</button>
     ${listen && !locked && html`<button type="button" className="link" onClick=${onNoListen}>Không nghe được</button>`}

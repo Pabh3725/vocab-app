@@ -130,14 +130,16 @@ test("gõ đúng từ khác cùng nghĩa thì không chấm", () => {
   assert.equal(L.sameMeaning(a, "Attain", items).id, b.id);
   assert.equal(L.sameMeaning(a, "achieve", items), null); assert.equal(L.sameMeaning(a, "family", items), null); assert.equal(L.sameMeaning(a, "  ", items), null);
 });
-test("Stage 4 FSRS: luôn đúng thì 3-14-57-90 rồi đã xong", () => {
+test("Stage 4 FSRS: luôn đúng thì 3-14-57-180 rồi đã xong", () => {
   let p = L.startReview(T), day = T; const gaps = [];
   while (p.s === 4) { gaps.push(p.iv); assert.equal(p.due, L.addDays(day, p.iv)); day = p.due; p = L.applyAnswer(p, true, day); }
-  assert.deepEqual(gaps, [3, 14, 57, 90]); assert.deepEqual(L.reviewChain(), gaps); assert.deepEqual(p, { s: 5, p: 0 });
+  assert.deepEqual(gaps, [3, 14, 57, 180]); assert.deepEqual(L.reviewChain(), gaps); assert.deepEqual(p, { s: 5, p: 0 });
 });
-test("Stage 4 sai: ôn lại sớm, không xong ở mốc 90 nếu sai", () => {
+test("Stage 4 sai: ôn lại sớm, không xong ở mốc 180 nếu sai", () => {
   let p = L.startReview(T); for (let i = 0; i < 3; i++) p = L.applyAnswer(p, true, p.due);
-  assert.equal(p.iv, 90);
+  assert.equal(p.iv, 180); assert.equal(p.rd, p.rv);
+  // Mục cũ đang ở mốc 90: đúng thì chưa xong, hẹn tiếp tới 180.
+  const at90 = { s: 4, p: 0, iv: 90, rv: "2026-08-27", due: T, sb: 100, df: 5 }; assert.equal(L.applyAnswer(at90, true, T).s, 4);
   const q = L.applyAnswer(p, false, p.due);
   assert.equal(q.s, 4); assert.ok(q.iv < 10 && q.iv >= 1); assert.equal(q.rv, p.due);
 });
@@ -148,7 +150,7 @@ test("tiến độ cũ theo mốc: giữ ngày ôn, lần ôn kế chuyển sang
     assert.equal(f.rv, L.addDays(T, -iv)); assert.equal(f.s, iv);
     assert.deepEqual(L.dueIds({ a: old }, T), ["a"]);
     const ok = L.applyAnswer(old, true, T), no = L.applyAnswer(old, false, T);
-    assert.ok(ok.s === 4 && ok.iv > iv && ok.iv <= 90, "đúng " + iv + " → " + ok.iv);
+    assert.ok(ok.s === 4 && ok.iv > iv && ok.iv <= 180, "đúng " + iv + " → " + ok.iv);
     assert.ok(no.s === 4 && no.iv <= Math.max(1, iv), "sai " + iv + " → " + no.iv);
     for (const r of [ok, no]) { assert.ok(r.st >= 0 && r.st <= 6); assert.match(r.due, /^\d{4}-\d\d-\d\d$/); assert.deepEqual(JSON.parse(JSON.stringify(r)), r); }
   });
@@ -422,4 +424,27 @@ test("Stage 1 chỉ có thẻ giới thiệu; cụm từ không có câu nghe; c
   for (let i = 0; i < 40; i++) { assert.equal(L.pickKind(word, L.finishIntro(), OPTS, rnd, undefined, "w2m"), "w2m"); assert.notEqual(L.pickKind(word, L.finishIntro(), OPTS, rnd, "w2m"), "w2m"); }
   assert.deepEqual([...new Set(phrases.map((x) => L.needOf(x, undefined, OPTS)))].sort((a, b) => a - b), [9, 11]);
   const old = { s: 2, p: 4, k: { w2m: 2, m2w: 2, listen: 1, blank: 1 } }; assert.equal(L.applyAnswer(old, true, T, { it: phrase, kind: "blank", opts: OPTS }).s, 3, "điểm câu nghe cũ của cụm không chặn lên Stage");
+});
+
+test("ôn tối đa 60 mục mỗi ngày, ưu tiên mục sắp quên; tồn nhiều thì bớt mục mới", () => {
+  const ids = items.filter((x) => x.deck === "words" && x.band === "5.0-6.0").map((x) => x.id);
+  const plan = (progress) => L.dayPlan({ progress, topics: band3, today: T, daily: { n: 0 }, newPerDay: 10, byId, opts: OPTS, deck: "words" });
+  const due = (n) => Object.fromEntries(ids.slice(0, n).map((id, i) => [id, { s: 4, p: 0, iv: 10, sb: 10, df: 5, rv: L.addDays(T, -10 - i), due: L.addDays(T, -i) }]));
+  let p = plan(due(80));
+  assert.deepEqual([p.due.length, p.held, p.cut, p.fresh.length], [60, 20, "none", 0]);
+  assert.equal(p.due[0], ids[79], "quá hạn lâu nhất (sắp quên nhất) lên trước");
+  p = plan(due(40)); assert.deepEqual([p.due.length, p.held, p.cut, p.fresh.length], [40, 0, "half", 5]);
+  p = plan(due(10)); assert.deepEqual([p.due.length, p.held, p.cut, p.fresh.length], [10, 0, null, 10]);
+  // Đã ôn đủ 60 mục hôm nay: phần còn lại để mai; vào Stage 4 hôm nay không tính là ôn.
+  const done = Object.fromEntries(ids.slice(100, 160).map((id) => [id, { s: 4, p: 0, iv: 5, sb: 5, df: 5, rv: T, rd: T, due: L.addDays(T, 5) }]));
+  p = plan({ ...done, ...due(10) }); assert.deepEqual([p.due.length, p.held, p.cut], [0, 10, "none"]);
+  const entered = Object.fromEntries(ids.slice(100, 160).map((id) => [id, L.startReview(T)]));
+  assert.equal(plan({ ...entered, ...due(10) }).due.length, 10);
+});
+test("gõ sai một chữ ở đáp án dài: gần đúng, cho gõ lại; nhầm sang mục khác thì không", () => {
+  const pool = items;
+  assert.ok(L.nearMiss("enviroment", ["environment"], pool)); assert.ok(L.nearMiss("enviornment", ["environment"], pool));
+  assert.ok(L.nearMiss("environments", ["environment"], pool)); assert.ok(L.nearMiss("Get Mrried", ["get married"], pool));
+  assert.ok(!L.nearMiss("envirment", ["environment"], pool), "sai hai chữ"); assert.ok(!L.nearMiss("hte", ["the"], pool), "đáp án ngắn");
+  assert.ok(!L.nearMiss("effect", ["affect"], pool), "effect là một mục khác trong kho"); assert.ok(!L.nearMiss("environment", ["environment"], pool));
 });

@@ -218,7 +218,7 @@ export function applyAnswer(pr, ok, today, q) {
   if (pr.s === 4) {
     const f = fsrsOf(pr);
     if (ok && f.iv >= F.MAX_DAYS) return markLearned();
-    return stage4(F.review(f, ok, daysBetween(f.rv, today)), today);
+    return { ...stage4(F.review(f, ok, daysBetween(f.rv, today)), today), rd: today }; // rd: ngày ôn thật (vào Stage 4 không tính)
   }
   return pr;
 }
@@ -348,6 +348,19 @@ export const isCorrectGap = (it, value, gap) => normalizeAnswer(value) === norma
 export const blankAnswer = (cz) => cz.answer + (cz.answer2 ? " " + cz.answer2 : "");
 export const isCorrectBlank = (it, value, cz) => normalizeAnswer(value) === normalizeAnswer(blankAnswer(cz)) || sameText(it, value, it.text);
 
+// Gõ sai đúng một chữ (thiếu, thừa, sai hoặc đảo hai chữ cạnh nhau) ở đáp án từ 6 chữ trở lên: báo gõ lại, không chấm.
+// Không tính nếu chữ gõ ra là một mục khác trong kho (affect / effect là nhầm thật, không phải lỗi gõ).
+function oneEdit(a, b) {
+  if (a === b || Math.abs(a.length - b.length) > 1) return false;
+  let i = 0; while (i < a.length && a[i] === b[i]) i++;
+  if (a.length === b.length) return a.slice(i + 1) === b.slice(i + 1) || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
+  return a.length > b.length ? a.slice(i + 1) === b.slice(i) : a.slice(i) === b.slice(i + 1);
+}
+export function nearMiss(value, targets, pool) {
+  const v = normalizeAnswer(value);
+  if (!v || pool.some((x) => normalizeAnswer(x.text) === v)) return false;
+  return targets.some((t) => { const n = normalizeAnswer(t); return n.replace(/ /g, "").length >= 6 && oneEdit(v, n); });
+}
 // Từ khác có cùng nghĩa tiếng Việt mà người học gõ đúng (vd. for example / for instance); null nếu không.
 export function sameMeaning(it, value, pool) {
   const v = normalizeAnswer(value), vi = it.vi.trim().toLowerCase();
@@ -436,9 +449,20 @@ export const asksPractice = (pr, today) => pr.s === 2 || (pr.s === 3 && !waiting
 
 // Mọi việc còn lại hôm nay của một lộ trình (loại nội dung + band). questions: số thẻ và câu nếu từ giờ đều trả lời đúng.
 // Luyện và mục mới lấy đúng band; mục đến hạn ôn lấy mọi band của loại đó.
+// Ôn tối đa REVIEW_MAX mục mỗi ngày cho mỗi loại nội dung, ưu tiên mục sắp quên nhất; phần còn lại để hôm sau.
+// Còn mục phải để hôm sau thì hôm nay không học mục mới; tồn quá nửa mức thì học nửa số mục mới.
+export const REVIEW_MAX = 60;
+export const reviewedToday = (progress, today, mine) => Object.keys(progress).filter((id) => mine(id) && progress[id].s === 4 && progress[id].rd === today).length;
+function byRisk(progress, ids, today) {
+  const r = (id) => { const f = fsrsOf(progress[id]); return F.retrievability(daysBetween(f.rv, today), f.s); };
+  return ids.map((id) => [id, r(id)]).sort((a, b) => a[1] - b[1]).map((x) => x[0]);
+}
 export function dayPlan({ progress, topics, today, daily, newPerDay, byId, opts, deck, band }) {
   const mine = (id) => byId[id] && (!deck || byId[id].deck === deck), ids = Object.keys(progress).filter((id) => mine(id) && (!band || byId[id].band === band));
-  const due = dueIds(progress, today).filter(mine);
+  const allDue = dueIds(progress, today).filter(mine), room = Math.max(0, REVIEW_MAX - reviewedToday(progress, today, mine));
+  const due = allDue.length > room ? byRisk(progress, allDue, today).slice(0, room) : allDue, held = allDue.length - due.length;
+  const cut = held > 0 ? "none" : allDue.length > REVIEW_MAX / 2 ? "half" : null;
+  newPerDay = cut === "none" ? 0 : cut === "half" ? Math.ceil(newPerDay / 2) : newPerDay;
   const started = ids.filter((id) => progress[id].s === 1);
   const last = (id) => progress[id].last || "";
   const practice = ids.filter((id) => asksPractice(progress[id], today)).sort((a, b) => (last(a) < last(b) ? -1 : last(a) > last(b) ? 1 : 0));
@@ -447,7 +471,7 @@ export function dayPlan({ progress, topics, today, daily, newPerDay, byId, opts,
   for (const id of [...started, ...practice, ...fresh]) need[id] = needOf(byId[id], progress[id], opts, !progress[id] || progress[id].s === 0 || progress[id].nd === today);
   const verb = {};
   for (const id of [...started, ...fresh]) if (byId[id].pos === "phrasal verb") verb[id] = byId[id].text.split(" ")[0].toLowerCase();
-  return { due, started, practice, fresh, need, verb, waiting: ids.filter((id) => waiting(progress[id], today)).length, questions: due.length + Object.values(need).reduce((a, n) => a + n, 0) };
+  return { due, held, cut, started, practice, fresh, need, verb, waiting: ids.filter((id) => waiting(progress[id], today)).length, questions: due.length + Object.values(need).reduce((a, n) => a + n, 0) };
 }
 
 // Các lộ trình khác còn việc: { deck, band, active, due }. Mục đến hạn của loại kia tính vào band đang chọn của loại đó.
