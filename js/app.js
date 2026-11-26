@@ -162,7 +162,7 @@ function App({ cat, account, onSignOut, onDeleted }) {
   }, []);
 
   const progress = getProgress();
-  const { deck, perDay, known } = state.settings, newPerDay = L.perDayOf(perDay[deck]);
+  const { deck, perDay, known } = state.settings, newPerDay = L.perDayOf(perDay[deck]), reviewMax = L.reviewCapOf(newPerDay, (state.settings.reviewMax || {})[deck]);
   const bands = cat.bands[deck];
   const band = bands.some((b) => b.band === state.settings.bands[deck]) ? state.settings.bands[deck] : bands[0].band;
   const topics = cat.topicsOf(deck, band);
@@ -221,10 +221,11 @@ function App({ cat, account, onSignOut, onDeleted }) {
   const streak = useMemo(() => L.streak(state.days, day), [state.days, day]);
   const setSize = L.setSizeOf(state.settings.setSize);
   const pathIds = bands.find((b) => b.band === band).ids;
-  const planNow = () => L.dayPlan({ progress: getProgress(), topics, today: today(), daily: { n: L.newToday(latest.current.progress, pathIds, today()) }, newPerDay, byId: cat.byId, opts: listenOpts(), deck, band });
-  const work = useMemo(planNow, [progress, topics, day, state.days, newPerDay, listenOff]);
+  const planNow = () => L.dayPlan({ progress: getProgress(), topics, today: today(), daily: { n: L.newToday(latest.current.progress, pathIds, today()) }, newPerDay, reviewMax, byId: cat.byId, opts: listenOpts(), deck, band });
+  const work = useMemo(planNow, [progress, topics, day, state.days, newPerDay, reviewMax, listenOff]);
   const others = useMemo(() => L.otherPaths({ progress, byId: cat.byId, today: day, deck, bands: { ...state.settings.bands, [deck]: band } }), [progress, day, deck, band, state.settings.bands]);
   const setPerDay = (d, n) => update((s) => ({ ...s, settings: { ...s.settings, perDay: { ...s.settings.perDay, [d]: n } } }));
+  const setReviewMax = (d, n) => update((s) => ({ ...s, settings: { ...s.settings, reviewMax: { ...s.settings.reviewMax, [d]: n } } }));
   const setPath = (d, b) => update((s) => ({ ...s, settings: { ...s.settings, deck: d, bands: { ...s.settings.bands, [d]: b } } }));
   const plan = { due: work.due.length, held: work.held, cut: work.cut, fresh: work.fresh.length, practice: work.started.length + work.practice.length, waiting: work.waiting, questions: work.questions, sets: L.setCount(work.questions, setSize) };
   plan.any = plan.questions > 0;
@@ -236,7 +237,7 @@ function App({ cat, account, onSignOut, onDeleted }) {
   };
   const startFree = (ids) => open(L.buildFreeSession(ids, Math.random));
 
-  const props = { cat, account, onSignOut, onDeleted, state, progress, deck, band, bands, known, tstates, setSettings, setPerDay, setBand, setKnown, markBand, undos, undo, onReset, chooseLevel, setItem, setTab, theme, setTheme, streak, counts, plan, others, setPath, perDay, setSize, startSession, startFree, setToast, day, saveOk: ok };
+  const props = { cat, account, onSignOut, onDeleted, state, progress, deck, band, bands, known, tstates, setSettings, setPerDay, setReviewMax, setBand, setKnown, markBand, undos, undo, onReset, chooseLevel, setItem, setTab, theme, setTheme, streak, counts, plan, others, setPath, perDay, setSize, startSession, startFree, setToast, day, saveOk: ok };
   if (!state.settings.welcomed) return html`<div className="app solo"><main><${Welcome} ...${props} /></main>${toast && html`<div className="toast" role="status">${toast.text || toast}</div>`}</div>`;
   let screen;
   if (tab === "home") screen = html`<${Home} ...${props} />`;
@@ -468,7 +469,7 @@ function Learn(p) {
         ["Stage 1", "Giới thiệu", "Xem thẻ: nghĩa, ví dụ, phát âm. Ngày đầu học Stage 1 và 2."],
         ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ. Từ vựng thêm nghe; khung thì chọn khung cho câu. Mỗi dạng đủ 2 điểm."],
         ["Stage 3", "Viết lại", "Từ hôm sau ngày gặp lần đầu. Từ vựng: nghĩa → gõ từ, nghe → gõ từ. Cụm từ: điền câu, gõ từ còn thiếu, gõ cả cụm hoặc xếp từ. Mỗi dạng đủ 2 điểm."],
-        ["Stage 4", "Ôn dài hạn (FSRS 90%)", "Hẹn ôn khi bạn còn nhớ khoảng 90%, cách tối đa 180 ngày. Hỏi như Stage 3, không trắc nghiệm; cụm từ có thêm gõ cụm vào câu. Sai thì ôn lại sớm hơn. Đúng ở lần ôn 180 ngày là đã xong. Mỗi ngày ôn tối đa 60 mục, còn lại để hôm sau."],
+        ["Stage 4", "Ôn dài hạn (FSRS 90%)", "Hẹn ôn khi bạn còn nhớ khoảng 90%, cách tối đa 180 ngày. Hỏi như Stage 3, không trắc nghiệm; cụm từ có thêm gõ cụm vào câu. Sai thì ôn lại sớm hơn. Đúng ở lần ôn 180 ngày là đã xong. Mỗi ngày ôn tối đa theo Cài đặt (tự động 10 lần số mục mới), còn lại để hôm sau."],
       ].map(([s, t, d]) => html`<div key=${s} className="row" style=${{ alignItems: "flex-start" }}>
           <span className=${"chip " + stageColorOf(s)}>${s}</span><div><b>${t}</b><p className="muted small">${d}</p></div>
         </div>`)}
@@ -592,12 +593,16 @@ function NumberStepper({ value, range, label, onChange }) {
     <button className="icon-btn" aria-label=${"Tăng " + label} disabled=${value >= max} onClick=${() => set(value + step)}>+</button>
   </div>`;
 }
-function PerDay({ d, cat, progress, perDay, setPerDay, state }) {
+function PerDay({ d, cat, progress, perDay, setPerDay, setReviewMax, state }) {
   const n = perDay[d], list = cat.bands[d], b = list.find((x) => x.band === state.settings.bands[d]) || list[0];
-  const left = b.ids.filter((id) => !progress[id] || progress[id].s === 0).length;
+  const left = b.ids.filter((id) => !progress[id] || progress[id].s === 0).length, rm = (state.settings.reviewMax || {})[d] || 0;
   return html`<div className="tint c-slate perday"><b>${DECKS[d]}</b>
     <${NumberStepper} value=${n} range=${L.PER_DAY} label=${"số " + unit(d) + " mới mỗi ngày"} onChange=${(x) => setPerDay(d, x)} />
-    <p className="small center">${n ? html`<span className="num">≈ ${L.minutesPerDay(n)} phút</span> mỗi ngày · <span className="num">≈ ${nf(Math.ceil(left / n))} ngày</span> để gặp hết band ${bandLabel(b.band)}` : "Không học " + unit(d) + " mới, chỉ ôn và luyện"}</p></div>`;
+    <p className="small center">${n ? html`<span className="num">≈ ${L.minutesPerDay(n)} phút</span> mỗi ngày · <span className="num">≈ ${nf(Math.ceil(left / n))} ngày</span> để gặp hết band ${bandLabel(b.band)}` : "Không học " + unit(d) + " mới, chỉ ôn và luyện"}</p>
+    <label className="pickline"><span className="small">Ôn tối đa mỗi ngày</span>
+      <select className="field" value=${rm} onChange=${(e) => setReviewMax(d, Number(e.target.value))} aria-label=${"Số " + unit(d) + " ôn tối đa mỗi ngày"}>
+        <option value="0">Tự động (${nf(L.reviewCapOf(n, 0))})</option>${L.REVIEW_MAX.choices.map((x) => html`<option key=${x} value=${x}>${x}</option>`)}
+      </select></label></div>`;
 }
 function Settings(p) {
   const { setSettings, setSize, theme, setTheme } = p;
@@ -606,7 +611,7 @@ function Settings(p) {
     <${SaveNotice} saveOk=${p.saveOk} />
     <${BandManager} ...${p} />
     <section className="card stack">
-      <h2 className="center">Số mục mới mỗi ngày</h2><p className="muted small center">Từ vựng và cụm từ đặt riêng, tính cho từng band</p>
+      <h2 className="center">Số mục mới mỗi ngày</h2><p className="muted small center">Từ vựng và cụm từ đặt riêng, tính cho từng band. Ôn tối đa: tự động là 10 lần số mục mới (ít nhất 50); quá mức thì phần còn lại để hôm sau và tạm dừng mục mới.</p>
       <div className="perdays">${Object.keys(DECKS).map((d) => html`<${PerDay} key=${d} d=${d} ...${p} />`)}</div>
     </section>
     <section className="card stack">

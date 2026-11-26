@@ -449,19 +449,22 @@ export const asksPractice = (pr, today) => pr.s === 2 || (pr.s === 3 && !waiting
 
 // Mọi việc còn lại hôm nay của một lộ trình (loại nội dung + band). questions: số thẻ và câu nếu từ giờ đều trả lời đúng.
 // Luyện và mục mới lấy đúng band; mục đến hạn ôn lấy mọi band của loại đó.
-// Ôn tối đa REVIEW_MAX mục mỗi ngày cho mỗi loại nội dung, ưu tiên mục sắp quên nhất; phần còn lại để hôm sau.
+// Số mục ôn tối đa mỗi ngày của một loại nội dung: người học tự đặt, hoặc 0 = tự tính theo số mục mới mỗi ngày
+// (mỗi mục được ôn khoảng 4–6 lần, nên 10 lần số mục mới đủ cho nhịp đều và còn chỗ bắt kịp).
+export const REVIEW_MAX = { min: 20, max: 500, auto: 0, perNew: 10, floor: 50, choices: [50, 100, 150, 200, 300, 500] };
+export const reviewCapOf = (newPerDay, custom) => (Number.isInteger(custom) && custom >= REVIEW_MAX.min && custom <= REVIEW_MAX.max ? custom : Math.max(REVIEW_MAX.floor, newPerDay * REVIEW_MAX.perNew));
+// Ôn tối đa reviewMax mục mỗi ngày, ưu tiên mục sắp quên nhất; phần còn lại để hôm sau.
 // Còn mục phải để hôm sau thì hôm nay không học mục mới; tồn quá nửa mức thì học nửa số mục mới.
-export const REVIEW_MAX = 60;
 export const reviewedToday = (progress, today, mine) => Object.keys(progress).filter((id) => mine(id) && progress[id].s === 4 && progress[id].rd === today).length;
 function byRisk(progress, ids, today) {
   const r = (id) => { const f = fsrsOf(progress[id]); return F.retrievability(daysBetween(f.rv, today), f.s); };
   return ids.map((id) => [id, r(id)]).sort((a, b) => a[1] - b[1]).map((x) => x[0]);
 }
-export function dayPlan({ progress, topics, today, daily, newPerDay, byId, opts, deck, band }) {
+export function dayPlan({ progress, topics, today, daily, newPerDay, reviewMax = reviewCapOf(newPerDay), byId, opts, deck, band }) {
   const mine = (id) => byId[id] && (!deck || byId[id].deck === deck), ids = Object.keys(progress).filter((id) => mine(id) && (!band || byId[id].band === band));
-  const allDue = dueIds(progress, today).filter(mine), room = Math.max(0, REVIEW_MAX - reviewedToday(progress, today, mine));
+  const allDue = dueIds(progress, today).filter(mine), room = Math.max(0, reviewMax - reviewedToday(progress, today, mine));
   const due = allDue.length > room ? byRisk(progress, allDue, today).slice(0, room) : allDue, held = allDue.length - due.length;
-  const cut = held > 0 ? "none" : allDue.length > REVIEW_MAX / 2 ? "half" : null;
+  const cut = held > 0 ? "none" : allDue.length > reviewMax / 2 ? "half" : null;
   newPerDay = cut === "none" ? 0 : cut === "half" ? Math.ceil(newPerDay / 2) : newPerDay;
   const started = ids.filter((id) => progress[id].s === 1);
   const last = (id) => progress[id].last || "";

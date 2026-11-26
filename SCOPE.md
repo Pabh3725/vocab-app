@@ -53,7 +53,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 - **Ngày gặp lần đầu chỉ học Stage 1 và 2** (từ vựng và cụm từ): đủ điểm Stage 2 thì chờ, hôm sau mới học Stage 3. Ngoài ra không giới hạn theo ngày. "Tôi đã biết" vẫn vào Stage 4 hoặc xong ngay.
 - **Stage 4 — Ôn dài hạn:** **FSRS 90%**, cách tối đa **180 ngày**; luôn đúng thì ôn sau 3 → 14 → 57 → 180 ngày.
   - Hỏi như Stage 3, không trắc nghiệm; cụm từ có câu ví dụ thì thêm **gõ cụm vào câu** (đúng dạng trong câu hoặc dạng gốc).
-  - Mỗi ngày ôn tối đa **60 mục mỗi loại** (từ vựng / cụm từ), ưu tiên mục sắp quên nhất; còn lại để hôm sau. Còn mục để hôm sau thì hôm nay không học mục mới; tồn quá 30 mục thì học nửa số mục mới.
+  - Mỗi ngày ôn tối đa một số mục cho mỗi loại (từ vựng / cụm từ): mặc định **tự động = 10 × số mục mới mỗi ngày, ít nhất 50**; người học đặt riêng trong Cài đặt (50–500). Ưu tiên mục sắp quên nhất, còn lại để hôm sau. Còn mục để hôm sau thì hôm nay không học mục mới; tồn quá nửa giới hạn thì học nửa số mục mới.
   - Ôn sai: FSRS rút ngắn khoảng cách, ôn lại sớm.
   - Tiến độ theo mốc cũ giữ nguyên ngày ôn, lần ôn kế chuyển sang FSRS.
   - Đúng ở lần ôn 180 ngày, hoặc chọn **"Không, coi như đã xong"**: **Đã xong**.
@@ -84,7 +84,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 ## Cài đặt
 
-- **Band đã học**, **số mục mới mỗi ngày** (từ vựng và cụm từ riêng, 0–100) và **số câu mỗi set**. Chọn từ vựng / cụm từ và band đang học ở màn Học.
+- **Band đã học**, **số mục mới mỗi ngày** (từ vựng và cụm từ riêng, 0–100), **số mục ôn tối đa mỗi ngày** (tự động hoặc tự đặt) và **số câu mỗi set**. Chọn từ vựng / cụm từ và band đang học ở màn Học.
 - Hiện kèm ước lượng **thời gian học mỗi ngày** và **số ngày để xong một band**.
 
 ## Trang tiến độ

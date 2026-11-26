@@ -426,9 +426,11 @@ test("Stage 1 chỉ có thẻ giới thiệu; cụm từ không có câu nghe; c
   const old = { s: 2, p: 4, k: { w2m: 2, m2w: 2, listen: 1, blank: 1 } }; assert.equal(L.applyAnswer(old, true, T, { it: phrase, kind: "blank", opts: OPTS }).s, 3, "điểm câu nghe cũ của cụm không chặn lên Stage");
 });
 
-test("ôn tối đa 60 mục mỗi ngày, ưu tiên mục sắp quên; tồn nhiều thì bớt mục mới", () => {
+test("ôn tối đa theo giới hạn mỗi ngày, ưu tiên mục sắp quên; tồn nhiều thì bớt mục mới", () => {
+  // Tự động: 10 lần số mục mới, ít nhất 50; người học đặt riêng (20–500) thì theo người học.
+  assert.deepEqual([L.reviewCapOf(10, 0), L.reviewCapOf(20, 0), L.reviewCapOf(0, 0), L.reviewCapOf(3, 0), L.reviewCapOf(10, 150), L.reviewCapOf(10, 7)], [100, 200, 50, 50, 150, 100]);
   const ids = items.filter((x) => x.deck === "words" && x.band === "5.0-6.0").map((x) => x.id);
-  const plan = (progress) => L.dayPlan({ progress, topics: band3, today: T, daily: { n: 0 }, newPerDay: 10, byId, opts: OPTS, deck: "words" });
+  const plan = (progress) => L.dayPlan({ progress, topics: band3, today: T, daily: { n: 0 }, newPerDay: 10, reviewMax: 60, byId, opts: OPTS, deck: "words" });
   const due = (n) => Object.fromEntries(ids.slice(0, n).map((id, i) => [id, { s: 4, p: 0, iv: 10, sb: 10, df: 5, rv: L.addDays(T, -10 - i), due: L.addDays(T, -i) }]));
   let p = plan(due(80));
   assert.deepEqual([p.due.length, p.held, p.cut, p.fresh.length], [60, 20, "none", 0]);
@@ -440,6 +442,9 @@ test("ôn tối đa 60 mục mỗi ngày, ưu tiên mục sắp quên; tồn nhi
   p = plan({ ...done, ...due(10) }); assert.deepEqual([p.due.length, p.held, p.cut], [0, 10, "none"]);
   const entered = Object.fromEntries(ids.slice(100, 160).map((id) => [id, L.startReview(T)]));
   assert.equal(plan({ ...entered, ...due(10) }).due.length, 10);
+  // Không truyền giới hạn: tự tính theo số mục mới (10 → 100), 80 mục đến hạn ôn hết, học nửa số mục mới.
+  const auto = L.dayPlan({ progress: due(80), topics: band3, today: T, daily: { n: 0 }, newPerDay: 10, byId, opts: OPTS, deck: "words" });
+  assert.deepEqual([auto.due.length, auto.held, auto.cut, auto.fresh.length], [80, 0, "half", 5]);
 });
 test("gõ sai một chữ ở đáp án dài: gần đúng, cho gõ lại; nhầm sang mục khác thì không", () => {
   const pool = items;
