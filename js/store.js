@@ -3,17 +3,17 @@ import { mergeProgress } from "./merged.js";
 import { BANDS, knownBands, perDayOf, renameBand } from "./logic.js";
 
 const LEGACY = "vocab-app-v1"; // bản lưu trong máy trước khi có tài khoản; chỉ đọc
-export const EMPTY = { progress: {}, days: {}, settings: { deck: "words", bands: { words: "4.0-5.0", phrases: "3.0-3.5" }, known: { words: [], phrases: [] }, newPerDay: 10, perDay: { words: 10, phrases: 10 }, setSize: 20, welcomed: false } };
+export const EMPTY = { progress: {}, days: {}, settings: { deck: "words", bands: { words: "4.0-5.0", phrases: "4.0-5.0" }, known: { words: [], phrases: [] }, newPerDay: 10, perDay: { words: 10, phrases: 10 }, setSize: 20, welcomed: false } };
 
 // Cài đặt cũ chỉ có một band chung, một mốc "đã học đến" và một số mục mới chung (newPerDay); ai đã học thì không hỏi lại màn chào.
-// Tên band từ vựng cũ đổi sang bộ band mới; band đã xoá thì về band đầu.
+// Tên band cũ đổi sang bộ band mới; band không còn thì về band đầu.
 export function upgrade(d) {
   const s = d.settings || {}, b = s.band || "3.0-3.5", bands = { words: b, phrases: b, ...s.bands };
   return {
     progress: mergeProgress(d.progress), days: d.days || {},
     settings: {
       ...EMPTY.settings, welcomed: Object.keys(d.progress).length > 0, ...s,
-      bands: Object.fromEntries(Object.keys(BANDS).map((d) => [d, renameBand(d, bands[d]) || BANDS[d][0]])), known: Object.fromEntries(Object.keys(EMPTY.settings.known).map((d) => [d, knownBands(s.known && s.known[d], d)])),
+      bands: Object.fromEntries(Object.keys(EMPTY.settings.bands).map((d) => [d, renameBand(bands[d]) || BANDS[0]])), known: Object.fromEntries(Object.keys(EMPTY.settings.known).map((d) => [d, knownBands(s.known && s.known[d])])),
       perDay: Object.fromEntries(Object.keys(EMPTY.settings.perDay).map((d) => [d, perDayOf((s.perDay || {})[d] ?? s.newPerDay)])),
     },
   };
