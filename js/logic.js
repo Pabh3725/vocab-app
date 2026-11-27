@@ -209,7 +209,7 @@ export function needOf(it, pr, opts, firstDay = false) {
 export function applyAnswer(pr, ok, today, q) {
   if (pr.s === 2 || pr.s === 3) {
     const kinds = stageKinds(q.it, pr.s, q.opts), pts = kindPoints(pr, kinds);
-    pts[q.kind] = Math.min(KIND_POINTS, Math.max(0, (pts[q.kind] || 0) + (ok ? 1 : -1)));
+    pts[q.kind] = Math.min(KIND_POINTS, (pts[q.kind] || 0) + (ok ? 1 : 0)); // sai không trừ điểm, chỉ hỏi lại
     if (ok && kinds.every((k) => pts[k] >= KIND_POINTS)) return pr.s === 2 ? { s: 3, p: 0 } : startReview(today);
     // Giữ điểm của dạng tạm không hỏi được (vd. máy đang không nghe được).
     const k = { ...pr.k, ...pts };

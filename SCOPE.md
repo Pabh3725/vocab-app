@@ -40,7 +40,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 - **Stage 1 — Giới thiệu:** chỉ xem thẻ (nghĩa, ví dụ, nút nghe), không có câu hỏi; xem xong vào Stage 2.
 - Nút **"Tôi đã biết từ này"** ở góc trên bên phải mọi thẻ (Stage 1 đến 4, trước và sau khi trả lời), hỏi có ôn tiếp ở Stage 4 không: có (vào Stage 4 và ôn ngay trong ngày, hỏi lại trong chính set đó; từ đang ôn thì tính là đúng hoặc giữ lịch vừa hẹn) hoặc không (học xong). Cả hai đều bỏ từ khỏi các set đang học. Mức Biết sơ, Biết nghĩa chọn trong Kho từ.
-- Stage 2 và 3: **mỗi dạng câu đủ 2 điểm** (đúng +1, sai −1, từ 0 đến 2) thì qua Stage. Mục hay máy không hỏi được dạng nào thì bỏ dạng đó. Gõ đúng từ / cụm khác cùng nghĩa thì cho gõ lại, không trừ điểm.
+- Stage 2 và 3: **mỗi dạng câu đủ 2 điểm** (đúng +1, sai không trừ điểm và được hỏi lại sau vài câu) thì qua Stage. Mục hay máy không hỏi được dạng nào thì bỏ dạng đó. Gõ đúng từ / cụm khác cùng nghĩa thì cho gõ lại, không trừ điểm.
 - **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ; từ vựng thêm nghe → chọn từ; cụm từ không có câu nghe; khung có "…" thêm chọn khung cho câu ví dụ. Câu đầu tiên sau thẻ giới thiệu luôn hỏi nghĩa.
 - **Stage 3 — Viết lại:**
   - Từ vựng: nghĩa → gõ từ, nghe → gõ từ.

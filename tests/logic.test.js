@@ -21,15 +21,15 @@ test("addDays qua tháng, năm", () => {
 });
 const OPTS = { canListen: true }, MUTE = { canListen: false };
 const word = items.find((x) => x.deck === "words" && L.cloze(x)), phrase = items.find((x) => x.deck === "phrases" && L.cloze(x) && L.arrangeUnits(x));
-test("từ vựng: mỗi dạng 2 điểm mới qua Stage, không lấy dạng này bù dạng kia", () => {
+test("từ vựng: mỗi dạng 2 điểm mới qua Stage, không lấy dạng này bù dạng kia; sai không trừ điểm", () => {
   const ans = (p, kind, ok, opts = OPTS) => L.applyAnswer(p, ok, T, { it: word, kind, opts });
   let p = L.finishIntro();
   p = ans(p, "w2m", false); assert.equal(p.s, 2); assert.equal(p.k.w2m, 0);
   for (let i = 0; i < 9; i++) p = ans(p, "w2m", true);
   assert.equal(p.s, 2); assert.equal(p.k.w2m, 2); assert.ok(p.p <= 4);
-  p = ans(p, "m2w", true); p = ans(p, "m2w", true); p = ans(p, "w2m", false); assert.equal(p.k.w2m, 1);
-  for (let i = 0; i < 2; i++) p = ans(p, "listen", true);
-  assert.equal(p.s, 2, "còn thiếu w2m"); p = ans(p, "w2m", true); assert.deepEqual(p, { s: 3, p: 0 });
+  p = ans(p, "m2w", true); p = ans(p, "w2m", false); assert.deepEqual([p.k.w2m, p.k.m2w], [2, 1], "sai không trừ điểm");
+  p = ans(p, "listen", true); p = ans(p, "listen", true);
+  assert.equal(p.s, 2, "còn thiếu m2w"); p = ans(p, "m2w", true); assert.deepEqual(p, { s: 3, p: 0 });
   for (let i = 0; i < 2; i++) p = ans(p, "typeMeaning", true);
   assert.equal(p.s, 3); p = ans(p, "typeListen", true); p = ans(p, "typeListen", true);
   assert.equal(p.s, 4); assert.equal(p.iv, 3); assert.equal(p.due, "2026-11-28");
