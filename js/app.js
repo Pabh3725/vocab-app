@@ -716,7 +716,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
       } else if (next.s !== pr.s) {
         note = "Đủ điểm, lên " + STAGE_NAMES[next.s] + "!" + (next.s === 4 ? " Ôn lại sau " + next.iv + " ngày." : L.waiting(L.carry(pr, next, today()), today()) ? " Ngày mai học tiếp." : "");
         R.moves.push({ text: q.it.text, to: STAGE_NAMES[next.s] });
-      } else note = (ok ? "+1 điểm" : "−1 điểm") + " · " + KIND_NAMES[q.kind] + ": " + next.k[q.kind] + "/" + L.KIND_POINTS;
+      } else note = (ok ? "+1 điểm" : "Chưa được điểm") + " · " + KIND_NAMES[q.kind] + ": " + next.k[q.kind] + "/" + L.KIND_POINTS;
     }
     if (q.type !== "free") setItem(q.id, () => next, { a: 1 });
     if (!ok && !q.fill) { const { it, kind, stage, ...task } = q; list = L.addRetry(list, task, R.pos); note += " Sẽ hỏi lại sau vài câu."; }
