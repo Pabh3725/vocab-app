@@ -30,17 +30,16 @@ test("từ vựng: mỗi dạng 2 điểm mới qua Stage, không lấy dạng n
   p = ans(p, "m2w", true); p = ans(p, "w2m", false); assert.deepEqual([p.k.w2m, p.k.m2w], [2, 1], "sai không trừ điểm");
   p = ans(p, "listen", true); p = ans(p, "listen", true);
   assert.equal(p.s, 2, "còn thiếu m2w"); p = ans(p, "m2w", true); assert.deepEqual(p, { s: 3, p: 0 });
-  for (let i = 0; i < 2; i++) p = ans(p, "typeMeaning", true);
-  assert.equal(p.s, 3); p = ans(p, "typeListen", true); p = ans(p, "typeListen", true);
+  p = ans(p, "typeMeaning", true); assert.equal(p.s, 3); p = ans(p, "typeMeaning", true);
   assert.equal(p.s, 4); assert.equal(p.iv, 3); assert.equal(p.due, "2026-11-28");
 });
-test("từ vựng: Stage 3 và 4 chỉ gõ từ; không nghe được thì bỏ dạng nghe và vẫn qua", () => {
-  assert.deepEqual(L.stageKinds(word, 3, OPTS), ["typeMeaning", "typeListen"]);
-  for (const st of [0, 6]) for (let i = 0; i < 40; i++) assert.ok(["typeMeaning", "typeListen"].includes(L.pickKind(word, { s: 4, st }, OPTS, rnd)));
+test("từ vựng: Stage 3 và 4 chỉ nghĩa → gõ từ, không có nghe → gõ từ", () => {
+  assert.deepEqual(L.stageKinds(word, 3, OPTS), ["typeMeaning"]);
+  for (const st of [0, 6]) for (let i = 0; i < 40; i++) assert.equal(L.pickKind(word, { s: 4, st }, OPTS, rnd), "typeMeaning");
   let p = { s: 3, p: 0 }; for (let i = 0; i < 2; i++) p = L.applyAnswer(p, true, T, { it: word, kind: "typeMeaning", opts: MUTE });
   assert.equal(p.s, 4);
-  const half = { s: 3, p: 1, k: { typeListen: 1 } };
-  assert.equal(L.applyAnswer(half, true, T, { it: word, kind: "typeMeaning", opts: MUTE }).k.typeListen, 1, "giữ điểm nghe khi tạm tắt nghe");
+  const old = { s: 3, p: 1, k: { typeMeaning: 1, typeListen: 1 } };
+  assert.equal(L.applyAnswer(old, true, T, { it: word, kind: "typeMeaning", opts: OPTS }).s, 4, "điểm nghe → gõ từ cũ không chặn lên Stage");
 });
 test("từ vựng: hỏi dạng còn thiếu điểm trước", () => {
   for (let i = 0; i < 40; i++) assert.equal(L.pickKind(word, { s: 2, p: 4, k: { w2m: 2, m2w: 2, listen: 1 } }, OPTS, rnd, "listen"), "listen");
@@ -48,7 +47,7 @@ test("từ vựng: hỏi dạng còn thiếu điểm trước", () => {
 test("từ vựng không có câu điền vào câu ở Stage 2, 3, 4 và luyện thêm; điểm cũ của dạng này không chặn lên Stage", () => {
   for (const x of items.filter((x) => x.deck === "words")) for (const st of [2, 3, 4]) assert.ok(!L.stageKinds(x, st, OPTS).includes("blank"), x.text);
   for (let i = 0; i < 60; i++) assert.notEqual(L.pickFreeKind(word, OPTS, rnd), "blank");
-  assert.equal(L.needOf(word, undefined, OPTS), 11); assert.equal(L.needOf(word, undefined, MUTE), 7);
+  assert.equal(L.needOf(word, undefined, OPTS), 9); assert.equal(L.needOf(word, undefined, MUTE), 7);
   const old = { s: 2, p: 4, k: { w2m: 2, m2w: 2, listen: 1, blank: 0 } };
   assert.deepEqual(L.applyAnswer(old, true, T, { it: word, kind: "listen", opts: OPTS }), { s: 3, p: 0 });
   assert.ok(phrases.every((x) => !L.stageKinds(x, 2, OPTS).includes("blank") && !L.stageKinds(x, 4, OPTS).includes("blank")) && phrases.filter((x) => L.stageKinds(x, 3, OPTS).includes("blank")).length > 1400, "cụm từ điền câu ở Stage 3, không ở Stage 2 và 4");
@@ -262,7 +261,7 @@ test("set nào cũng có nhiều từ: còn mục mới thì ít nhất 2 mục 
     }
   }
   assert.deepEqual([0, 1, 20, 26, 27, 46, 47].map((n) => L.setCount(n, 20)), [0, 1, 1, 1, 2, 2, 3]);
-  const almost = Object.fromEntries(items.slice(0, 2).map((x) => [x.id, { s: 3, p: 3, k: { typeMeaning: 2, typeListen: 1 } }])), st = { daily: { n: 10 } };
+  const almost = Object.fromEntries(items.slice(0, 2).map((x) => [x.id, { s: 3, p: 3, k: { typeMeaning: 1 } }])), st = { daily: { n: 10 } };
   assert.equal(L.tailSet(planOf(almost, st), 20).length, 2); assert.equal(L.tailSet(planOf(mixed(), st), 20).length, 0);
   assert.deepEqual([10, 35, 100, 5, 101, 20.5, "20", undefined].map(L.setSizeOf), [10, 35, 100, 20, 20, 20, 20, 20]);
 });
@@ -318,7 +317,7 @@ test("cụm đã gộp: ẩn khỏi danh mục, tiến độ chuyển sang cụm
   assert.deepEqual(mergeProgress({ p1031: { s: 5, p: 0 }, p0084: { s: 3, p: 0 } }), { p0084: { s: 5, p: 0 } });
   // Cụm trùng với từ vựng: tiến độ sang từ, học tiếp được dù dạng câu khác nhau.
   const w = mergeProgress({ p1481: { s: 3, p: 2, k: { typeGap: 2 } } }); assert.deepEqual(Object.keys(w), ["w1429"]);
-  assert.equal(L.needOf(byId.w1429, w.w1429, OPTS), 4); assert.ok(["typeMeaning", "typeListen"].includes(L.pickKind(byId.w1429, w.w1429, OPTS, rnd)));
+  assert.equal(L.needOf(byId.w1429, w.w1429, OPTS), 2); assert.equal(L.pickKind(byId.w1429, w.w1429, OPTS, rnd), "typeMeaning");
   const same = { p0084: { s: 1, p: 0 } }; assert.equal(mergeProgress(same), same);
 });
 

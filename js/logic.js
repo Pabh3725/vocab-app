@@ -406,7 +406,7 @@ export function distractors(it, pool, rnd, n = 3) {
 export function stageKinds(it, stage, { canListen }) {
   if (stage === 2) return isFrame(it) ? ["w2m", "m2w", ...(frameCloze(it) ? ["frame"] : [])]
     : ["w2m", "m2w", ...(isWord(it) && canListen ? ["listen"] : [])];
-  if (isWord(it)) return ["typeMeaning", ...(canListen ? ["typeListen"] : [])];
+  if (isWord(it)) return ["typeMeaning"];
   return [...(gapSpots(it).length ? ["typeGap"] : []), phraseGroup(it) !== "A" && arrangeUnits(it) ? "arrange" : "typeMeaning",
     ...(cloze(it) ? [stage === 3 ? "blank" : "typeBlank"] : [])]; // điền câu: trắc nghiệm ở Stage 3, tự gõ ở Stage 4
 }
