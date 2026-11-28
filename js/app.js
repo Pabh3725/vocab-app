@@ -40,6 +40,7 @@ function Icon({ name, size = 22, fill = "none", label }) {
 
 // ---------- Tiện ích ----------
 const canListen = "speechSynthesis" in window;
+const SPEAK_FIRST = ["listen", "typeListen", "w2m"]; // dạng câu đã đọc từ ngay lúc hiện ra
 let listenOff = false; // người học bấm "Không nghe được": bỏ dạng nghe tới khi tải lại trang
 const listenOpts = () => ({ canListen: canListen && !listenOff });
 const KIND_NAMES = { w2m: "Từ → nghĩa", m2w: "Nghĩa → từ", listen: "Nghe → chọn từ", blank: "Điền câu", typeBlank: "Gõ cụm vào câu", typeMeaning: "Nghĩa → gõ từ", typeListen: "Nghe → gõ từ", frame: "Chọn khung", typeGap: "Gõ từ còn thiếu", arrange: "Xếp từ" };
@@ -700,7 +701,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
   };
   const answer = (ok) => {
     R.total++; if (ok) R.right++;
-    if (q.kind !== "listen" && q.kind !== "typeListen") speak(q.it.text); // trả lời xong thì đọc từ, trừ câu nghe
+    if (!SPEAK_FIRST.includes(q.kind)) speak(q.it.text); // trả lời xong thì đọc từ, trừ câu đã đọc lúc hiện ra
     const pr = getProgress()[q.id];
     let next = pr, note = "", list = cur.list;
     if (q.type === "free") {
@@ -789,6 +790,7 @@ function WordHead({ it }) {
   </div>`;
 }
 function Intro({ it, shown, onShow, onNext, onKnow }) {
+  useEffect(() => { speak(it.text); }, []);
   return html`<div className="stack" style=${{ gap: 18 }}>
     <div className="frame ask">
       <div className="tint c-blue"><div className="cardtop"><span className="pill">Stage 1 · ${it.deck === "words" ? "từ mới" : "cụm từ mới"}</span><${KnowButton} it=${it} onKnow=${onKnow} /></div><${WordHead} it=${it} /></div>
@@ -818,7 +820,7 @@ function MCQ({ q, it, cat, locked, answered, onKnow, onAnswer, onNoListen }) {
   const [picked, setPicked] = useState(null);
   const options = useMemo(() => L.shuffle([it, ...L.distractors(it, cat.items, Math.random)], Math.random), []);
   const showVi = q.kind === "w2m";
-  useEffect(() => { if (q.kind === "listen") speak(it.text); }, []);
+  useEffect(() => { if (q.kind === "listen" || q.kind === "w2m") speak(it.text); }, []);
   const pick = (o) => { if (locked) return; setPicked(o.id); onAnswer(o.id === it.id); };
   useEffect(() => {
     const key = (e) => { const o = options[Number(e.key) - 1]; if (o && !locked && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); pick(o); } };
