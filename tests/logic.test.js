@@ -67,8 +67,10 @@ test("cụm từ: chia nhóm và dạng câu", () => {
     const k2 = L.stageKinds(x, 2, opts), k3 = L.stageKinds(x, 3, opts), g = L.phraseGroup(x);
     assert.ok(k2.length >= 2 && k3.length >= 1 && new Set([...k2, ...k3]).size === k2.length + k3.length, x.text);
     if (g === "C") assert.ok(!k2.includes("listen") && !k2.includes("blank")); else assert.ok(!k2.includes("frame"));
-    if (g === "A") assert.ok(k3.includes("typeMeaning") && !k3.includes("arrange")); if (g === "B") assert.deepEqual(k3.filter((k) => k !== "blank"), ["typeGap", "arrange"], x.text);
-    for (const st of [0, 6]) { const k = L.pickKind(x, { s: 4, st }, opts, rnd); assert.ok((k3.includes(k) || k === "typeBlank") && k !== "blank"); }
+    const k4 = L.stageKinds(x, 4, opts), whole = g === "A" ? "typeMeaning" : L.arrangeUnits(x) ? "arrange" : "typeMeaning", gap = L.gapSpots(x).length > 0;
+    if (L.cloze(x)) assert.deepEqual(k3, [g === "A" && gap ? "typeGap" : whole, "blank"], x.text); else assert.deepEqual(k3, gap ? ["typeGap", whole] : [whole], x.text);
+    assert.ok(!k4.includes("typeGap") && !k4.includes("blank") && k4[0] === whole, "Stage 4 bỏ gõ từ còn thiếu: " + x.text);
+    for (const st of [0, 6]) assert.ok(k4.includes(L.pickKind(x, { s: 4, st }, opts, rnd)));
     assert.equal(L.stageKinds(x, 4, opts).includes("typeBlank"), !!L.cloze(x), x.text);
   }
   assert.ok(phrases.filter((x) => L.isFrame(x) && L.frameCloze(x)).length >= 190);
@@ -79,7 +81,7 @@ test("cụm từ: mỗi dạng 2 điểm, qua hết tới Stage 4", () => {
     while (p.s < 4 && n < 100) { p = L.applyAnswer(p, true, T, { it: x, kind: L.pickKind(x, p, OPTS, rnd), opts: OPTS }); n++; }
     assert.equal(n, total, x.text); assert.equal(p.iv, 3);
   }
-  assert.equal(L.needOf(P("build trust"), undefined, OPTS), 11);
+  assert.equal(L.needOf(P("build trust"), undefined, OPTS), 9);
 });
 test("gõ từ còn thiếu: ghép lại đúng cụm; phrasal verb che tiểu từ", () => {
   for (const x of phrases) { if (!L.gapSpots(x).length) continue; for (let i = 0; i < 3; i++) {
@@ -421,7 +423,7 @@ test("Stage 1 chỉ có thẻ giới thiệu; cụm từ không có câu nghe; c
   for (const x of phrases) for (const st of [2, 3]) assert.ok(!L.stageKinds(x, st, OPTS).some((k) => k === "listen" || k === "typeListen"), x.text);
   assert.ok(L.stageKinds(word, 2, OPTS).includes("listen"));
   for (let i = 0; i < 40; i++) { assert.equal(L.pickKind(word, L.finishIntro(), OPTS, rnd, undefined, "w2m"), "w2m"); assert.notEqual(L.pickKind(word, L.finishIntro(), OPTS, rnd, "w2m"), "w2m"); }
-  assert.deepEqual([...new Set(phrases.map((x) => L.needOf(x, undefined, OPTS)))].sort((a, b) => a - b), [9, 11]);
+  assert.deepEqual([...new Set(phrases.map((x) => L.needOf(x, undefined, OPTS)))].sort((a, b) => a - b), [9, 11]); // 11: khung (chọn khung ở Stage 2)
   const old = { s: 2, p: 4, k: { w2m: 2, m2w: 2, listen: 1, blank: 1 } }; assert.equal(L.applyAnswer(old, true, T, { it: phrase, kind: "blank", opts: OPTS }).s, 3, "điểm câu nghe cũ của cụm không chặn lên Stage");
 });
 
