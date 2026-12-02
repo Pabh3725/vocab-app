@@ -29,6 +29,8 @@ export function normalizeItems(words, phrases) {
     id: x.id, deck, text: deck === "words" ? x.word : x.phrase, ipa: x.ipa || "",
     pos: deck === "words" ? x.part_of_speech : x.kind,
     vi: x.meaning_vi, en: x.example_en, exVi: x.example_vi, note: x.note || "",
+    // Câu ví dụ: câu 1 ở thẻ giới thiệu; câu 2, 3 (nếu có) dùng cho bài điền câu / chọn khung.
+    exs: [[x.example_en, x.example_vi], [x.example2_en, x.example2_vi], [x.example3_en, x.example3_vi]].filter(([en]) => en).map(([en, vi]) => ({ en, vi: vi || "" })),
     band: x.band, topic: x.topic,
   });
   return [
@@ -246,7 +248,7 @@ export const isFrame = (it) => it.text.includes("...");
 export function normalizeAnswer(s) {
   return s.toLowerCase().replace(/[’‘]/g, "'").replace(/\.\.\.|…/g, " ").replace(/[.,?!;:]/g, " ").replace(/\s+/g, " ").trim();
 }
-const IRREGULAR = { be: "am|is|are|was|were|been|being", break: "broke|broken", bring: "brought", build: "built", buy: "bought", catch: "caught", choose: "chose|chosen", come: "came", cut: "cutting", do: "did|done|does", draw: "drew|drawn", drive: "drove|driven", fall: "fell|fallen", feel: "felt", find: "found", fly: "flew|flown|flies", get: "got|gotten|getting", give: "gave|given", go: "went|gone|goes", grow: "grew|grown", have: "has|had|having", hold: "held", keep: "kept", know: "knew|known", lay: "laid", lead: "led", leave: "left", lend: "lent", lose: "lost", make: "made", meet: "met", pay: "paid", put: "putting", rise: "rose|risen", run: "ran|running", say: "said", see: "saw|seen", sell: "sold", send: "sent", set: "setting", sing: "sang|sung", speak: "spoke|spoken", spend: "spent", stand: "stood", steal: "stole|stolen", take: "took|taken", teach: "taught", tell: "told", think: "thought", throw: "threw|thrown", tooth: "teeth", win: "won|winning", write: "wrote|written", foot: "feet", child: "children", wear: "wore|worn", drink: "drank|drunk", eat: "ate|eaten", sleep: "slept", shake: "shook|shaken", strike: "struck", shine: "shone", sink: "sank|sunk", fight: "fought", seek: "sought", swim: "swam", hide: "hid|hidden", bear: "bore|borne" };
+const IRREGULAR = { be: "am|is|are|was|were|been|being", break: "broke|broken", bring: "brought", build: "built", buy: "bought", catch: "caught", choose: "chose|chosen", come: "came", cut: "cutting", do: "did|done|does", draw: "drew|drawn", drive: "drove|driven", fall: "fell|fallen", feel: "felt", find: "found", fly: "flew|flown|flies", get: "got|gotten|getting", give: "gave|given", go: "went|gone|goes", grow: "grew|grown", hang: "hung", have: "has|had|having", hold: "held", keep: "kept", know: "knew|known", lay: "laid", lead: "led", leave: "left", lend: "lent", lose: "lost", make: "made", meet: "met", pay: "paid", put: "putting", rise: "rose|risen", run: "ran|running", say: "said", see: "saw|seen", sell: "sold", send: "sent", set: "setting", sing: "sang|sung", speak: "spoke|spoken", spend: "spent", stand: "stood", steal: "stole|stolen", take: "took|taken", teach: "taught", tell: "told", think: "thought", throw: "threw|thrown", tooth: "teeth", win: "won|winning", write: "wrote|written", foot: "feet", child: "children", wear: "wore|worn", drink: "drank|drunk", eat: "ate|eaten", sleep: "slept", shake: "shook|shaken", strike: "struck", shine: "shone", sink: "sank|sunk", fight: "fought", seek: "sought", swim: "swam", hide: "hid|hidden", bear: "bore|borne" };
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 function formsOf(w) {
   const l = w.toLowerCase(), f = [esc(l) + "(?:s|es|d|ed|ing)?"];
@@ -256,16 +258,28 @@ function formsOf(w) {
   if (Object.hasOwn(IRREGULAR, l)) f.push(IRREGULAR[l]);
   return "(?:" + f.join("|") + ")";
 }
-// Tìm đúng chỗ của từ trong câu ví dụ; null nếu không tìm thấy thì không ra bài điền câu.
-const clozeCache = new WeakMap(); // tách câu khá chậm, mà kế hoạch hôm nay hỏi lại sau mỗi câu trả lời
-export function cloze(it) {
-  if (!clozeCache.has(it)) clozeCache.set(it, findCloze(it));
-  return clozeCache.get(it);
-}
+// Câu ví dụ thứ i của mục (0: câu ở thẻ giới thiệu).
+const exampleOf = (it, i) => (it.exs ? it.exs[i] : i === 0 ? { en: it.en, vi: it.exVi } : null);
+const exampleCount = (it) => (it.exs ? it.exs.length : 1);
+// Tách câu khá chậm, mà kế hoạch hôm nay hỏi lại sau mỗi câu trả lời: nhớ kết quả theo mục và số thứ tự câu.
+const cached = (find) => { const cache = new WeakMap(); return (it, i = 0) => {
+  let m = cache.get(it); if (!m) cache.set(it, (m = new Map()));
+  if (!m.has(i)) { const ex = exampleOf(it, i); m.set(i, ex && ex.en ? find({ ...it, en: ex.en }) : null); }
+  return m.get(i);
+}; };
+// Tìm đúng chỗ của từ trong câu ví dụ thứ i; null nếu không tìm thấy thì câu đó không ra bài điền câu.
+export const cloze = cached(findCloze);
+// Chỗ thay thế trong cụm: do your best → did her best; do someone a favor → do me a favor.
+const POSSESSIVE = "(?:my|your|his|her|its|our|their|one's)", SOMEONE = "(?:[\\p{L}'-]+(?:\\s+[\\p{L}'-]+){0,2})";
+const ARTICLES = new Set(["a", "an", "the"]), DETERMINER = "(?:(?:a|an|the|my|your|his|her|its|our|their|this|that|these|those|some|any|no|every)\\s+)?";
+const SLOTS = { your: POSSESSIVE, "one's": POSSESSIVE, someone: SOMEONE, somebody: SOMEONE, something: SOMEONE, sb: SOMEONE, sth: SOMEONE };
 function findCloze(it) {
   if (isFrame(it)) return null;
   const text = it.text.replace(/[.?!]+$/, "");
-  const re = new RegExp("(?<![\\p{L}\\p{N}'-])" + text.split(/\s+/).map(formsOf).join("\\s+") + "(?![\\p{L}\\p{N}-])", "iu");
+  // Collocation: mạo từ đổi được thành từ hạn định khác hoặc bỏ (keep a promise → kept her promise, solve problems).
+  const det = (w, i) => it.pos === "collocation" && i > 0 && ARTICLES.has(w.toLowerCase());
+  const words = text.split(/\s+/), body = words.map((w, i) => (det(w, i) ? DETERMINER : (SLOTS[w.toLowerCase()] || formsOf(w)) + (i < words.length - 1 ? "\\s+" : ""))).join("");
+  const re = new RegExp("(?<![\\p{L}\\p{N}'-])" + body + "(?![\\p{L}\\p{N}-])", "iu");
   const m = re.exec(it.en.replace(/[’‘]/g, "'"));
   if (!m) return it.pos === "phrasal verb" ? splitCloze(it) : null;
   const before = it.en.slice(0, m.index), after = it.en.slice(m.index + m[0].length);
@@ -307,11 +321,7 @@ export function pickGap(it, rnd) {
   return { before, answer, after, particle: it.pos === "phrasal verb" && PARTICLES.has(answer.toLowerCase()) };
 }
 // Khung trong câu ví dụ: [{ text, gap }]; null nếu ví dụ không chứa đúng khung.
-const frameCache = new WeakMap();
-export function frameCloze(it) {
-  if (!frameCache.has(it)) frameCache.set(it, findFrame(it));
-  return frameCache.get(it);
-}
+export const frameCloze = cached(findFrame);
 function findFrame(it) {
   if (!isFrame(it)) return null;
   const parts = it.text.split(DOTS).map(bare).filter(Boolean);
@@ -413,14 +423,28 @@ function pickDistractors(it, pool, rnd, n, had = []) {
   return out;
 }
 
+// Các câu ví dụ ra được bài điền câu (blank, typeBlank) hoặc chọn khung (frame).
+const usable = (it, kind) => { const f = kind === "frame" ? frameCloze : cloze, out = []; for (let i = 0; i < exampleCount(it); i++) if (f(it, i)) out.push(i); return out; };
+const hasCloze = (it) => usable(it, "blank").length > 0, hasFrame = (it) => usable(it, "frame").length > 0;
+// Chọn câu cho bài điền câu / chọn khung: ưu tiên câu 2, 3 (khác câu ở thẻ giới thiệu), tránh câu vừa hỏi.
+// Chỉ còn câu ở thẻ giới thiệu thì giấu bản dịch, để phải nhớ cụm chứ không chỉ nhớ mặt câu.
+// null nếu dạng câu không dùng câu ví dụ.
+export function pickExample(it, kind, rnd, avoid) {
+  if (kind !== "blank" && kind !== "typeBlank" && kind !== "frame") return null;
+  const all = usable(it, kind), extra = all.filter((i) => i > 0), fresh = extra.filter((i) => i !== avoid), list = fresh.length ? fresh : extra;
+  if (!list.length) return all.length ? { i: all[0], hideVi: true } : null;
+  return { i: list[Math.floor(rnd() * list.length)], hideVi: kind === "frame" };
+}
+export const exampleAt = (it, ex) => exampleOf(it, ex ? ex.i : 0);
+
 // ---------- Dạng câu hỏi ----------
 export function stageKinds(it, stage, { canListen }) {
   if (stage === 2) return ["w2m", "m2w", ...(isWord(it) && canListen ? ["listen"] : [])];
   if (isWord(it)) return ["typeMeaning"];
   const gap = gapSpots(it).length ? "typeGap" : null, whole = phraseGroup(it) !== "A" && arrangeUnits(it) ? "arrange" : "typeMeaning";
   // Khung không xếp từ: Stage 3 gõ từ còn thiếu và chọn khung cho câu (trắc nghiệm), Stage 4 gõ cả khung.
-  if (isFrame(it)) return stage === 3 ? [gap || "typeMeaning", frameCloze(it) ? "frame" : gap && "typeMeaning"].filter(Boolean) : ["typeMeaning"];
-  if (!cloze(it)) return stage === 3 && gap ? [gap, whole] : [whole];
+  if (isFrame(it)) return stage === 3 ? [gap || "typeMeaning", hasFrame(it) ? "frame" : gap && "typeMeaning"].filter(Boolean) : ["typeMeaning"];
+  if (!hasCloze(it)) return stage === 3 && gap ? [gap, whole] : [whole];
   // Có câu ví dụ: Stage 3 cụm ngắn bỏ gõ cả cụm (còn gõ từ thiếu), cụm dài và khung bỏ gõ từ thiếu; Stage 4 bỏ gõ từ thiếu.
   // Điền câu: trắc nghiệm ở Stage 3, tự gõ ở Stage 4.
   if (stage === 3) return [phraseGroup(it) === "A" && gap ? gap : whole, "blank"];
