@@ -627,11 +627,13 @@ function Settings(p) {
 
 // ---------- Buổi học ----------
 function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setToast, tail, onExit, onFinish }) {
-  const run = useRef({ pos: 0, shown: 0, last: {}, lastKind: {}, moves: [], right: 0, total: 0, ids: new Set(), tails: 0, fills: 0, pairs: new Set(), prev: null, prevKind: null });
+  const run = useRef({ pos: 0, shown: 0, last: {}, lastKind: {}, moves: [], right: 0, total: 0, ids: new Set(), tails: 0, fills: 0, pairs: new Set(), prev: null, prevKind: null, lastEx: {} });
   // Biến một task thành câu hỏi cụ thể; bỏ task không còn hợp Stage hiện tại.
   const styleOf = (t) => { const s = (getProgress()[t.id] || {}).s; return t.type === "intro" ? "thẻ" : s === 2 || !s || s === 1 ? "chọn" : "gõ"; };
   const pickNext = (tasks) => {
     const opts = listenOpts(), R = run.current, how = { rnd: Math.random, prev: R.prev, pairs: R.pairs, styleOf };
+    // Bài điền câu / chọn khung: chọn câu ví dụ, tránh câu vừa hỏi chính mục này.
+    const withEx = (q) => { const ex = L.pickExample(q.it, q.kind, Math.random, R.lastEx[q.id]); if (ex) R.lastEx[q.id] = ex.i; return ex ? { ...q, ex } : q; };
     let list = tasks;
     while (list.length) {
       const i = L.nextTaskIndex(list, R.pos, R.last, how);
@@ -640,16 +642,16 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
       const asks = t.type === "free" || (t.type === "practice" ? L.asksPractice(pr, today()) : t.type === "review" && pr.s === 4);
       if (asks && R.fills < L.FILLS) {
         const ids = L.fillerPool([...R.ids], getProgress()), f = L.fillerId(t, ids, R.pos, R.last, Math.random);
-        if (f) { R.fills++; return { q: { id: f, type: "free", fill: true, it: cat.byId[f], kind: L.pickKind(cat.byId[f], L.waiting(getProgress()[f], today()) ? { s: 2, p: 0 } : { ...getProgress()[f], s: Math.min(4, getProgress()[f].s) }, opts, Math.random, R.lastKind[f], R.prevKind), stage: getProgress()[f].s }, list }; }
+        if (f) { R.fills++; return { q: withEx({ id: f, type: "free", fill: true, it: cat.byId[f], kind: L.pickKind(cat.byId[f], L.waiting(getProgress()[f], today()) ? { s: 2, p: 0 } : { ...getProgress()[f], s: Math.min(4, getProgress()[f].s) }, opts, Math.random, R.lastKind[f], R.prevKind), stage: getProgress()[f].s }), list }; }
       }
       list = list.filter((_, k) => k !== i);
       if (t.type === "intro") { if (pr.s <= 1) return { q: { ...t, it, kind: "intro", stage: 1 }, list }; continue; }
-      if (t.type === "free") return { q: { ...t, it, kind: L.pickFreeKind(it, opts, Math.random, R.prevKind), stage: pr.s }, list };
+      if (t.type === "free") return { q: withEx({ ...t, it, kind: L.pickFreeKind(it, opts, Math.random, R.prevKind), stage: pr.s }), list };
       if (t.type === "practice") { if (!L.asksPractice(pr, today())) continue; }
       else if (pr.s !== 4) continue;
       const kind = L.pickKind(it, pr, opts, Math.random, R.lastKind[t.id], R.prevKind);
       R.lastKind[t.id] = kind;
-      return { q: { ...t, it, kind, stage: pr.s }, list };
+      return { q: withEx({ ...t, it, kind, stage: pr.s }), list };
     }
     return { q: null, list };
   };
@@ -755,7 +757,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
     ${feedback && !confirmExit && !know && html`<div className=${"sheet " + (feedback.ok ? "ok" : "bad")} role="status">
       <h3><span className="pop"><${Icon} name=${feedback.ok ? "check" : "x"} size=${26} /></span>${feedback.ok ? "Chính xác!" : "Chưa đúng"}</h3>
       <p><b>${q.it.text}</b> <span className="ipa">${q.it.ipa}</span> — ${q.it.vi}</p>
-      <p className="small">${q.it.en}<br /><span className="muted">${q.it.exVi}</span></p>
+      <p className="small">${L.exampleAt(q.it, q.ex).en}<br /><span className="muted">${L.exampleAt(q.it, q.ex).vi}</span></p>
       <p className="small" style=${{ fontWeight: 600 }}>${feedback.note}</p>
       <button className="btn" data-next="1" onClick=${() => go(cur.list)} ref=${(el) => el && el.focus()}>Tiếp tục</button>
     </div>`}
@@ -810,12 +812,15 @@ function Intro({ it, shown, onShow, onNext, onKnow }) {
 function Meaning({ it }) {
   return html`<div><p className="prompt-vi">${it.vi}</p><span className="tag" style=${{ marginTop: 10 }}>${posLabel(it.pos)}</span></div>`;
 }
-function Blank({ it, cz }) {
-  return html`<div><p className="sentence">${cz.before}<span className="blank"> </span>${cz.mid && html`${cz.mid}<span className="blank"> </span>`}${cz.after}</p><p className="muted small" style=${{ marginTop: 6 }}>${it.exVi}</p></div>`;
+const EX0 = { i: 0 }; // phòng câu hỏi thiếu câu ví dụ đã chọn
+// ex: câu ví dụ đã chọn cho câu hỏi; hideVi: không hiện bản dịch (khung, hoặc chỉ còn câu ở thẻ giới thiệu).
+const ExVi = ({ it, ex }) => !ex.hideVi && html`<p className="muted small" style=${{ marginTop: 6 }}>${L.exampleAt(it, ex).vi}</p>`;
+function Blank({ it, ex }) {
+  const cz = L.cloze(it, ex.i);
+  return html`<div><p className="sentence">${cz.before}<span className="blank"> </span>${cz.mid && html`${cz.mid}<span className="blank"> </span>`}${cz.after}</p><${ExVi} it=${it} ex=${ex} /></div>`;
 }
-// Không hiện bản dịch: có bản dịch thì đọc tiếng Việt là đoán được khung.
-function FrameBlank({ it }) {
-  return html`<div><p className="sentence">${L.frameCloze(it).map((x, i) => (x.gap ? html`<span key=${i} className="blank"> </span>` : x.text))}</p></div>`;
+function FrameBlank({ it, ex }) {
+  return html`<div><p className="sentence">${L.frameCloze(it, ex.i).map((x, i) => (x.gap ? html`<span key=${i} className="blank"> </span>` : x.text))}</p><${ExVi} it=${it} ex=${ex} /></div>`;
 }
 function MCQ({ q, it, cat, locked, answered, onKnow, onAnswer, onNoListen }) {
   const [picked, setPicked] = useState(null);
@@ -832,8 +837,8 @@ function MCQ({ q, it, cat, locked, answered, onKnow, onAnswer, onNoListen }) {
   if (q.kind === "w2m") prompt = html`<${WordHead} it=${it} />`;
   else if (q.kind === "m2w") prompt = html`<${Meaning} it=${it} />`;
   else if (q.kind === "listen") prompt = html`<button className="speak big" aria-label="Nghe lại" onClick=${() => speak(it.text)}><${Icon} name="speaker" size=${40} /></button>`;
-  else if (q.kind === "frame") prompt = html`<${FrameBlank} it=${it} />`;
-  else prompt = html`<${Blank} it=${it} cz=${L.cloze(it)} />`;
+  else if (q.kind === "frame") prompt = html`<${FrameBlank} it=${it} ex=${q.ex || EX0} />`;
+  else prompt = html`<${Blank} it=${it} ex=${q.ex || EX0} />`;
   return html`<div className="stack" style=${{ gap: 18 }}>
     <${Ask} q=${q} onKnow=${onKnow} label=${{ w2m: "Chọn nghĩa đúng", m2w: it.deck === "words" ? "Chọn từ đúng" : "Chọn cụm đúng", listen: "Nghe và chọn", blank: "Điền vào chỗ trống", frame: "Chọn khung cho câu" }[q.kind]}>${prompt}</${Ask}>
     <div className="options">
@@ -872,7 +877,7 @@ function TypeQ({ q, it, cat, locked, onKnow, onAnswer }) {
   const [typo, setTypo] = useState(0); // 1: đang báo gần đúng; 2: đã cho gõ lại một lần
   const [cls, setCls] = useState("");
   const gap = useMemo(() => (q.kind === "typeGap" ? L.pickGap(it, Math.random) : null), []);
-  const cz = q.kind === "typeBlank" ? L.cloze(it) : null;
+  const cz = q.kind === "typeBlank" ? L.cloze(it, (q.ex || EX0).i) : null;
   const target = gap ? gap.answer : cz ? L.blankAnswer(cz) : it.text, words = L.normalizeAnswer(target).split(" ").length;
   const check = (e) => {
     e.preventDefault();
@@ -886,7 +891,7 @@ function TypeQ({ q, it, cat, locked, onKnow, onAnswer }) {
     setCls(ok ? "ok" : "bad"); onAnswer(ok);
   };
   return html`<form className="stack" style=${{ gap: 18 }} onSubmit=${check}>
-    <${Ask} q=${q} onKnow=${onKnow} label=${gap ? "Gõ từ còn thiếu" : cz ? "Gõ cụm vào chỗ trống" : it.deck === "words" ? "Gõ tiếng Anh" : L.isFrame(it) ? "Gõ cả khung, bỏ qua chỗ …" : "Gõ cả cụm"}>${gap ? html`<${Meaning} it=${it} /><p className="sentence gapline">${gap.before}<span className="blank"> </span>${gap.after}</p>` : cz ? html`<${Blank} it=${it} cz=${cz} />` : html`<${Meaning} it=${it} />`}</${Ask}>
+    <${Ask} q=${q} onKnow=${onKnow} label=${gap ? "Gõ từ còn thiếu" : cz ? "Gõ cụm vào chỗ trống" : it.deck === "words" ? "Gõ tiếng Anh" : L.isFrame(it) ? "Gõ cả khung, bỏ qua chỗ …" : "Gõ cả cụm"}>${gap ? html`<${Meaning} it=${it} /><p className="sentence gapline">${gap.before}<span className="blank"> </span>${gap.after}</p>` : cz ? html`<${Blank} it=${it} ex=${q.ex || EX0} />` : html`<${Meaning} it=${it} />`}</${Ask}>
     <input className=${"field answer " + cls} value=${val} onInput=${(e) => { setVal(e.target.value); if (typo === 1) setTypo(2); }} readOnly=${locked} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck="false" aria-label="Câu trả lời" placeholder="Gõ ở đây…" autoFocus />
     <p className="hint">${gap && gap.particle ? "" : "Bắt đầu bằng \"" + target[0] + "\" · "}${words > 1 ? words + " từ" : L.normalizeAnswer(target).length + " chữ cái"}</p>
     ${typo === 1 && !locked && html`<p className="notice info" role="status">Gần đúng rồi, có vẻ sai một chữ. Kiểm tra chính tả rồi gõ lại nhé, không bị trừ điểm.</p>`}

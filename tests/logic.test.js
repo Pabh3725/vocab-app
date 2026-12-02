@@ -69,10 +69,11 @@ test("cụm từ: chia nhóm và dạng câu", () => {
     assert.deepEqual(k2, ["w2m", "m2w"], x.text); assert.equal(k3.includes("frame"), g === "C" && !!L.frameCloze(x), x.text);
     const k4 = L.stageKinds(x, 4, opts), whole = g === "A" ? "typeMeaning" : L.arrangeUnits(x) ? "arrange" : "typeMeaning", gap = L.gapSpots(x).length > 0;
     if (g === "C") { assert.deepEqual(k3, [gap ? "typeGap" : "typeMeaning", "frame"], x.text); assert.deepEqual(k4, ["typeMeaning"], "khung không xếp từ: " + x.text); continue; }
-    if (L.cloze(x)) assert.deepEqual(k3, [g === "A" && gap ? "typeGap" : whole, "blank"], x.text); else assert.deepEqual(k3, gap ? ["typeGap", whole] : [whole], x.text);
+    const cz = x.exs.some((_, i) => L.cloze(x, i)); // có câu ví dụ nào ra được bài điền câu
+    if (cz) assert.deepEqual(k3, [g === "A" && gap ? "typeGap" : whole, "blank"], x.text); else assert.deepEqual(k3, gap ? ["typeGap", whole] : [whole], x.text);
     assert.ok(!k4.includes("typeGap") && !k4.includes("blank") && k4[0] === whole, "Stage 4 bỏ gõ từ còn thiếu: " + x.text);
     for (const st of [0, 6]) assert.ok(k4.includes(L.pickKind(x, { s: 4, st }, opts, rnd)));
-    assert.equal(L.stageKinds(x, 4, opts).includes("typeBlank"), !!L.cloze(x), x.text);
+    assert.equal(L.stageKinds(x, 4, opts).includes("typeBlank"), cz, x.text);
   }
   assert.ok(phrases.filter((x) => L.isFrame(x) && L.frameCloze(x)).length >= 190);
 });
@@ -455,4 +456,19 @@ test("gõ sai một chữ ở đáp án dài: gần đúng, cho gõ lại; nhầ
   assert.ok(L.nearMiss("environments", ["environment"], pool)); assert.ok(L.nearMiss("Get Mrried", ["get married"], pool));
   assert.ok(!L.nearMiss("envirment", ["environment"], pool), "sai hai chữ"); assert.ok(!L.nearMiss("hte", ["the"], pool), "đáp án ngắn");
   assert.ok(!L.nearMiss("effect", ["affect"], pool), "effect là một mục khác trong kho"); assert.ok(!L.nearMiss("environment", ["environment"], pool));
+});
+
+test("câu ví dụ: điền câu / chọn khung lấy câu 2, 3; chỉ có câu ở thẻ giới thiệu thì giấu bản dịch", () => {
+  const raw = (x) => ({ id: x.id, phrase: x.text, kind: x.pos, meaning_vi: x.vi, example_en: x.en, example_vi: x.exVi, band: x.band, topic: x.topic, approved: true });
+  const base = P("get up"), one = L.normalizeItems([], [raw(base)])[0];
+  assert.deepEqual(L.pickExample(one, "blank", rnd), { i: 0, hideVi: true }); assert.equal(L.pickExample(one, "typeMeaning", rnd), null);
+  const three = L.normalizeItems([], [{ ...raw(base), example2_en: "We got up early.", example2_vi: "Chúng tôi dậy sớm.", example3_en: "She gets up late on Sundays.", example3_vi: "Chủ nhật cô ấy dậy muộn." }])[0];
+  assert.equal(three.exs.length, 3); assert.equal(L.cloze(three, 1).answer, "got up"); assert.equal(L.cloze(three, 2).answer, "gets up");
+  for (let i = 0; i < 30; i++) { const e = L.pickExample(three, i % 2 ? "blank" : "typeBlank", rnd); assert.ok(e.i > 0 && !e.hideVi); }
+  for (let i = 0; i < 30; i++) assert.equal(L.pickExample(three, "blank", rnd, 1).i, 2, "tránh câu vừa hỏi");
+  assert.equal(L.exampleAt(three, { i: 2 }).vi, "Chủ nhật cô ấy dậy muộn."); assert.equal(L.exampleAt(three, null).en, base.en);
+  const bad = L.normalizeItems([], [{ ...raw(base), example2_en: "No phrase here." }])[0];
+  assert.deepEqual(L.pickExample(bad, "blank", rnd), { i: 0, hideVi: true }, "câu không chứa cụm thì không dùng");
+  const fr = phrases.find((x) => x.text === "Neither ... nor ..."), f3 = L.normalizeItems([], [{ ...raw(fr), example2_en: "Neither Tom nor Anna came.", example2_vi: "Cả Tom và Anna đều không đến." }])[0];
+  assert.deepEqual(L.pickExample(f3, "frame", rnd), { i: 1, hideVi: true });
 });
