@@ -468,8 +468,8 @@ function Learn(p) {
       <div className="stack" style=${{ marginTop: 14 }}>
       ${[
         ["Stage 1", "Giới thiệu", "Xem thẻ: nghĩa, ví dụ, phát âm. Ngày đầu học Stage 1 và 2."],
-        ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ. Từ vựng thêm nghe; khung thì chọn khung cho câu. Mỗi dạng đủ 2 điểm."],
-        ["Stage 3", "Viết lại", "Từ hôm sau ngày gặp lần đầu. Từ vựng: nghĩa → gõ từ. Cụm từ: điền câu, cùng gõ từ còn thiếu (cụm ngắn) hoặc xếp từ (cụm dài). Mỗi dạng đủ 2 điểm."],
+        ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ. Từ vựng thêm nghe. Mỗi dạng đủ 2 điểm."],
+        ["Stage 3", "Viết lại", "Từ hôm sau ngày gặp lần đầu. Từ vựng: nghĩa → gõ từ. Cụm từ: điền câu, cùng gõ từ còn thiếu (cụm ngắn) hoặc xếp từ (cụm dài); khung thì gõ từ còn thiếu, xếp từ và chọn khung cho câu. Mỗi dạng đủ 2 điểm."],
         ["Stage 4", "Ôn dài hạn (FSRS 90%)", "Hẹn ôn khi bạn còn nhớ khoảng 90%, cách tối đa 180 ngày. Mỗi lần ôn 1 câu, không trắc nghiệm. Cụm từ: gõ cả cụm hoặc xếp từ, và gõ cụm vào câu. Sai thì ôn lại sớm hơn. Đúng ở lần ôn 180 ngày là đã xong. Mỗi ngày ôn tối đa theo Cài đặt (tự động 10 lần số mục mới), còn lại để hôm sau."],
       ].map(([s, t, d]) => html`<div key=${s} className="row" style=${{ alignItems: "flex-start" }}>
           <span className=${"chip " + stageColorOf(s)}>${s}</span><div><b>${t}</b><p className="muted small">${d}</p></div>

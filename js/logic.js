@@ -404,11 +404,11 @@ export function distractors(it, pool, rnd, n = 3) {
 
 // ---------- Dạng câu hỏi ----------
 export function stageKinds(it, stage, { canListen }) {
-  if (stage === 2) return isFrame(it) ? ["w2m", "m2w", ...(frameCloze(it) ? ["frame"] : [])]
-    : ["w2m", "m2w", ...(isWord(it) && canListen ? ["listen"] : [])];
+  if (stage === 2) return ["w2m", "m2w", ...(isWord(it) && canListen ? ["listen"] : [])];
   if (isWord(it)) return ["typeMeaning"];
   const gap = gapSpots(it).length ? "typeGap" : null, whole = phraseGroup(it) !== "A" && arrangeUnits(it) ? "arrange" : "typeMeaning";
-  if (!cloze(it)) return stage === 3 && gap ? [gap, whole] : [whole];
+  // Khung: chọn khung cho câu ví dụ là trắc nghiệm, chỉ ở Stage 3.
+  if (!cloze(it)) return stage === 3 ? [...(gap ? [gap] : []), whole, ...(isFrame(it) && frameCloze(it) ? ["frame"] : [])] : [whole];
   // Có câu ví dụ: Stage 3 cụm ngắn bỏ gõ cả cụm (còn gõ từ thiếu), cụm dài và khung bỏ gõ từ thiếu; Stage 4 bỏ gõ từ thiếu.
   // Điền câu: trắc nghiệm ở Stage 3, tự gõ ở Stage 4.
   if (stage === 3) return [phraseGroup(it) === "A" && gap ? gap : whole, "blank"];

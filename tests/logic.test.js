@@ -66,10 +66,10 @@ test("cụm từ: chia nhóm và dạng câu", () => {
   for (const x of phrases) for (const opts of [OPTS, MUTE]) {
     const k2 = L.stageKinds(x, 2, opts), k3 = L.stageKinds(x, 3, opts), g = L.phraseGroup(x);
     assert.ok(k2.length >= 2 && k3.length >= 1 && new Set([...k2, ...k3]).size === k2.length + k3.length, x.text);
-    if (g === "C") assert.ok(!k2.includes("listen") && !k2.includes("blank")); else assert.ok(!k2.includes("frame"));
+    assert.deepEqual(k2, ["w2m", "m2w"], x.text); assert.equal(k3.includes("frame"), g === "C" && !!L.frameCloze(x), x.text);
     const k4 = L.stageKinds(x, 4, opts), whole = g === "A" ? "typeMeaning" : L.arrangeUnits(x) ? "arrange" : "typeMeaning", gap = L.gapSpots(x).length > 0;
-    if (L.cloze(x)) assert.deepEqual(k3, [g === "A" && gap ? "typeGap" : whole, "blank"], x.text); else assert.deepEqual(k3, gap ? ["typeGap", whole] : [whole], x.text);
-    assert.ok(!k4.includes("typeGap") && !k4.includes("blank") && k4[0] === whole, "Stage 4 bỏ gõ từ còn thiếu: " + x.text);
+    if (L.cloze(x)) assert.deepEqual(k3, [g === "A" && gap ? "typeGap" : whole, "blank"], x.text); else assert.deepEqual(k3.filter((k) => k !== "frame"), gap ? ["typeGap", whole] : [whole], x.text);
+    assert.ok(!k4.includes("typeGap") && !k4.includes("blank") && !k4.includes("frame") && k4[0] === whole, "Stage 4 bỏ gõ từ còn thiếu: " + x.text);
     for (const st of [0, 6]) assert.ok(k4.includes(L.pickKind(x, { s: 4, st }, opts, rnd)));
     assert.equal(L.stageKinds(x, 4, opts).includes("typeBlank"), !!L.cloze(x), x.text);
   }
@@ -423,7 +423,7 @@ test("Stage 1 chỉ có thẻ giới thiệu; cụm từ không có câu nghe; c
   for (const x of phrases) for (const st of [2, 3]) assert.ok(!L.stageKinds(x, st, OPTS).some((k) => k === "listen" || k === "typeListen"), x.text);
   assert.ok(L.stageKinds(word, 2, OPTS).includes("listen"));
   for (let i = 0; i < 40; i++) { assert.equal(L.pickKind(word, L.finishIntro(), OPTS, rnd, undefined, "w2m"), "w2m"); assert.notEqual(L.pickKind(word, L.finishIntro(), OPTS, rnd, "w2m"), "w2m"); }
-  assert.deepEqual([...new Set(phrases.map((x) => L.needOf(x, undefined, OPTS)))].sort((a, b) => a - b), [9, 11]); // 11: khung (chọn khung ở Stage 2)
+  assert.deepEqual([...new Set(phrases.map((x) => L.needOf(x, undefined, OPTS)))].sort((a, b) => a - b), [9, 11]); // 11: khung (chọn khung ở Stage 3)
   const old = { s: 2, p: 4, k: { w2m: 2, m2w: 2, listen: 1, blank: 1 } }; assert.equal(L.applyAnswer(old, true, T, { it: phrase, kind: "blank", opts: OPTS }).s, 3, "điểm câu nghe cũ của cụm không chặn lên Stage");
 });
 
