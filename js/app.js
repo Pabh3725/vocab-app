@@ -468,9 +468,9 @@ function Learn(p) {
       <div className="stack" style=${{ marginTop: 14 }}>
       ${[
         ["Stage 1", "Giới thiệu", "Xem thẻ: nghĩa, ví dụ, phát âm. Ngày đầu học Stage 1 và 2."],
-        ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ. Từ vựng thêm nghe; khung thì chọn khung cho câu. Mỗi dạng đủ 2 điểm."],
-        ["Stage 3", "Viết lại", "Từ hôm sau ngày gặp lần đầu. Từ vựng: nghĩa → gõ từ. Cụm từ: điền câu, cùng gõ từ còn thiếu (cụm ngắn) hoặc xếp từ (cụm dài). Mỗi dạng đủ 2 điểm."],
-        ["Stage 4", "Ôn dài hạn (FSRS 90%)", "Hẹn ôn khi bạn còn nhớ khoảng 90%, cách tối đa 180 ngày. Mỗi lần ôn 1 câu, không trắc nghiệm. Cụm từ: gõ cả cụm hoặc xếp từ, và gõ cụm vào câu. Sai thì ôn lại sớm hơn. Đúng ở lần ôn 180 ngày là đã xong. Mỗi ngày ôn tối đa theo Cài đặt (tự động 10 lần số mục mới), còn lại để hôm sau."],
+        ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ. Từ vựng thêm nghe. Mỗi dạng đủ 2 điểm."],
+        ["Stage 3", "Viết lại", "Từ hôm sau ngày gặp lần đầu. Từ vựng: nghĩa → gõ từ. Cụm từ: điền câu, cùng gõ từ còn thiếu (cụm ngắn) hoặc xếp từ (cụm dài); khung thì gõ từ còn thiếu và chọn khung cho câu. Mỗi dạng đủ 2 điểm."],
+        ["Stage 4", "Ôn dài hạn (FSRS 90%)", "Hẹn ôn khi bạn còn nhớ khoảng 90%, cách tối đa 180 ngày. Mỗi lần ôn 1 câu, không trắc nghiệm. Cụm từ: gõ cả cụm (cụm dài thì xếp từ), và gõ cụm vào câu. Sai thì ôn lại sớm hơn. Đúng ở lần ôn 180 ngày là đã xong. Mỗi ngày ôn tối đa theo Cài đặt (tự động 10 lần số mục mới), còn lại để hôm sau."],
       ].map(([s, t, d]) => html`<div key=${s} className="row" style=${{ alignItems: "flex-start" }}>
           <span className=${"chip " + stageColorOf(s)}>${s}</span><div><b>${t}</b><p className="muted small">${d}</p></div>
         </div>`)}
@@ -813,8 +813,9 @@ function Meaning({ it }) {
 function Blank({ it, cz }) {
   return html`<div><p className="sentence">${cz.before}<span className="blank"> </span>${cz.mid && html`${cz.mid}<span className="blank"> </span>`}${cz.after}</p><p className="muted small" style=${{ marginTop: 6 }}>${it.exVi}</p></div>`;
 }
+// Không hiện bản dịch: có bản dịch thì đọc tiếng Việt là đoán được khung.
 function FrameBlank({ it }) {
-  return html`<div><p className="sentence">${L.frameCloze(it).map((x, i) => (x.gap ? html`<span key=${i} className="blank"> </span>` : x.text))}</p><p className="muted small" style=${{ marginTop: 6 }}>${it.exVi}</p></div>`;
+  return html`<div><p className="sentence">${L.frameCloze(it).map((x, i) => (x.gap ? html`<span key=${i} className="blank"> </span>` : x.text))}</p></div>`;
 }
 function MCQ({ q, it, cat, locked, answered, onKnow, onAnswer, onNoListen }) {
   const [picked, setPicked] = useState(null);
@@ -885,7 +886,7 @@ function TypeQ({ q, it, cat, locked, onKnow, onAnswer }) {
     setCls(ok ? "ok" : "bad"); onAnswer(ok);
   };
   return html`<form className="stack" style=${{ gap: 18 }} onSubmit=${check}>
-    <${Ask} q=${q} onKnow=${onKnow} label=${gap ? "Gõ từ còn thiếu" : cz ? "Gõ cụm vào chỗ trống" : it.deck === "words" ? "Gõ tiếng Anh" : "Gõ cả cụm"}>${gap ? html`<${Meaning} it=${it} /><p className="sentence gapline">${gap.before}<span className="blank"> </span>${gap.after}</p>` : cz ? html`<${Blank} it=${it} cz=${cz} />` : html`<${Meaning} it=${it} />`}</${Ask}>
+    <${Ask} q=${q} onKnow=${onKnow} label=${gap ? "Gõ từ còn thiếu" : cz ? "Gõ cụm vào chỗ trống" : it.deck === "words" ? "Gõ tiếng Anh" : L.isFrame(it) ? "Gõ cả khung, bỏ qua chỗ …" : "Gõ cả cụm"}>${gap ? html`<${Meaning} it=${it} /><p className="sentence gapline">${gap.before}<span className="blank"> </span>${gap.after}</p>` : cz ? html`<${Blank} it=${it} cz=${cz} />` : html`<${Meaning} it=${it} />`}</${Ask}>
     <input className=${"field answer " + cls} value=${val} onInput=${(e) => { setVal(e.target.value); if (typo === 1) setTypo(2); }} readOnly=${locked} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck="false" aria-label="Câu trả lời" placeholder="Gõ ở đây…" autoFocus />
     <p className="hint">${gap && gap.particle ? "" : "Bắt đầu bằng \"" + target[0] + "\" · "}${words > 1 ? words + " từ" : L.normalizeAnswer(target).length + " chữ cái"}</p>
     ${typo === 1 && !locked && html`<p className="notice info" role="status">Gần đúng rồi, có vẻ sai một chữ. Kiểm tra chính tả rồi gõ lại nhé, không bị trừ điểm.</p>`}

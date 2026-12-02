@@ -378,9 +378,20 @@ export function shuffle(list, rnd) {
   return a;
 }
 
+// Số phần chữ của khung = số chỗ trống ở câu chọn khung (Neither ... nor ... → 2).
+const frameParts = (it) => it.text.split(DOTS).map(bare).filter(Boolean).length;
 const senses = (vi) => vi.toLowerCase().replace(/\(.*?\)/g, "").split(/[,;/]/).map((s) => s.trim()).filter(Boolean);
 export function distractors(it, pool, rnd, n = 3) {
-  const own = new Set(senses(it.vi)), texts = new Set([normalizeAnswer(it.text)]), used = new Set(own), out = [];
+  // Khung: đáp án sai cùng số chỗ trống để không loại được chỉ bằng cách đếm; thiếu thì lấy thêm khung khác.
+  if (isFrame(it)) {
+    const k = frameParts(it), out = pickDistractors(it, pool.filter((c) => isFrame(c) && frameParts(c) === k), rnd, n);
+    if (out.length < n) out.push(...pickDistractors(it, pool.filter((c) => !out.includes(c)), rnd, n - out.length, out));
+    return out;
+  }
+  return pickDistractors(it, pool, rnd, n);
+}
+function pickDistractors(it, pool, rnd, n, had = []) {
+  const own = new Set(senses(it.vi)), texts = new Set([it, ...had].map((x) => normalizeAnswer(x.text))), used = new Set([...own, ...had.flatMap((x) => senses(x.vi))]), out = [];
   const take = (cands) => {
     for (const c of shuffle(cands, rnd)) {
       if (out.length >= n) return;
@@ -404,10 +415,11 @@ export function distractors(it, pool, rnd, n = 3) {
 
 // ---------- Dạng câu hỏi ----------
 export function stageKinds(it, stage, { canListen }) {
-  if (stage === 2) return isFrame(it) ? ["w2m", "m2w", ...(frameCloze(it) ? ["frame"] : [])]
-    : ["w2m", "m2w", ...(isWord(it) && canListen ? ["listen"] : [])];
+  if (stage === 2) return ["w2m", "m2w", ...(isWord(it) && canListen ? ["listen"] : [])];
   if (isWord(it)) return ["typeMeaning"];
   const gap = gapSpots(it).length ? "typeGap" : null, whole = phraseGroup(it) !== "A" && arrangeUnits(it) ? "arrange" : "typeMeaning";
+  // Khung không xếp từ: Stage 3 gõ từ còn thiếu và chọn khung cho câu (trắc nghiệm), Stage 4 gõ cả khung.
+  if (isFrame(it)) return stage === 3 ? [gap || "typeMeaning", frameCloze(it) ? "frame" : gap && "typeMeaning"].filter(Boolean) : ["typeMeaning"];
   if (!cloze(it)) return stage === 3 && gap ? [gap, whole] : [whole];
   // Có câu ví dụ: Stage 3 cụm ngắn bỏ gõ cả cụm (còn gõ từ thiếu), cụm dài và khung bỏ gõ từ thiếu; Stage 4 bỏ gõ từ thiếu.
   // Điền câu: trắc nghiệm ở Stage 3, tự gõ ở Stage 4.

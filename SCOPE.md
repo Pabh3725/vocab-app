@@ -41,18 +41,18 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 - **Stage 1 — Giới thiệu:** chỉ xem thẻ (nghĩa, ví dụ, nút nghe), không có câu hỏi; xem xong vào Stage 2.
 - Nút **"Tôi đã biết từ này"** ở góc trên bên phải mọi thẻ (Stage 1 đến 4, trước và sau khi trả lời), hỏi có ôn tiếp ở Stage 4 không: có (vào Stage 4 và ôn ngay trong ngày, hỏi lại trong chính set đó; từ đang ôn thì tính là đúng hoặc giữ lịch vừa hẹn) hoặc không (học xong). Cả hai đều bỏ từ khỏi các set đang học. Mức Biết sơ, Biết nghĩa chọn trong Kho từ.
 - Stage 2 và 3: **mỗi dạng câu đủ 2 điểm** (đúng +1, sai không trừ điểm và được hỏi lại sau vài câu) thì qua Stage. Mục hay máy không hỏi được dạng nào thì bỏ dạng đó. Gõ đúng từ / cụm khác cùng nghĩa thì cho gõ lại, không trừ điểm.
-- **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ; từ vựng thêm nghe → chọn từ; cụm từ không có câu nghe; khung có "…" thêm chọn khung cho câu ví dụ. Câu đầu tiên sau thẻ giới thiệu luôn hỏi nghĩa.
+- **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ; từ vựng thêm nghe → chọn từ; cụm từ không có câu nghe. Câu đầu tiên sau thẻ giới thiệu luôn hỏi nghĩa.
 - **Stage 3 — Viết lại:**
   - Từ vựng: nghĩa → gõ từ.
   - Cụm có câu ví dụ: **điền cụm vào câu ví dụ** (chọn 1 trong 4), thêm một dạng viết: cụm ngắn (đến 4 từ) gõ từ còn thiếu, cụm dài (từ 5 từ) xếp từ thành cụm. Cụm ngắn không che được từ nào thì nghĩa → gõ cả cụm.
   - Cụm không có câu ví dụ: gõ từ còn thiếu, và nghĩa → gõ cả cụm (cụm ngắn) hoặc xếp từ thành cụm (cụm dài).
-  - Khung có "…": gõ từ còn thiếu, xếp từ thành khung (khung chỉ 1–2 từ: gõ).
+  - Khung có "…": gõ từ còn thiếu và **chọn khung cho câu ví dụ** (chọn 1 trong 4, không hiện bản dịch; đáp án sai cùng số chỗ trống). Không xếp từ.
   - Gõ từ còn thiếu che một từ nội dung; collocation che từ đi kèm đứng trước (make / raise / heavy...); phrasal verb che tiểu từ.
 - **Gõ sai một chữ** (thiếu, thừa, sai hoặc đảo hai chữ cạnh nhau) ở đáp án từ 6 chữ trở lên: báo "gần đúng", cho gõ lại một lần, không trừ điểm; chữ gõ ra là mục khác trong kho (affect / effect) thì vẫn tính sai.
 - **Ngày gặp lần đầu chỉ học Stage 1 và 2** (từ vựng và cụm từ): đủ điểm Stage 2 thì chờ, hôm sau mới học Stage 3. Ngoài ra không giới hạn theo ngày. "Tôi đã biết" vẫn vào Stage 4 hoặc xong ngay.
 - **Stage 4 — Ôn dài hạn:** **FSRS 90%**, cách tối đa **180 ngày**; luôn đúng thì ôn sau 3 → 14 → 57 → 180 ngày.
   - Mỗi lần ôn hỏi 1 câu, chọn ngẫu nhiên trong các dạng; không trắc nghiệm.
-  - Từ vựng: nghĩa → gõ từ. Cụm từ không có gõ từ còn thiếu: nghĩa → gõ cả cụm (cụm ngắn) hoặc xếp từ thành cụm (cụm dài, khung); cụm có câu ví dụ thêm **gõ cụm vào câu** (đúng dạng trong câu hoặc dạng gốc).
+  - Từ vựng: nghĩa → gõ từ. Cụm từ không có gõ từ còn thiếu: nghĩa → gõ cả cụm (cụm ngắn, khung) hoặc xếp từ thành cụm (cụm dài); cụm có câu ví dụ thêm **gõ cụm vào câu** (đúng dạng trong câu hoặc dạng gốc).
   - Mỗi ngày ôn tối đa một số mục cho mỗi loại (từ vựng / cụm từ): mặc định **tự động = 10 × số mục mới mỗi ngày, ít nhất 50**; người học đặt riêng trong Cài đặt (50–500). Ưu tiên mục sắp quên nhất, còn lại để hôm sau. Còn mục để hôm sau thì hôm nay không học mục mới; tồn quá nửa giới hạn thì học nửa số mục mới.
   - Ôn sai: FSRS rút ngắn khoảng cách, ôn lại sớm.
   - Tiến độ theo mốc cũ giữ nguyên ngày ôn, lần ôn kế chuyển sang FSRS.
