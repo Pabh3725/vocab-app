@@ -407,8 +407,12 @@ export function stageKinds(it, stage, { canListen }) {
   if (stage === 2) return isFrame(it) ? ["w2m", "m2w", ...(frameCloze(it) ? ["frame"] : [])]
     : ["w2m", "m2w", ...(isWord(it) && canListen ? ["listen"] : [])];
   if (isWord(it)) return ["typeMeaning"];
-  return [...(gapSpots(it).length ? ["typeGap"] : []), phraseGroup(it) !== "A" && arrangeUnits(it) ? "arrange" : "typeMeaning",
-    ...(cloze(it) ? [stage === 3 ? "blank" : "typeBlank"] : [])]; // điền câu: trắc nghiệm ở Stage 3, tự gõ ở Stage 4
+  const gap = gapSpots(it).length ? "typeGap" : null, whole = phraseGroup(it) !== "A" && arrangeUnits(it) ? "arrange" : "typeMeaning";
+  if (!cloze(it)) return stage === 3 && gap ? [gap, whole] : [whole];
+  // Có câu ví dụ: Stage 3 cụm ngắn bỏ gõ cả cụm (còn gõ từ thiếu), cụm dài và khung bỏ gõ từ thiếu; Stage 4 bỏ gõ từ thiếu.
+  // Điền câu: trắc nghiệm ở Stage 3, tự gõ ở Stage 4.
+  if (stage === 3) return [phraseGroup(it) === "A" && gap ? gap : whole, "blank"];
+  return [whole, "typeBlank"];
 }
 // avoid: dạng vừa hỏi mục này; prevKind: dạng của câu ngay trước (tránh nếu còn dạng khác).
 export function pickKind(it, pr, opts, rnd, avoid, prevKind) {
