@@ -70,7 +70,7 @@ test("họ từ: mỗi từ trong kho thuộc tối đa một họ, từ cơ b�
     else assert.ok(!texts.has(m.text.toLowerCase()) && m.pos, "từ cơ bản: " + m.text);
   }
   assert.ok(seen.size > 550);
-  assert.deepEqual(fams.filter((f) => f.root === "tract").map((f) => f.members[0].text), ["attract", "distract", "extract", "contract"]);
+  assert.deepEqual(fams.filter((f) => f.root === "tract").map((f) => f.members[0].text), ["attract", "distract", "extract", "contract", "intractable"]);
   assert.equal(F("attractive").fam.rootVi, "kéo");
   const roots = fams.map((f) => f.root);
   for (const r of new Set(roots.filter(Boolean))) assert.equal(roots.lastIndexOf(r) - roots.indexOf(r), roots.filter((x) => x === r).length - 1, "các họ gốc " + r + " liền nhau");

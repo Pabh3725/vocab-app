@@ -244,6 +244,10 @@
    {
     "id": "w5102",
     "word": "reproducible"
+   },
+   {
+    "id": "w4860",
+    "word": "reproducibility"
    }
   ]
  },
@@ -2132,6 +2136,10 @@
    {
     "id": "w3517",
     "word": "exclusion"
+   },
+   {
+    "id": "w5131",
+    "word": "exclusionary"
    }
   ]
  },
@@ -4988,6 +4996,14 @@
    {
     "id": "w1746",
     "word": "socialise"
+   },
+   {
+    "id": "w4920",
+    "word": "dissociate"
+   },
+   {
+    "id": "w4869",
+    "word": "dissociation"
    }
   ]
  },
@@ -5132,6 +5148,10 @@
    {
     "id": "w4509",
     "word": "overreact"
+   },
+   {
+    "id": "w5137",
+    "word": "reactionary"
    }
   ]
  },
@@ -5456,6 +5476,10 @@
    {
     "id": "w1544",
     "word": "urbanisation"
+   },
+   {
+    "id": "w4744",
+    "word": "urbanity"
    }
   ]
  },
@@ -6372,6 +6396,14 @@
    {
     "id": "w5312",
     "word": "determination"
+   },
+   {
+    "id": "w4762",
+    "word": "determinism"
+   },
+   {
+    "id": "w5090",
+    "word": "deterministic"
    }
   ]
  },
@@ -7016,6 +7048,14 @@
    {
     "id": "w4807",
     "word": "reinvestment"
+   },
+   {
+    "id": "w4800",
+    "word": "disinvestment"
+   },
+   {
+    "id": "w4678",
+    "word": "divest"
    }
   ]
  },
@@ -7988,6 +8028,10 @@
    {
     "id": "w4462",
     "word": "specification"
+   },
+   {
+    "id": "w4839",
+    "word": "specificity"
    }
   ]
  },
@@ -8484,6 +8528,10 @@
    {
     "id": "w1464",
     "word": "ecosystem"
+   },
+   {
+    "id": "w5066",
+    "word": "ecosystemic"
    }
   ]
  },
@@ -9024,6 +9072,10 @@
    {
     "id": "w4156",
     "word": "assuming"
+   },
+   {
+    "id": "w5019",
+    "word": "unassuming"
    }
   ]
  },
@@ -9076,6 +9128,10 @@
    {
     "id": "w2031",
     "word": "catastrophic"
+   },
+   {
+    "id": "w4917",
+    "word": "catastrophise"
    }
   ]
  },
@@ -9564,6 +9620,10 @@
    {
     "id": "w3261",
     "word": "redistribution"
+   },
+   {
+    "id": "w5052",
+    "word": "redistributive"
    }
   ]
  },
@@ -9588,6 +9648,10 @@
    {
     "id": "w2891",
     "word": "predominantly"
+   },
+   {
+    "id": "w4995",
+    "word": "predominate"
    }
   ]
  },
@@ -9980,6 +10044,10 @@
    {
     "id": "w4685",
     "word": "reforest"
+   },
+   {
+    "id": "w4951",
+    "word": "afforest"
    }
   ]
  },
@@ -10224,6 +10292,14 @@
    {
     "id": "w3307",
     "word": "immunisation"
+   },
+   {
+    "id": "w4559",
+    "word": "immunological"
+   },
+   {
+    "id": "w4711",
+    "word": "immunocompromised"
    }
   ]
  },
@@ -10356,6 +10432,10 @@
    {
     "id": "w4702",
     "word": "institutionalise"
+   },
+   {
+    "id": "w4757",
+    "word": "restitution"
    }
   ]
  },
@@ -10412,6 +10492,10 @@
    {
     "id": "w2123",
     "word": "intellectual"
+   },
+   {
+    "id": "w4778",
+    "word": "intellectualism"
    }
   ]
  },
@@ -10456,6 +10540,10 @@
    {
     "id": "w5030",
     "word": "interpretable"
+   },
+   {
+    "id": "w4768",
+    "word": "interpretability"
    }
   ]
  },
@@ -11280,6 +11368,10 @@
    {
     "id": "w2459",
     "word": "sensationalism"
+   },
+   {
+    "id": "w4884",
+    "word": "sensationalisation"
    }
   ]
  },
@@ -11392,6 +11484,10 @@
    {
     "id": "w5159",
     "word": "substantively"
+   },
+   {
+    "id": "w5125",
+    "word": "substantive"
    }
   ]
  },
@@ -11884,6 +11980,10 @@
    {
     "id": "w4857",
     "word": "impartiality"
+   },
+   {
+    "id": "w4832",
+    "word": "partiality"
    }
   ]
  },
@@ -12112,6 +12212,10 @@
    {
     "id": "w1806",
     "word": "subsidise"
+   },
+   {
+    "id": "w3042",
+    "word": "subsidence"
    }
   ]
  },
@@ -12428,6 +12532,10 @@
    {
     "id": "w4821",
     "word": "deduction"
+   },
+   {
+    "id": "w4577",
+    "word": "deductive"
    }
   ]
  },
@@ -12528,6 +12636,10 @@
    {
     "id": "w5157",
     "word": "proportionately"
+   },
+   {
+    "id": "w4756",
+    "word": "proportionality"
    }
   ]
  },
@@ -12900,6 +13012,10 @@
    {
     "id": "w3763",
     "word": "quantify"
+   },
+   {
+    "id": "w4913",
+    "word": "quantise"
    }
   ]
  },
@@ -13640,6 +13756,10 @@
    {
     "id": "w4887",
     "word": "alienation"
+   },
+   {
+    "id": "w5117",
+    "word": "inalienable"
    }
   ]
  },
@@ -13720,6 +13840,10 @@
    {
     "id": "w3916",
     "word": "causation"
+   },
+   {
+    "id": "w4641",
+    "word": "causality"
    }
   ]
  },
@@ -13892,6 +14016,10 @@
    {
     "id": "w3630",
     "word": "heterogeneous"
+   },
+   {
+    "id": "w4891",
+    "word": "heterogeneity"
    }
   ]
  },
@@ -13904,6 +14032,14 @@
    {
     "id": "w3629",
     "word": "homogeneous"
+   },
+   {
+    "id": "w4892",
+    "word": "homogeneity"
+   },
+   {
+    "id": "w4882",
+    "word": "homogenisation"
    }
   ]
  },
@@ -13920,6 +14056,10 @@
    {
     "id": "w5044",
     "word": "indebted"
+   },
+   {
+    "id": "w4795",
+    "word": "indebtedness"
    }
   ]
  },
@@ -13988,6 +14128,14 @@
    {
     "id": "w4829",
     "word": "mediation"
+   },
+   {
+    "id": "w4935",
+    "word": "remediate"
+   },
+   {
+    "id": "w4781",
+    "word": "remediation"
    }
   ]
  },
@@ -14132,6 +14280,10 @@
    {
     "id": "w4895",
     "word": "reciprocity"
+   },
+   {
+    "id": "w4927",
+    "word": "reciprocate"
    }
   ]
  },
@@ -14148,6 +14300,10 @@
    {
     "id": "w3850",
     "word": "irrefutable"
+   },
+   {
+    "id": "w4652",
+    "word": "refutation"
    }
   ]
  },
@@ -14300,6 +14456,10 @@
    {
     "id": "w5105",
     "word": "unsubstantiated"
+   },
+   {
+    "id": "w4863",
+    "word": "substantiation"
    }
   ]
  },
@@ -14460,6 +14620,10 @@
    {
     "id": "w4818",
     "word": "attribution"
+   },
+   {
+    "id": "w4923",
+    "word": "misattribute"
    }
   ]
  },
@@ -14672,6 +14836,10 @@
    {
     "id": "w2011",
     "word": "desertification"
+   },
+   {
+    "id": "w4952",
+    "word": "desertify"
    }
   ]
  },
@@ -15144,6 +15312,1102 @@
    {
     "id": "w3564",
     "word": "sovereignty"
+   }
+  ]
+ },
+ {
+  "id": "f829",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3790",
+    "word": "abate"
+   },
+   {
+    "id": "w4798",
+    "word": "abatement"
+   }
+  ]
+ },
+ {
+  "id": "f830",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2808",
+    "word": "arbitrary"
+   },
+   {
+    "id": "w4978",
+    "word": "arbitrate"
+   },
+   {
+    "id": "w4630",
+    "word": "arbitration"
+   },
+   {
+    "id": "w4787",
+    "word": "arbitrage"
+   }
+  ]
+ },
+ {
+  "id": "f831",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4655",
+    "word": "asymmetry"
+   },
+   {
+    "id": "w5164",
+    "word": "asymmetrically"
+   }
+  ]
+ },
+ {
+  "id": "f832",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3708",
+    "word": "coerce"
+   },
+   {
+    "id": "w4719",
+    "word": "coercive"
+   }
+  ]
+ },
+ {
+  "id": "f833",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5065",
+    "word": "comorbid"
+   },
+   {
+    "id": "w4866",
+    "word": "comorbidity"
+   },
+   {
+    "id": "w4479",
+    "word": "morbidity"
+   }
+  ]
+ },
+ {
+  "id": "f834",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4918",
+    "word": "confound"
+   },
+   {
+    "id": "w5087",
+    "word": "confounding"
+   },
+   {
+    "id": "w4848",
+    "word": "confounder"
+   }
+  ]
+ },
+ {
+  "id": "f835",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3719",
+    "word": "denote"
+   },
+   {
+    "id": "w4879",
+    "word": "denotation"
+   }
+  ]
+ },
+ {
+  "id": "f836",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4700",
+    "word": "disenfranchise"
+   },
+   {
+    "id": "w5130",
+    "word": "disenfranchised"
+   },
+   {
+    "id": "w4889",
+    "word": "disenfranchisement"
+   }
+  ]
+ },
+ {
+  "id": "f837",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3874",
+    "word": "unequivocal"
+   },
+   {
+    "id": "w3890",
+    "word": "unequivocally"
+   },
+   {
+    "id": "w5092",
+    "word": "equivocal"
+   },
+   {
+    "id": "w5149",
+    "word": "equivocally"
+   }
+  ]
+ },
+ {
+  "id": "f838",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5068",
+    "word": "eutrophic"
+   },
+   {
+    "id": "w4646",
+    "word": "eutrophication"
+   }
+  ]
+ },
+ {
+  "id": "f839",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4093",
+    "word": "external"
+   },
+   {
+    "id": "w4638",
+    "word": "externality"
+   },
+   {
+    "id": "w4946",
+    "word": "externalise"
+   }
+  ]
+ },
+ {
+  "id": "f840",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4716",
+    "word": "granular"
+   },
+   {
+    "id": "w4766",
+    "word": "granularity"
+   }
+  ]
+ },
+ {
+  "id": "f841",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4182",
+    "word": "junction"
+   },
+   {
+    "id": "w4753",
+    "word": "injunction"
+   },
+   {
+    "id": "w3908",
+    "word": "juncture"
+   }
+  ]
+ },
+ {
+  "id": "f842",
+  "root": "tract",
+  "root_vi": "kéo",
+  "note": "in- (không) + tract: không kéo theo ý mình được, khó giải quyết",
+  "members": [
+   {
+    "id": "w4714",
+    "word": "intractable"
+   }
+  ]
+ },
+ {
+  "id": "f843",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4679",
+    "word": "leverage"
+   },
+   {
+    "id": "w5049",
+    "word": "overleveraged"
+   }
+  ]
+ },
+ {
+  "id": "f844",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4117",
+    "word": "current"
+   },
+   {
+    "id": "w4335",
+    "word": "currently"
+   },
+   {
+    "id": "w4628",
+    "word": "recurrently"
+   }
+  ]
+ },
+ {
+  "id": "f845",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1642",
+    "word": "factor"
+   },
+   {
+    "id": "w4665",
+    "word": "refactor"
+   }
+  ]
+ },
+ {
+  "id": "f846",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3770",
+    "word": "replicate"
+   },
+   {
+    "id": "w5101",
+    "word": "replicable"
+   },
+   {
+    "id": "w4859",
+    "word": "replicability"
+   }
+  ]
+ },
+ {
+  "id": "f847",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3866",
+    "word": "salient"
+   },
+   {
+    "id": "w4654",
+    "word": "salience"
+   }
+  ]
+ },
+ {
+  "id": "f848",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5103",
+    "word": "stochastic"
+   },
+   {
+    "id": "w4772",
+    "word": "stochasticity"
+   }
+  ]
+ },
+ {
+  "id": "f849",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5126",
+    "word": "tenable"
+   },
+   {
+    "id": "w5106",
+    "word": "untenable"
+   }
+  ]
+ },
+ {
+  "id": "f850",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4975",
+    "word": "adjudicate"
+   },
+   {
+    "id": "w4746",
+    "word": "adjudication"
+   }
+  ]
+ },
+ {
+  "id": "f851",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4036",
+    "word": "carbon"
+   },
+   {
+    "id": "w4645",
+    "word": "carbonisation"
+   },
+   {
+    "id": "w3017",
+    "word": "decarbonise"
+   },
+   {
+    "id": "w3018",
+    "word": "decarbonisation"
+   }
+  ]
+ },
+ {
+  "id": "f852",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3906",
+    "word": "catalyst"
+   },
+   {
+    "id": "w4980",
+    "word": "catalyse"
+   }
+  ]
+ },
+ {
+  "id": "f853",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3707",
+    "word": "circumvent"
+   },
+   {
+    "id": "w4748",
+    "word": "circumvention"
+   }
+  ]
+ },
+ {
+  "id": "f854",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3225",
+    "word": "commodity"
+   },
+   {
+    "id": "w4941",
+    "word": "commodify"
+   },
+   {
+    "id": "w4637",
+    "word": "commodification"
+   },
+   {
+    "id": "w4942",
+    "word": "commoditise"
+   }
+  ]
+ },
+ {
+  "id": "f855",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "compulsive",
+    "pos": "adjective"
+   },
+   {
+    "id": "w4867",
+    "word": "compulsivity"
+   }
+  ]
+ },
+ {
+  "id": "f856",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5075",
+    "word": "contingent"
+   },
+   {
+    "id": "w3920",
+    "word": "contingency"
+   }
+  ]
+ },
+ {
+  "id": "f857",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3713",
+    "word": "corroborate"
+   },
+   {
+    "id": "w4853",
+    "word": "corroboration"
+   }
+  ]
+ },
+ {
+  "id": "f858",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4773",
+    "word": "credential"
+   },
+   {
+    "id": "w4930",
+    "word": "credentialise"
+   },
+   {
+    "id": "w4774",
+    "word": "credentialism"
+   }
+  ]
+ },
+ {
+  "id": "f859",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4919",
+    "word": "desensitise"
+   },
+   {
+    "id": "w4868",
+    "word": "desensitisation"
+   }
+  ]
+ },
+ {
+  "id": "f860",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4966",
+    "word": "disenchant"
+   },
+   {
+    "id": "w4728",
+    "word": "disenchantment"
+   }
+  ]
+ },
+ {
+  "id": "f861",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3722",
+    "word": "disseminate"
+   },
+   {
+    "id": "w4776",
+    "word": "dissemination"
+   }
+  ]
+ },
+ {
+  "id": "f862",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3930",
+    "word": "egalitarianism"
+   },
+   {
+    "id": "w3828",
+    "word": "egalitarian"
+   }
+  ]
+ },
+ {
+  "id": "f863",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "elastic",
+    "pos": "adjective"
+   },
+   {
+    "id": "w4801",
+    "word": "elasticity"
+   }
+  ]
+ },
+ {
+  "id": "f864",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1656",
+    "word": "epidemic"
+   },
+   {
+    "id": "w4656",
+    "word": "epidemiology"
+   }
+  ]
+ },
+ {
+  "id": "f865",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5091",
+    "word": "epistemic"
+   },
+   {
+    "id": "w5148",
+    "word": "epistemically"
+   }
+  ]
+ },
+ {
+  "id": "f866",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3108",
+    "word": "erudite"
+   },
+   {
+    "id": "w3109",
+    "word": "erudition"
+   }
+  ]
+ },
+ {
+  "id": "f867",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5024",
+    "word": "explainable"
+   },
+   {
+    "id": "w4764",
+    "word": "explainability"
+   }
+  ]
+ },
+ {
+  "id": "f868",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3736",
+    "word": "extrapolate"
+   },
+   {
+    "id": "w4855",
+    "word": "extrapolation"
+   }
+  ]
+ },
+ {
+  "id": "f869",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4648",
+    "word": "fallacy"
+   },
+   {
+    "id": "w3835",
+    "word": "fallacious"
+   }
+  ]
+ },
+ {
+  "id": "f870",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4960",
+    "word": "falsify"
+   },
+   {
+    "id": "w5093",
+    "word": "falsifiable"
+   },
+   {
+    "id": "w4765",
+    "word": "falsifiability"
+   }
+  ]
+ },
+ {
+  "id": "f871",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4658",
+    "word": "hegemony"
+   },
+   {
+    "id": "w5132",
+    "word": "hegemonic"
+   }
+  ]
+ },
+ {
+  "id": "f872",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5045",
+    "word": "insolvent"
+   },
+   {
+    "id": "w4796",
+    "word": "insolvency"
+   }
+  ]
+ },
+ {
+  "id": "f873",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3603",
+    "word": "tangible"
+   },
+   {
+    "id": "w4826",
+    "word": "intangibility"
+   }
+  ]
+ },
+ {
+  "id": "f874",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4581",
+    "word": "interdisciplinary"
+   },
+   {
+    "id": "w4779",
+    "word": "interdisciplinarity"
+   }
+  ]
+ },
+ {
+  "id": "f875",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4380",
+    "word": "liquidity"
+   },
+   {
+    "id": "w4680",
+    "word": "liquidate"
+   }
+  ]
+ },
+ {
+  "id": "f876",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4805",
+    "word": "oligopoly"
+   },
+   {
+    "id": "w5048",
+    "word": "oligopolistic"
+   }
+  ]
+ },
+ {
+  "id": "f877",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w083",
+    "word": "opportunity"
+   },
+   {
+    "id": "w4736",
+    "word": "opportunism"
+   }
+  ]
+ },
+ {
+  "id": "f878",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4660",
+    "word": "paternalism"
+   },
+   {
+    "id": "w5135",
+    "word": "paternalistic"
+   }
+  ]
+ },
+ {
+  "id": "f879",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3302",
+    "word": "pathogen"
+   },
+   {
+    "id": "w5070",
+    "word": "pathogenic"
+   }
+  ]
+ },
+ {
+  "id": "f880",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3570",
+    "word": "ratify"
+   },
+   {
+    "id": "w4633",
+    "word": "ratification"
+   }
+  ]
+ },
+ {
+  "id": "f881",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4955",
+    "word": "rewild"
+   },
+   {
+    "id": "w3006",
+    "word": "rewilding"
+   }
+  ]
+ },
+ {
+  "id": "f882",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4673",
+    "word": "ruminate"
+   },
+   {
+    "id": "w4874",
+    "word": "rumination"
+   }
+  ]
+ },
+ {
+  "id": "f883",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3004",
+    "word": "sequester"
+   },
+   {
+    "id": "w4647",
+    "word": "sequestration"
+   }
+  ]
+ },
+ {
+  "id": "f884",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "singular",
+    "pos": "adjective"
+   },
+   {
+    "id": "w4771",
+    "word": "singularity"
+   }
+  ]
+ },
+ {
+  "id": "f885",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2233",
+    "word": "subordinate"
+   },
+   {
+    "id": "w4743",
+    "word": "subordination"
+   }
+  ]
+ },
+ {
+  "id": "f886",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3872",
+    "word": "ubiquitous"
+   },
+   {
+    "id": "w5176",
+    "word": "ubiquitously"
+   }
+  ]
+ },
+ {
+  "id": "f887",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5145",
+    "word": "unilateral"
+   },
+   {
+    "id": "w5109",
+    "word": "bilateral"
+   },
+   {
+    "id": "w5133",
+    "word": "multilateral"
+   }
+  ]
+ },
+ {
+  "id": "f888",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "plural",
+    "pos": "adjective"
+   },
+   {
+    "id": "w4834",
+    "word": "plurality"
+   }
+  ]
+ },
+ {
+  "id": "f889",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2086",
+    "word": "precipitation"
+   },
+   {
+    "id": "w3758",
+    "word": "precipitate"
+   },
+   {
+    "id": "w5171",
+    "word": "precipitously"
+   }
+  ]
+ },
+ {
+  "id": "f890",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2219",
+    "word": "appraisal"
+   },
+   {
+    "id": "w4926",
+    "word": "reappraise"
+   }
+  ]
+ },
+ {
+  "id": "f891",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "strata",
+    "pos": "noun"
+   },
+   {
+    "id": "w4897",
+    "word": "stratification"
+   }
+  ]
+ },
+ {
+  "id": "f892",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2453",
+    "word": "editorial"
+   },
+   {
+    "id": "w4880",
+    "word": "editorialisation"
    }
   ]
  }
