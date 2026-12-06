@@ -65294,5 +65294,19 @@
     "band_max": 6.5,
     "topic": "travel",
     "approved": true
+  },
+  {
+    "id": "w5392",
+    "word": "dense",
+    "ipa": "",
+    "part_of_speech": "adjective",
+    "meaning_vi": "dày đặc, đông đúc",
+    "example_en": "The city centre has a dense network of small streets.",
+    "example_vi": "Trung tâm thành phố có mạng lưới ngõ nhỏ dày đặc.",
+    "band": "6.0-6.5",
+    "band_min": 6.0,
+    "band_max": 6.5,
+    "topic": "city",
+    "approved": true
   }
 ]
