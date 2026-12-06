@@ -11,7 +11,7 @@ const T = "2026-11-25";
 let seed = 7; const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
 
 test("chỉ lấy mục đã duyệt", () => {
-  assert.equal(items.filter((x) => x.deck === "words").length, 4560);
+  assert.equal(items.filter((x) => x.deck === "words").length, 4627);
   assert.equal(items.filter((x) => x.deck === "phrases").length, 1766);
   assert.deepEqual(L.normalizeItems([{ id: "x", approved: false }], []), []);
 });
@@ -72,6 +72,8 @@ test("họ từ: mỗi từ trong kho thuộc tối đa một họ, từ cơ b�
   assert.ok(seen.size > 550);
   assert.deepEqual(fams.filter((f) => f.root === "tract").map((f) => f.members[0].text), ["attract", "distract", "extract", "contract"]);
   assert.equal(F("attractive").fam.rootVi, "kéo");
+  const roots = fams.map((f) => f.root);
+  for (const r of new Set(roots.filter(Boolean))) assert.equal(roots.lastIndexOf(r) - roots.indexOf(r), roots.filter((x) => x === r).length - 1, "các họ gốc " + r + " liền nhau");
 });
 test("họ từ: dạng đúng của từ che từ trong câu ví dụ, gợi ý bằng từ đầu họ", () => {
   const cz = L.formCloze(F("attractive"));

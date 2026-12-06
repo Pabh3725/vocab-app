@@ -49,7 +49,10 @@ export function attachFamilies(items, families) {
     for (const m of members) if (m.id) byId.get(m.id).fam = fam;
     out.push(fam);
   }
-  return out;
+  // Các họ cùng gốc đứng liền nhau, theo thứ tự gốc xuất hiện lần đầu.
+  const order = new Map();
+  out.forEach((f, i) => { if (!order.has(f.root || f.id)) order.set(f.root || f.id, i); });
+  return out.map((f, i) => [order.get(f.root || f.id), i, f]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((x) => x[2]);
 }
 
 // Học cả họ một lượt: mọi từ trong họ học ở band thấp nhất của họ, cùng chủ đề và đứng liền nhau
