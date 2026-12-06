@@ -607,7 +607,7 @@ function FamilyList({ fams, band, setBand, limit, setLimit, cat, stageOf, onEdit
     </div>
     <div className="row between wrap"><p className="muted small num">${nf(fams.length)} họ</p>
       ${ready.length > 0 && html`<button className="btn mini" onClick=${() => startFree(ready)}><${Icon} name="refresh" size=${16} /> Luyện ${Math.min(ready.length, L.FREE.items)} mục</button>`}</div>
-    ${fams.length === 0 ? html`<section className="card stack center"><p><b>Không có họ từ nào khớp bộ lọc.</b></p><p className="muted small">Họ từ đang có cho các từ từ band 4.0–5.0 đến 6.0–6.5.</p></section>`
+    ${fams.length === 0 ? html`<section className="card stack center"><p><b>Không có họ từ nào khớp bộ lọc.</b></p><p className="muted small">Họ từ đang có cho các từ từ band 4.0–5.0 đến 6.5–7.0.</p></section>`
     : fams.slice(0, n).map((g) => html`<section key=${g.id} className="card stack famcard">
       <div>${g.root ? html`<p className="eyebrow">Gốc <b>${g.root}</b> = ${g.rootVi}</p>` : html`<p className="eyebrow">Họ từ</p>`}${g.note && html`<p className="small muted">${g.note}</p>`}</div>
       <div className="list">${g.members.map((m) => { if (!m.id) return html`<div key=${m.text} className="wrow basic"><div className="w"><b>${m.text}</b> <span className="muted small">${posLabel(m.pos)} · từ cơ bản, không có trong kho</span></div></div>`;
