@@ -11,7 +11,7 @@ const T = "2026-11-25";
 let seed = 7; const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
 
 test("chỉ lấy mục đã duyệt", () => {
-  assert.equal(items.filter((x) => x.deck === "words").length, 4450);
+  assert.equal(items.filter((x) => x.deck === "words").length, 4560);
   assert.equal(items.filter((x) => x.deck === "phrases").length, 1766);
   assert.deepEqual(L.normalizeItems([{ id: "x", approved: false }], []), []);
 });
@@ -60,6 +60,48 @@ test("tiến độ cũ ở Stage 2–3 giữ Stage, điểm chia vào các dạn
   }
 });
 const phrases = items.filter((x) => x.deck === "phrases"), P = (t) => phrases.find((x) => x.text === t);
+// Họ từ gắn trên một bản riêng của kho, để các test khác giữ từ vựng chỉ có nghĩa → gõ từ.
+const fItems = L.normalizeItems(read("vocab.json"), read("phrases.json")), fams = L.attachFamilies(fItems, read("families.json"));
+const F = (t) => fItems.find((x) => x.text === t);
+test("họ từ: mỗi từ trong kho thuộc tối đa một họ, từ cơ bản không có trong kho", () => {
+  const seen = new Set(), texts = new Set(fItems.map((x) => x.text.toLowerCase()));
+  for (const f of fams) for (const m of f.members) {
+    if (m.id) { assert.ok(!seen.has(m.id), m.text); seen.add(m.id); assert.equal(F(m.text).fam, f); }
+    else assert.ok(!texts.has(m.text.toLowerCase()) && m.pos, "từ cơ bản: " + m.text);
+  }
+  assert.ok(seen.size > 550);
+  assert.deepEqual(fams.filter((f) => f.root === "tract").map((f) => f.members[0].text), ["attract", "distract", "extract", "contract"]);
+  assert.equal(F("attractive").fam.rootVi, "kéo");
+});
+test("họ từ: dạng đúng của từ che từ trong câu ví dụ, gợi ý bằng từ đầu họ", () => {
+  const cz = L.formCloze(F("attractive"));
+  assert.equal(cz.hint, "attract"); assert.equal(cz.answer, "attractive"); assert.ok(L.isCorrectForm(" Attractive ", cz) && !L.isCorrectForm("attraction", cz));
+  assert.deepEqual(L.formOptions(F("attractive")).map((m) => m.text), ["attract", "attraction", "unattractive"]);
+  assert.equal(L.formCloze(F("attract")), null, "không hỏi từ đầu họ");
+  assert.equal(L.formCloze(F("depend on")), null, "gợi ý depend đã là đáp án");
+  assert.equal(L.formCloze(F("salary")), null, "từ không có họ");
+  assert.ok(L.formOptions(F("unexpected")).some((m) => m.text === "expect"), "đáp án sai có cả từ đầu họ");
+  assert.equal(L.formCloze(F("developed")).hint, "develop");
+});
+test("họ từ: Stage 3 thêm dạng đúng của từ (trắc nghiệm nếu đủ đáp án), Stage 4 tự gõ", () => {
+  assert.deepEqual(L.stageKinds(F("attractive"), 3, OPTS), ["typeMeaning", "form"]);
+  assert.deepEqual(L.stageKinds(F("attractive"), 4, OPTS), ["typeMeaning", "typeForm"]);
+  assert.deepEqual(L.stageKinds(F("attract"), 3, OPTS), ["typeMeaning"]);
+  assert.deepEqual(L.stageKinds(F("supporters") || F("supporter"), 3, OPTS), ["typeMeaning", "typeForm"], "câu dùng số nhiều: chỉ cho gõ");
+  for (const x of fItems.filter((y) => y.fam && L.formCloze(y))) {
+    const k3 = L.stageKinds(x, 3, OPTS);
+    assert.equal(k3[1], L.formOptions(x) ? "form" : "typeForm", x.text);
+    assert.ok(L.formOptions(x) === null || L.formOptions(x).length >= 2);
+  }
+  let p = { s: 3, p: 0 }; const it = F("attractive");
+  for (const kind of ["typeMeaning", "typeMeaning", "form"]) p = L.applyAnswer(p, true, T, { it, kind, opts: OPTS });
+  assert.equal(p.s, 3, "còn thiếu dạng đúng của từ"); p = L.applyAnswer(p, true, T, { it, kind: "form", opts: OPTS }); assert.equal(p.s, 4);
+  assert.equal(L.needOf(it, undefined, OPTS), 11, "thêm 2 câu so với từ không có họ");
+});
+test("từ mới thêm cho họ từ: câu ví dụ chứa đúng từ", () => {
+  for (const x of fItems.filter((y) => y.deck === "words" && Number(y.id.slice(1)) > 5177)) assert.ok(L.cloze(x), x.text);
+});
+
 test("cụm từ: chia nhóm và dạng câu", () => {
   const n = { A: 0, B: 0, C: 0 }; for (const x of phrases) n[L.phraseGroup(x)]++;
   assert.deepEqual(n, { A: 1422, B: 150, C: 194 });

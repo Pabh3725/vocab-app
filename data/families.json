@@ -1,0 +1,4674 @@
+[
+ {
+  "id": "f001",
+  "root": "tract",
+  "root_vi": "kéo",
+  "note": "at- (về phía) + tract: kéo về phía mình",
+  "members": [
+   {
+    "id": "w5178",
+    "word": "attract"
+   },
+   {
+    "id": "w1058",
+    "word": "attraction"
+   },
+   {
+    "id": "w5179",
+    "word": "attractive"
+   },
+   {
+    "id": "w5180",
+    "word": "unattractive"
+   }
+  ]
+ },
+ {
+  "id": "f002",
+  "root": "tract",
+  "root_vi": "kéo",
+  "note": "dis- (ra xa) + tract: kéo đi chỗ khác",
+  "members": [
+   {
+    "id": "w5181",
+    "word": "distract"
+   },
+   {
+    "id": "w1940",
+    "word": "distraction"
+   },
+   {
+    "id": "w5182",
+    "word": "distracted"
+   }
+  ]
+ },
+ {
+  "id": "f003",
+  "root": "tract",
+  "root_vi": "kéo",
+  "note": "ex- (ra ngoài) + tract: kéo ra",
+  "members": [
+   {
+    "id": "w4239",
+    "word": "extract"
+   }
+  ]
+ },
+ {
+  "id": "f004",
+  "root": "tract",
+  "root_vi": "kéo",
+  "note": "con- (cùng) + tract: hai bên cùng kéo về một mối ràng buộc",
+  "members": [
+   {
+    "id": "w858",
+    "word": "contract"
+   },
+   {
+    "id": "w2232",
+    "word": "contractor"
+   }
+  ]
+ },
+ {
+  "id": "f005",
+  "root": "dict",
+  "root_vi": "nói",
+  "note": "pre- (trước) + dict: nói trước",
+  "members": [
+   {
+    "id": "w2778",
+    "word": "predict"
+   },
+   {
+    "id": "w4028",
+    "word": "prediction"
+   },
+   {
+    "id": "w4296",
+    "word": "predictable"
+   },
+   {
+    "id": "w5183",
+    "word": "unpredictable"
+   }
+  ]
+ },
+ {
+  "id": "f006",
+  "root": "dict",
+  "root_vi": "nói",
+  "note": "contra- (ngược) + dict: nói ngược lại",
+  "members": [
+   {
+    "id": "w2725",
+    "word": "contradict"
+   },
+   {
+    "id": "w2914",
+    "word": "contradiction"
+   }
+  ]
+ },
+ {
+  "id": "f007",
+  "root": "port",
+  "root_vi": "mang, chở",
+  "note": "trans- (qua) + port: chở từ nơi này sang nơi khác",
+  "members": [
+   {
+    "id": "w1050",
+    "word": "transport"
+   },
+   {
+    "id": "w5184",
+    "word": "transportation"
+   }
+  ]
+ },
+ {
+  "id": "f008",
+  "root": "port",
+  "root_vi": "mang, chở",
+  "note": "im- (vào) + port: mang vào trong nước",
+  "members": [
+   {
+    "id": "w1613",
+    "word": "import"
+   }
+  ]
+ },
+ {
+  "id": "f009",
+  "root": "port",
+  "root_vi": "mang, chở",
+  "note": "ex- (ra) + port: mang ra nước ngoài",
+  "members": [
+   {
+    "id": "w1612",
+    "word": "export"
+   }
+  ]
+ },
+ {
+  "id": "f010",
+  "root": "port",
+  "root_vi": "mang, chở",
+  "note": "port + -able (được): mang theo được",
+  "members": [
+   {
+    "id": "w4281",
+    "word": "portable"
+   }
+  ]
+ },
+ {
+  "id": "f011",
+  "root": "port",
+  "root_vi": "mang, chở",
+  "note": "re- (trở lại) + port: mang tin về",
+  "members": [
+   {
+    "id": "w886",
+    "word": "report"
+   },
+   {
+    "id": "w1145",
+    "word": "reporter"
+   }
+  ]
+ },
+ {
+  "id": "f012",
+  "root": "port",
+  "root_vi": "mang, chở",
+  "note": "sup- (bên dưới) + port: đỡ từ bên dưới",
+  "members": [
+   {
+    "id": "w1216",
+    "word": "support"
+   },
+   {
+    "id": "w5185",
+    "word": "supporter"
+   },
+   {
+    "id": "w4267",
+    "word": "supportive"
+   }
+  ]
+ },
+ {
+  "id": "f013",
+  "root": "duc, duct",
+  "root_vi": "dẫn",
+  "note": "pro- (ra phía trước) + duc: dẫn ra, làm ra",
+  "members": [
+   {
+    "id": "w1390",
+    "word": "produce"
+   },
+   {
+    "id": "w4198",
+    "word": "producer"
+   },
+   {
+    "id": "w876",
+    "word": "product"
+   },
+   {
+    "id": "w2252",
+    "word": "production"
+   },
+   {
+    "id": "w1938",
+    "word": "productive"
+   },
+   {
+    "id": "w1620",
+    "word": "productivity"
+   }
+  ]
+ },
+ {
+  "id": "f014",
+  "root": "duc, duct",
+  "root_vi": "dẫn",
+  "note": "re- (lùi lại) + duc: kéo lùi xuống",
+  "members": [
+   {
+    "id": "w069",
+    "word": "reduce"
+   },
+   {
+    "id": "w5186",
+    "word": "reduction"
+   }
+  ]
+ },
+ {
+  "id": "f015",
+  "root": "duc, duct",
+  "root_vi": "dẫn",
+  "note": "intro- (vào trong) + duc: dẫn vào",
+  "members": [
+   {
+    "id": "w1383",
+    "word": "introduce"
+   },
+   {
+    "id": "w5187",
+    "word": "introduction"
+   }
+  ]
+ },
+ {
+  "id": "f016",
+  "root": "duc, duct",
+  "root_vi": "dẫn",
+  "note": "e- (ra) + duc: dẫn dắt cho lớn khôn",
+  "members": [
+   {
+    "id": "w4227",
+    "word": "educate"
+   },
+   {
+    "id": "w4265",
+    "word": "educated"
+   },
+   {
+    "id": "w035",
+    "word": "education"
+   },
+   {
+    "id": "w2178",
+    "word": "educational"
+   },
+   {
+    "id": "w2179",
+    "word": "educator"
+   }
+  ]
+ },
+ {
+  "id": "f017",
+  "root": "spect",
+  "root_vi": "nhìn",
+  "note": "re- (lại) + spect: nhìn lại với sự coi trọng",
+  "members": [
+   {
+    "id": "w1218",
+    "word": "respect"
+   },
+   {
+    "id": "w5188",
+    "word": "respectful"
+   }
+  ]
+ },
+ {
+  "id": "f018",
+  "root": "spect",
+  "root_vi": "nhìn",
+  "note": "người đứng nhìn; cảnh đáng nhìn",
+  "members": [
+   {
+    "id": "w1735",
+    "word": "spectator"
+   },
+   {
+    "id": "w1787",
+    "word": "spectacular"
+   }
+  ]
+ },
+ {
+  "id": "f019",
+  "root": "spect",
+  "root_vi": "nhìn",
+  "note": "ex- (ra) + spect: nhìn ra phía trước mà chờ",
+  "members": [
+   {
+    "id": "w1378",
+    "word": "expect"
+   },
+   {
+    "id": "w1918",
+    "word": "expectation"
+   },
+   {
+    "id": "w5189",
+    "word": "unexpected"
+   }
+  ]
+ },
+ {
+  "id": "f020",
+  "root": "spect",
+  "root_vi": "nhìn",
+  "note": "pro- (phía trước) + spect: điều nhìn thấy phía trước",
+  "members": [
+   {
+    "id": "w1624",
+    "word": "prospect"
+   }
+  ]
+ },
+ {
+  "id": "f021",
+  "root": "vis, vid",
+  "root_vi": "nhìn, thấy",
+  "note": "vis + -ible (được): thấy được",
+  "members": [
+   {
+    "id": "w4282",
+    "word": "visible"
+   },
+   {
+    "id": "w4278",
+    "word": "invisible"
+   },
+   {
+    "id": "w4745",
+    "word": "visibility"
+   }
+  ]
+ },
+ {
+  "id": "f022",
+  "root": "vis, vid",
+  "root_vi": "nhìn, thấy",
+  "note": "khả năng nhìn, tầm nhìn",
+  "members": [
+   {
+    "id": "w5190",
+    "word": "vision"
+   }
+  ]
+ },
+ {
+  "id": "f023",
+  "root": "vis, vid",
+  "root_vi": "nhìn, thấy",
+  "note": "re- (lại) + vis: xem lại",
+  "members": [
+   {
+    "id": "w822",
+    "word": "revise"
+   },
+   {
+    "id": "w4017",
+    "word": "revision"
+   }
+  ]
+ },
+ {
+  "id": "f024",
+  "root": "vis, vid",
+  "root_vi": "nhìn, thấy",
+  "note": "e- (ra) + vid: thấy rõ ra",
+  "members": [
+   {
+    "id": "w1340",
+    "word": "evidence"
+   },
+   {
+    "id": "w2827",
+    "word": "evident"
+   }
+  ]
+ },
+ {
+  "id": "f025",
+  "root": "vis, vid",
+  "root_vi": "nhìn, thấy",
+  "note": "super- (bên trên) + vis: nhìn từ trên xuống",
+  "members": [
+   {
+    "id": "w1577",
+    "word": "supervise"
+   },
+   {
+    "id": "w2234",
+    "word": "supervisor"
+   }
+  ]
+ },
+ {
+  "id": "f026",
+  "root": "struct",
+  "root_vi": "xây, dựng",
+  "note": "con- (cùng) + struct: dựng lên",
+  "members": [
+   {
+    "id": "w4238",
+    "word": "construct"
+   },
+   {
+    "id": "w1020",
+    "word": "construction"
+   },
+   {
+    "id": "w2157",
+    "word": "constructive"
+   }
+  ]
+ },
+ {
+  "id": "f027",
+  "root": "struct",
+  "root_vi": "xây, dựng",
+  "note": "in- (vào) + struct: dựng kiến thức vào đầu người khác",
+  "members": [
+   {
+    "id": "w4229",
+    "word": "instruct"
+   },
+   {
+    "id": "w4016",
+    "word": "instruction"
+   },
+   {
+    "id": "w4187",
+    "word": "instructor"
+   }
+  ]
+ },
+ {
+  "id": "f028",
+  "root": "struct",
+  "root_vi": "xây, dựng",
+  "note": "cách một thứ được dựng lên",
+  "members": [
+   {
+    "id": "w5191",
+    "word": "structure"
+   },
+   {
+    "id": "w5139",
+    "word": "structural"
+   }
+  ]
+ },
+ {
+  "id": "f029",
+  "root": "struct",
+  "root_vi": "xây, dựng",
+  "note": "de- (ngược lại) + struct: phá thứ đã dựng",
+  "members": [
+   {
+    "id": "w1374",
+    "word": "destroy"
+   },
+   {
+    "id": "w5192",
+    "word": "destruction"
+   },
+   {
+    "id": "w5193",
+    "word": "destructive"
+   }
+  ]
+ },
+ {
+  "id": "f030",
+  "root": "press",
+  "root_vi": "ép, nén",
+  "note": "ép, đè",
+  "members": [
+   {
+    "id": "w1176",
+    "word": "press"
+   },
+   {
+    "id": "w940",
+    "word": "pressure"
+   }
+  ]
+ },
+ {
+  "id": "f031",
+  "root": "press",
+  "root_vi": "ép, nén",
+  "note": "ex- (ra) + press: ép ý nghĩ ra ngoài",
+  "members": [
+   {
+    "id": "w1279",
+    "word": "express"
+   },
+   {
+    "id": "w4385",
+    "word": "expression"
+   }
+  ]
+ },
+ {
+  "id": "f032",
+  "root": "press",
+  "root_vi": "ép, nén",
+  "note": "im- (vào) + press: in sâu vào trí nhớ",
+  "members": [
+   {
+    "id": "w5194",
+    "word": "impress"
+   },
+   {
+    "id": "w5195",
+    "word": "impressive"
+   },
+   {
+    "id": "w5196",
+    "word": "impression"
+   }
+  ]
+ },
+ {
+  "id": "f033",
+  "root": "press",
+  "root_vi": "ép, nén",
+  "note": "de- (xuống) + press: đè xuống",
+  "members": [
+   {
+    "id": "w1263",
+    "word": "depressed"
+   },
+   {
+    "id": "w939",
+    "word": "depression"
+   }
+  ]
+ },
+ {
+  "id": "f034",
+  "root": "form",
+  "root_vi": "hình dạng",
+  "note": "hình dạng, khuôn mẫu",
+  "members": [
+   {
+    "word": "form",
+    "pos": "noun"
+   },
+   {
+    "id": "w5197",
+    "word": "formal"
+   },
+   {
+    "id": "w4084",
+    "word": "informal"
+   }
+  ]
+ },
+ {
+  "id": "f035",
+  "root": "form",
+  "root_vi": "hình dạng",
+  "note": "in- (vào) + form: đưa vào đầu một hình dung",
+  "members": [
+   {
+    "id": "w1194",
+    "word": "inform"
+   },
+   {
+    "word": "information",
+    "pos": "noun"
+   },
+   {
+    "id": "w5198",
+    "word": "informative"
+   }
+  ]
+ },
+ {
+  "id": "f036",
+  "root": "form",
+  "root_vi": "hình dạng",
+  "note": "per- (trọn vẹn) + form: làm trọn",
+  "members": [
+   {
+    "id": "w1718",
+    "word": "perform"
+   },
+   {
+    "id": "w1717",
+    "word": "performance"
+   },
+   {
+    "id": "w5199",
+    "word": "performer"
+   }
+  ]
+ },
+ {
+  "id": "f037",
+  "root": "form",
+  "root_vi": "hình dạng",
+  "note": "trans- (qua) + form: đổi sang hình dạng khác",
+  "members": [
+   {
+    "id": "w1694",
+    "word": "transform"
+   }
+  ]
+ },
+ {
+  "id": "f038",
+  "root": "vent",
+  "root_vi": "đến",
+  "note": "in- (vào) + vent: tìm đến điều mới",
+  "members": [
+   {
+    "id": "w1122",
+    "word": "invent"
+   },
+   {
+    "id": "w1120",
+    "word": "invention"
+   },
+   {
+    "id": "w1121",
+    "word": "inventor"
+   }
+  ]
+ },
+ {
+  "id": "f039",
+  "root": "vent",
+  "root_vi": "đến",
+  "note": "pre- (trước) + vent: đến trước để chặn",
+  "members": [
+   {
+    "id": "w905",
+    "word": "prevent"
+   },
+   {
+    "id": "w4206",
+    "word": "prevention"
+   }
+  ]
+ },
+ {
+  "id": "f040",
+  "root": "vent",
+  "root_vi": "đến",
+  "note": "e- (ra) + vent: điều xảy đến",
+  "members": [
+   {
+    "word": "event",
+    "pos": "noun"
+   },
+   {
+    "id": "w4338",
+    "word": "eventually"
+   }
+  ]
+ },
+ {
+  "id": "f041",
+  "root": "vent",
+  "root_vi": "đến",
+  "note": "ad- (tới) + vent: điều sắp đến",
+  "members": [
+   {
+    "id": "w1065",
+    "word": "adventure"
+   },
+   {
+    "id": "w5200",
+    "word": "adventurous"
+   }
+  ]
+ },
+ {
+  "id": "f042",
+  "root": "cept, ceive",
+  "root_vi": "lấy, nhận",
+  "note": "ac- (tới) + cept: nhận lấy",
+  "members": [
+   {
+    "id": "w1363",
+    "word": "accept"
+   },
+   {
+    "id": "w4292",
+    "word": "acceptable"
+   },
+   {
+    "id": "w5201",
+    "word": "unacceptable"
+   }
+  ]
+ },
+ {
+  "id": "f043",
+  "root": "cept, ceive",
+  "root_vi": "lấy, nhận",
+  "note": "re- (lại) + ceive: nhận về",
+  "members": [
+   {
+    "word": "receive",
+    "pos": "verb"
+   },
+   {
+    "id": "w5202",
+    "word": "reception"
+   },
+   {
+    "id": "w471",
+    "word": "receptionist"
+   }
+  ]
+ },
+ {
+  "id": "f044",
+  "root": "cept, ceive",
+  "root_vi": "lấy, nhận",
+  "note": "ex- (ra) + cept: lấy ra ngoài",
+  "members": [
+   {
+    "id": "w1449",
+    "word": "except"
+   },
+   {
+    "id": "w4045",
+    "word": "exception"
+   }
+  ]
+ },
+ {
+  "id": "f045",
+  "root": "cept, ceive",
+  "root_vi": "lấy, nhận",
+  "note": "con- (cùng) + cept: điều nắm được trong đầu",
+  "members": [
+   {
+    "id": "w4211",
+    "word": "concept"
+   }
+  ]
+ },
+ {
+  "id": "f046",
+  "root": "mit, miss",
+  "root_vi": "gửi, cho đi",
+  "note": "per- (qua) + mit: cho đi qua",
+  "members": [
+   {
+    "id": "w1961",
+    "word": "permit"
+   },
+   {
+    "id": "w4003",
+    "word": "permission"
+   }
+  ]
+ },
+ {
+  "id": "f047",
+  "root": "mit, miss",
+  "root_vi": "gửi, cho đi",
+  "note": "sub- (bên dưới) + mit: gửi lên để xét",
+  "members": [
+   {
+    "id": "w2790",
+    "word": "submit"
+   }
+  ]
+ },
+ {
+  "id": "f048",
+  "root": "mit, miss",
+  "root_vi": "gửi, cho đi",
+  "note": "e- (ra) + mit: thải ra",
+  "members": [
+   {
+    "id": "w2095",
+    "word": "emit"
+   },
+   {
+    "id": "w1454",
+    "word": "emission"
+   }
+  ]
+ },
+ {
+  "id": "f049",
+  "root": "mit, miss",
+  "root_vi": "gửi, cho đi",
+  "note": "ad- (vào) + mit: cho vào",
+  "members": [
+   {
+    "id": "w2367",
+    "word": "admit"
+   },
+   {
+    "id": "w4186",
+    "word": "admission"
+   }
+  ]
+ },
+ {
+  "id": "f050",
+  "root": "sist",
+  "root_vi": "đứng",
+  "note": "ex- (ra) + sist: đứng ra, có mặt",
+  "members": [
+   {
+    "id": "w1377",
+    "word": "exist"
+   },
+   {
+    "id": "w5203",
+    "word": "existence"
+   },
+   {
+    "id": "w4092",
+    "word": "existing"
+   }
+  ]
+ },
+ {
+  "id": "f051",
+  "root": "sist",
+  "root_vi": "đứng",
+  "note": "as- (bên cạnh) + sist: đứng bên cạnh giúp",
+  "members": [
+   {
+    "id": "w4221",
+    "word": "assist"
+   },
+   {
+    "id": "w5204",
+    "word": "assistant"
+   },
+   {
+    "id": "w5205",
+    "word": "assistance"
+   }
+  ]
+ },
+ {
+  "id": "f052",
+  "root": "sist",
+  "root_vi": "đứng",
+  "note": "con- (cùng) + sist: cùng đứng lại thành một khối",
+  "members": [
+   {
+    "id": "w1979",
+    "word": "consist of"
+   }
+  ]
+ },
+ {
+  "id": "f053",
+  "root": "ceed, cess",
+  "root_vi": "đi",
+  "note": "suc- (theo sau) + ceed: đi tới đích",
+  "members": [
+   {
+    "id": "w880",
+    "word": "succeed"
+   },
+   {
+    "id": "w881",
+    "word": "success"
+   },
+   {
+    "id": "w5206",
+    "word": "successful"
+   },
+   {
+    "id": "w4354",
+    "word": "successfully"
+   },
+   {
+    "id": "w5207",
+    "word": "unsuccessful"
+   }
+  ]
+ },
+ {
+  "id": "f054",
+  "root": "ceed, cess",
+  "root_vi": "đi",
+  "note": "ac- (tới) + cess: đi tới được",
+  "members": [
+   {
+    "id": "w094",
+    "word": "access"
+   },
+   {
+    "id": "w2802",
+    "word": "accessible"
+   }
+  ]
+ },
+ {
+  "id": "f055",
+  "root": "ceed, cess",
+  "root_vi": "đi",
+  "note": "pro- (tới trước) + cess: đi từng bước",
+  "members": [
+   {
+    "id": "w1345",
+    "word": "process"
+   }
+  ]
+ },
+ {
+  "id": "f056",
+  "root": "fer",
+  "root_vi": "mang",
+  "note": "pre- (trước) + fer: đặt lên trước",
+  "members": [
+   {
+    "word": "prefer",
+    "pos": "verb"
+   },
+   {
+    "id": "w4050",
+    "word": "preference"
+   },
+   {
+    "id": "w4297",
+    "word": "preferable"
+   }
+  ]
+ },
+ {
+  "id": "f057",
+  "root": "fer",
+  "root_vi": "mang",
+  "note": "re- (trở lại) + fer: mang về nguồn",
+  "members": [
+   {
+    "id": "w2174",
+    "word": "reference"
+   }
+  ]
+ },
+ {
+  "id": "f058",
+  "root": "fer",
+  "root_vi": "mang",
+  "note": "trans- (qua) + fer: mang sang chỗ khác",
+  "members": [
+   {
+    "id": "w4068",
+    "word": "transfer"
+   }
+  ]
+ },
+ {
+  "id": "f059",
+  "root": "fer",
+  "root_vi": "mang",
+  "note": "dif- (tách ra) + fer: mang đi hai hướng",
+  "members": [
+   {
+    "id": "w1973",
+    "word": "differ"
+   },
+   {
+    "word": "different",
+    "pos": "adjective"
+   },
+   {
+    "id": "w4042",
+    "word": "difference"
+   }
+  ]
+ },
+ {
+  "id": "f060",
+  "root": "fer",
+  "root_vi": "mang",
+  "note": "of- (tới) + fer: mang tới cho",
+  "members": [
+   {
+    "id": "w1387",
+    "word": "offer"
+   }
+  ]
+ },
+ {
+  "id": "f061",
+  "root": "tain",
+  "root_vi": "giữ",
+  "note": "con- (cùng) + tain: giữ ở bên trong",
+  "members": [
+   {
+    "id": "w1370",
+    "word": "contain"
+   },
+   {
+    "id": "w5208",
+    "word": "container"
+   }
+  ]
+ },
+ {
+  "id": "f062",
+  "root": "tain",
+  "root_vi": "giữ",
+  "note": "main (tay) + tain: giữ trong tay",
+  "members": [
+   {
+    "id": "w1635",
+    "word": "maintain"
+   },
+   {
+    "id": "w4002",
+    "word": "maintenance"
+   }
+  ]
+ },
+ {
+  "id": "f063",
+  "root": "tain",
+  "root_vi": "giữ",
+  "note": "enter- (giữa) + tain: giữ cho người khác vui",
+  "members": [
+   {
+    "id": "w1744",
+    "word": "entertain"
+   },
+   {
+    "id": "w1158",
+    "word": "entertainment"
+   },
+   {
+    "id": "w5209",
+    "word": "entertaining"
+   }
+  ]
+ },
+ {
+  "id": "f064",
+  "root": "tain",
+  "root_vi": "giữ",
+  "note": "ob- (tới) + tain: giữ được, có được",
+  "members": [
+   {
+    "id": "w1636",
+    "word": "obtain"
+   }
+  ]
+ },
+ {
+  "id": "f065",
+  "root": "graph",
+  "root_vi": "viết, vẽ",
+  "note": "photo (ánh sáng) + graph: vẽ bằng ánh sáng",
+  "members": [
+   {
+    "word": "photograph",
+    "pos": "noun"
+   },
+   {
+    "word": "photographer",
+    "pos": "noun"
+   },
+   {
+    "id": "w5210",
+    "word": "photography"
+   }
+  ]
+ },
+ {
+  "id": "f066",
+  "root": "graph",
+  "root_vi": "viết, vẽ",
+  "note": "bio (đời sống) + graph: viết về cuộc đời",
+  "members": [
+   {
+    "id": "w2663",
+    "word": "biography"
+   }
+  ]
+ },
+ {
+  "id": "f067",
+  "root": "bio",
+  "root_vi": "sự sống",
+  "note": "bio + -logy (môn học): môn học về sự sống",
+  "members": [
+   {
+    "id": "w844",
+    "word": "biology"
+   },
+   {
+    "id": "w2442",
+    "word": "biologist"
+   },
+   {
+    "id": "w4273",
+    "word": "biological"
+   }
+  ]
+ },
+ {
+  "id": "f068",
+  "root": "bio",
+  "root_vi": "sự sống",
+  "note": "bio + diversity (đa dạng): sự đa dạng của sự sống",
+  "members": [
+   {
+    "id": "w1463",
+    "word": "biodiversity"
+   }
+  ]
+ },
+ {
+  "id": "f069",
+  "root": "nounce",
+  "root_vi": "báo tin",
+  "note": "an- (tới) + nounce: báo tới mọi người",
+  "members": [
+   {
+    "id": "w1193",
+    "word": "announce"
+   },
+   {
+    "id": "w5211",
+    "word": "announcement"
+   }
+  ]
+ },
+ {
+  "id": "f070",
+  "root": "nounce",
+  "root_vi": "báo tin",
+  "note": "pro- (ra) + nounce: nói ra thành tiếng",
+  "members": [
+   {
+    "id": "w4232",
+    "word": "pronounce"
+   },
+   {
+    "id": "w848",
+    "word": "pronunciation"
+   }
+  ]
+ },
+ {
+  "id": "f071",
+  "root": "loc",
+  "root_vi": "nơi chốn",
+  "note": "thuộc về một nơi",
+  "members": [
+   {
+    "id": "w1005",
+    "word": "local"
+   },
+   {
+    "id": "w4344",
+    "word": "locally"
+   },
+   {
+    "id": "w4184",
+    "word": "location"
+   },
+   {
+    "id": "w5212",
+    "word": "locate"
+   }
+  ]
+ },
+ {
+  "id": "f072",
+  "root": "leg",
+  "root_vi": "luật",
+  "note": "đúng luật; il- (không): trái luật",
+  "members": [
+   {
+    "id": "w1795",
+    "word": "legal"
+   },
+   {
+    "id": "w1796",
+    "word": "illegal"
+   }
+  ]
+ },
+ {
+  "id": "f073",
+  "root": "cycl",
+  "root_vi": "vòng tròn",
+  "note": "vòng quay; bi- (hai): xe hai bánh",
+  "members": [
+   {
+    "word": "cycle",
+    "pos": "noun"
+   },
+   {
+    "word": "bicycle",
+    "pos": "noun"
+   },
+   {
+    "id": "w1771",
+    "word": "cyclist"
+   }
+  ]
+ },
+ {
+  "id": "f074",
+  "root": "cycl",
+  "root_vi": "vòng tròn",
+  "note": "re- (lại) + cycle: quay lại vòng sử dụng",
+  "members": [
+   {
+    "id": "w033",
+    "word": "recycle"
+   },
+   {
+    "id": "w4039",
+    "word": "recycling"
+   },
+   {
+    "id": "w5213",
+    "word": "recyclable"
+   }
+  ]
+ },
+ {
+  "id": "f075",
+  "root": "mot, mov",
+  "root_vi": "chuyển động",
+  "note": "làm cho muốn hành động",
+  "members": [
+   {
+    "id": "w1563",
+    "word": "motivate"
+   },
+   {
+    "id": "w900",
+    "word": "motivation"
+   },
+   {
+    "id": "w1564",
+    "word": "motivated"
+   }
+  ]
+ },
+ {
+  "id": "f076",
+  "root": "mot, mov",
+  "root_vi": "chuyển động",
+  "note": "pro- (về phía trước) + mot: đẩy lên trước",
+  "members": [
+   {
+    "id": "w1953",
+    "word": "promote"
+   },
+   {
+    "id": "w859",
+    "word": "promotion"
+   }
+  ]
+ },
+ {
+  "id": "f077",
+  "root": "mot, mov",
+  "root_vi": "chuyển động",
+  "note": "thứ làm chuyển động",
+  "members": [
+   {
+    "word": "motor",
+    "pos": "noun"
+   },
+   {
+    "id": "w1772",
+    "word": "motorist"
+   }
+  ]
+ },
+ {
+  "id": "f078",
+  "root": "mot, mov",
+  "root_vi": "chuyển động",
+  "note": "di chuyển",
+  "members": [
+   {
+    "word": "move",
+    "pos": "verb"
+   },
+   {
+    "id": "w5214",
+    "word": "movement"
+   }
+  ]
+ },
+ {
+  "id": "f079",
+  "root": "mot, mov",
+  "root_vi": "chuyển động",
+  "note": "re- (đi xa) + mov: dời đi",
+  "members": [
+   {
+    "id": "w5215",
+    "word": "remove"
+   }
+  ]
+ },
+ {
+  "id": "f080",
+  "root": "nat",
+  "root_vi": "sinh ra",
+  "note": "điều có sẵn từ khi sinh ra",
+  "members": [
+   {
+    "word": "nature",
+    "pos": "noun"
+   },
+   {
+    "id": "w1424",
+    "word": "natural"
+   },
+   {
+    "id": "w4310",
+    "word": "naturally"
+   }
+  ]
+ },
+ {
+  "id": "f081",
+  "root": "nat",
+  "root_vi": "sinh ra",
+  "note": "nơi một dân tộc sinh ra; inter- (giữa): giữa các nước",
+  "members": [
+   {
+    "id": "w5216",
+    "word": "nation"
+   },
+   {
+    "id": "w1426",
+    "word": "national"
+   },
+   {
+    "id": "w2588",
+    "word": "nationality"
+   },
+   {
+    "id": "w1081",
+    "word": "international"
+   },
+   {
+    "id": "w4343",
+    "word": "internationally"
+   }
+  ]
+ },
+ {
+  "id": "f082",
+  "root": "nat",
+  "root_vi": "sinh ra",
+  "note": "sinh ra ở đó",
+  "members": [
+   {
+    "id": "w5217",
+    "word": "native"
+   }
+  ]
+ },
+ {
+  "id": "f083",
+  "root": "equ",
+  "root_vi": "bằng nhau",
+  "note": "in- (không): không bằng nhau",
+  "members": [
+   {
+    "id": "w1296",
+    "word": "equal"
+   },
+   {
+    "id": "w1333",
+    "word": "equality"
+   },
+   {
+    "id": "w1506",
+    "word": "inequality"
+   },
+   {
+    "id": "w5218",
+    "word": "equally"
+   }
+  ]
+ },
+ {
+  "id": "f084",
+  "root": "vers, vert",
+  "root_vi": "quay, xoay",
+  "note": "ad- (về phía) + vert: làm người khác quay sang chú ý",
+  "members": [
+   {
+    "id": "w1150",
+    "word": "advertise"
+   },
+   {
+    "id": "w1149",
+    "word": "advertisement"
+   },
+   {
+    "id": "w1151",
+    "word": "advertising"
+   }
+  ]
+ },
+ {
+  "id": "f085",
+  "root": "vers, vert",
+  "root_vi": "quay, xoay",
+  "note": "con- (cùng) + vers: cùng quay qua quay lại nói chuyện",
+  "members": [
+   {
+    "id": "w1198",
+    "word": "conversation"
+   }
+  ]
+ },
+ {
+  "id": "f086",
+  "root": "vers, vert",
+  "root_vi": "quay, xoay",
+  "note": "di- (nhiều phía) + vers: quay nhiều hướng",
+  "members": [
+   {
+    "id": "w2817",
+    "word": "diverse"
+   },
+   {
+    "id": "w1515",
+    "word": "diversity"
+   }
+  ]
+ },
+ {
+  "id": "f087",
+  "root": "ject",
+  "root_vi": "ném",
+  "note": "pro- (về phía trước) + ject: ném ra phía trước",
+  "members": [
+   {
+    "word": "project",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f088",
+  "root": "ject",
+  "root_vi": "ném",
+  "note": "re- (trở lại) + ject: ném trả lại",
+  "members": [
+   {
+    "id": "w2784",
+    "word": "reject"
+   }
+  ]
+ },
+ {
+  "id": "f089",
+  "root": "scrib, script",
+  "root_vi": "viết",
+  "note": "de- (xuống) + scrib: viết lại hình ảnh",
+  "members": [
+   {
+    "id": "w827",
+    "word": "describe"
+   },
+   {
+    "word": "description",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f090",
+  "root": "scrib, script",
+  "root_vi": "viết",
+  "note": "sub- (bên dưới) + scrib: ký tên bên dưới",
+  "members": [
+   {
+    "id": "w1174",
+    "word": "subscribe"
+   },
+   {
+    "id": "w2470",
+    "word": "subscriber"
+   },
+   {
+    "id": "w4210",
+    "word": "subscription"
+   }
+  ]
+ },
+ {
+  "id": "f091",
+  "root": "scrib, script",
+  "root_vi": "viết",
+  "note": "pre- (trước) + script: viết sẵn cách dùng thuốc",
+  "members": [
+   {
+    "id": "w912",
+    "word": "prescription"
+   }
+  ]
+ },
+ {
+  "id": "f092",
+  "root": "serv",
+  "root_vi": "giữ, phục vụ",
+  "note": "phục vụ",
+  "members": [
+   {
+    "word": "serve",
+    "pos": "verb"
+   },
+   {
+    "id": "w877",
+    "word": "service"
+   },
+   {
+    "id": "w3489",
+    "word": "server"
+   }
+  ]
+ },
+ {
+  "id": "f093",
+  "root": "serv",
+  "root_vi": "giữ, phục vụ",
+  "note": "re- (lại) + serv: giữ lại trước",
+  "members": [
+   {
+    "id": "w5223",
+    "word": "reserve"
+   },
+   {
+    "id": "w989",
+    "word": "reservation"
+   }
+  ]
+ },
+ {
+  "id": "f094",
+  "root": "serv",
+  "root_vi": "giữ, phục vụ",
+  "note": "pre- (trước) + serv: giữ gìn từ trước",
+  "members": [
+   {
+    "id": "w1481",
+    "word": "preserve"
+   }
+  ]
+ },
+ {
+  "id": "f095",
+  "root": "serv",
+  "root_vi": "giữ, phục vụ",
+  "note": "con- (cùng) + serv: cùng giữ gìn",
+  "members": [
+   {
+    "id": "w2002",
+    "word": "conserve"
+   },
+   {
+    "id": "w1459",
+    "word": "conservation"
+   }
+  ]
+ },
+ {
+  "id": "f096",
+  "root": "sign",
+  "root_vi": "dấu, ký hiệu",
+  "note": "dấu hiệu",
+  "members": [
+   {
+    "word": "sign",
+    "pos": "noun"
+   },
+   {
+    "id": "w4461",
+    "word": "signal"
+   },
+   {
+    "id": "w5224",
+    "word": "signature"
+   }
+  ]
+ },
+ {
+  "id": "f097",
+  "root": "sign",
+  "root_vi": "dấu, ký hiệu",
+  "note": "de- (ra) + sign: vạch ra hình dạng",
+  "members": [
+   {
+    "id": "w4065",
+    "word": "design"
+   },
+   {
+    "id": "w5225",
+    "word": "designer"
+   }
+  ]
+ },
+ {
+  "id": "f098",
+  "root": "sign",
+  "root_vi": "dấu, ký hiệu",
+  "note": "as- (cho) + sign: đánh dấu giao cho ai",
+  "members": [
+   {
+    "id": "w2707",
+    "word": "assign"
+   },
+   {
+    "id": "w810",
+    "word": "assignment"
+   }
+  ]
+ },
+ {
+  "id": "f099",
+  "root": "pend, pens",
+  "root_vi": "treo, cân",
+  "note": "de- (xuống) + pend: treo vào, dựa vào; in- (không): không dựa vào ai",
+  "members": [
+   {
+    "word": "depend",
+    "pos": "verb"
+   },
+   {
+    "id": "w1373",
+    "word": "depend on"
+   },
+   {
+    "id": "w1691",
+    "word": "dependent"
+   },
+   {
+    "id": "w1224",
+    "word": "independent"
+   },
+   {
+    "id": "w1909",
+    "word": "independence"
+   },
+   {
+    "id": "w4340",
+    "word": "independently"
+   }
+  ]
+ },
+ {
+  "id": "f100",
+  "root": "pend, pens",
+  "root_vi": "treo, cân",
+  "note": "ex- (ra) + pens: cân ra tiền để trả",
+  "members": [
+   {
+    "id": "w1615",
+    "word": "expense"
+   },
+   {
+    "word": "expensive",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f101",
+  "root": "val",
+  "root_vi": "giá trị",
+  "note": "giá trị; invaluable: quý đến mức không định giá được",
+  "members": [
+   {
+    "id": "w1919",
+    "word": "value"
+   },
+   {
+    "id": "w1412",
+    "word": "valuable"
+   },
+   {
+    "id": "w5226",
+    "word": "invaluable"
+   }
+  ]
+ },
+ {
+  "id": "f102",
+  "root": "val",
+  "root_vi": "giá trị",
+  "note": "e- (ra) + val: định ra giá trị",
+  "members": [
+   {
+    "id": "w1556",
+    "word": "evaluate"
+   },
+   {
+    "id": "w4466",
+    "word": "evaluation"
+   }
+  ]
+ },
+ {
+  "id": "f103",
+  "root": "aud",
+  "root_vi": "nghe",
+  "note": "người nghe",
+  "members": [
+   {
+    "id": "w1153",
+    "word": "audience"
+   },
+   {
+    "word": "audio",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f104",
+  "root": "spond, spons",
+  "root_vi": "hứa, đáp lại",
+  "note": "re- (lại) + spond: đáp lại lời hứa",
+  "members": [
+   {
+    "id": "w1197",
+    "word": "respond"
+   },
+   {
+    "id": "w5227",
+    "word": "response"
+   },
+   {
+    "id": "w866",
+    "word": "responsible"
+   },
+   {
+    "id": "w078",
+    "word": "responsibility"
+   }
+  ]
+ },
+ {
+  "id": "f105",
+  "root": "spond, spons",
+  "root_vi": "hứa, đáp lại",
+  "note": "người hứa đứng ra chi tiền",
+  "members": [
+   {
+    "id": "w1707",
+    "word": "sponsor"
+   }
+  ]
+ },
+ {
+  "id": "f106",
+  "root": "lect",
+  "root_vi": "chọn, gom",
+  "note": "col- (cùng) + lect: gom lại",
+  "members": [
+   {
+    "word": "collect",
+    "pos": "verb"
+   },
+   {
+    "id": "w5219",
+    "word": "collection"
+   }
+  ]
+ },
+ {
+  "id": "f107",
+  "root": "lect",
+  "root_vi": "chọn, gom",
+  "note": "se- (tách ra) + lect: chọn riêng ra",
+  "members": [
+   {
+    "id": "w5220",
+    "word": "select"
+   },
+   {
+    "id": "w5221",
+    "word": "selection"
+   }
+  ]
+ },
+ {
+  "id": "f108",
+  "root": "lect",
+  "root_vi": "chọn, gom",
+  "note": "e- (ra) + lect: chọn ra",
+  "members": [
+   {
+    "id": "w5222",
+    "word": "elect"
+   },
+   {
+    "id": "w1299",
+    "word": "election"
+   }
+  ]
+ },
+ {
+  "id": "f109",
+  "root": "tend",
+  "root_vi": "kéo căng, hướng tới",
+  "note": "at- (tới) + tend: hướng tới",
+  "members": [
+   {
+    "id": "w825",
+    "word": "attend"
+   },
+   {
+    "id": "w1566",
+    "word": "attendance"
+   },
+   {
+    "id": "w1924",
+    "word": "attention"
+   }
+  ]
+ },
+ {
+  "id": "f110",
+  "root": "tend",
+  "root_vi": "kéo căng, hướng tới",
+  "note": "ex- (ra) + tend: kéo dài ra",
+  "members": [
+   {
+    "id": "w1971",
+    "word": "extend"
+   },
+   {
+    "id": "w2830",
+    "word": "extensive"
+   }
+  ]
+ },
+ {
+  "id": "f111",
+  "root": "tend",
+  "root_vi": "kéo căng, hướng tới",
+  "note": "in- (vào) + tend: hướng ý định vào",
+  "members": [
+   {
+    "id": "w5228",
+    "word": "intend"
+   },
+   {
+    "id": "w1923",
+    "word": "intention"
+   }
+  ]
+ },
+ {
+  "id": "f112",
+  "root": "clud",
+  "root_vi": "đóng",
+  "note": "in- (vào) + clud: khép vào trong",
+  "members": [
+   {
+    "id": "w1382",
+    "word": "include"
+   },
+   {
+    "id": "w4361",
+    "word": "including"
+   }
+  ]
+ },
+ {
+  "id": "f113",
+  "root": "clud",
+  "root_vi": "đóng",
+  "note": "ex- (ra) + clud: đóng cửa để ở ngoài",
+  "members": [
+   {
+    "id": "w2750",
+    "word": "exclude"
+   }
+  ]
+ },
+ {
+  "id": "f114",
+  "root": "clud",
+  "root_vi": "đóng",
+  "note": "con- (hẳn) + clud: khép lại",
+  "members": [
+   {
+    "id": "w4257",
+    "word": "conclude"
+   },
+   {
+    "id": "w1866",
+    "word": "conclusion"
+   }
+  ]
+ },
+ {
+  "id": "f115",
+  "root": "fac, fect",
+  "root_vi": "làm",
+  "note": "ef- (ra) + fect: kết quả làm ra",
+  "members": [
+   {
+    "id": "w076",
+    "word": "effect"
+   },
+   {
+    "id": "w4091",
+    "word": "effective"
+   },
+   {
+    "id": "w4305",
+    "word": "effectively"
+   },
+   {
+    "id": "w5229",
+    "word": "ineffective"
+   }
+  ]
+ },
+ {
+  "id": "f116",
+  "root": "fac, fect",
+  "root_vi": "làm",
+  "note": "af- (tới) + fect: làm tác động tới",
+  "members": [
+   {
+    "id": "w075",
+    "word": "affect"
+   }
+  ]
+ },
+ {
+  "id": "f117",
+  "root": "fac, fect",
+  "root_vi": "làm",
+  "note": "nơi làm ra hàng",
+  "members": [
+   {
+    "word": "factory",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f118",
+  "root": "fac, fect",
+  "root_vi": "làm",
+  "note": "in- (vào) + fect: làm nhiễm vào",
+  "members": [
+   {
+    "id": "w3369",
+    "word": "infect"
+   },
+   {
+    "id": "w918",
+    "word": "infection"
+   }
+  ]
+ },
+ {
+  "id": "f119",
+  "root": "manu",
+  "root_vi": "tay",
+  "note": "làm bằng tay",
+  "members": [
+   {
+    "id": "w1627",
+    "word": "manual"
+   }
+  ]
+ },
+ {
+  "id": "f120",
+  "root": "manu",
+  "root_vi": "tay",
+  "note": "manu + fact (làm): làm bằng tay, sau thành sản xuất",
+  "members": [
+   {
+    "id": "w4225",
+    "word": "manufacture"
+   },
+   {
+    "id": "w2250",
+    "word": "manufacturer"
+   }
+  ]
+ },
+ {
+  "id": "f121",
+  "root": "cred",
+  "root_vi": "tin",
+  "note": "in- (không) + cred + -ible (được): không tin được",
+  "members": [
+   {
+    "id": "w5230",
+    "word": "incredible"
+   }
+  ]
+ },
+ {
+  "id": "f122",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "care",
+    "pos": "noun"
+   },
+   {
+    "id": "w1235",
+    "word": "careful"
+   },
+   {
+    "id": "w4145",
+    "word": "carefully"
+   },
+   {
+    "id": "w1236",
+    "word": "careless"
+   }
+  ]
+ },
+ {
+  "id": "f123",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "health",
+    "pos": "noun"
+   },
+   {
+    "word": "healthy",
+    "pos": "adjective"
+   },
+   {
+    "id": "w4290",
+    "word": "unhealthy"
+   },
+   {
+    "id": "w921",
+    "word": "healthcare"
+   }
+  ]
+ },
+ {
+  "id": "f124",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "happy",
+    "pos": "adjective"
+   },
+   {
+    "id": "w1275",
+    "word": "happiness"
+   },
+   {
+    "word": "unhappy",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f125",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1331",
+    "word": "danger"
+   },
+   {
+    "word": "dangerous",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f126",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1301",
+    "word": "pollute"
+   },
+   {
+    "id": "w032",
+    "word": "pollution"
+   },
+   {
+    "id": "w1302",
+    "word": "polluted"
+   },
+   {
+    "id": "w2005",
+    "word": "pollutant"
+   }
+  ]
+ },
+ {
+  "id": "f127",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w870",
+    "word": "employ"
+   },
+   {
+    "id": "w498",
+    "word": "employer"
+   },
+   {
+    "id": "w461",
+    "word": "employee"
+   },
+   {
+    "id": "w1587",
+    "word": "employment"
+   },
+   {
+    "id": "w084",
+    "word": "unemployment"
+   },
+   {
+    "id": "w4286",
+    "word": "employed"
+   },
+   {
+    "id": "w872",
+    "word": "unemployed"
+   }
+  ]
+ },
+ {
+  "id": "f128",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1264",
+    "word": "homesick"
+   },
+   {
+    "id": "w3699",
+    "word": "homesickness"
+   }
+  ]
+ },
+ {
+  "id": "f129",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w054",
+    "word": "stress"
+   },
+   {
+    "id": "w892",
+    "word": "stressful"
+   },
+   {
+    "id": "w1271",
+    "word": "stressed"
+   }
+  ]
+ },
+ {
+  "id": "f130",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w038",
+    "word": "skill"
+   },
+   {
+    "id": "w1625",
+    "word": "skilled"
+   },
+   {
+    "id": "w1626",
+    "word": "unskilled"
+   }
+  ]
+ },
+ {
+  "id": "f131",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1618",
+    "word": "wealth"
+   },
+   {
+    "id": "w1619",
+    "word": "wealthy"
+   }
+  ]
+ },
+ {
+  "id": "f132",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1478",
+    "word": "harm"
+   },
+   {
+    "id": "w1479",
+    "word": "harmful"
+   },
+   {
+    "id": "w5231",
+    "word": "harmless"
+   }
+  ]
+ },
+ {
+  "id": "f133",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5232",
+    "word": "fortunate"
+   },
+   {
+    "id": "w4306",
+    "word": "fortunately"
+   },
+   {
+    "id": "w4133",
+    "word": "unfortunately"
+   }
+  ]
+ },
+ {
+  "id": "f134",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1368",
+    "word": "compete"
+   },
+   {
+    "id": "w722",
+    "word": "competition"
+   },
+   {
+    "id": "w2258",
+    "word": "competitor"
+   },
+   {
+    "id": "w1581",
+    "word": "competitive"
+   }
+  ]
+ },
+ {
+  "id": "f135",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1372",
+    "word": "create"
+   },
+   {
+    "id": "w830",
+    "word": "creative"
+   },
+   {
+    "id": "w5233",
+    "word": "creation"
+   },
+   {
+    "id": "w1719",
+    "word": "creativity"
+   },
+   {
+    "id": "w5234",
+    "word": "creator"
+   }
+  ]
+ },
+ {
+  "id": "f136",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1181",
+    "word": "argue"
+   },
+   {
+    "id": "w1182",
+    "word": "argument"
+   }
+  ]
+ },
+ {
+  "id": "f137",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w082",
+    "word": "achieve"
+   },
+   {
+    "id": "w1917",
+    "word": "achievement"
+   }
+  ]
+ },
+ {
+  "id": "f138",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w883",
+    "word": "manage"
+   },
+   {
+    "word": "manager",
+    "pos": "noun"
+   },
+   {
+    "id": "w4009",
+    "word": "management"
+   }
+  ]
+ },
+ {
+  "id": "f139",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w037",
+    "word": "improve"
+   },
+   {
+    "id": "w1916",
+    "word": "improvement"
+   }
+  ]
+ },
+ {
+  "id": "f140",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w079",
+    "word": "develop"
+   },
+   {
+    "id": "w1914",
+    "word": "development"
+   },
+   {
+    "id": "w5235",
+    "word": "developing"
+   },
+   {
+    "id": "w5236",
+    "word": "developed"
+   }
+  ]
+ },
+ {
+  "id": "f141",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1231",
+    "word": "confident"
+   },
+   {
+    "id": "w1900",
+    "word": "confidence"
+   }
+  ]
+ },
+ {
+  "id": "f142",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4478",
+    "word": "memory"
+   },
+   {
+    "id": "w823",
+    "word": "memorise"
+   },
+   {
+    "id": "w1085",
+    "word": "memorable"
+   }
+  ]
+ },
+ {
+  "id": "f143",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "celebrate",
+    "pos": "verb"
+   },
+   {
+    "id": "w1750",
+    "word": "celebration"
+   }
+  ]
+ },
+ {
+  "id": "f144",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w057",
+    "word": "communicate"
+   },
+   {
+    "id": "w1178",
+    "word": "communication"
+   }
+  ]
+ },
+ {
+  "id": "f145",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w828",
+    "word": "compare"
+   },
+   {
+    "id": "w4019",
+    "word": "comparison"
+   }
+  ]
+ },
+ {
+  "id": "f146",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1188",
+    "word": "complain"
+   },
+   {
+    "id": "w1189",
+    "word": "complaint"
+   }
+  ]
+ },
+ {
+  "id": "f147",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "decide",
+    "pos": "verb"
+   },
+   {
+    "id": "w1879",
+    "word": "decision"
+   }
+  ]
+ },
+ {
+  "id": "f148",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1336",
+    "word": "discover"
+   },
+   {
+    "id": "w1337",
+    "word": "discovery"
+   }
+  ]
+ },
+ {
+  "id": "f149",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "explain",
+    "pos": "verb"
+   },
+   {
+    "id": "w4022",
+    "word": "explanation"
+   }
+  ]
+ },
+ {
+  "id": "f150",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w907",
+    "word": "injure"
+   },
+   {
+    "id": "w906",
+    "word": "injury"
+   },
+   {
+    "id": "w5237",
+    "word": "injured"
+   }
+  ]
+ },
+ {
+  "id": "f151",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w070",
+    "word": "protect"
+   },
+   {
+    "id": "w5238",
+    "word": "protection"
+   }
+  ]
+ },
+ {
+  "id": "f152",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w836",
+    "word": "punish"
+   },
+   {
+    "id": "w1291",
+    "word": "punishment"
+   }
+  ]
+ },
+ {
+  "id": "f153",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1191",
+    "word": "recommend"
+   },
+   {
+    "id": "w5239",
+    "word": "recommendation"
+   }
+  ]
+ },
+ {
+  "id": "f154",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1184",
+    "word": "suggest"
+   },
+   {
+    "id": "w1185",
+    "word": "suggestion"
+   }
+  ]
+ },
+ {
+  "id": "f155",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1399",
+    "word": "treat"
+   },
+   {
+    "id": "w903",
+    "word": "treatment"
+   }
+  ]
+ },
+ {
+  "id": "f156",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1094",
+    "word": "tradition"
+   },
+   {
+    "id": "w047",
+    "word": "traditional"
+   },
+   {
+    "id": "w4356",
+    "word": "traditionally"
+   }
+  ]
+ },
+ {
+  "id": "f157",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1408",
+    "word": "typical"
+   },
+   {
+    "id": "w4331",
+    "word": "typically"
+   }
+  ]
+ },
+ {
+  "id": "f158",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4298",
+    "word": "rare"
+   },
+   {
+    "id": "w4325",
+    "word": "rarely"
+   }
+  ]
+ },
+ {
+  "id": "f159",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1405",
+    "word": "similar"
+   },
+   {
+    "id": "w2983",
+    "word": "similarly"
+   },
+   {
+    "id": "w5240",
+    "word": "similarity"
+   }
+  ]
+ },
+ {
+  "id": "f160",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1882",
+    "word": "likely"
+   },
+   {
+    "id": "w1883",
+    "word": "unlikely"
+   }
+  ]
+ },
+ {
+  "id": "f161",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "friend",
+    "pos": "noun"
+   },
+   {
+    "id": "w1225",
+    "word": "friendship"
+   },
+   {
+    "word": "friendly",
+    "pos": "adjective"
+   },
+   {
+    "id": "w5241",
+    "word": "unfriendly"
+   }
+  ]
+ },
+ {
+  "id": "f162",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w180",
+    "word": "lonely"
+   },
+   {
+    "id": "w5242",
+    "word": "loneliness"
+   }
+  ]
+ },
+ {
+  "id": "f163",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1816",
+    "word": "peace"
+   },
+   {
+    "id": "w1014",
+    "word": "peaceful"
+   }
+  ]
+ },
+ {
+  "id": "f164",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1228",
+    "word": "honest"
+   },
+   {
+    "id": "w5243",
+    "word": "honesty"
+   },
+   {
+    "id": "w5244",
+    "word": "dishonest"
+   }
+  ]
+ },
+ {
+  "id": "f165",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1249",
+    "word": "jealous"
+   },
+   {
+    "id": "w5245",
+    "word": "jealousy"
+   }
+  ]
+ },
+ {
+  "id": "f166",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w834",
+    "word": "lazy"
+   },
+   {
+    "id": "w5246",
+    "word": "laziness"
+   }
+  ]
+ },
+ {
+  "id": "f167",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w181",
+    "word": "proud"
+   },
+   {
+    "id": "w5247",
+    "word": "pride"
+   }
+  ]
+ },
+ {
+  "id": "f168",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1273",
+    "word": "anger"
+   },
+   {
+    "word": "angry",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f169",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1251",
+    "word": "emotion"
+   },
+   {
+    "id": "w4082",
+    "word": "emotional"
+   }
+  ]
+ },
+ {
+  "id": "f170",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "relax",
+    "pos": "verb"
+   },
+   {
+    "id": "w937",
+    "word": "relaxation"
+   },
+   {
+    "id": "w1086",
+    "word": "relaxing"
+   }
+  ]
+ },
+ {
+  "id": "f171",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5248",
+    "word": "satisfy"
+   },
+   {
+    "id": "w1256",
+    "word": "satisfied"
+   },
+   {
+    "id": "w1950",
+    "word": "satisfying"
+   },
+   {
+    "id": "w5249",
+    "word": "satisfaction"
+   }
+  ]
+ },
+ {
+  "id": "f172",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5250",
+    "word": "disappoint"
+   },
+   {
+    "id": "w1255",
+    "word": "disappointed"
+   },
+   {
+    "id": "w5251",
+    "word": "disappointing"
+   },
+   {
+    "id": "w5252",
+    "word": "disappointment"
+   }
+  ]
+ },
+ {
+  "id": "f173",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1250",
+    "word": "embarrassed"
+   },
+   {
+    "id": "w5253",
+    "word": "embarrassing"
+   }
+  ]
+ },
+ {
+  "id": "f174",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1261",
+    "word": "amazed"
+   },
+   {
+    "word": "amazing",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f175",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5254",
+    "word": "shock"
+   },
+   {
+    "id": "w1270",
+    "word": "shocked"
+   },
+   {
+    "id": "w5255",
+    "word": "shocking"
+   }
+  ]
+ },
+ {
+  "id": "f176",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1253",
+    "word": "frightened"
+   },
+   {
+    "id": "w5256",
+    "word": "frightening"
+   }
+  ]
+ },
+ {
+  "id": "f177",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1254",
+    "word": "annoyed"
+   },
+   {
+    "id": "w5257",
+    "word": "annoying"
+   }
+  ]
+ },
+ {
+  "id": "f178",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1260",
+    "word": "confused"
+   },
+   {
+    "id": "w5258",
+    "word": "confusing"
+   },
+   {
+    "id": "w5259",
+    "word": "confusion"
+   }
+  ]
+ },
+ {
+  "id": "f179",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1947",
+    "word": "exhausted"
+   },
+   {
+    "id": "w5260",
+    "word": "exhausting"
+   }
+  ]
+ },
+ {
+  "id": "f180",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1258",
+    "word": "relieved"
+   },
+   {
+    "id": "w5261",
+    "word": "relief"
+   }
+  ]
+ },
+ {
+  "id": "f181",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1259",
+    "word": "anxious"
+   },
+   {
+    "id": "w938",
+    "word": "anxiety"
+   }
+  ]
+ },
+ {
+  "id": "f182",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1241",
+    "word": "curious"
+   },
+   {
+    "id": "w3126",
+    "word": "curiosity"
+   }
+  ]
+ },
+ {
+  "id": "f183",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w896",
+    "word": "ambitious"
+   },
+   {
+    "id": "w895",
+    "word": "ambition"
+   }
+  ]
+ },
+ {
+  "id": "f184",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1229",
+    "word": "generous"
+   },
+   {
+    "id": "w5262",
+    "word": "generosity"
+   }
+  ]
+ },
+ {
+  "id": "f185",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1334",
+    "word": "politics"
+   },
+   {
+    "id": "w1789",
+    "word": "politician"
+   },
+   {
+    "id": "w5263",
+    "word": "political"
+   }
+  ]
+ },
+ {
+  "id": "f186",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w085",
+    "word": "economy"
+   },
+   {
+    "id": "w1602",
+    "word": "economic"
+   },
+   {
+    "id": "w2821",
+    "word": "economical"
+   },
+   {
+    "id": "w5264",
+    "word": "economist"
+   }
+  ]
+ },
+ {
+  "id": "f187",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "science",
+    "pos": "noun"
+   },
+   {
+    "word": "scientist",
+    "pos": "noun"
+   },
+   {
+    "id": "w2427",
+    "word": "scientific"
+   }
+  ]
+ },
+ {
+  "id": "f188",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w092",
+    "word": "technology"
+   },
+   {
+    "id": "w2445",
+    "word": "technological"
+   }
+  ]
+ },
+ {
+  "id": "f189",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w056",
+    "word": "medicine"
+   },
+   {
+    "id": "w1351",
+    "word": "medical"
+   },
+   {
+    "id": "w1666",
+    "word": "medication"
+   }
+  ]
+ },
+ {
+  "id": "f190",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w031",
+    "word": "environment"
+   },
+   {
+    "id": "w4108",
+    "word": "environmental"
+   }
+  ]
+ },
+ {
+  "id": "f191",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w048",
+    "word": "culture"
+   },
+   {
+    "id": "w1714",
+    "word": "cultural"
+   }
+  ]
+ },
+ {
+  "id": "f192",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1300",
+    "word": "religion"
+   },
+   {
+    "id": "w5265",
+    "word": "religious"
+   }
+  ]
+ },
+ {
+  "id": "f193",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "safe",
+    "pos": "adjective"
+   },
+   {
+    "id": "w1292",
+    "word": "safety"
+   },
+   {
+    "id": "w5266",
+    "word": "unsafe"
+   }
+  ]
+ },
+ {
+  "id": "f194",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2868",
+    "word": "secure"
+   },
+   {
+    "id": "w1133",
+    "word": "security"
+   }
+  ]
+ },
+ {
+  "id": "f195",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1335",
+    "word": "private"
+   },
+   {
+    "id": "w1132",
+    "word": "privacy"
+   }
+  ]
+ },
+ {
+  "id": "f196",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "poor",
+    "pos": "adjective"
+   },
+   {
+    "id": "w1293",
+    "word": "poverty"
+   }
+  ]
+ },
+ {
+  "id": "f197",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w099",
+    "word": "crime"
+   },
+   {
+    "id": "w1288",
+    "word": "criminal"
+   }
+  ]
+ },
+ {
+  "id": "f198",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1290",
+    "word": "steal"
+   },
+   {
+    "id": "w1289",
+    "word": "thief"
+   },
+   {
+    "id": "w5267",
+    "word": "theft"
+   }
+  ]
+ },
+ {
+  "id": "f199",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1330",
+    "word": "rob"
+   },
+   {
+    "id": "w2509",
+    "word": "robbery"
+   },
+   {
+    "id": "w5268",
+    "word": "robber"
+   }
+  ]
+ },
+ {
+  "id": "f200",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1287",
+    "word": "prison"
+   },
+   {
+    "id": "w5269",
+    "word": "prisoner"
+   },
+   {
+    "id": "w2531",
+    "word": "imprisonment"
+   }
+  ]
+ },
+ {
+  "id": "f201",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w500",
+    "word": "volunteer"
+   },
+   {
+    "id": "w4106",
+    "word": "voluntary"
+   }
+  ]
+ },
+ {
+  "id": "f202",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1295",
+    "word": "donate"
+   },
+   {
+    "id": "w2578",
+    "word": "donation"
+   },
+   {
+    "id": "w5270",
+    "word": "donor"
+   }
+  ]
+ },
+ {
+  "id": "f203",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1298",
+    "word": "vote"
+   },
+   {
+    "id": "w4172",
+    "word": "voter"
+   }
+  ]
+ },
+ {
+  "id": "f204",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2546",
+    "word": "govern"
+   },
+   {
+    "id": "w062",
+    "word": "government"
+   }
+  ]
+ },
+ {
+  "id": "f205",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "tour",
+    "pos": "noun"
+   },
+   {
+    "id": "w1051",
+    "word": "tourism"
+   },
+   {
+    "id": "w051",
+    "word": "tourist"
+   }
+  ]
+ },
+ {
+  "id": "f206",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5286",
+    "word": "depart"
+   },
+   {
+    "id": "w1076",
+    "word": "departure"
+   }
+  ]
+ },
+ {
+  "id": "f207",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "arrive",
+    "pos": "verb"
+   },
+   {
+    "id": "w1077",
+    "word": "arrival"
+   }
+  ]
+ },
+ {
+  "id": "f208",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1617",
+    "word": "luxury"
+   },
+   {
+    "id": "w5271",
+    "word": "luxurious"
+   }
+  ]
+ },
+ {
+  "id": "f209",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1064",
+    "word": "explore"
+   },
+   {
+    "id": "w5273",
+    "word": "exploration"
+   },
+   {
+    "id": "w5272",
+    "word": "explorer"
+   }
+  ]
+ },
+ {
+  "id": "f210",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4080",
+    "word": "active"
+   },
+   {
+    "id": "w5274",
+    "word": "inactive"
+   },
+   {
+    "word": "activity",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f211",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1107",
+    "word": "connect"
+   },
+   {
+    "id": "w1106",
+    "word": "connection"
+   }
+  ]
+ },
+ {
+  "id": "f212",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w100",
+    "word": "consume"
+   },
+   {
+    "id": "w1609",
+    "word": "consumer"
+   },
+   {
+    "id": "w1610",
+    "word": "consumption"
+   }
+  ]
+ },
+ {
+  "id": "f213",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1381",
+    "word": "grow"
+   },
+   {
+    "id": "w1915",
+    "word": "growth"
+   }
+  ]
+ },
+ {
+  "id": "f214",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "strong",
+    "pos": "adjective"
+   },
+   {
+    "id": "w1905",
+    "word": "strength"
+   }
+  ]
+ },
+ {
+  "id": "f215",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "long",
+    "pos": "adjective"
+   },
+   {
+    "id": "w1361",
+    "word": "length"
+   }
+  ]
+ },
+ {
+  "id": "f216",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "high",
+    "pos": "adjective"
+   },
+   {
+    "id": "w1360",
+    "word": "height"
+   }
+  ]
+ },
+ {
+  "id": "f217",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5287",
+    "word": "weigh"
+   },
+   {
+    "id": "w165",
+    "word": "weight"
+   },
+   {
+    "id": "w924",
+    "word": "overweight"
+   }
+  ]
+ },
+ {
+  "id": "f218",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "lose",
+    "pos": "verb"
+   },
+   {
+    "id": "w2266",
+    "word": "loss"
+   }
+  ]
+ },
+ {
+  "id": "f219",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "fail",
+    "pos": "verb"
+   },
+   {
+    "id": "w882",
+    "word": "failure"
+   }
+  ]
+ },
+ {
+  "id": "f220",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "choose",
+    "pos": "verb"
+   },
+   {
+    "id": "w1880",
+    "word": "choice"
+   }
+  ]
+ },
+ {
+  "id": "f221",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4076",
+    "word": "believe"
+   },
+   {
+    "id": "w4053",
+    "word": "belief"
+   }
+  ]
+ },
+ {
+  "id": "f222",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1247",
+    "word": "behave"
+   },
+   {
+    "id": "w097",
+    "word": "behaviour"
+   }
+  ]
+ },
+ {
+  "id": "f223",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "know",
+    "pos": "verb"
+   },
+   {
+    "id": "w080",
+    "word": "knowledge"
+   }
+  ]
+ },
+ {
+  "id": "f224",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "marry",
+    "pos": "verb"
+   },
+   {
+    "id": "w1206",
+    "word": "marriage"
+   }
+  ]
+ },
+ {
+  "id": "f225",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "please",
+    "pos": "verb"
+   },
+   {
+    "id": "w1268",
+    "word": "pleased"
+   },
+   {
+    "id": "w5275",
+    "word": "pleasure"
+   }
+  ]
+ },
+ {
+  "id": "f226",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "free",
+    "pos": "adjective"
+   },
+   {
+    "id": "w1908",
+    "word": "freedom"
+   }
+  ]
+ },
+ {
+  "id": "f227",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "child",
+    "pos": "noun"
+   },
+   {
+    "id": "w1219",
+    "word": "childhood"
+   }
+  ]
+ },
+ {
+  "id": "f228",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "neighbour",
+    "pos": "noun"
+   },
+   {
+    "id": "w1001",
+    "word": "neighbourhood"
+   }
+  ]
+ },
+ {
+  "id": "f229",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4073",
+    "word": "lead"
+   },
+   {
+    "word": "leader",
+    "pos": "noun"
+   },
+   {
+    "id": "w4008",
+    "word": "leadership"
+   }
+  ]
+ },
+ {
+  "id": "f230",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "agree",
+    "pos": "verb"
+   },
+   {
+    "id": "w1858",
+    "word": "disagree"
+   },
+   {
+    "id": "w5276",
+    "word": "agreement"
+   }
+  ]
+ },
+ {
+  "id": "f231",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "appear",
+    "pos": "verb"
+   },
+   {
+    "id": "w1375",
+    "word": "disappear"
+   },
+   {
+    "id": "w5277",
+    "word": "appearance"
+   }
+  ]
+ },
+ {
+  "id": "f232",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w066",
+    "word": "advantage"
+   },
+   {
+    "id": "w067",
+    "word": "disadvantage"
+   }
+  ]
+ },
+ {
+  "id": "f233",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w884",
+    "word": "organise"
+   },
+   {
+    "id": "w4010",
+    "word": "organisation"
+   }
+  ]
+ },
+ {
+  "id": "f234",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4252",
+    "word": "renew"
+   },
+   {
+    "id": "w074",
+    "word": "renewable"
+   }
+  ]
+ },
+ {
+  "id": "f235",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "use",
+    "pos": "verb"
+   },
+   {
+    "word": "useful",
+    "pos": "adjective"
+   },
+   {
+    "id": "w1411",
+    "word": "useless"
+   },
+   {
+    "id": "w1109",
+    "word": "user"
+   },
+   {
+    "id": "w4253",
+    "word": "reuse"
+   },
+   {
+    "id": "w1320",
+    "word": "reusable"
+   }
+  ]
+ },
+ {
+  "id": "f236",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w490",
+    "word": "retire"
+   },
+   {
+    "id": "w1543",
+    "word": "retirement"
+   }
+  ]
+ },
+ {
+  "id": "f237",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w093",
+    "word": "rely on"
+   },
+   {
+    "id": "w1234",
+    "word": "reliable"
+   },
+   {
+    "id": "w5278",
+    "word": "unreliable"
+   }
+  ]
+ },
+ {
+  "id": "f238",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1867",
+    "word": "reason"
+   },
+   {
+    "id": "w4097",
+    "word": "reasonable"
+   }
+  ]
+ },
+ {
+  "id": "f239",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w086",
+    "word": "afford"
+   },
+   {
+    "id": "w1616",
+    "word": "affordable"
+   }
+  ]
+ },
+ {
+  "id": "f240",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "comfortable",
+    "pos": "adjective"
+   },
+   {
+    "id": "w5279",
+    "word": "uncomfortable"
+   }
+  ]
+ },
+ {
+  "id": "f241",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "possible",
+    "pos": "adjective"
+   },
+   {
+    "id": "w1881",
+    "word": "possibility"
+   }
+  ]
+ },
+ {
+  "id": "f242",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1413",
+    "word": "necessary"
+   },
+   {
+    "id": "w5280",
+    "word": "unnecessary"
+   }
+  ]
+ },
+ {
+  "id": "f243",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2084",
+    "word": "humid"
+   },
+   {
+    "id": "w2085",
+    "word": "humidity"
+   }
+  ]
+ },
+ {
+  "id": "f244",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w891",
+    "word": "flexible"
+   },
+   {
+    "id": "w2320",
+    "word": "flexibility"
+   }
+  ]
+ },
+ {
+  "id": "f245",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w849",
+    "word": "fluent"
+   },
+   {
+    "id": "w2129",
+    "word": "fluency"
+   }
+  ]
+ },
+ {
+  "id": "f246",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w831",
+    "word": "intelligent"
+   },
+   {
+    "id": "w5281",
+    "word": "intelligence"
+   }
+  ]
+ },
+ {
+  "id": "f247",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1904",
+    "word": "talent"
+   },
+   {
+    "id": "w832",
+    "word": "talented"
+   }
+  ]
+ },
+ {
+  "id": "f248",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w039",
+    "word": "experience"
+   },
+   {
+    "id": "w868",
+    "word": "experienced"
+   },
+   {
+    "id": "w5282",
+    "word": "inexperienced"
+   }
+  ]
+ },
+ {
+  "id": "f249",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w443",
+    "word": "graduate"
+   },
+   {
+    "id": "w1569",
+    "word": "graduation"
+   }
+  ]
+ },
+ {
+  "id": "f250",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w851",
+    "word": "apply"
+   },
+   {
+    "id": "w852",
+    "word": "application"
+   },
+   {
+    "id": "w2216",
+    "word": "applicant"
+   }
+  ]
+ },
+ {
+  "id": "f251",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "pay",
+    "pos": "verb"
+   },
+   {
+    "id": "w5283",
+    "word": "payment"
+   }
+  ]
+ },
+ {
+  "id": "f252",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "save",
+    "pos": "verb"
+   },
+   {
+    "id": "w4200",
+    "word": "saving"
+   },
+   {
+    "id": "w2280",
+    "word": "savings"
+   }
+  ]
+ },
+ {
+  "id": "f253",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w878",
+    "word": "profit"
+   },
+   {
+    "id": "w2264",
+    "word": "profitable"
+   }
+  ]
+ },
+ {
+  "id": "f254",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "ill",
+    "pos": "adjective"
+   },
+   {
+    "id": "w901",
+    "word": "illness"
+   }
+  ]
+ },
+ {
+  "id": "f255",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "pain",
+    "pos": "noun"
+   },
+   {
+    "id": "w5284",
+    "word": "painful"
+   },
+   {
+    "id": "w2337",
+    "word": "painkiller"
+   }
+  ]
+ },
+ {
+  "id": "f256",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "fit",
+    "pos": "adjective"
+   },
+   {
+    "id": "w1676",
+    "word": "fitness"
+   }
+  ]
+ },
+ {
+  "id": "f257",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w915",
+    "word": "allergy"
+   },
+   {
+    "id": "w2397",
+    "word": "allergic"
+   }
+  ]
+ },
+ {
+  "id": "f258",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4088",
+    "word": "clear"
+   },
+   {
+    "id": "w4126",
+    "word": "clearly"
+   }
+  ]
+ },
+ {
+  "id": "f259",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4372",
+    "word": "general"
+   },
+   {
+    "id": "w4374",
+    "word": "generally"
+   }
+  ]
+ },
+ {
+  "id": "f260",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w819",
+    "word": "major"
+   },
+   {
+    "id": "w1542",
+    "word": "majority"
+   }
+  ]
+ },
+ {
+  "id": "f261",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "person",
+    "pos": "noun"
+   },
+   {
+    "id": "w4085",
+    "word": "personal"
+   },
+   {
+    "id": "w1245",
+    "word": "personality"
+   }
+  ]
+ },
+ {
+  "id": "f262",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1281",
+    "word": "society"
+   },
+   {
+    "id": "w1282",
+    "word": "social"
+   },
+   {
+    "id": "w1233",
+    "word": "sociable"
+   }
+  ]
+ },
+ {
+  "id": "f263",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1422",
+    "word": "public"
+   },
+   {
+    "id": "w4350",
+    "word": "publicly"
+   }
+  ]
+ },
+ {
+  "id": "f264",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2202",
+    "word": "profession"
+   },
+   {
+    "id": "w867",
+    "word": "professional"
+   }
+  ]
+ },
+ {
+  "id": "f265",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1167",
+    "word": "trend"
+   },
+   {
+    "id": "w3451",
+    "word": "trending"
+   }
+  ]
+ },
+ {
+  "id": "f266",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1512",
+    "word": "migrate"
+   },
+   {
+    "id": "w1513",
+    "word": "migration"
+   },
+   {
+    "id": "w5285",
+    "word": "migrant"
+   }
+  ]
+ },
+ {
+  "id": "f267",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4275",
+    "word": "electric"
+   },
+   {
+    "id": "w696",
+    "word": "electricity"
+   },
+   {
+    "id": "w1123",
+    "word": "electronic"
+   }
+  ]
+ }
+]

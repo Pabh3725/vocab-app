@@ -39,6 +39,19 @@ export function normalizeItems(words, phrases) {
   ];
 }
 
+// Họ từ: gắn vào từng mục (it.fam). Thành viên đầu là từ đầu họ; từ cơ bản không có trong kho (không id) chỉ để xem.
+// Các họ cùng một gốc Latin / Hy Lạp (root) là tầng trên: attract, distract cùng gốc tract (họ chỉ có từ cơ bản vẫn giữ để xem cùng gốc).
+export function attachFamilies(items, families) {
+  const byId = new Map(items.map((x) => [x.id, x])), out = [];
+  for (const f of families) {
+    const members = f.members.map((m) => { const it = m.id && byId.get(m.id); return it ? { id: it.id, text: it.text, pos: it.pos } : m.id ? null : { text: m.word, pos: m.pos }; }).filter(Boolean);
+    const fam = { id: f.id, root: f.root || "", rootVi: f.root_vi || "", note: f.note || "", members };
+    for (const m of members) if (m.id) byId.get(m.id).fam = fam;
+    out.push(fam);
+  }
+  return out;
+}
+
 // Chủ đề dưới 15 mục gộp vào "mixed"; trên 60 mục tách thành phần 1, 2, 3…
 export function buildTopics(items) {
   const groups = new Map();
@@ -423,6 +436,26 @@ function pickDistractors(it, pool, rnd, n, had = []) {
   return out;
 }
 
+// ---------- Dạng đúng của từ ----------
+// Che từ trong câu ví dụ ở thẻ giới thiệu, gợi ý bằng từ đầu họ: "The city is very ___ (ATTRACT)" → attractive.
+// Không hỏi chính từ đầu họ, hay mục mà gợi ý đã là đáp án (depend → depend on).
+const hintOf = (f) => f.members[0].text.split(" ")[0];
+export function formCloze(it) {
+  const f = it.fam;
+  if (!f || !isWord(it) || f.members[0].id === it.id || it.text.split(" ")[0].toLowerCase() === hintOf(f).toLowerCase()) return null;
+  const cz = cloze(it, 0);
+  return cz && !cz.answer2 ? { ...cz, hint: hintOf(f) } : null;
+}
+// Trắc nghiệm: đáp án sai là các từ khác trong họ (cả từ cơ bản). Cần ít nhất 2 đáp án sai,
+// và câu dùng đúng dạng gốc của từ (câu dùng "employers" thì chỉ cho gõ).
+export function formOptions(it) {
+  const cz = formCloze(it);
+  if (!cz || normalizeAnswer(cz.answer) !== normalizeAnswer(it.text)) return null;
+  const others = it.fam.members.filter((m) => m.id !== it.id && normalizeAnswer(m.text) !== normalizeAnswer(it.text));
+  return others.length >= 2 ? others : null;
+}
+export const isCorrectForm = (value, cz) => normalizeAnswer(value) === normalizeAnswer(cz.answer);
+
 // Các câu ví dụ ra được bài điền câu (blank, typeBlank) hoặc chọn khung (frame).
 const usable = (it, kind) => { const f = kind === "frame" ? frameCloze : cloze, out = []; for (let i = 0; i < exampleCount(it); i++) if (f(it, i)) out.push(i); return out; };
 const hasCloze = (it) => usable(it, "blank").length > 0, hasFrame = (it) => usable(it, "frame").length > 0;
@@ -440,7 +473,8 @@ export const exampleAt = (it, ex) => exampleOf(it, ex ? ex.i : 0);
 // ---------- Dạng câu hỏi ----------
 export function stageKinds(it, stage, { canListen }) {
   if (stage === 2) return ["w2m", "m2w", ...(isWord(it) && canListen ? ["listen"] : [])];
-  if (isWord(it)) return ["typeMeaning"];
+  // Từ có họ: thêm dạng đúng của từ, trắc nghiệm ở Stage 3 (nếu đủ đáp án), tự gõ ở Stage 4.
+  if (isWord(it)) return formCloze(it) ? ["typeMeaning", stage === 3 && formOptions(it) ? "form" : "typeForm"] : ["typeMeaning"];
   const gap = gapSpots(it).length ? "typeGap" : null, whole = phraseGroup(it) !== "A" && arrangeUnits(it) ? "arrange" : "typeMeaning";
   // Khung không xếp từ: Stage 3 gõ từ còn thiếu và chọn khung cho câu (trắc nghiệm), Stage 4 gõ cả khung.
   if (isFrame(it)) return stage === 3 ? [gap || "typeMeaning", hasFrame(it) ? "frame" : gap && "typeMeaning"].filter(Boolean) : ["typeMeaning"];

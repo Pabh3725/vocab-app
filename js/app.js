@@ -43,7 +43,7 @@ const canListen = "speechSynthesis" in window;
 const SPEAK_FIRST = ["listen", "w2m"]; // dạng câu đã đọc từ ngay lúc hiện ra
 let listenOff = false; // người học bấm "Không nghe được": bỏ dạng nghe tới khi tải lại trang
 const listenOpts = () => ({ canListen: canListen && !listenOff });
-const KIND_NAMES = { w2m: "Từ → nghĩa", m2w: "Nghĩa → từ", listen: "Nghe → chọn từ", blank: "Điền câu", typeBlank: "Gõ cụm vào câu", typeMeaning: "Nghĩa → gõ từ", frame: "Chọn khung", typeGap: "Gõ từ còn thiếu", arrange: "Xếp từ" };
+const KIND_NAMES = { w2m: "Từ → nghĩa", m2w: "Nghĩa → từ", listen: "Nghe → chọn từ", blank: "Điền câu", typeBlank: "Gõ cụm vào câu", typeMeaning: "Nghĩa → gõ từ", frame: "Chọn khung", typeGap: "Gõ từ còn thiếu", arrange: "Xếp từ", form: "Dạng đúng của từ", typeForm: "Gõ dạng đúng của từ" };
 function speak(text) {
   try {
     window.speechSynthesis.cancel();
@@ -79,8 +79,9 @@ function topicLabel(name) {
 }
 const POS_VI = { noun: "danh từ", verb: "động từ", adjective: "tính từ", adverb: "trạng từ", preposition: "giới từ", conjunction: "liên từ", determiner: "từ hạn định", pronoun: "đại từ", phrase: "cụm từ", "prepositional phrase": "cụm giới từ", "functional expression": "câu giao tiếp", "sentence frame": "mẫu câu", linking: "từ nối", "fixed phrase": "cụm cố định", idiom: "thành ngữ" };
 const posLabel = (p) => POS_VI[p] || p;
+const POS_SHORT = { noun: "n", verb: "v", adjective: "adj", adverb: "adv", "phrasal verb": "phr v" };
 
-function makeCatalog(items) {
+function makeCatalog(items, families) {
   const byId = {}, bands = {}, topics = {};
   for (const it of items) byId[it.id] = it;
   for (const deck of Object.keys(DECKS)) {
@@ -96,7 +97,7 @@ function makeCatalog(items) {
     const set = new Set(L.knownBands(upTo)); // một mốc "đến band" hoặc danh sách band
     return bands[deck].filter((b) => set.has(b.band)).flatMap((b) => b.ids);
   };
-  return { items, byId, bands, idsUpTo, topicsOf: (deck, band) => topics[deck + "|" + band] };
+  return { items, byId, bands, idsUpTo, topicsOf: (deck, band) => topics[deck + "|" + band], families };
 }
 
 // Màn hình nằm ở #hash để nút Back của trình duyệt dùng được.
@@ -469,8 +470,8 @@ function Learn(p) {
       ${[
         ["Stage 1", "Giới thiệu", "Xem thẻ: nghĩa, ví dụ, phát âm. Ngày đầu học Stage 1 và 2."],
         ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ. Từ vựng thêm nghe. Mỗi dạng đủ 2 điểm."],
-        ["Stage 3", "Viết lại", "Từ hôm sau ngày gặp lần đầu. Từ vựng: nghĩa → gõ từ. Cụm từ: điền câu, cùng gõ từ còn thiếu (cụm ngắn) hoặc xếp từ (cụm dài); khung thì gõ từ còn thiếu và chọn khung cho câu. Mỗi dạng đủ 2 điểm."],
-        ["Stage 4", "Ôn dài hạn (FSRS 90%)", "Hẹn ôn khi bạn còn nhớ khoảng 90%, cách tối đa 180 ngày. Mỗi lần ôn 1 câu, không trắc nghiệm. Cụm từ: gõ cả cụm (cụm dài thì xếp từ), và gõ cụm vào câu. Sai thì ôn lại sớm hơn. Đúng ở lần ôn 180 ngày là đã xong. Mỗi ngày ôn tối đa theo Cài đặt (tự động 10 lần số mục mới), còn lại để hôm sau."],
+        ["Stage 3", "Viết lại", "Từ hôm sau ngày gặp lần đầu. Từ vựng: nghĩa → gõ từ, từ có họ thêm chọn dạng đúng của từ. Cụm từ: điền câu, cùng gõ từ còn thiếu (cụm ngắn) hoặc xếp từ (cụm dài); khung thì gõ từ còn thiếu và chọn khung cho câu. Mỗi dạng đủ 2 điểm."],
+        ["Stage 4", "Ôn dài hạn (FSRS 90%)", "Hẹn ôn khi bạn còn nhớ khoảng 90%, cách tối đa 180 ngày. Mỗi lần ôn 1 câu, không trắc nghiệm. Từ có họ thêm gõ dạng đúng của từ. Cụm từ: gõ cả cụm (cụm dài thì xếp từ), và gõ cụm vào câu. Sai thì ôn lại sớm hơn. Đúng ở lần ôn 180 ngày là đã xong. Mỗi ngày ôn tối đa theo Cài đặt (tự động 10 lần số mục mới), còn lại để hôm sau."],
       ].map(([s, t, d]) => html`<div key=${s} className="row" style=${{ alignItems: "flex-start" }}>
           <span className=${"chip " + stageColorOf(s)}>${s}</span><div><b>${t}</b><p className="muted small">${d}</p></div>
         </div>`)}
@@ -536,7 +537,7 @@ function KnowSheet({ title, next, stage4, onPick, onClose }) {
 }
 
 function Words({ cat, progress, chooseLevel, startFree }) {
-  const [f, setFState] = useState({ q: "", deck: "all", band: "all", st: "active" });
+  const [f, setFState] = useState({ q: "", deck: "all", band: "all", st: "active", view: "items" });
   const [limit, setLimit] = useState(50);
   const [edit, setEdit] = useState(null);
   const setF = (patch) => { setFState((x) => ({ ...x, ...patch })); setLimit(50); };
@@ -552,10 +553,20 @@ function Words({ cat, progress, chooseLevel, startFree }) {
     return g;
   }, [f.q, f.deck, f.band, progress]);
   const list = groups[f.st];
-  const ready = list.filter((x) => stageOf(x.id) >= 2).map((x) => x.id);
+  // Xem theo họ: họ có từ thuộc band đang lọc, khớp ô tìm (từ, nghĩa, gốc).
+  const fams = useMemo(() => {
+    if (f.view !== "families") return [];
+    const k = f.q.trim().toLowerCase(), its = (g) => g.members.filter((m) => m.id).map((m) => cat.byId[m.id]);
+    return cat.families.filter((g) => its(g).length && (f.band === "all" || its(g).some((x) => x.band === f.band))
+      && (!k || g.root.toLowerCase().includes(k) || g.members.some((m) => m.text.toLowerCase().includes(k)) || its(g).some((x) => x.vi.toLowerCase().includes(k))));
+  }, [f.q, f.band, f.view]);
+  const shown = f.view === "families" ? fams.flatMap((g) => g.members.filter((m) => m.id).map((m) => cat.byId[m.id])) : list;
+  const ready = shown.filter((x) => stageOf(x.id) >= 2).map((x) => x.id);
   return html`<div className="screen">
     <h1>Kho từ</h1>
-    <div className="search"><${Icon} name="search" size=${20} /><input className="field" placeholder="Tìm từ hoặc nghĩa" value=${f.q} onInput=${(e) => setF({ q: e.target.value })} aria-label="Tìm từ" /></div>
+    <${Seg} value=${f.view} onChange=${(v) => setF({ view: v })} options=${[["items", "Từng mục"], ["families", "Họ từ"]]} label="Cách xem kho từ" />
+    <div className="search"><${Icon} name="search" size=${20} /><input className="field" placeholder=${f.view === "families" ? "Tìm từ, nghĩa hoặc gốc" : "Tìm từ hoặc nghĩa"} value=${f.q} onInput=${(e) => setF({ q: e.target.value })} aria-label="Tìm từ" /></div>
+    ${f.view === "families" ? html`<${FamilyList} fams=${fams} band=${f.band} setBand=${(b) => setF({ band: b })} limit=${limit} setLimit=${setLimit} cat=${cat} stageOf=${stageOf} onEdit=${setEdit} ready=${ready} startFree=${startFree} />` : html`<${React.Fragment}>
     <div className="groups" role="group" aria-label="Lọc theo tình trạng học">
       ${GROUPS.map(([k, name, c]) => html`<button key=${k} className=${"group " + c + (f.st === k ? " on" : "")} aria-pressed=${f.st === k} onClick=${(e) => { setF({ st: k }); e.currentTarget.scrollIntoView({ block: "nearest", inline: "nearest" }); }}>${name}<span className="num">${nf(groups[k].length)}</span></button>`)}
     </div>
@@ -579,9 +590,36 @@ function Words({ cat, progress, chooseLevel, startFree }) {
       </div>`; })}
     </section>`}
     ${list.length > limit && html`<button className="btn btn-secondary" onClick=${() => setLimit(limit + 100)}>Xem thêm</button>`}
+    </${React.Fragment}>`}
     ${edit && html`<${LevelSheet} it=${edit} level=${stageOf(edit.id)} onClose=${() => setEdit(null)}
       onPick=${(n, name) => { if (n !== stageOf(edit.id)) chooseLevel(edit.id, n, name); setEdit(null); }} />`}
   </div>`;
+}
+
+// Kho từ xem theo họ: mỗi họ một thẻ, các họ cùng gốc đứng liền nhau (dữ liệu đã xếp theo gốc).
+function FamilyList({ fams, band, setBand, limit, setLimit, cat, stageOf, onEdit, ready, startFree }) {
+  const n = Math.ceil(limit / 5); // mỗi họ vài từ: 10 họ cho mỗi 50 mục
+  return html`<${React.Fragment}>
+    <div className="filters">
+      <select className="field" value=${band} onChange=${(e) => setBand(e.target.value)} aria-label="Lọc theo band">
+        <option value="all">Mọi band</option>${L.BANDS.map((b) => html`<option key=${b} value=${b}>Band ${bandLabel(b)}</option>`)}
+      </select>
+    </div>
+    <div className="row between wrap"><p className="muted small num">${nf(fams.length)} họ</p>
+      ${ready.length > 0 && html`<button className="btn mini" onClick=${() => startFree(ready)}><${Icon} name="refresh" size=${16} /> Luyện ${Math.min(ready.length, L.FREE.items)} mục</button>`}</div>
+    ${fams.length === 0 ? html`<section className="card stack center"><p><b>Không có họ từ nào khớp bộ lọc.</b></p><p className="muted small">Họ từ đang có cho các từ của band 4.0–5.0.</p></section>`
+    : fams.slice(0, n).map((g) => html`<section key=${g.id} className="card stack famcard">
+      <div>${g.root ? html`<p className="eyebrow">Gốc <b>${g.root}</b> = ${g.rootVi}</p>` : html`<p className="eyebrow">Họ từ</p>`}${g.note && html`<p className="small muted">${g.note}</p>`}</div>
+      <div className="list">${g.members.map((m) => { if (!m.id) return html`<div key=${m.text} className="wrow basic"><div className="w"><b>${m.text}</b> <span className="muted small">${posLabel(m.pos)} · từ cơ bản, không có trong kho</span></div></div>`;
+        const x = cat.byId[m.id], s = stageOf(x.id);
+        return html`<div key=${x.id} className="wrow">
+          ${canListen && html`<button className="icon-btn" aria-label=${"Nghe " + x.text} onClick=${() => speak(x.text)}><${Icon} name="speaker" size=${18} /></button>`}
+          <div className="w"><b>${x.text}</b> <span className="muted small">${posLabel(x.pos)}</span><p className="small">${x.vi}</p><p className="muted tiny">Band ${bandLabel(x.band)}</p></div>
+          <button className=${"chip lvl " + STAGE_COLORS[s]} aria-label=${"Đổi mức của " + x.text + ", đang là " + STAGE_NAMES[s]} onClick=${() => onEdit(x)}>${STAGE_NAMES[s]}<${Icon} name="chevron" size=${14} /></button>
+        </div>`; })}</div>
+    </section>`)}
+    ${fams.length > n && html`<button className="btn btn-secondary" onClick=${() => setLimit(limit + 100)}>Xem thêm</button>`}
+  </${React.Fragment}>`;
 }
 
 function NumberStepper({ value, range, label, onChange }) {
@@ -739,9 +777,9 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
   // Bấm chuột xong thì bỏ chọn nút, để Enter / Space không bấm lại nút đó.
   const unfocus = (e) => { const b = e.detail > 0 && e.target.closest("button"); if (b && b === document.activeElement) b.blur(); };
   let body;
-  if (q.kind === "intro") body = html`<${Intro} it=${q.it} shown=${shown} onShow=${() => setShown(true)} onNext=${startNew} onKnow=${qp.onKnow} />`;
+  if (q.kind === "intro") body = html`<${Intro} it=${q.it} cat=${cat} shown=${shown} onShow=${() => setShown(true)} onNext=${startNew} onKnow=${qp.onKnow} />`;
   else if (q.kind === "arrange") body = html`<${Arrange} ...${qp} />`;
-  else if (q.kind === "typeMeaning" || q.kind === "typeGap" || q.kind === "typeBlank") body = html`<${TypeQ} ...${qp} />`;
+  else if (q.kind === "typeMeaning" || q.kind === "typeGap" || q.kind === "typeBlank" || q.kind === "typeForm") body = html`<${TypeQ} ...${qp} />`;
   else body = html`<${MCQ} ...${qp} />`;
 
   return html`<div className="screen session" onClick=${unfocus}>
@@ -758,6 +796,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
       <h3><span className="pop"><${Icon} name=${feedback.ok ? "check" : "x"} size=${26} /></span>${feedback.ok ? "Chính xác!" : "Chưa đúng"}</h3>
       <p><b>${q.it.text}</b> <span className="ipa">${q.it.ipa}</span> — ${q.it.vi}</p>
       <p className="small">${L.exampleAt(q.it, q.ex).en}<br /><span className="muted">${L.exampleAt(q.it, q.ex).vi}</span></p>
+      ${(q.kind === "form" || q.kind === "typeForm") && html`<${Family} it=${q.it} cat=${cat} compact=${true} />`}
       <p className="small" style=${{ fontWeight: 600 }}>${feedback.note}</p>
       <button className="btn" data-next="1" onClick=${() => go(cur.list)} ref=${(el) => el && el.focus()}>Tiếp tục</button>
     </div>`}
@@ -791,7 +830,7 @@ function WordHead({ it }) {
     </div>
   </div>`;
 }
-function Intro({ it, shown, onShow, onNext, onKnow }) {
+function Intro({ it, cat, shown, onShow, onNext, onKnow }) {
   useEffect(() => { speak(it.text); }, []);
   return html`<div className="stack" style=${{ gap: 18 }}>
     <div className="frame ask">
@@ -801,6 +840,7 @@ function Intro({ it, shown, onShow, onNext, onKnow }) {
         <div className="content stack" aria-hidden=${!shown}>
           <div><p className="eyebrow">Nghĩa</p><p style=${{ fontSize: 24, fontWeight: 600 }}>${it.vi}</p></div>
           <div><p className="eyebrow">Ví dụ</p><p style=${{ fontSize: 17, fontWeight: 500 }}>${it.en}</p><p className="muted small">${it.exVi}</p></div>
+          <${Family} it=${it} cat=${cat} />
         </div>
         ${!shown && html`<span className="cover"><span className="row" style=${{ gap: 6 }}><${Icon} name="eye" size=${18} /> Chạm để xem nghĩa và ví dụ</span></span>`}
       </button>
@@ -808,6 +848,24 @@ function Intro({ it, shown, onShow, onNext, onKnow }) {
     </div>
     <button className="btn" onClick=${onNext}>Tiếp tục</button>
   </div>`;
+}
+// Họ từ của mục: gốc và cách ghép, các từ trong họ (từ đang học tô màu, từ cơ bản không có trong kho chỉ để xem), họ khác cùng gốc.
+function Family({ it, cat, compact }) {
+  const f = it.fam;
+  if (!f) return null;
+  const kin = f.root ? cat.families.filter((g) => g !== f && g.root === f.root).map((g) => g.members[0].text) : [];
+  return html`<div className="family">
+    <p className="eyebrow">Họ từ${f.root && html` · gốc <b>${f.root}</b> = ${f.rootVi}`}</p>
+    ${!compact && f.note && html`<p className="small muted">${f.note}</p>`}
+    <${FamilyWords} f=${f} on=${it.id} />
+    ${!compact && kin.length > 0 && html`<p className="small muted">Cùng gốc: ${kin.join(", ")}</p>`}
+  </div>`;
+}
+const FamilyWords = ({ f, on }) => html`<div className="famwords">${f.members.map((m) => html`<span key=${m.text} className=${"fam" + (m.id && m.id === on ? " on" : "") + (m.id ? "" : " basic")} title=${m.id ? undefined : "Từ cơ bản, không có trong kho"}>${m.text}<span className="tiny">${POS_SHORT[m.pos] || posLabel(m.pos)}</span></span>`)}</div>`;
+// Dạng đúng của từ: câu ví dụ có chỗ trống, gợi ý từ đầu họ viết hoa.
+function FormBlank({ it }) {
+  const cz = L.formCloze(it);
+  return html`<div><p className="sentence">${cz.before}<span className="blank"> </span>${cz.after} <b className="formhint">(${cz.hint.toUpperCase()})</b></p><p className="muted small" style=${{ marginTop: 6 }}>${it.exVi}</p></div>`;
 }
 function Meaning({ it }) {
   return html`<div><p className="prompt-vi">${it.vi}</p><span className="tag" style=${{ marginTop: 10 }}>${posLabel(it.pos)}</span></div>`;
@@ -824,7 +882,9 @@ function FrameBlank({ it, ex }) {
 }
 function MCQ({ q, it, cat, locked, answered, onKnow, onAnswer, onNoListen }) {
   const [picked, setPicked] = useState(null);
-  const options = useMemo(() => L.shuffle([it, ...L.distractors(it, cat.items, Math.random)], Math.random), []);
+  const options = useMemo(() => L.shuffle(q.kind === "form"
+    ? [it, ...L.shuffle(L.formOptions(it), Math.random).slice(0, 3).map((m) => ({ id: m.id || "basic:" + m.text, text: m.text }))]
+    : [it, ...L.distractors(it, cat.items, Math.random)], Math.random), []);
   const showVi = q.kind === "w2m";
   useEffect(() => { if (q.kind === "listen" || q.kind === "w2m") speak(it.text); }, []);
   const pick = (o) => { if (locked) return; setPicked(o.id); onAnswer(o.id === it.id); };
@@ -838,9 +898,10 @@ function MCQ({ q, it, cat, locked, answered, onKnow, onAnswer, onNoListen }) {
   else if (q.kind === "m2w") prompt = html`<${Meaning} it=${it} />`;
   else if (q.kind === "listen") prompt = html`<button className="speak big" aria-label="Nghe lại" onClick=${() => speak(it.text)}><${Icon} name="speaker" size=${40} /></button>`;
   else if (q.kind === "frame") prompt = html`<${FrameBlank} it=${it} ex=${q.ex || EX0} />`;
+  else if (q.kind === "form") prompt = html`<${FormBlank} it=${it} />`;
   else prompt = html`<${Blank} it=${it} ex=${q.ex || EX0} />`;
   return html`<div className="stack" style=${{ gap: 18 }}>
-    <${Ask} q=${q} onKnow=${onKnow} label=${{ w2m: "Chọn nghĩa đúng", m2w: it.deck === "words" ? "Chọn từ đúng" : "Chọn cụm đúng", listen: "Nghe và chọn", blank: "Điền vào chỗ trống", frame: "Chọn khung cho câu" }[q.kind]}>${prompt}</${Ask}>
+    <${Ask} q=${q} onKnow=${onKnow} label=${{ w2m: "Chọn nghĩa đúng", m2w: it.deck === "words" ? "Chọn từ đúng" : "Chọn cụm đúng", listen: "Nghe và chọn", blank: "Điền vào chỗ trống", frame: "Chọn khung cho câu", form: "Chọn dạng đúng của từ" }[q.kind]}>${prompt}</${Ask}>
     <div className="options">
       ${options.map((o, i) => {
         const right = o.id === it.id, cls = answered ? (right ? " ok" : o.id === picked ? " bad" : "") : "";
@@ -877,23 +938,23 @@ function TypeQ({ q, it, cat, locked, onKnow, onAnswer }) {
   const [typo, setTypo] = useState(0); // 1: đang báo gần đúng; 2: đã cho gõ lại một lần
   const [cls, setCls] = useState("");
   const gap = useMemo(() => (q.kind === "typeGap" ? L.pickGap(it, Math.random) : null), []);
-  const cz = q.kind === "typeBlank" ? L.cloze(it, (q.ex || EX0).i) : null;
-  const target = gap ? gap.answer : cz ? L.blankAnswer(cz) : it.text, words = L.normalizeAnswer(target).split(" ").length;
+  const cz = q.kind === "typeBlank" ? L.cloze(it, (q.ex || EX0).i) : null, fz = q.kind === "typeForm" ? L.formCloze(it) : null;
+  const target = gap ? gap.answer : cz ? L.blankAnswer(cz) : fz ? fz.answer : it.text, words = L.normalizeAnswer(target).split(" ").length;
   const check = (e) => {
     e.preventDefault();
     if (!val.trim() || locked) return;
     // Gõ đúng một từ khác cùng nghĩa: báo để gõ lại, không chấm.
-    const full = gap ? gap.before + val + gap.after : val, ok = gap ? L.isCorrectGap(it, val, gap) : cz ? L.isCorrectBlank(it, val, cz) : L.isCorrectTyped(it, val);
-    const same = !ok && L.sameMeaning(it, full, cat.items);
+    const full = gap ? gap.before + val + gap.after : val, ok = gap ? L.isCorrectGap(it, val, gap) : cz ? L.isCorrectBlank(it, val, cz) : fz ? L.isCorrectForm(val, fz) : L.isCorrectTyped(it, val);
+    const same = !ok && !fz && L.sameMeaning(it, full, cat.items);
     if (same) { setOther(same.text); setVal(""); return; }
     // Sai một chữ: cho gõ lại một lần, không trừ điểm.
-    if (!ok && !typo && L.nearMiss(val, gap ? [gap.answer] : cz ? [L.blankAnswer(cz), it.text] : [it.text], cat.items)) { setTypo(1); return; }
+    if (!ok && !typo && L.nearMiss(val, gap ? [gap.answer] : cz ? [L.blankAnswer(cz), it.text] : fz ? [fz.answer] : [it.text], cat.items)) { setTypo(1); return; }
     setCls(ok ? "ok" : "bad"); onAnswer(ok);
   };
   return html`<form className="stack" style=${{ gap: 18 }} onSubmit=${check}>
-    <${Ask} q=${q} onKnow=${onKnow} label=${gap ? "Gõ từ còn thiếu" : cz ? "Gõ cụm vào chỗ trống" : it.deck === "words" ? "Gõ tiếng Anh" : L.isFrame(it) ? "Gõ cả khung, bỏ qua chỗ …" : "Gõ cả cụm"}>${gap ? html`<${Meaning} it=${it} /><p className="sentence gapline">${gap.before}<span className="blank"> </span>${gap.after}</p>` : cz ? html`<${Blank} it=${it} ex=${q.ex || EX0} />` : html`<${Meaning} it=${it} />`}</${Ask}>
+    <${Ask} q=${q} onKnow=${onKnow} label=${gap ? "Gõ từ còn thiếu" : cz ? "Gõ cụm vào chỗ trống" : fz ? "Gõ dạng đúng của từ trong ngoặc" : it.deck === "words" ? "Gõ tiếng Anh" : L.isFrame(it) ? "Gõ cả khung, bỏ qua chỗ …" : "Gõ cả cụm"}>${gap ? html`<${Meaning} it=${it} /><p className="sentence gapline">${gap.before}<span className="blank"> </span>${gap.after}</p>` : cz ? html`<${Blank} it=${it} ex=${q.ex || EX0} />` : fz ? html`<${FormBlank} it=${it} />` : html`<${Meaning} it=${it} />`}</${Ask}>
     <input className=${"field answer " + cls} value=${val} onInput=${(e) => { setVal(e.target.value); if (typo === 1) setTypo(2); }} readOnly=${locked} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck="false" aria-label="Câu trả lời" placeholder="Gõ ở đây…" autoFocus />
-    <p className="hint">${gap && gap.particle ? "" : "Bắt đầu bằng \"" + target[0] + "\" · "}${words > 1 ? words + " từ" : L.normalizeAnswer(target).length + " chữ cái"}</p>
+    <p className="hint">${(gap && gap.particle) || fz ? "" : "Bắt đầu bằng \"" + target[0] + "\" · "}${words > 1 ? words + " từ" : L.normalizeAnswer(target).length + " chữ cái"}</p>
     ${typo === 1 && !locked && html`<p className="notice info" role="status">Gần đúng rồi, có vẻ sai một chữ. Kiểm tra chính tả rồi gõ lại nhé, không bị trừ điểm.</p>`}
     ${other && !locked && html`<p className="notice info" role="status">"${other}" đúng nghĩa, nhưng đang hỏi ${it.deck === "words" ? "từ" : "cụm"} khác. Gõ lại nhé, không bị trừ điểm.</p>`}
     <button className="btn" type="submit" disabled=${!val.trim() || locked}>Kiểm tra</button>
@@ -979,8 +1040,9 @@ const root = ReactDOM.createRoot(document.getElementById("root"));
 async function boot() {
   const get = async (u) => { const r = await fetch(u); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); };
   try {
-    const [w, p] = await Promise.all([get("data/vocab.json"), get("data/phrases.json")]);
-    root.render(html`<${Root} cat=${makeCatalog(L.normalizeItems(w, p))} />`);
+    const [w, p, f] = await Promise.all([get("data/vocab.json"), get("data/phrases.json"), get("data/families.json")]);
+    const items = L.normalizeItems(w, p);
+    root.render(html`<${Root} cat=${makeCatalog(items, L.attachFamilies(items, f))} />`);
   } catch (e) {
     console.error(e);
     root.render(html`<div className="loading"><p>Không tải được dữ liệu. Kiểm tra mạng rồi thử lại.</p><br /><button className="btn" onClick=${boot}>Thử lại</button></div>`);

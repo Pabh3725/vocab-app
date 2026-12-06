@@ -19,13 +19,18 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 ## Từ vựng
 
-- Tự chọn từ và tự soạn nội dung. Hiện có **4.450 từ** và **1.766 cụm từ** (lọc ngày 26/11/2026 từ 5.246 cụm).
+- Tự chọn từ và tự soạn nội dung. Hiện có **4.560 từ** và **1.766 cụm từ** (lọc ngày 26/11/2026 từ 5.246 cụm).
 - Mỗi từ có: từ, IPA (từ và cụm từ bổ sung sau để trống), từ loại, nghĩa tiếng Việt, 1 câu ví dụ (Anh + Việt), band. Cụm từ thêm câu ví dụ 2 và 3 (Anh + Việt) cho bài điền câu và chọn khung; đang viết theo từng band (xong band 4.0–5.0).
 - Chia theo 7 band, dùng chung cho từ vựng và cụm từ (xếp lại 26/11/2026): 4.0–5.0 / 5.0–6.0 / 6.0–6.5 / 6.5–7.0 / 7.0–7.5 / 7.5–8.0 / 8.0+.
   - Tiêu chí: 4.0–5.0 đời thường (A2–B1); 5.0–6.0 chủ đề IELTS phổ biến (B1–B2); 6.0–6.5 trừu tượng thông dụng (B2); 6.5–7.0 học thuật, nối ý trang trọng (B2–C1); 7.0–7.5 học thuật ít gặp (C1); 7.5–8.0 tần suất thấp, nhiều sắc thái (C1–C2); 8.0+ hiếm, chuyên sâu (C2).
   - Từ vựng: 4.450 từ, band 3.0–3.5 cũ đã xoá. Cụm từ: 1.766 cụm, chỉ giữ cụm hay gặp và cần cho IELTS; bỏ câu khung dài, cụm quá dài, biến thể lặp của cùng một động từ (giữ 1–2 cụm tiêu biểu), cụm quá hiển nhiên và cụm học thuật hiếm. Cụm bị loại để `approved = false` (vẫn còn trong file, mở lại được). Band 3.0–3.5 cũ lọc chung rồi dồn vào 4.0–5.0.
   - Cài đặt cũ tự chuyển tên band: 4.0–4.5 → 4.0–5.0, 5.0 → 5.0–6.0, 7.0+ → 6.5–7.0, 7.5 → 7.0–7.5; 3.0–3.5 bỏ khỏi "đã học" (band đang học về 4.0–5.0). Tiến độ của từ đã xoá bỏ qua.
 - Nghĩa và câu ví dụ tự viết, không chép nguyên văn từ điển hay sách IELTS.
+- **Họ từ** (`data/families.*`, sửa bằng `scripts/add-families.py`), lớp phủ lên từ vựng: tiến độ vẫn tính theo từng từ.
+  - Hai tầng: **gốc** Latin / Hy Lạp có nghĩa (tract = kéo) gom các **họ** (attract → attraction, attractive, unattractive; distract → distraction, distracted). Họ không có gốc đáng học thì chỉ là họ từ (care → careful, careless).
+  - Từ cơ bản không có trong kho (happy, travel, visit…) vẫn hiện trong họ để tham khảo, không học. Mỗi từ trong kho thuộc tối đa một họ.
+  - Đang làm theo band: xong band 4.0–5.0 (267 họ, 565 từ trong kho), thêm 110 từ còn thiếu (`scripts/add-words.py`, IPA để trống).
+  - Thẻ giới thiệu và câu trả lời của dạng đúng của từ hiện họ từ: gốc, cách ghép, các từ trong họ, các họ cùng gốc.
 
 ## Band và chủ đề
 
@@ -43,7 +48,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 - Stage 2 và 3: **mỗi dạng câu đủ 2 điểm** (đúng +1, sai không trừ điểm và được hỏi lại sau vài câu) thì qua Stage. Mục hay máy không hỏi được dạng nào thì bỏ dạng đó. Gõ đúng từ / cụm khác cùng nghĩa thì cho gõ lại, không trừ điểm.
 - **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ; từ vựng thêm nghe → chọn từ; cụm từ không có câu nghe. Câu đầu tiên sau thẻ giới thiệu luôn hỏi nghĩa.
 - **Stage 3 — Viết lại:**
-  - Từ vựng: nghĩa → gõ từ.
+  - Từ vựng: nghĩa → gõ từ. Từ có họ (trừ từ đầu họ) thêm **dạng đúng của từ**: câu ví dụ có chỗ trống, gợi ý bằng từ đầu họ viết hoa ("The city is ___ to young people… (ATTRACT)"). Trắc nghiệm với các từ khác trong họ nếu có ít nhất 2 đáp án sai và câu dùng đúng dạng gốc của từ; không thì tự gõ đúng dạng trong câu (supporters).
   - Điền câu và chọn khung dùng câu ví dụ 2, 3 (khác câu ở thẻ giới thiệu, tránh câu vừa hỏi); cụm chưa có câu 2, 3 thì dùng câu 1 và giấu bản dịch.
   - Cụm có câu ví dụ: **điền cụm vào câu ví dụ** (chọn 1 trong 4), thêm một dạng viết: cụm ngắn (đến 4 từ) gõ từ còn thiếu, cụm dài (từ 5 từ) xếp từ thành cụm. Cụm ngắn không che được từ nào thì nghĩa → gõ cả cụm.
   - Cụm không có câu ví dụ: gõ từ còn thiếu, và nghĩa → gõ cả cụm (cụm ngắn) hoặc xếp từ thành cụm (cụm dài).
@@ -53,7 +58,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 - **Ngày gặp lần đầu chỉ học Stage 1 và 2** (từ vựng và cụm từ): đủ điểm Stage 2 thì chờ, hôm sau mới học Stage 3. Ngoài ra không giới hạn theo ngày. "Tôi đã biết" vẫn vào Stage 4 hoặc xong ngay.
 - **Stage 4 — Ôn dài hạn:** **FSRS 90%**, cách tối đa **180 ngày**; luôn đúng thì ôn sau 3 → 14 → 57 → 180 ngày.
   - Mỗi lần ôn hỏi 1 câu, chọn ngẫu nhiên trong các dạng; không trắc nghiệm.
-  - Từ vựng: nghĩa → gõ từ. Cụm từ không có gõ từ còn thiếu: nghĩa → gõ cả cụm (cụm ngắn, khung) hoặc xếp từ thành cụm (cụm dài); cụm có câu ví dụ thêm **gõ cụm vào câu** (đúng dạng trong câu hoặc dạng gốc).
+  - Từ vựng: nghĩa → gõ từ; từ có họ thêm gõ dạng đúng của từ. Cụm từ không có gõ từ còn thiếu: nghĩa → gõ cả cụm (cụm ngắn, khung) hoặc xếp từ thành cụm (cụm dài); cụm có câu ví dụ thêm **gõ cụm vào câu** (đúng dạng trong câu hoặc dạng gốc).
   - Mỗi ngày ôn tối đa một số mục cho mỗi loại (từ vựng / cụm từ): mặc định **tự động = 10 × số mục mới mỗi ngày, ít nhất 50**; người học đặt riêng trong Cài đặt (50–500). Ưu tiên mục sắp quên nhất, còn lại để hôm sau. Còn mục để hôm sau thì hôm nay không học mục mới; tồn quá nửa giới hạn thì học nửa số mục mới.
   - Ôn sai: FSRS rút ngắn khoảng cách, ôn lại sớm.
   - Tiến độ theo mốc cũ giữ nguyên ngày ôn, lần ôn kế chuyển sang FSRS.
@@ -68,7 +73,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
   - **Đưa về chưa học:** xoá tiến độ của band.
 - **Hoàn tác** 10 lần đánh dấu gần nhất (band và từng mục) trên máy đang dùng; mục đã học tiếp sau đó thì giữ nguyên.
 - **Mức từng mục:** đổi bất cứ lúc nào trong Kho từ; mức tự chọn thắng band đã đánh dấu.
-- **Kho từ:** lọc theo mức, band, loại; "Luyện" tối đa 20 mục trong danh sách đã lọc, không đổi điểm và lịch ôn.
+- **Kho từ:** lọc theo mức, band, loại; "Luyện" tối đa 20 mục trong danh sách đã lọc, không đổi điểm và lịch ôn. Xem theo **họ từ**: mỗi họ một thẻ (gốc, cách ghép, từng từ kèm mức), tìm theo từ, nghĩa hoặc gốc, lọc theo band.
 
 ## Buổi học
 
