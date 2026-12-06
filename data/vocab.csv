@@ -4449,3 +4449,113 @@ w5174,systematically,,adverb,một cách có hệ thống,The data were collecte
 w5175,transparently,,adverb,một cách minh bạch,Public funds must be managed transparently.,Quỹ công phải được quản lý một cách minh bạch.,7.0-7.5,7.0,7.5,abstract,true
 w5176,ubiquitously,,adverb,khắp nơi,Smartphones are now ubiquitously used.,Điện thoại thông minh hiện được sử dụng ở khắp nơi.,7.5-8.0,7.5,8.0,abstract,true
 w5177,vastly,,adverb,ở mức rất lớn,Living standards have vastly improved since 1990.,Mức sống đã được cải thiện rất nhiều kể từ năm 1990.,6.5-7.0,6.5,7.0,abstract,true
+w5178,attract,,verb,thu hút,Bright flowers attract bees and butterflies.,Hoa có màu sắc rực rỡ thu hút ong và bướm.,4.0-5.0,4.0,5.0,nature,true
+w5179,attractive,,adjective,"hấp dẫn, thu hút; ưa nhìn",The city is attractive to young people because of its nightlife.,Thành phố hấp dẫn người trẻ nhờ cuộc sống về đêm.,4.0-5.0,4.0,5.0,city,true
+w5180,unattractive,,adjective,"không hấp dẫn, kém thu hút",Low pay makes the job unattractive to graduates.,Lương thấp khiến công việc kém hấp dẫn với sinh viên mới ra trường.,5.0-6.0,5.0,6.0,work,true
+w5181,distract,,verb,"làm sao nhãng, làm mất tập trung",Loud music can distract students from their homework.,Nhạc to có thể làm học sinh sao nhãng việc làm bài tập.,5.0-6.0,5.0,6.0,education,true
+w5182,distracted,,adjective,"bị sao nhãng, mất tập trung",I get distracted easily when my phone is on the desk.,Tôi dễ mất tập trung khi điện thoại để trên bàn.,5.0-6.0,5.0,6.0,technology,true
+w5183,unpredictable,,adjective,"khó đoán trước, thất thường",The weather in the mountains is quite unpredictable.,Thời tiết trên núi khá thất thường.,5.0-6.0,5.0,6.0,environment,true
+w5184,transportation,,noun,sự vận chuyển; phương tiện đi lại,Cheap transportation helps farmers sell their crops in the city.,Vận chuyển rẻ giúp nông dân bán nông sản ở thành phố.,5.0-6.0,5.0,6.0,transport,true
+w5185,supporter,,noun,người ủng hộ; cổ động viên,Thousands of supporters waited outside the stadium.,Hàng nghìn cổ động viên chờ bên ngoài sân vận động.,4.0-5.0,4.0,5.0,sport,true
+w5186,reduction,,noun,"sự giảm, sự cắt giảm",The city has seen a large reduction in traffic since the new metro opened.,Thành phố giảm hẳn lượng xe cộ từ khi tuyến metro mới mở.,5.0-6.0,5.0,6.0,environment,true
+w5187,introduction,,noun,sự giới thiệu; phần mở đầu,Keep the introduction of your essay short and clear.,Hãy viết phần mở bài ngắn gọn và rõ ràng.,4.0-5.0,4.0,5.0,education,true
+w5188,respectful,,adjective,"lễ phép, biết tôn trọng",Children should be respectful to older people.,Trẻ em nên lễ phép với người lớn tuổi.,5.0-6.0,5.0,6.0,personality,true
+w5189,unexpected,,adjective,"bất ngờ, không lường trước",We had to pay an unexpected bill for the car repair.,Chúng tôi phải trả một hoá đơn sửa xe ngoài dự tính.,4.0-5.0,4.0,5.0,general,true
+w5190,vision,,noun,thị lực; tầm nhìn,Reading in the dark can be bad for your vision.,Đọc sách trong bóng tối có thể hại mắt.,5.0-6.0,5.0,6.0,health,true
+w5191,structure,,noun,cấu trúc,A good essay needs a clear structure.,Một bài luận tốt cần cấu trúc rõ ràng.,5.0-6.0,5.0,6.0,academic,true
+w5192,destruction,,noun,"sự phá huỷ, sự tàn phá",The storm caused great destruction along the coast.,Cơn bão gây tàn phá nặng nề dọc bờ biển.,5.0-6.0,5.0,6.0,environment,true
+w5193,destructive,,adjective,"có sức tàn phá, có hại",Some tourists have a destructive effect on coral reefs.,Một số du khách gây tác hại cho các rạn san hô.,6.0-6.5,6.0,6.5,environment,true
+w5194,impress,,verb,gây ấn tượng,She tried to impress the interviewer with her English.,Cô ấy cố gây ấn tượng với người phỏng vấn bằng vốn tiếng Anh.,4.0-5.0,4.0,5.0,work,true
+w5195,impressive,,adjective,ấn tượng,The view from the top of the tower is impressive.,Quang cảnh từ đỉnh tháp rất ấn tượng.,4.0-5.0,4.0,5.0,travel,true
+w5196,impression,,noun,"ấn tượng, cảm nhận",My first impression of Hanoi was that it was very busy.,Ấn tượng đầu tiên của tôi về Hà Nội là rất đông đúc.,5.0-6.0,5.0,6.0,travel,true
+w5197,formal,,adjective,"trang trọng, chính thức",You should wear formal clothes to a job interview.,Bạn nên mặc trang phục lịch sự khi đi phỏng vấn xin việc.,4.0-5.0,4.0,5.0,work,true
+w5198,informative,,adjective,nhiều thông tin bổ ích,The museum tour was short but informative.,Chuyến tham quan bảo tàng ngắn nhưng nhiều thông tin bổ ích.,5.0-6.0,5.0,6.0,media,true
+w5199,performer,,noun,người biểu diễn,Street performers entertain tourists in the old town.,Nghệ sĩ đường phố mua vui cho du khách ở phố cổ.,4.0-5.0,4.0,5.0,arts,true
+w5200,adventurous,,adjective,"thích phiêu lưu, mạo hiểm",My adventurous sister wants to travel alone across Africa.,"Chị tôi ưa mạo hiểm, muốn đi một mình khắp châu Phi.",4.0-5.0,4.0,5.0,personality,true
+w5201,unacceptable,,adjective,không thể chấp nhận,Being late three times a week is unacceptable.,Đi muộn ba lần một tuần là không thể chấp nhận.,5.0-6.0,5.0,6.0,work,true
+w5202,reception,,noun,quầy lễ tân; tiệc chiêu đãi,Please leave your key at reception when you go out.,Vui lòng để lại chìa khoá ở quầy lễ tân khi ra ngoài.,4.0-5.0,4.0,5.0,travel,true
+w5203,existence,,noun,sự tồn tại,Many people doubt the existence of ghosts.,Nhiều người nghi ngờ sự tồn tại của ma quỷ.,5.0-6.0,5.0,6.0,abstract,true
+w5204,assistant,,noun,"trợ lý, người phụ việc",The shop assistant helped me find a smaller size.,Nhân viên bán hàng giúp tôi tìm cỡ nhỏ hơn.,4.0-5.0,4.0,5.0,work,true
+w5205,assistance,,noun,"sự giúp đỡ, hỗ trợ",Elderly passengers can ask for assistance at the airport.,Hành khách cao tuổi có thể nhờ hỗ trợ ở sân bay.,5.0-6.0,5.0,6.0,travel,true
+w5206,successful,,adjective,thành công,He runs a successful restaurant in the city centre.,Anh ấy điều hành một nhà hàng làm ăn tốt ở trung tâm thành phố.,4.0-5.0,4.0,5.0,work,true
+w5207,unsuccessful,,adjective,không thành công,Her first attempt to pass the driving test was unsuccessful.,Lần đầu thi bằng lái của cô ấy không thành công.,5.0-6.0,5.0,6.0,general,true
+w5208,container,,noun,"đồ đựng, hộp chứa; công-te-nơ",Put the leftovers in a plastic container.,Hãy cho đồ ăn thừa vào hộp nhựa.,4.0-5.0,4.0,5.0,food,true
+w5209,entertaining,,adjective,"thú vị, mang tính giải trí","The film was not deep, but it was very entertaining.",Bộ phim không sâu sắc nhưng rất giải trí.,4.0-5.0,4.0,5.0,leisure,true
+w5210,photography,,noun,nhiếp ảnh,She took up photography after she bought a new camera.,Cô ấy bắt đầu chụp ảnh sau khi mua máy ảnh mới.,4.0-5.0,4.0,5.0,arts,true
+w5211,announcement,,noun,thông báo,There was an announcement that the flight was delayed.,Có thông báo rằng chuyến bay bị hoãn.,4.0-5.0,4.0,5.0,travel,true
+w5212,locate,,verb,xác định vị trí; đặt ở (be located),The app can locate the nearest bus stop.,Ứng dụng có thể tìm trạm xe buýt gần nhất.,5.0-6.0,5.0,6.0,technology,true
+w5213,recyclable,,adjective,tái chế được,Most of this packaging is recyclable.,Phần lớn bao bì này tái chế được.,5.0-6.0,5.0,6.0,environment,true
+w5214,movement,,noun,phong trào; sự chuyển động,The green movement has grown fast among young people.,Phong trào sống xanh lan nhanh trong giới trẻ.,5.0-6.0,5.0,6.0,society,true
+w5215,remove,,verb,"gỡ bỏ, lấy đi",Please remove your shoes before you enter the house.,Vui lòng bỏ giày ra trước khi vào nhà.,4.0-5.0,4.0,5.0,home,true
+w5216,nation,,noun,"quốc gia, dân tộc",The whole nation watched the final on television.,Cả nước xem trận chung kết trên ti vi.,5.0-6.0,5.0,6.0,government,true
+w5217,native,,adjective,"bản xứ, bản địa",It is easier to learn from a native speaker.,Học với người bản xứ thì dễ hơn.,4.0-5.0,4.0,5.0,culture,true
+w5218,equally,,adverb,"ngang nhau, như nhau",Parents should share the housework equally.,Cha mẹ nên chia đều việc nhà.,5.0-6.0,5.0,6.0,family,true
+w5219,collection,,noun,bộ sưu tập,The museum has a large collection of old coins.,Bảo tàng có một bộ sưu tập tiền xu cổ lớn.,4.0-5.0,4.0,5.0,arts,true
+w5220,select,,verb,"lựa chọn, chọn lọc",Only ten students were selected for the trip.,Chỉ mười học sinh được chọn cho chuyến đi.,5.0-6.0,5.0,6.0,education,true
+w5221,selection,,noun,sự lựa chọn; hàng để chọn,The shop has a good selection of local fruit.,Cửa hàng có nhiều loại trái cây địa phương để chọn.,5.0-6.0,5.0,6.0,shopping,true
+w5222,elect,,verb,"bầu, bầu chọn",People elect a new president every five years.,Người dân bầu tổng thống mới mỗi năm năm.,5.0-6.0,5.0,6.0,government,true
+w5223,reserve,,verb,"đặt trước, giữ chỗ",I have reserved a table for four at seven o'clock.,Tôi đã đặt bàn bốn người lúc bảy giờ.,5.0-6.0,5.0,6.0,travel,true
+w5224,signature,,noun,chữ ký,The form is not valid without your signature.,Mẫu đơn không có giá trị nếu thiếu chữ ký của bạn.,5.0-6.0,5.0,6.0,general,true
+w5225,designer,,noun,nhà thiết kế,She works as a fashion designer in Ho Chi Minh City.,Cô ấy làm nhà thiết kế thời trang ở Thành phố Hồ Chí Minh.,4.0-5.0,4.0,5.0,arts,true
+w5226,invaluable,,adjective,"vô giá, cực kỳ quý",Her advice was invaluable when I started my business.,Lời khuyên của cô ấy cực kỳ quý khi tôi mới khởi nghiệp.,6.0-6.5,6.0,6.5,abstract,true
+w5227,response,,noun,"sự phản hồi, câu trả lời",I sent the email last week but I have had no response.,Tôi gửi email tuần trước nhưng chưa có phản hồi.,5.0-6.0,5.0,6.0,general,true
+w5228,intend,,verb,"định, có ý định",I intend to study abroad after I finish school.,Tôi định đi du học sau khi học xong.,5.0-6.0,5.0,6.0,education,true
+w5229,ineffective,,adjective,không hiệu quả,The new rule proved ineffective at reducing noise.,Quy định mới tỏ ra không hiệu quả trong việc giảm tiếng ồn.,6.0-6.5,6.0,6.5,society,true
+w5230,incredible,,adjective,khó tin; tuyệt vời,The food at that tiny restaurant was incredible.,Đồ ăn ở quán nhỏ đó ngon tuyệt.,4.0-5.0,4.0,5.0,general,true
+w5231,harmless,,adjective,vô hại,Most spiders in this area are harmless.,Hầu hết nhện ở khu vực này đều vô hại.,5.0-6.0,5.0,6.0,animals,true
+w5232,fortunate,,adjective,may mắn,We were fortunate to have such good teachers.,Chúng tôi may mắn có những thầy cô tốt như vậy.,5.0-6.0,5.0,6.0,general,true
+w5233,creation,,noun,sự tạo ra; tác phẩm,The government supports the creation of new jobs in rural areas.,Chính phủ hỗ trợ tạo việc làm mới ở nông thôn.,5.0-6.0,5.0,6.0,work,true
+w5234,creator,,noun,"người tạo ra, nhà sáng tạo",Many young people want to become content creators.,Nhiều bạn trẻ muốn trở thành nhà sáng tạo nội dung.,5.0-6.0,5.0,6.0,media,true
+w5235,developing,,adjective,đang phát triển,Many developing countries depend on farming.,Nhiều nước đang phát triển dựa vào nông nghiệp.,5.0-6.0,5.0,6.0,economy,true
+w5236,developed,,adjective,phát triển (nước phát triển),People in developed countries tend to live longer.,Người dân ở các nước phát triển thường sống lâu hơn.,5.0-6.0,5.0,6.0,economy,true
+w5237,injured,,adjective,bị thương,Two people were injured in the accident.,Hai người bị thương trong vụ tai nạn.,4.0-5.0,4.0,5.0,health,true
+w5238,protection,,noun,sự bảo vệ,Sunscreen gives your skin protection from the sun.,Kem chống nắng bảo vệ da khỏi ánh nắng.,5.0-6.0,5.0,6.0,health,true
+w5239,recommendation,,noun,"lời khuyên, lời giới thiệu",We chose this hotel on a friend's recommendation.,Chúng tôi chọn khách sạn này theo lời giới thiệu của bạn.,5.0-6.0,5.0,6.0,travel,true
+w5240,similarity,,noun,điểm giống nhau,There is a strong similarity between the two languages.,Hai ngôn ngữ này có nhiều điểm giống nhau.,5.0-6.0,5.0,6.0,culture,true
+w5241,unfriendly,,adjective,không thân thiện,The staff at the hotel were cold and unfriendly.,Nhân viên khách sạn lạnh lùng và không thân thiện.,4.0-5.0,4.0,5.0,personality,true
+w5242,loneliness,,noun,sự cô đơn,Many elderly people suffer from loneliness.,Nhiều người cao tuổi phải chịu cảnh cô đơn.,5.0-6.0,5.0,6.0,emotion,true
+w5243,honesty,,noun,sự trung thực,Honesty is the most important thing in a friendship.,Trung thực là điều quan trọng nhất trong tình bạn.,5.0-6.0,5.0,6.0,personality,true
+w5244,dishonest,,adjective,"không trung thực, gian dối",It is dishonest to copy someone else's work.,Chép bài của người khác là gian dối.,5.0-6.0,5.0,6.0,personality,true
+w5245,jealousy,,noun,sự ghen tị,Jealousy can destroy a relationship.,Sự ghen tuông có thể phá huỷ một mối quan hệ.,5.0-6.0,5.0,6.0,emotion,true
+w5246,laziness,,noun,sự lười biếng,"He failed the exam because of laziness, not lack of ability.",Anh ấy trượt vì lười chứ không phải vì kém.,5.0-6.0,5.0,6.0,personality,true
+w5247,pride,,noun,niềm tự hào; lòng tự trọng,She spoke about her hometown with great pride.,Cô ấy nói về quê mình với niềm tự hào lớn.,5.0-6.0,5.0,6.0,emotion,true
+w5248,satisfy,,verb,"làm hài lòng, đáp ứng",It is hard to satisfy every customer.,Khó mà làm hài lòng mọi khách hàng.,5.0-6.0,5.0,6.0,work,true
+w5249,satisfaction,,noun,sự hài lòng,Job satisfaction is more important to me than money.,"Với tôi, sự hài lòng trong công việc quan trọng hơn tiền.",5.0-6.0,5.0,6.0,work,true
+w5250,disappoint,,verb,làm thất vọng,I studied hard because I did not want to disappoint my parents.,Tôi học chăm vì không muốn làm bố mẹ thất vọng.,5.0-6.0,5.0,6.0,emotion,true
+w5251,disappointing,,adjective,đáng thất vọng,The ending of the film was disappointing.,Đoạn kết của bộ phim thật đáng thất vọng.,4.0-5.0,4.0,5.0,emotion,true
+w5252,disappointment,,noun,sự thất vọng,"To our disappointment, the concert was cancelled.",Chúng tôi thất vọng vì buổi hoà nhạc bị huỷ.,5.0-6.0,5.0,6.0,emotion,true
+w5253,embarrassing,,adjective,"đáng xấu hổ, gây ngượng",It was embarrassing to forget my teacher's name.,Quên tên thầy giáo thật là ngượng.,4.0-5.0,4.0,5.0,emotion,true
+w5254,shock,,noun,"cú sốc, sự bàng hoàng",The news of his death came as a shock to everyone.,Tin anh ấy qua đời là cú sốc với mọi người.,4.0-5.0,4.0,5.0,emotion,true
+w5255,shocking,,adjective,gây sốc,The number of plastic bottles on the beach is shocking.,Số chai nhựa trên bãi biển nhiều đến mức gây sốc.,4.0-5.0,4.0,5.0,environment,true
+w5256,frightening,,adjective,đáng sợ,Driving in heavy rain at night is frightening.,Lái xe trong mưa lớn ban đêm thật đáng sợ.,4.0-5.0,4.0,5.0,emotion,true
+w5257,annoying,,adjective,"gây khó chịu, phiền",The most annoying thing about buses is waiting for them.,Điều khó chịu nhất khi đi xe buýt là phải chờ.,4.0-5.0,4.0,5.0,emotion,true
+w5258,confusing,,adjective,"khó hiểu, gây rối",The instructions were so confusing that I gave up.,Hướng dẫn khó hiểu đến mức tôi bỏ cuộc.,4.0-5.0,4.0,5.0,general,true
+w5259,confusion,,noun,"sự nhầm lẫn, bối rối",There was some confusion about the time of the meeting.,Có chút nhầm lẫn về giờ họp.,5.0-6.0,5.0,6.0,general,true
+w5260,exhausting,,adjective,"rất mệt, làm kiệt sức",Working two jobs is exhausting.,Làm hai công việc thật kiệt sức.,4.0-5.0,4.0,5.0,work,true
+w5261,relief,,noun,sự nhẹ nhõm; sự cứu trợ,It was a relief to hear that everyone was safe.,Thật nhẹ nhõm khi nghe tin mọi người đều an toàn.,5.0-6.0,5.0,6.0,emotion,true
+w5262,generosity,,noun,sự hào phóng,Thank you for your generosity during the flood.,Cảm ơn tấm lòng hào phóng của bạn trong trận lũ.,6.0-6.5,6.0,6.5,personality,true
+w5263,political,,adjective,thuộc về chính trị,My family never talks about political issues at dinner.,Gia đình tôi không bao giờ bàn chuyện chính trị trong bữa tối.,5.0-6.0,5.0,6.0,government,true
+w5264,economist,,noun,nhà kinh tế học,Economists expect prices to rise next year.,Các nhà kinh tế dự đoán giá cả sẽ tăng vào năm sau.,5.0-6.0,5.0,6.0,economy,true
+w5265,religious,,adjective,thuộc về tôn giáo; sùng đạo,Tet has both family and religious meaning.,Tết vừa mang ý nghĩa gia đình vừa mang ý nghĩa tâm linh.,4.0-5.0,4.0,5.0,culture,true
+w5266,unsafe,,adjective,không an toàn,The old bridge is unsafe for heavy trucks.,Cây cầu cũ không an toàn cho xe tải nặng.,4.0-5.0,4.0,5.0,transport,true
+w5267,theft,,noun,"vụ trộm, sự trộm cắp",Bike theft is common near the university.,Trộm xe đạp rất phổ biến gần trường đại học.,5.0-6.0,5.0,6.0,society,true
+w5268,robber,,noun,tên cướp,The robber ran away with her handbag.,Tên cướp chạy mất cùng túi xách của cô ấy.,4.0-5.0,4.0,5.0,society,true
+w5269,prisoner,,noun,tù nhân,Some prisoners learn new skills while they are in prison.,Một số tù nhân học nghề trong thời gian ở tù.,4.0-5.0,4.0,5.0,society,true
+w5270,donor,,noun,"người hiến tặng, nhà tài trợ",The new school was built with money from private donors.,Ngôi trường mới được xây bằng tiền của các nhà hảo tâm.,5.0-6.0,5.0,6.0,society,true
+w5271,luxurious,,adjective,"sang trọng, xa hoa",They stayed in a luxurious hotel by the sea.,Họ ở một khách sạn sang trọng ven biển.,5.0-6.0,5.0,6.0,travel,true
+w5272,explorer,,noun,nhà thám hiểm,The explorer spent two years in the Amazon.,Nhà thám hiểm sống hai năm ở rừng Amazon.,4.0-5.0,4.0,5.0,travel,true
+w5273,exploration,,noun,"sự thám hiểm, khám phá",Space exploration costs a huge amount of money.,Thám hiểm không gian tốn một khoản tiền khổng lồ.,5.0-6.0,5.0,6.0,science,true
+w5274,inactive,,adjective,"ít vận động, không hoạt động",Children who are inactive are more likely to gain weight.,Trẻ ít vận động dễ tăng cân hơn.,5.0-6.0,5.0,6.0,health,true
+w5275,pleasure,,noun,"niềm vui, sự thích thú",Reading is one of the great pleasures of life.,Đọc sách là một trong những thú vui lớn của cuộc sống.,4.0-5.0,4.0,5.0,leisure,true
+w5276,agreement,,noun,sự đồng ý; thoả thuận,The two companies reached an agreement after long talks.,Hai công ty đạt được thoả thuận sau những cuộc đàm phán dài.,4.0-5.0,4.0,5.0,work,true
+w5277,appearance,,noun,"ngoại hình, vẻ bề ngoài; sự xuất hiện",Young people care a lot about their appearance.,Người trẻ rất quan tâm đến ngoại hình.,5.0-6.0,5.0,6.0,society,true
+w5278,unreliable,,adjective,không đáng tin cậy,Public transport in my town is cheap but unreliable.,Phương tiện công cộng ở thị trấn tôi rẻ nhưng không đáng tin.,5.0-6.0,5.0,6.0,transport,true
+w5279,uncomfortable,,adjective,"không thoải mái, khó chịu",These shoes look nice but they are uncomfortable.,Đôi giày này trông đẹp nhưng đi không thoải mái.,4.0-5.0,4.0,5.0,general,true
+w5280,unnecessary,,adjective,không cần thiết,Try to avoid unnecessary trips by car.,Hãy tránh những chuyến đi không cần thiết bằng ô tô.,4.0-5.0,4.0,5.0,environment,true
+w5281,intelligence,,noun,trí thông minh,Some people think that intelligence is not fixed.,Một số người cho rằng trí thông minh không cố định.,5.0-6.0,5.0,6.0,science,true
+w5282,inexperienced,,adjective,thiếu kinh nghiệm,Inexperienced drivers cause many accidents.,Tài xế thiếu kinh nghiệm gây ra nhiều tai nạn.,5.0-6.0,5.0,6.0,transport,true
+w5283,payment,,noun,"sự thanh toán, khoản thanh toán",Most shops now accept payment by phone.,Hầu hết cửa hàng giờ nhận thanh toán bằng điện thoại.,4.0-5.0,4.0,5.0,shopping,true
+w5284,painful,,adjective,"đau, đau đớn",My knee is still painful after the fall.,Đầu gối tôi vẫn còn đau sau cú ngã.,4.0-5.0,4.0,5.0,health,true
+w5285,migrant,,noun,người di cư,Many migrants move to big cities to find work.,Nhiều người di cư lên thành phố lớn tìm việc.,5.0-6.0,5.0,6.0,society,true
+w5286,depart,,verb,"khởi hành, rời đi",The train departs at 6 a.m.,Tàu khởi hành lúc 6 giờ sáng.,5.0-6.0,5.0,6.0,transport,true
+w5287,weigh,,verb,cân nặng; cân,My suitcase weighs more than twenty kilos.,Va li của tôi nặng hơn hai mươi ký.,4.0-5.0,4.0,5.0,travel,true

@@ -197,6 +197,17 @@ details.card[open] summary::after { content: "−"; }
 .wrow .lvl { margin-left: 56px; min-height: 44px; }
 .ipa { font-family: var(--font-ipa); }
 .wrow .ipa { color: var(--muted); }
+.wrow.basic { padding: 10px 0; }
+.famcard { gap: 6px; }
+/* Họ từ: từ đang học tô màu, từ cơ bản viền đứt */
+.family { display: grid; gap: 6px; }
+.famwords { display: flex; flex-wrap: wrap; gap: 6px; }
+.fam { display: inline-flex; align-items: baseline; gap: 5px; border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; font-size: 15px; font-weight: 500; }
+.fam .tiny { color: var(--muted); font-weight: 400; }
+.fam.on { background: var(--violet); color: var(--violet-ink); border-color: var(--violet-st); }
+.fam.on .tiny { color: inherit; }
+.fam.basic { border-style: dashed; color: var(--muted); font-weight: 400; }
+.formhint { white-space: nowrap; }
 
 /* ---------- Cài đặt ---------- */
 .stepper { display: flex; align-items: center; gap: 16px; justify-content: center; }
