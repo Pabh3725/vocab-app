@@ -92,6 +92,10 @@
    {
     "id": "w5183",
     "word": "unpredictable"
+   },
+   {
+    "id": "w4547",
+    "word": "predictive"
    }
   ]
  },
@@ -108,6 +112,10 @@
    {
     "id": "w2914",
     "word": "contradiction"
+   },
+   {
+    "id": "w4576",
+    "word": "contradictory"
    }
   ]
  },
@@ -360,6 +368,10 @@
    {
     "id": "w1624",
     "word": "prospect"
+   },
+   {
+    "id": "w4567",
+    "word": "prospective"
    }
   ]
  },
@@ -392,6 +404,10 @@
    {
     "id": "w5190",
     "word": "vision"
+   },
+   {
+    "id": "w4397",
+    "word": "visualise"
    }
   ]
  },
@@ -500,6 +516,14 @@
    {
     "id": "w5139",
     "word": "structural"
+   },
+   {
+    "id": "w3248",
+    "word": "restructure"
+   },
+   {
+    "id": "w3249",
+    "word": "restructuring"
    }
   ]
  },
@@ -660,6 +684,10 @@
    {
     "id": "w5199",
     "word": "performer"
+   },
+   {
+    "id": "w4410",
+    "word": "underperform"
    }
   ]
  },
@@ -788,6 +816,10 @@
    {
     "id": "w471",
     "word": "receptionist"
+   },
+   {
+    "id": "w3123",
+    "word": "receptive"
    }
   ]
  },
@@ -1292,6 +1324,10 @@
    {
     "id": "w1771",
     "word": "cyclist"
+   },
+   {
+    "id": "w4421",
+    "word": "cyclical"
    }
   ]
  },
@@ -1444,6 +1480,10 @@
    {
     "id": "w4343",
     "word": "internationally"
+   },
+   {
+    "id": "w3295",
+    "word": "nationalise"
    }
   ]
  },
@@ -1528,6 +1568,10 @@
    {
     "id": "w1515",
     "word": "diversity"
+   },
+   {
+    "id": "w4408",
+    "word": "diversify"
    }
   ]
  },
@@ -1760,6 +1804,10 @@
    {
     "id": "w4340",
     "word": "independently"
+   },
+   {
+    "id": "w4387",
+    "word": "dependency"
    }
   ]
  },
@@ -1776,6 +1824,10 @@
    {
     "word": "expensive",
     "pos": "adjective"
+   },
+   {
+    "id": "w2291",
+    "word": "expenditure"
    }
   ]
  },
@@ -1796,6 +1848,18 @@
    {
     "id": "w5226",
     "word": "invaluable"
+   },
+   {
+    "id": "w3221",
+    "word": "valuation"
+   },
+   {
+    "id": "w5050",
+    "word": "overvalued"
+   },
+   {
+    "id": "w5060",
+    "word": "undervalued"
    }
   ]
  },
@@ -1852,6 +1916,10 @@
    {
     "id": "w078",
     "word": "responsibility"
+   },
+   {
+    "id": "w4471",
+    "word": "respondent"
    }
   ]
  },
@@ -1888,6 +1956,10 @@
    {
     "id": "w4333",
     "word": "collectively"
+   },
+   {
+    "id": "w3544",
+    "word": "collectivism"
    }
   ]
  },
@@ -1908,6 +1980,10 @@
    {
     "id": "w4587",
     "word": "selective"
+   },
+   {
+    "id": "w4619",
+    "word": "selectively"
    }
   ]
  },
@@ -1944,6 +2020,10 @@
    {
     "id": "w1924",
     "word": "attention"
+   },
+   {
+    "id": "w3122",
+    "word": "attentive"
    }
   ]
  },
@@ -1960,6 +2040,10 @@
    {
     "id": "w2830",
     "word": "extensive"
+   },
+   {
+    "id": "w4625",
+    "word": "extensively"
    }
   ]
  },
@@ -2016,6 +2100,10 @@
    {
     "id": "w4360",
     "word": "excluding"
+   },
+   {
+    "id": "w3517",
+    "word": "exclusion"
    }
   ]
  },
@@ -2032,6 +2120,14 @@
    {
     "id": "w1866",
     "word": "conclusion"
+   },
+   {
+    "id": "w4575",
+    "word": "conclusive"
+   },
+   {
+    "id": "w4609",
+    "word": "conclusively"
    }
   ]
  },
@@ -2352,6 +2448,14 @@
    {
     "id": "w1626",
     "word": "unskilled"
+   },
+   {
+    "id": "w4936",
+    "word": "reskill"
+   },
+   {
+    "id": "w4939",
+    "word": "upskill"
    }
   ]
  },
@@ -2552,6 +2656,10 @@
    {
     "id": "w5236",
     "word": "developed"
+   },
+   {
+    "id": "w4500",
+    "word": "redevelopment"
    }
   ]
  },
@@ -2644,6 +2752,14 @@
    {
     "id": "w4019",
     "word": "comparison"
+   },
+   {
+    "id": "w2809",
+    "word": "comparable"
+   },
+   {
+    "id": "w4608",
+    "word": "comparatively"
    }
   ]
  },
@@ -2676,6 +2792,14 @@
    {
     "id": "w1879",
     "word": "decision"
+   },
+   {
+    "id": "w5114",
+    "word": "decisive"
+   },
+   {
+    "id": "w4623",
+    "word": "decisively"
    }
   ]
  },
@@ -3532,6 +3656,14 @@
    {
     "id": "w4348",
     "word": "privately"
+   },
+   {
+    "id": "w4971",
+    "word": "privatise"
+   },
+   {
+    "id": "w3294",
+    "word": "privatisation"
    }
   ]
  },
@@ -3644,6 +3776,10 @@
    {
     "id": "w4357",
     "word": "voluntarily"
+   },
+   {
+    "id": "w3550",
+    "word": "volunteerism"
    }
   ]
  },
@@ -3696,6 +3832,10 @@
    {
     "id": "w062",
     "word": "government"
+   },
+   {
+    "id": "w2547",
+    "word": "governance"
    }
   ]
  },
@@ -3856,6 +3996,10 @@
    {
     "id": "w1709",
     "word": "consumerism"
+   },
+   {
+    "id": "w3025",
+    "word": "overconsumption"
    }
   ]
  },
@@ -4028,6 +4172,10 @@
    {
     "id": "w097",
     "word": "behaviour"
+   },
+   {
+    "id": "w4556",
+    "word": "behavioural"
    }
   ]
  },
@@ -4712,6 +4860,10 @@
    {
     "id": "w4374",
     "word": "generally"
+   },
+   {
+    "id": "w4413",
+    "word": "generalise"
    }
   ]
  },
@@ -4752,6 +4904,10 @@
    {
     "id": "w3455",
     "word": "personalised"
+   },
+   {
+    "id": "w4934",
+    "word": "personalise"
    }
   ]
  },
@@ -5156,6 +5312,10 @@
    {
     "id": "w3343",
     "word": "psychiatrist"
+   },
+   {
+    "id": "w3342",
+    "word": "psychiatric"
    }
   ]
  },
@@ -5172,6 +5332,10 @@
    {
     "id": "w2343",
     "word": "therapist"
+   },
+   {
+    "id": "w3351",
+    "word": "therapeutic"
    }
   ]
  },
@@ -5532,6 +5696,14 @@
    {
     "id": "w5300",
     "word": "adaptable"
+   },
+   {
+    "id": "w4537",
+    "word": "adaptive"
+   },
+   {
+    "id": "w3080",
+    "word": "adaptability"
    }
   ]
  },
@@ -5628,6 +5800,14 @@
    {
     "id": "w4483",
     "word": "authenticity"
+   },
+   {
+    "id": "w3409",
+    "word": "authentication"
+   },
+   {
+    "id": "w4390",
+    "word": "authenticate"
    }
   ]
  },
@@ -6164,6 +6344,14 @@
    {
     "id": "w1669",
     "word": "diagnosis"
+   },
+   {
+    "id": "w3313",
+    "word": "misdiagnosis"
+   },
+   {
+    "id": "w4453",
+    "word": "diagnostics"
    }
   ]
  },
@@ -6540,6 +6728,14 @@
    {
     "id": "w098",
     "word": "generation"
+   },
+   {
+    "id": "w3059",
+    "word": "regenerate"
+   },
+   {
+    "id": "w3060",
+    "word": "regeneration"
    }
   ]
  },
@@ -6556,6 +6752,10 @@
    {
     "id": "w1514",
     "word": "globalisation"
+   },
+   {
+    "id": "w3540",
+    "word": "globalised"
    }
   ]
  },
@@ -7076,6 +7276,10 @@
    {
     "id": "w5331",
     "word": "participant"
+   },
+   {
+    "id": "w4602",
+    "word": "participatory"
    }
   ]
  },
@@ -7364,6 +7568,10 @@
    {
     "id": "w5336",
     "word": "reality"
+   },
+   {
+    "id": "w3669",
+    "word": "realism"
    }
   ]
  },
@@ -7548,6 +7756,10 @@
    {
     "id": "w808",
     "word": "scholarship"
+   },
+   {
+    "id": "w2199",
+    "word": "scholarly"
    }
   ]
  },
@@ -7684,6 +7896,10 @@
    {
     "id": "w4406",
     "word": "specialise"
+   },
+   {
+    "id": "w4783",
+    "word": "specialisation"
    }
   ]
  },
@@ -7736,6 +7952,10 @@
    {
     "id": "w5347",
     "word": "statistical"
+   },
+   {
+    "id": "w4430",
+    "word": "statistically"
    }
   ]
  },
@@ -7952,6 +8172,10 @@
    {
     "id": "w4963",
     "word": "theorise"
+   },
+   {
+    "id": "w4315",
+    "word": "theoretically"
    }
   ]
  },
@@ -8092,6 +8316,10 @@
    {
     "id": "w4446",
     "word": "violation"
+   },
+   {
+    "id": "w4256",
+    "word": "violate"
    }
   ]
  },
@@ -8292,6 +8520,10 @@
    {
     "id": "w2939",
     "word": "perception"
+   },
+   {
+    "id": "w4531",
+    "word": "perceptive"
    }
   ]
  },
@@ -8388,6 +8620,10 @@
    {
     "id": "w3617",
     "word": "spiritual"
+   },
+   {
+    "id": "w3618",
+    "word": "spirituality"
    }
   ]
  },
@@ -8444,6 +8680,10 @@
    {
     "id": "w841",
     "word": "literature"
+   },
+   {
+    "id": "w3689",
+    "word": "literary"
    }
   ]
  },
@@ -9212,6 +9452,18 @@
    {
     "id": "w2256",
     "word": "distribution"
+   },
+   {
+    "id": "w4541",
+    "word": "distributed"
+   },
+   {
+    "id": "w4682",
+    "word": "redistribute"
+   },
+   {
+    "id": "w3261",
+    "word": "redistribution"
    }
   ]
  },
@@ -9228,6 +9480,14 @@
    {
     "id": "w2818",
     "word": "dominant"
+   },
+   {
+    "id": "w2857",
+    "word": "predominant"
+   },
+   {
+    "id": "w2891",
+    "word": "predominantly"
    }
   ]
  },
@@ -9296,6 +9556,10 @@
    {
     "id": "w4400",
     "word": "empathise"
+   },
+   {
+    "id": "w4525",
+    "word": "empathetic"
    }
   ]
  },
@@ -9416,6 +9680,10 @@
    {
     "id": "w5369",
     "word": "evolution"
+   },
+   {
+    "id": "w3081",
+    "word": "evolutionary"
    }
   ]
  },
@@ -9496,6 +9764,14 @@
    {
     "id": "w4732",
     "word": "exploitation"
+   },
+   {
+    "id": "w4953",
+    "word": "overexploit"
+   },
+   {
+    "id": "w3057",
+    "word": "overexploitation"
    }
   ]
  },
@@ -9588,6 +9864,10 @@
    {
     "id": "w2045",
     "word": "reforestation"
+   },
+   {
+    "id": "w3005",
+    "word": "afforestation"
    }
   ]
  },
@@ -9624,6 +9904,10 @@
    {
     "id": "w4277",
     "word": "functional"
+   },
+   {
+    "id": "w4454",
+    "word": "functionality"
    }
   ]
  },
@@ -9944,6 +10228,10 @@
    {
     "id": "w5376",
     "word": "institute"
+   },
+   {
+    "id": "w4601",
+    "word": "institutional"
    }
   ]
  },
@@ -10081,8 +10369,8 @@
  },
  {
   "id": "f562",
-  "root": "",
-  "root_vi": "",
+  "root": "jud",
+  "root_vi": "phán xử",
   "note": "",
   "members": [
    {
@@ -10216,6 +10504,10 @@
    {
     "id": "w4322",
     "word": "moderately"
+   },
+   {
+    "id": "w4830",
+    "word": "moderation"
    }
   ]
  },
@@ -10280,6 +10572,10 @@
    {
     "id": "w4615",
     "word": "objectively"
+   },
+   {
+    "id": "w3465",
+    "word": "objectivity"
    }
   ]
  },
@@ -10300,6 +10596,10 @@
    {
     "id": "w5379",
     "word": "offensive"
+   },
+   {
+    "id": "w2538",
+    "word": "reoffend"
    }
   ]
  },
@@ -10360,6 +10660,14 @@
    {
     "id": "w4066",
     "word": "optimise"
+   },
+   {
+    "id": "w4458",
+    "word": "optimisation"
+   },
+   {
+    "id": "w4546",
+    "word": "optimised"
    }
   ]
  },
@@ -10424,6 +10732,10 @@
    {
     "id": "w2854",
     "word": "overwhelming"
+   },
+   {
+    "id": "w3885",
+    "word": "overwhelmingly"
    }
   ]
  },
@@ -10572,6 +10884,10 @@
    {
     "id": "w4605",
     "word": "progressive"
+   },
+   {
+    "id": "w4432",
+    "word": "progressively"
    }
   ]
  },
@@ -10588,6 +10904,10 @@
    {
     "id": "w5382",
     "word": "proposal"
+   },
+   {
+    "id": "w3913",
+    "word": "proposition"
    }
   ]
  },
@@ -10640,6 +10960,10 @@
    {
     "id": "w5383",
     "word": "irrational"
+   },
+   {
+    "id": "w4618",
+    "word": "rationally"
    }
   ]
  },
@@ -10652,6 +10976,10 @@
    {
     "id": "w1608",
     "word": "recession"
+   },
+   {
+    "id": "w4551",
+    "word": "recessionary"
    }
   ]
  },
@@ -10688,6 +11016,10 @@
    {
     "id": "w2544",
     "word": "regulator"
+   },
+   {
+    "id": "w4606",
+    "word": "regulatory"
    }
   ]
  },
@@ -10940,6 +11272,10 @@
    {
     "id": "w4534",
     "word": "sympathetic"
+   },
+   {
+    "id": "w4404",
+    "word": "sympathise"
    }
   ]
  },
@@ -11032,6 +11368,10 @@
    {
     "id": "w5391",
     "word": "invalid"
+   },
+   {
+    "id": "w2798",
+    "word": "validate"
    }
   ]
  },
@@ -11080,6 +11420,1930 @@
    {
     "id": "w2038",
     "word": "vulnerability"
+   }
+  ]
+ },
+ {
+  "id": "f622",
+  "root": "cogn",
+  "root_vi": "biết",
+  "note": "sự nhận biết, tư duy",
+  "members": [
+   {
+    "id": "w3105",
+    "word": "cognition"
+   },
+   {
+    "id": "w2122",
+    "word": "cognitive"
+   }
+  ]
+ },
+ {
+  "id": "f623",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1537",
+    "word": "debate"
+   },
+   {
+    "id": "w3823",
+    "word": "debatable"
+   }
+  ]
+ },
+ {
+  "id": "f624",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2009",
+    "word": "degrade"
+   },
+   {
+    "id": "w2008",
+    "word": "degradation"
+   }
+  ]
+ },
+ {
+  "id": "f625",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w053",
+    "word": "diet"
+   },
+   {
+    "id": "w3363",
+    "word": "dietary"
+   }
+  ]
+ },
+ {
+  "id": "f626",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1342",
+    "word": "prove"
+   },
+   {
+    "id": "w4959",
+    "word": "disprove"
+   }
+  ]
+ },
+ {
+  "id": "f627",
+  "root": "plic",
+  "root_vi": "gập, gấp",
+  "note": "im- (vào) + plic: gập vào bên trong, ngụ ý",
+  "members": [
+   {
+    "id": "w2759",
+    "word": "imply"
+   },
+   {
+    "id": "w2925",
+    "word": "implication"
+   },
+   {
+    "id": "w2836",
+    "word": "implicit"
+   },
+   {
+    "id": "w4613",
+    "word": "implicitly"
+   }
+  ]
+ },
+ {
+  "id": "f628",
+  "root": "fer",
+  "root_vi": "mang",
+  "note": "in- (vào) + fer: mang vào kết luận",
+  "members": [
+   {
+    "id": "w2763",
+    "word": "infer"
+   },
+   {
+    "id": "w3914",
+    "word": "inference"
+   }
+  ]
+ },
+ {
+  "id": "f629",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1811",
+    "word": "initiative"
+   },
+   {
+    "id": "w4993",
+    "word": "initiate"
+   }
+  ]
+ },
+ {
+  "id": "f630",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1128",
+    "word": "install"
+   },
+   {
+    "id": "w3666",
+    "word": "installation"
+   }
+  ]
+ },
+ {
+  "id": "f631",
+  "root": "leg",
+  "root_vi": "luật",
+  "note": "leg + lat (đưa ra): đưa ra luật",
+  "members": [
+   {
+    "id": "w1794",
+    "word": "legislation"
+   },
+   {
+    "id": "w4417",
+    "word": "legislate"
+   },
+   {
+    "id": "w3556",
+    "word": "legislative"
+   },
+   {
+    "id": "w3557",
+    "word": "legislator"
+   }
+  ]
+ },
+ {
+  "id": "f632",
+  "root": "leg",
+  "root_vi": "luật",
+  "note": "đúng luật, chính đáng",
+  "members": [
+   {
+    "id": "w2843",
+    "word": "legitimate"
+   },
+   {
+    "id": "w3747",
+    "word": "legitimise"
+   }
+  ]
+ },
+ {
+  "id": "f633",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2845",
+    "word": "marginal"
+   },
+   {
+    "id": "w4627",
+    "word": "marginally"
+   },
+   {
+    "id": "w4418",
+    "word": "marginalise"
+   },
+   {
+    "id": "w2561",
+    "word": "marginalised"
+   },
+   {
+    "id": "w3516",
+    "word": "marginalisation"
+   }
+  ]
+ },
+ {
+  "id": "f634",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1344",
+    "word": "method"
+   },
+   {
+    "id": "w2167",
+    "word": "methodology"
+   },
+   {
+    "id": "w4582",
+    "word": "methodological"
+   }
+  ]
+ },
+ {
+  "id": "f635",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3207",
+    "word": "monetary"
+   },
+   {
+    "id": "w4681",
+    "word": "monetise"
+   }
+  ]
+ },
+ {
+  "id": "f636",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4170",
+    "word": "state"
+   },
+   {
+    "id": "w4693",
+    "word": "overstate"
+   }
+  ]
+ },
+ {
+  "id": "f637",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4566",
+    "word": "partial"
+   },
+   {
+    "id": "w4324",
+    "word": "partially"
+   },
+   {
+    "id": "w3464",
+    "word": "impartial"
+   }
+  ]
+ },
+ {
+  "id": "f638",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2024",
+    "word": "polar"
+   },
+   {
+    "id": "w4603",
+    "word": "polarised"
+   },
+   {
+    "id": "w4661",
+    "word": "polarisation"
+   }
+  ]
+ },
+ {
+  "id": "f639",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3076",
+    "word": "pollinate"
+   },
+   {
+    "id": "w3077",
+    "word": "pollinator"
+   }
+  ]
+ },
+ {
+  "id": "f640",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2779",
+    "word": "prevail"
+   },
+   {
+    "id": "w3918",
+    "word": "prevalence"
+   },
+   {
+    "id": "w2858",
+    "word": "prevalent"
+   }
+  ]
+ },
+ {
+  "id": "f641",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2861",
+    "word": "profound"
+   },
+   {
+    "id": "w3887",
+    "word": "profoundly"
+   }
+  ]
+ },
+ {
+  "id": "f642",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1362",
+    "word": "shape"
+   },
+   {
+    "id": "w4997",
+    "word": "reshape"
+   }
+  ]
+ },
+ {
+  "id": "f643",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2035",
+    "word": "resilience"
+   },
+   {
+    "id": "w2036",
+    "word": "resilient"
+   }
+  ]
+ },
+ {
+  "id": "f644",
+  "root": "tain",
+  "root_vi": "giữ",
+  "note": "re- (lại) + tain: giữ lại",
+  "members": [
+   {
+    "id": "w2785",
+    "word": "retain"
+   },
+   {
+    "id": "w3173",
+    "word": "retention"
+   }
+  ]
+ },
+ {
+  "id": "f645",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "train",
+    "pos": "verb"
+   },
+   {
+    "id": "w889",
+    "word": "training"
+   },
+   {
+    "id": "w4937",
+    "word": "retrain"
+   }
+  ]
+ },
+ {
+  "id": "f646",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4666",
+    "word": "scale"
+   },
+   {
+    "id": "w4552",
+    "word": "scalable"
+   }
+  ]
+ },
+ {
+  "id": "f647",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4948",
+    "word": "speculate"
+   },
+   {
+    "id": "w4588",
+    "word": "speculative"
+   },
+   {
+    "id": "w3227",
+    "word": "speculator"
+   }
+  ]
+ },
+ {
+  "id": "f648",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4553",
+    "word": "stagnant"
+   },
+   {
+    "id": "w3239",
+    "word": "stagnate"
+   },
+   {
+    "id": "w3240",
+    "word": "stagnation"
+   }
+  ]
+ },
+ {
+  "id": "f649",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1805",
+    "word": "subsidy"
+   },
+   {
+    "id": "w1806",
+    "word": "subsidise"
+   }
+  ]
+ },
+ {
+  "id": "f650",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2797",
+    "word": "utilise"
+   },
+   {
+    "id": "w4841",
+    "word": "utility"
+   }
+  ]
+ },
+ {
+  "id": "f651",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2672",
+    "word": "acclaim"
+   },
+   {
+    "id": "w2673",
+    "word": "acclaimed"
+   }
+  ]
+ },
+ {
+  "id": "f652",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3185",
+    "word": "accredited"
+   },
+   {
+    "id": "w2116",
+    "word": "accreditation"
+   }
+  ]
+ },
+ {
+  "id": "f653",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2272",
+    "word": "affluent"
+   },
+   {
+    "id": "w4724",
+    "word": "affluence"
+   }
+  ]
+ },
+ {
+  "id": "f654",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2805",
+    "word": "ambiguous"
+   },
+   {
+    "id": "w2905",
+    "word": "ambiguity"
+   },
+   {
+    "id": "w5085",
+    "word": "unambiguous"
+   }
+  ]
+ },
+ {
+  "id": "f655",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4414",
+    "word": "amend"
+   },
+   {
+    "id": "w4376",
+    "word": "amendment"
+   }
+  ]
+ },
+ {
+  "id": "f656",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2706",
+    "word": "assert"
+   },
+   {
+    "id": "w4522",
+    "word": "assertive"
+   },
+   {
+    "id": "w4382",
+    "word": "assertion"
+   }
+  ]
+ },
+ {
+  "id": "f657",
+  "root": "tain",
+  "root_vi": "giữ",
+  "note": "at- (tới) + tain: giữ được, đạt được",
+  "members": [
+   {
+    "id": "w2709",
+    "word": "attain"
+   },
+   {
+    "id": "w2184",
+    "word": "attainment"
+   }
+  ]
+ },
+ {
+  "id": "f658",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2908",
+    "word": "autonomy"
+   },
+   {
+    "id": "w4538",
+    "word": "autonomous"
+   }
+  ]
+ },
+ {
+  "id": "f659",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3812",
+    "word": "coherent"
+   },
+   {
+    "id": "w2910",
+    "word": "coherence"
+   }
+  ]
+ },
+ {
+  "id": "f660",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2581",
+    "word": "cohesion"
+   },
+   {
+    "id": "w3813",
+    "word": "cohesive"
+   }
+  ]
+ },
+ {
+  "id": "f661",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1006",
+    "word": "community"
+   },
+   {
+    "id": "w4594",
+    "word": "communal"
+   }
+  ]
+ },
+ {
+  "id": "f662",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4236",
+    "word": "compute"
+   },
+   {
+    "id": "w4450",
+    "word": "computation"
+   },
+   {
+    "id": "w4539",
+    "word": "computational"
+   }
+  ]
+ },
+ {
+  "id": "f663",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4237",
+    "word": "configure"
+   },
+   {
+    "id": "w4451",
+    "word": "configuration"
+   },
+   {
+    "id": "w4540",
+    "word": "configurable"
+   }
+  ]
+ },
+ {
+  "id": "f664",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2722",
+    "word": "conform"
+   },
+   {
+    "id": "w3545",
+    "word": "conformity"
+   }
+  ]
+ },
+ {
+  "id": "f665",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4518",
+    "word": "constrain"
+   },
+   {
+    "id": "w4562",
+    "word": "constrained"
+   },
+   {
+    "id": "w2913",
+    "word": "constraint"
+   }
+  ]
+ },
+ {
+  "id": "f666",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2729",
+    "word": "correlate"
+   },
+   {
+    "id": "w3915",
+    "word": "correlation"
+   }
+  ]
+ },
+ {
+  "id": "f667",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2731",
+    "word": "deduce"
+   },
+   {
+    "id": "w4821",
+    "word": "deduction"
+   }
+  ]
+ },
+ {
+  "id": "f668",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2734",
+    "word": "deprive"
+   },
+   {
+    "id": "w2273",
+    "word": "deprived"
+   },
+   {
+    "id": "w2274",
+    "word": "deprivation"
+   }
+  ]
+ },
+ {
+  "id": "f669",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2537",
+    "word": "deter"
+   },
+   {
+    "id": "w2536",
+    "word": "deterrent"
+   }
+  ]
+ },
+ {
+  "id": "f670",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2133",
+    "word": "diligent"
+   },
+   {
+    "id": "w3120",
+    "word": "diligence"
+   }
+  ]
+ },
+ {
+  "id": "f671",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2741",
+    "word": "displace"
+   },
+   {
+    "id": "w4659",
+    "word": "displacement"
+   }
+  ]
+ },
+ {
+  "id": "f672",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2942",
+    "word": "proportion"
+   },
+   {
+    "id": "w4563",
+    "word": "disproportionate"
+   },
+   {
+    "id": "w3879",
+    "word": "disproportionately"
+   }
+  ]
+ },
+ {
+  "id": "f673",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2168",
+    "word": "empirical"
+   },
+   {
+    "id": "w4612",
+    "word": "empirically"
+   }
+  ]
+ },
+ {
+  "id": "f674",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3484",
+    "word": "encrypt"
+   },
+   {
+    "id": "w4542",
+    "word": "encrypted"
+   },
+   {
+    "id": "w2411",
+    "word": "encryption"
+   }
+  ]
+ },
+ {
+  "id": "f675",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2745",
+    "word": "endorse"
+   },
+   {
+    "id": "w2474",
+    "word": "endorsement"
+   }
+  ]
+ },
+ {
+  "id": "f676",
+  "root": "equ",
+  "root_vi": "bằng nhau",
+  "note": "công bằng",
+  "members": [
+   {
+    "id": "w3223",
+    "word": "equity"
+   },
+   {
+    "id": "w3501",
+    "word": "inequity"
+   },
+   {
+    "id": "w4597",
+    "word": "equitable"
+   }
+  ]
+ },
+ {
+  "id": "f677",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2829",
+    "word": "explicit"
+   },
+   {
+    "id": "w4373",
+    "word": "explicitly"
+   }
+  ]
+ },
+ {
+  "id": "f678",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3834",
+    "word": "exponential"
+   },
+   {
+    "id": "w3880",
+    "word": "exponentially"
+   }
+  ]
+ },
+ {
+  "id": "f679",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3837",
+    "word": "fragmented"
+   },
+   {
+    "id": "w4890",
+    "word": "fragmentation"
+   }
+  ]
+ },
+ {
+  "id": "f680",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2924",
+    "word": "hierarchy"
+   },
+   {
+    "id": "w4599",
+    "word": "hierarchical"
+   }
+  ]
+ },
+ {
+  "id": "f681",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2166",
+    "word": "hypothesis"
+   },
+   {
+    "id": "w4270",
+    "word": "hypothetical"
+   },
+   {
+    "id": "w4428",
+    "word": "hypothetically"
+   }
+  ]
+ },
+ {
+  "id": "f682",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3933",
+    "word": "ideology"
+   },
+   {
+    "id": "w3934",
+    "word": "ideological"
+   }
+  ]
+ },
+ {
+  "id": "f683",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2839",
+    "word": "inherent"
+   },
+   {
+    "id": "w3881",
+    "word": "inherently"
+   }
+  ]
+ },
+ {
+  "id": "f684",
+  "root": "jud",
+  "root_vi": "phán xử",
+  "note": "thuộc về toà án",
+  "members": [
+   {
+    "id": "w3581",
+    "word": "judicial"
+   },
+   {
+    "id": "w3580",
+    "word": "judiciary"
+   }
+  ]
+ },
+ {
+  "id": "f685",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2259",
+    "word": "monopoly"
+   },
+   {
+    "id": "w3290",
+    "word": "monopolise"
+   }
+  ]
+ },
+ {
+  "id": "f686",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2550",
+    "word": "municipal"
+   },
+   {
+    "id": "w4498",
+    "word": "municipality"
+   }
+  ]
+ },
+ {
+  "id": "f687",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2773",
+    "word": "neglect"
+   },
+   {
+    "id": "w2849",
+    "word": "negligible"
+   }
+  ]
+ },
+ {
+  "id": "f688",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3116",
+    "word": "perseverance"
+   },
+   {
+    "id": "w4511",
+    "word": "persevere"
+   }
+  ]
+ },
+ {
+  "id": "f689",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2577",
+    "word": "philanthropist"
+   },
+   {
+    "id": "w2576",
+    "word": "philanthropy"
+   }
+  ]
+ },
+ {
+  "id": "f690",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2525",
+    "word": "prosecute"
+   },
+   {
+    "id": "w2526",
+    "word": "prosecution"
+   }
+  ]
+ },
+ {
+  "id": "f691",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1391",
+    "word": "provide"
+   },
+   {
+    "id": "w4157",
+    "word": "provided"
+   },
+   {
+    "id": "w2943",
+    "word": "provision"
+   }
+  ]
+ },
+ {
+  "id": "f692",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1359",
+    "word": "quality"
+   },
+   {
+    "id": "w4585",
+    "word": "qualitative"
+   }
+  ]
+ },
+ {
+  "id": "f693",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1358",
+    "word": "quantity"
+   },
+   {
+    "id": "w4586",
+    "word": "quantitative"
+   }
+  ]
+ },
+ {
+  "id": "f694",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3864",
+    "word": "redundant"
+   },
+   {
+    "id": "w2210",
+    "word": "redundancy"
+   }
+  ]
+ },
+ {
+  "id": "f695",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2534",
+    "word": "rehabilitate"
+   },
+   {
+    "id": "w2535",
+    "word": "rehabilitation"
+   }
+  ]
+ },
+ {
+  "id": "f696",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4569",
+    "word": "respective"
+   },
+   {
+    "id": "w1842",
+    "word": "respectively"
+   }
+  ]
+ },
+ {
+  "id": "f697",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3926",
+    "word": "sceptic"
+   },
+   {
+    "id": "w4532",
+    "word": "sceptical"
+   },
+   {
+    "id": "w3925",
+    "word": "scepticism"
+   }
+  ]
+ },
+ {
+  "id": "f698",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "seem",
+    "pos": "verb"
+   },
+   {
+    "id": "w3889",
+    "word": "seemingly"
+   }
+  ]
+ },
+ {
+  "id": "f699",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5124",
+    "word": "simultaneous"
+   },
+   {
+    "id": "w4353",
+    "word": "simultaneously"
+   }
+  ]
+ },
+ {
+  "id": "f700",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3466",
+    "word": "subjective"
+   },
+   {
+    "id": "w4620",
+    "word": "subjectively"
+   }
+  ]
+ },
+ {
+  "id": "f701",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2873",
+    "word": "subsequent"
+   },
+   {
+    "id": "w2893",
+    "word": "subsequently"
+   }
+  ]
+ },
+ {
+  "id": "f702",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2488",
+    "word": "synthetic"
+   },
+   {
+    "id": "w4516",
+    "word": "synthesise"
+   }
+  ]
+ },
+ {
+  "id": "f703",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1346",
+    "word": "system"
+   },
+   {
+    "id": "w4549",
+    "word": "systematic"
+   },
+   {
+    "id": "w5174",
+    "word": "systematically"
+   }
+  ]
+ },
+ {
+  "id": "f704",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2349",
+    "word": "terminal"
+   },
+   {
+    "id": "w2793",
+    "word": "terminate"
+   }
+  ]
+ },
+ {
+  "id": "f705",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2152",
+    "word": "truant"
+   },
+   {
+    "id": "w2151",
+    "word": "truancy"
+   }
+  ]
+ },
+ {
+  "id": "f706",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2203",
+    "word": "vocation"
+   },
+   {
+    "id": "w1552",
+    "word": "vocational"
+   }
+  ]
+ },
+ {
+  "id": "f707",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2831",
+    "word": "feasible"
+   },
+   {
+    "id": "w3921",
+    "word": "feasibility"
+   }
+  ]
+ },
+ {
+  "id": "f708",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1810",
+    "word": "implement"
+   },
+   {
+    "id": "w4378",
+    "word": "implementation"
+   }
+  ]
+ },
+ {
+  "id": "f709",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2207",
+    "word": "incentive"
+   },
+   {
+    "id": "w3743",
+    "word": "incentivise"
+   }
+  ]
+ },
+ {
+  "id": "f710",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "material",
+    "pos": "noun"
+   },
+   {
+    "id": "w1710",
+    "word": "materialistic"
+   },
+   {
+    "id": "w3255",
+    "word": "materialism"
+   }
+  ]
+ },
+ {
+  "id": "f711",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2033",
+    "word": "mitigate"
+   },
+   {
+    "id": "w4381",
+    "word": "mitigation"
+   }
+  ]
+ },
+ {
+  "id": "f712",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1516",
+    "word": "multicultural"
+   },
+   {
+    "id": "w3537",
+    "word": "multiculturalism"
+   }
+  ]
+ },
+ {
+  "id": "f713",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4054",
+    "word": "individual"
+   },
+   {
+    "id": "w3543",
+    "word": "individualism"
+   }
+  ]
+ },
+ {
+  "id": "f714",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2776",
+    "word": "portray"
+   },
+   {
+    "id": "w4488",
+    "word": "portrayal"
+   }
+  ]
+ },
+ {
+  "id": "f715",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2789",
+    "word": "stimulate"
+   },
+   {
+    "id": "w2952",
+    "word": "stimulus"
+   }
+  ]
+ },
+ {
+  "id": "f716",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1462",
+    "word": "toxic"
+   },
+   {
+    "id": "w3013",
+    "word": "toxin"
+   }
+  ]
+ },
+ {
+  "id": "f717",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3346",
+    "word": "trauma"
+   },
+   {
+    "id": "w3347",
+    "word": "traumatic"
+   }
+  ]
+ },
+ {
+  "id": "f718",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3425",
+    "word": "intuitive"
+   },
+   {
+    "id": "w4614",
+    "word": "intuitively"
+   }
+  ]
+ },
+ {
+  "id": "f719",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4412",
+    "word": "reverse"
+   },
+   {
+    "id": "w2030",
+    "word": "irreversible"
+   }
+  ]
+ },
+ {
+  "id": "f720",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3457",
+    "word": "censor"
+   },
+   {
+    "id": "w1701",
+    "word": "censorship"
+   }
+  ]
+ },
+ {
+  "id": "f721",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1471",
+    "word": "climate"
+   },
+   {
+    "id": "w4557",
+    "word": "climatic"
+   }
+  ]
+ },
+ {
+  "id": "f722",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4984",
+    "word": "complement"
+   },
+   {
+    "id": "w5111",
+    "word": "complementary"
+   }
+  ]
+ },
+ {
+  "id": "f723",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2716",
+    "word": "comply"
+   },
+   {
+    "id": "w4377",
+    "word": "compliance"
+   }
+  ]
+ },
+ {
+  "id": "f724",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1928",
+    "word": "condition"
+   },
+   {
+    "id": "w4425",
+    "word": "conditional"
+   }
+  ]
+ },
+ {
+  "id": "f725",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2529",
+    "word": "convict"
+   },
+   {
+    "id": "w2530",
+    "word": "conviction"
+   }
+  ]
+ },
+ {
+  "id": "f726",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4494",
+    "word": "demography"
+   },
+   {
+    "id": "w2592",
+    "word": "demographic"
+   }
+  ]
+ },
+ {
+  "id": "f727",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2007",
+    "word": "deplete"
+   },
+   {
+    "id": "w2006",
+    "word": "depletion"
+   }
+  ]
+ },
+ {
+  "id": "f728",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4394",
+    "word": "deploy"
+   },
+   {
+    "id": "w4452",
+    "word": "deployment"
+   }
+  ]
+ },
+ {
+  "id": "f729",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3566",
+    "word": "diplomacy"
+   },
+   {
+    "id": "w3568",
+    "word": "diplomat"
+   },
+   {
+    "id": "w3567",
+    "word": "diplomatic"
+   }
+  ]
+ },
+ {
+  "id": "f730",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3438",
+    "word": "disrupt"
+   },
+   {
+    "id": "w3163",
+    "word": "disruptive"
+   }
+  ]
+ },
+ {
+  "id": "f731",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2823",
+    "word": "eligible"
+   },
+   {
+    "id": "w4440",
+    "word": "eligibility"
+   }
+  ]
+ },
+ {
+  "id": "f732",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3514",
+    "word": "empower"
+   },
+   {
+    "id": "w3513",
+    "word": "empowerment"
+   }
+  ]
+ },
+ {
+  "id": "f733",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w3338",
+    "word": "invasive"
+   },
+   {
+    "id": "w3339",
+    "word": "non-invasive"
+   }
+  ]
+ },
+ {
+  "id": "f734",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "ready",
+    "pos": "adjective"
+   },
+   {
+    "id": "w2898",
+    "word": "readily"
    }
   ]
  }
