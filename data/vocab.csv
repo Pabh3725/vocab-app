@@ -4559,3 +4559,70 @@ w5284,painful,,adjective,"đau, đau đớn",My knee is still painful after the 
 w5285,migrant,,noun,người di cư,Many migrants move to big cities to find work.,Nhiều người di cư lên thành phố lớn tìm việc.,5.0-6.0,5.0,6.0,society,true
 w5286,depart,,verb,"khởi hành, rời đi",The train departs at 6 a.m.,Tàu khởi hành lúc 6 giờ sáng.,5.0-6.0,5.0,6.0,transport,true
 w5287,weigh,,verb,cân nặng; cân,My suitcase weighs more than twenty kilos.,Va li của tôi nặng hơn hai mươi ký.,4.0-5.0,4.0,5.0,travel,true
+w5288,inspiring,,adjective,truyền cảm hứng,Her story of starting a business at sixty is really inspiring.,Câu chuyện cô ấy khởi nghiệp ở tuổi sáu mươi thật sự truyền cảm hứng.,5.0-6.0,5.0,6.0,emotion,true
+w5289,involved,,adjective,"tham gia, có liên quan",Students who are involved in clubs usually make more friends.,Học sinh tham gia câu lạc bộ thường có nhiều bạn hơn.,5.0-6.0,5.0,6.0,education,true
+w5290,revolutionary,,adjective,"mang tính cách mạng, đột phá",The smartphone was a revolutionary invention.,Điện thoại thông minh là một phát minh mang tính đột phá.,6.0-6.5,6.0,6.5,technology,true
+w5291,recognition,,noun,sự công nhận; sự nhận ra,Nurses deserve more recognition for their hard work.,Y tá xứng đáng được ghi nhận nhiều hơn vì sự vất vả của họ.,5.0-6.0,5.0,6.0,work,true
+w5292,microscope,,noun,kính hiển vi,Bacteria are too small to see without a microscope.,Vi khuẩn quá nhỏ để nhìn thấy nếu không có kính hiển vi.,5.0-6.0,5.0,6.0,science,true
+w5293,astronomer,,noun,nhà thiên văn học,The astronomer discovered a new comet last year.,Nhà thiên văn học phát hiện một sao chổi mới vào năm ngoái.,5.0-6.0,5.0,6.0,science,true
+w5294,psychology,,noun,tâm lý học,She studied psychology because she wanted to help people.,Cô ấy học tâm lý học vì muốn giúp đỡ mọi người.,5.0-6.0,5.0,6.0,science,true
+w5295,survival,,noun,"sự sống sót, sự tồn tại",Clean water is necessary for survival.,Nước sạch là điều cần thiết để sống sót.,5.0-6.0,5.0,6.0,environment,true
+w5296,survivor,,noun,người sống sót,There was only one survivor of the plane crash.,Chỉ có một người sống sót trong vụ rơi máy bay.,5.0-6.0,5.0,6.0,society,true
+w5297,insensitive,,adjective,"vô tâm, thiếu tế nhị",It was insensitive of him to joke about her illness.,Anh ta thật vô tâm khi đùa về bệnh của cô ấy.,6.0-6.5,6.0,6.5,personality,true
+w5298,fluently,,adverb,(nói) trôi chảy,"After a year in London, he speaks English fluently.","Sau một năm ở London, anh ấy nói tiếng Anh trôi chảy.",4.0-5.0,4.0,5.0,education,true
+w5299,strictly,,adverb,"nghiêm ngặt, tuyệt đối",Smoking is strictly forbidden in the hospital.,Hút thuốc bị cấm tuyệt đối trong bệnh viện.,5.0-6.0,5.0,6.0,health,true
+w5300,adaptable,,adjective,dễ thích nghi,Employers want staff who are adaptable to change.,Nhà tuyển dụng muốn nhân viên dễ thích nghi với thay đổi.,6.0-6.5,6.0,6.5,work,true
+w5301,analyst,,noun,nhà phân tích,A data analyst studies numbers to find trends.,Nhà phân tích dữ liệu nghiên cứu các con số để tìm xu hướng.,5.0-6.0,5.0,6.0,work,true
+w5302,unaware,,adjective,"không biết, không nhận thức được",Many people are unaware of the risks of eating too much sugar.,Nhiều người không biết tác hại của việc ăn quá nhiều đường.,6.0-6.5,6.0,6.5,health,true
+w5303,imbalance,,noun,sự mất cân bằng,There is an imbalance between the number of boys and girls in the class.,Lớp có sự chênh lệch giữa số nam và số nữ.,6.0-6.5,6.0,6.5,society,true
+w5304,capability,,noun,"khả năng, năng lực",The new phone has the capability to translate speech instantly.,Điện thoại mới có khả năng dịch lời nói ngay lập tức.,6.0-6.5,6.0,6.5,technology,true
+w5305,incapable,,adjective,không có khả năng,Some old people are incapable of using online banking.,Một số người già không thể dùng ngân hàng trực tuyến.,6.0-6.5,6.0,6.5,technology,true
+w5306,complexity,,noun,sự phức tạp,The complexity of the tax system confuses many people.,Sự phức tạp của hệ thống thuế làm nhiều người bối rối.,6.0-6.5,6.0,6.5,economy,true
+w5307,concerned,,adjective,"lo lắng, quan ngại",Parents are concerned about how much time children spend online.,Cha mẹ lo lắng về thời gian con cái dành cho mạng.,5.0-6.0,5.0,6.0,family,true
+w5308,constant,,adjective,"liên tục, không ngừng",The constant noise from the road keeps me awake.,Tiếng ồn liên tục từ ngoài đường khiến tôi không ngủ được.,5.0-6.0,5.0,6.0,city,true
+w5309,continuous,,adjective,"liên tục, không gián đoạn",Learning a language needs continuous practice.,Học ngoại ngữ cần luyện tập liên tục.,5.0-6.0,5.0,6.0,education,true
+w5310,contributor,,noun,người đóng góp; tác nhân,Cars are a major contributor to air pollution.,Ô tô là tác nhân lớn gây ô nhiễm không khí.,6.0-6.5,6.0,6.5,environment,true
+w5311,convinced,,adjective,tin chắc,I am convinced that reading every day improves your English.,Tôi tin chắc rằng đọc mỗi ngày giúp tiếng Anh tiến bộ.,5.0-6.0,5.0,6.0,opinion,true
+w5312,determination,,noun,sự quyết tâm,"With hard work and determination, she passed the exam.","Nhờ chăm chỉ và quyết tâm, cô ấy đã thi đỗ.",5.0-6.0,5.0,6.0,personality,true
+w5313,inefficient,,adjective,kém hiệu quả,Old buildings are often inefficient at keeping heat in.,Nhà cũ thường giữ nhiệt kém.,6.0-6.5,6.0,6.5,environment,true
+w5314,elimination,,noun,sự loại bỏ,The elimination of plastic bags will take time.,Việc loại bỏ túi ni lông sẽ cần thời gian.,6.0-6.5,6.0,6.5,environment,true
+w5315,encouragement,,noun,"sự động viên, khích lệ",A little encouragement from a teacher can mean a lot.,Một chút động viên từ thầy cô có thể rất có ý nghĩa.,5.0-6.0,5.0,6.0,education,true
+w5316,unfair,,adjective,không công bằng,It is unfair that women earn less for the same job.,Thật bất công khi phụ nữ được trả ít hơn cho cùng một công việc.,4.0-5.0,4.0,5.0,society,true
+w5317,financially,,adverb,về mặt tài chính,Many students are not financially independent.,Nhiều sinh viên chưa tự chủ về tài chính.,5.0-6.0,5.0,6.0,economy,true
+w5318,frustrating,,adjective,"gây bực bội, nản lòng",It is frustrating when the internet stops working.,Thật bực mình khi mạng bị mất.,5.0-6.0,5.0,6.0,emotion,true
+w5319,frustration,,noun,"sự bực bội, thất vọng",Long queues are a common source of frustration.,Xếp hàng dài là nguồn gây bực bội phổ biến.,5.0-6.0,5.0,6.0,emotion,true
+w5320,historian,,noun,nhà sử học,Historians still argue about the causes of the war.,Các nhà sử học vẫn tranh luận về nguyên nhân của cuộc chiến.,5.0-6.0,5.0,6.0,culture,true
+w5321,identification,,noun,giấy tờ tùy thân; sự nhận dạng,You need some identification to open a bank account.,Bạn cần giấy tờ tùy thân để mở tài khoản ngân hàng.,6.0-6.5,6.0,6.5,general,true
+w5322,instant,,adjective,ngay lập tức; ăn liền,Social media gives us instant access to the news.,Mạng xã hội cho chúng ta tiếp cận tin tức ngay lập tức.,5.0-6.0,5.0,6.0,media,true
+w5323,injustice,,noun,sự bất công,The film shows the injustice faced by poor workers.,Bộ phim cho thấy sự bất công mà người lao động nghèo phải chịu.,6.0-6.5,6.0,6.5,society,true
+w5324,unlimited,,adjective,không giới hạn,My phone plan includes unlimited data.,Gói cước điện thoại của tôi có dữ liệu không giới hạn.,5.0-6.0,5.0,6.0,technology,true
+w5325,maturity,,noun,"sự chín chắn, trưởng thành",Living alone helped him gain maturity.,Sống một mình giúp anh ấy chín chắn hơn.,6.0-6.5,6.0,6.5,personality,true
+w5326,mentally,,adverb,về mặt tinh thần,Exercise keeps you mentally healthy as well as fit.,Tập thể dục giúp bạn khỏe cả về tinh thần lẫn thể chất.,5.0-6.0,5.0,6.0,health,true
+w5327,occupy,,verb,"chiếm (chỗ, thời gian)",Video games occupy most of his free time.,Trò chơi điện tử chiếm phần lớn thời gian rảnh của cậu ấy.,6.0-6.5,6.0,6.5,leisure,true
+w5328,operation,,noun,ca phẫu thuật; sự vận hành,My grandfather needs an operation on his knee.,Ông tôi cần phẫu thuật đầu gối.,5.0-6.0,5.0,6.0,health,true
+w5329,operator,,noun,người vận hành; nhà khai thác,He works as a machine operator in a factory.,Anh ấy làm thợ vận hành máy trong nhà máy.,5.0-6.0,5.0,6.0,work,true
+w5330,parental,,adjective,của cha mẹ,Parental support is important for a child's success at school.,Sự hỗ trợ của cha mẹ quan trọng với việc học của trẻ.,6.0-6.5,6.0,6.5,family,true
+w5331,participant,,noun,người tham gia,Each participant in the survey received a small gift.,Mỗi người tham gia khảo sát nhận một món quà nhỏ.,5.0-6.0,5.0,6.0,academic,true
+w5332,patient,,adjective,kiên nhẫn,Teachers of young children need to be very patient.,Giáo viên dạy trẻ nhỏ cần rất kiên nhẫn.,4.0-5.0,4.0,5.0,personality,true
+w5333,impatient,,adjective,"thiếu kiên nhẫn, sốt ruột",Drivers become impatient when the traffic does not move.,Tài xế trở nên sốt ruột khi xe cộ không nhúc nhích.,5.0-6.0,5.0,6.0,transport,true
+w5334,previous,,adjective,trước đó,My previous job was much closer to home.,Công việc trước của tôi gần nhà hơn nhiều.,4.0-5.0,4.0,5.0,work,true
+w5335,unqualified,,adjective,"không đủ trình độ, không có bằng cấp",Some schools hire unqualified teachers to save money.,Một số trường thuê giáo viên không đủ chuẩn để tiết kiệm tiền.,6.0-6.5,6.0,6.5,education,true
+w5336,reality,,noun,thực tế,"In reality, working from home is not always easy.","Trên thực tế, làm việc ở nhà không phải lúc nào cũng dễ.",5.0-6.0,5.0,6.0,abstract,true
+w5337,unrealistic,,adjective,thiếu thực tế,It is unrealistic to expect everyone to stop using cars.,Mong mọi người bỏ hẳn ô tô là thiếu thực tế.,5.0-6.0,5.0,6.0,opinion,true
+w5338,reflection,,noun,sự suy ngẫm; hình phản chiếu,The essay asks for a short reflection on your own learning.,Bài luận yêu cầu một đoạn suy ngẫm ngắn về việc học của bạn.,6.0-6.5,6.0,6.5,education,true
+w5339,irrelevant,,adjective,không liên quan,Do not include irrelevant details in your answer.,Đừng đưa chi tiết không liên quan vào câu trả lời.,6.0-6.5,6.0,6.5,academic,true
+w5340,relevance,,noun,sự liên quan,Students often question the relevance of history lessons.,Học sinh thường thắc mắc môn lịch sử có liên quan gì.,6.0-6.5,6.0,6.5,education,true
+w5341,residence,,noun,"nơi cư trú, dinh thự",The palace was once the residence of the king.,Cung điện từng là nơi ở của nhà vua.,6.0-6.5,6.0,6.5,culture,true
+w5342,separate,,adjective,"riêng, tách biệt",The children sleep in separate rooms.,Bọn trẻ ngủ ở các phòng riêng.,4.0-5.0,4.0,5.0,home,true
+w5343,severely,,adverb,"nghiêm trọng, nặng nề",The town was severely damaged by the flood.,Thị trấn bị lũ tàn phá nặng nề.,5.0-6.0,5.0,6.0,environment,true
+w5344,significantly,,adverb,đáng kể,House prices have risen significantly in the last five years.,Giá nhà đã tăng đáng kể trong năm năm qua.,5.0-6.0,5.0,6.0,economy,true
+w5345,insignificant,,adjective,không đáng kể,The difference in price is insignificant.,Chênh lệch giá là không đáng kể.,6.0-6.5,6.0,6.5,abstract,true
+w5346,slight,,adjective,"nhẹ, không đáng kể",There has been a slight increase in the number of tourists.,Số khách du lịch tăng nhẹ.,5.0-6.0,5.0,6.0,economy,true
+w5347,statistical,,adjective,thuộc về thống kê,The report is based on statistical data from 2020.,Báo cáo dựa trên số liệu thống kê năm 2020.,6.0-6.5,6.0,6.5,academic,true
+w5348,steady,,adjective,"đều đặn, ổn định",There has been a steady rise in online shopping.,Mua sắm trực tuyến tăng đều đặn.,5.0-6.0,5.0,6.0,economy,true
+w5349,suffering,,noun,"nỗi đau, sự khổ sở",War causes great suffering to ordinary people.,Chiến tranh gây đau khổ lớn cho người dân thường.,6.0-6.5,6.0,6.5,society,true
+w5350,summary,,noun,bản tóm tắt,Write a short summary of the article.,Hãy viết một bản tóm tắt ngắn của bài báo.,5.0-6.0,5.0,6.0,academic,true
+w5351,suspicious,,adjective,đáng ngờ; nghi ngờ,Do not open emails from suspicious addresses.,Đừng mở email từ những địa chỉ đáng ngờ.,5.0-6.0,5.0,6.0,technology,true
+w5352,unsustainable,,adjective,không bền vững,The current level of fishing is unsustainable.,Mức đánh bắt cá hiện nay là không bền vững.,6.0-6.5,6.0,6.5,environment,true
+w5353,urgency,,noun,sự cấp bách,Governments must act on climate change with more urgency.,Các chính phủ phải hành động gấp rút hơn về biến đổi khí hậu.,6.0-6.5,6.0,6.5,environment,true
+w5354,variety,,noun,sự đa dạng; nhiều loại,The market sells a wide variety of tropical fruit.,Chợ bán rất nhiều loại trái cây nhiệt đới.,4.0-5.0,4.0,5.0,food,true

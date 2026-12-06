@@ -33,7 +33,7 @@ f031,press,"ép, nén",express; expression,ex- (ra) + press: ép ý nghĩ ra ngo
 f032,press,"ép, nén",impress; impressive; impression,im- (vào) + press: in sâu vào trí nhớ
 f033,press,"ép, nén",depressed; depression,de- (xuống) + press: đè xuống
 f034,form,hình dạng,form[noun]; formal; informal,"hình dạng, khuôn mẫu"
-f035,form,hình dạng,inform; information[noun]; informative,in- (vào) + form: đưa vào đầu một hình dung
+f035,form,hình dạng,inform; information[noun]; informative; misinformation,in- (vào) + form: đưa vào đầu một hình dung; mis- (sai)
 f036,form,hình dạng,perform; performance; performer,per- (trọn vẹn) + form: làm trọn
 f037,form,hình dạng,transform,trans- (qua) + form: đổi sang hình dạng khác
 f038,vent,đến,invent; invention; inventor,in- (vào) + vent: tìm đến điều mới
@@ -117,13 +117,13 @@ f115,"fac, fect",làm,effect; effective; effectively; ineffective,ef- (ra) + fec
 f116,"fac, fect",làm,affect,af- (tới) + fect: làm tác động tới
 f117,"fac, fect",làm,factory[noun],nơi làm ra hàng
 f118,"fac, fect",làm,infect; infection,in- (vào) + fect: làm nhiễm vào
-f119,manu,tay,manual,làm bằng tay
-f120,manu,tay,manufacture; manufacturer,"manu + fact (làm): làm bằng tay, sau thành sản xuất"
+f119,manu,tay,manual; manually,làm bằng tay
+f120,manu,tay,manufacture; manufacturer; manufacturing,"manu + fact (làm): làm bằng tay, sau thành sản xuất"
 f121,cred,tin,incredible,in- (không) + cred + -ible (được): không tin được
 f122,,,care[noun]; careful; carefully; careless,
 f123,,,health[noun]; healthy[adjective]; unhealthy; healthcare,
 f124,,,happy[adjective]; happiness; unhappy[adjective],
-f125,,,danger; dangerous[adjective],
+f125,,,danger; dangerous[adjective]; endangered,
 f126,,,pollute; pollution; polluted; pollutant,
 f127,,,employ; employer; employee; employment; unemployment; employed; unemployed,
 f128,,,homesick; homesickness,
@@ -186,14 +186,14 @@ f184,,,generous; generosity,
 f185,,,politics; politician; political,
 f186,,,economy; economic; economical; economist,
 f187,,,science[noun]; scientist[noun]; scientific,
-f188,,,technology; technological,
+f188,techn,"kỹ thuật, tay nghề",technology; technological,techn + -logy (môn học)
 f189,,,medicine; medical; medication,
-f190,,,environment; environmental,
+f190,,,environment; environmental; environmentalist,
 f191,,,culture; cultural,
 f192,,,religion; religious,
 f193,,,safe[adjective]; safety; unsafe,
 f194,,,secure; security,
-f195,,,private; privacy,
+f195,,,private; privacy; privately,
 f196,,,poor[adjective]; poverty,
 f197,,,crime; criminal,
 f198,,,steal; thief; theft,
@@ -203,18 +203,18 @@ f201,,,volunteer; voluntary,
 f202,,,donate; donation; donor,
 f203,,,vote; voter,
 f204,,,govern; government,
-f205,,,tour[noun]; tourism; tourist,
+f205,,,tour[noun]; tourism; tourist; touristy,
 f206,,,depart; departure,
 f207,,,arrive[verb]; arrival,
 f208,,,luxury; luxurious,
 f209,,,explore; exploration; explorer,
-f210,,,active; inactive; activity[noun],
+f210,act,"làm, hành động",active; inactive; activity[noun]; activist,act + -ive: hay hoạt động; in- (không)
 f211,,,connect; connection,
 f212,,,consume; consumer; consumption,
 f213,,,grow; growth,
-f214,,,strong[adjective]; strength,
+f214,,,strong[adjective]; strength; strengthen,
 f215,,,long[adjective]; length,
-f216,,,high[adjective]; height,
+f216,,,high[adjective]; height; highly,
 f217,,,weigh; weight; overweight,
 f218,,,lose[verb]; loss,
 f219,,,fail[verb]; failure,
@@ -234,7 +234,7 @@ f232,,,advantage; disadvantage,
 f233,,,organise; organisation,
 f234,,,renew; renewable,
 f235,,,use[verb]; useful[adjective]; useless; user; reuse; reusable,
-f236,,,retire; retirement,
+f236,,,retire; retirement; retiree,
 f237,,,rely on; reliable; unreliable,
 f238,,,reason; reasonable,
 f239,,,afford; affordable,
@@ -243,13 +243,13 @@ f241,,,possible[adjective]; possibility,
 f242,,,necessary; unnecessary,
 f243,,,humid; humidity,
 f244,,,flexible; flexibility,
-f245,,,fluent; fluency,
+f245,flu,chảy,fluent; fluency; fluently,nói trôi chảy
 f246,,,intelligent; intelligence,
 f247,,,talent; talented,
 f248,,,experience; experienced; inexperienced,
-f249,,,graduate; graduation,
+f249,grad,bước,graduate; graduation,bước lên một bậc học
 f250,,,apply; application; applicant,
-f251,,,pay[verb]; payment,
+f251,,,pay[verb]; payment; repay,
 f252,,,save[verb]; saving; savings,
 f253,,,profit; profitable,
 f254,,,ill[adjective]; illness,
@@ -260,9 +260,191 @@ f258,,,clear; clearly,
 f259,,,general; generally,
 f260,,,major; majority,
 f261,,,person[noun]; personal; personality,
-f262,,,society; social; sociable,
+f262,,,society; social; sociable; socialise,
 f263,,,public; publicly,
 f264,,,profession; professional,
 f265,,,trend; trending,
-f266,,,migrate; migration; migrant,
+f266,migr,di chuyển chỗ ở,migrate; migration; migrant,chuyển chỗ ở
 f267,,,electric; electricity; electronic,
+f268,act,"làm, hành động",interact; interaction; interactive,inter- (giữa) + act: tác động qua lại
+f269,act,"làm, hành động",react; reaction; overreact,re- (đáp lại) + act: phản ứng
+f270,spir,thở,inspire; inspiration; inspiring,in- (vào) + spir: thổi ý tưởng vào
+f271,nov,mới,innovation; innovate; innovative; innovator,in- (vào) + nov: đưa cái mới vào
+f272,nov,mới,renovate; renovation,re- (lại) + nov: làm mới lại
+f273,volv,"cuộn, xoay",involve; involvement; involved,in- (vào) + volv: cuộn vào
+f274,volv,"cuộn, xoay",revolution; revolutionary,re- (lại) + volv: xoay chuyển hẳn
+f275,quir,"hỏi, tìm",require; requirement,re- (lại) + quir: đòi hỏi
+f276,cogn,biết,recognise; recognition,re- (lại) + cogn: nhận ra điều đã biết
+f277,spect,nhìn,perspective,per- (xuyên qua) + spect: góc nhìn
+f278,graph,"viết, vẽ",autobiography,auto (tự) + bio (đời sống) + graph: tự viết về đời mình
+f279,scope,nhìn,telescope,tele (xa) + scope: nhìn xa
+f280,scope,nhìn,microscope,micro (nhỏ) + scope: nhìn vật nhỏ
+f281,astro,sao,astronomy; astronomer,astro + -nomy (quy luật): môn học về các vì sao
+f282,astro,sao,astronaut,astro + naut (người đi thuyền): người du hành giữa các vì sao
+f283,psych,tâm trí,psychology; psychologist; psychological,psych + -logy (môn học): môn học về tâm trí
+f284,psych,tâm trí,psychiatrist,psych + iatr (chữa bệnh): bác sĩ chữa bệnh tâm thần
+f285,therap,chữa trị,therapy; therapist,sự chữa trị
+f286,nutri,nuôi dưỡng,nutrition; nutrient; nutritious; nutritionist; nutritional,sự nuôi dưỡng cơ thể
+f287,agri,đồng ruộng,agriculture; agricultural,agri + culture (trồng trọt): trồng trọt trên đồng ruộng
+f288,urb,thành phố,urban; urbanise; urbanisation,thuộc thành phố
+f289,urb,thành phố,suburb; suburban,"sub- (gần, bên dưới) + urb: vùng ven thành phố"
+f290,migr,di chuyển chỗ ở,immigrant; immigration,im- (vào) + migr: chuyển đến sống ở nước khác
+f291,"vit, viv",sống,vital; revitalise,"sống còn, thiết yếu"
+f292,"vit, viv",sống,survive; survival; survivor,sur- (vượt qua) + viv: sống sót
+f293,"vit, viv",sống,vitamin,chất cần cho sự sống
+f294,sens,cảm nhận,sensitive; insensitive; sensitivity,dễ cảm nhận
+f295,sens,cảm nhận,sensor,thiết bị cảm nhận
+f296,flu,chảy,influence; influencer; influential,"in- (vào) + flu: chảy vào, tác động tới"
+f297,"vers, vert","quay, xoay",universe; universal; universally,uni (một) + vers: mọi thứ xoay thành một khối
+f298,grad,bước,gradual; gradually,từng bước một
+f299,strict,siết chặt,strict; strictly,siết chặt
+f300,strict,siết chặt,restrict; restriction; restrictive,"re- (lại) + strict: siết lại, giới hạn"
+f301,techn,"kỹ thuật, tay nghề",technical; technically; technician,thuộc về kỹ thuật
+f302,techn,"kỹ thuật, tay nghề",technique,"cách làm, kỹ thuật"
+f303,auto,tự,automatic; automatically; automate; automated; automation,tự chạy
+f304,bio,sự sống,antibiotic,anti- (chống lại) + bio: thuốc chống vi khuẩn sống
+f305,,,adapt; adaptation; adaptable,
+f306,,,addict; addicted; addictive; addiction,
+f307,,,advanced; advancement,
+f308,,,analyse; analysis; analyst; analytical,
+f309,,,assess; assessment,
+f310,,,authentic; authenticity,
+f311,,,aware; awareness; unaware,
+f312,,,backpack; backpacker; backpacking,
+f313,,,balance; balanced; imbalance,
+f314,,,bankrupt; bankruptcy,
+f315,,,boost; booster,
+f316,,,brand; branding; rebrand,
+f317,,,broad; broadly,
+f318,,,broadcast; broadcaster,
+f319,,,burglar; burglary,
+f320,,,calculate; calculation; calculator[noun],
+f321,,,capable; capability; incapable,
+f322,,,chemistry; chemical; chemist,
+f323,,,citizen; citizenship,
+f324,,,commute; commuter; commuting,
+f325,,,complex; complexity,
+f326,,,compost; compostable,
+f327,,,concentrate; concentration,
+f328,,,concern; concerned; concerning,
+f329,,,consequence; consequently,
+f330,,,constant; constantly,
+f331,,,continue; continuous; continuously,
+f332,,,contribute; contribution; contributor,
+f333,,,convince; convincing; convinced,
+f334,,,cooperate; cooperation; cooperative,
+f335,,,critic; critical; critically; criticise; criticism,
+f336,,,custom; customary,
+f337,,,determine; determined; determination,
+f338,,,diabetes; diabetic,
+f339,,,diagnose; diagnosis,
+f340,,,able[adjective]; ability; disability; disabled,
+f341,,,discipline; disciplinary,
+f342,,,efficient; efficiency; efficiently; inefficient,
+f343,,,eliminate; elimination,
+f344,,,encourage; encouraging; encouragement,
+f345,,,engage; engagement; disengage,
+f346,,,enrol; enrolment,
+f347,,,entrepreneur; entrepreneurship,
+f348,,,essential; essentially,
+f349,,,examine; examination; examiner,
+f350,,,expand; expansion,
+f351,,,extinct; extinction,
+f352,,,extreme; extremely,
+f353,,,fair[adjective]; fairly; unfair,
+f354,,,finance; financial; financially,
+f355,,,freelance; freelancer,
+f356,,,frustrate; frustrated; frustrating; frustration,
+f357,,,fund; funding; fundraising,
+f358,,,gather; gathering,
+f359,,,generate; generation,
+f360,,,global; globalisation,
+f361,,,hacker; hacking,
+f362,,,herb; herbal,
+f363,,,history[noun]; historic; historical; historian,
+f364,,,homeless; homelessness,
+f365,,,identify; identity; identification,
+f366,,,immediate; immediately,
+f367,,,increase; increasingly,
+f368,,,industry; industrial,
+f369,,,inflation; inflationary,
+f370,,,instant; instantly,
+f371,,,invest; investment; investor,
+f372,,,investigate; investigation,
+f373,,,isolate; isolated; isolation,
+f374,,,justice; injustice,
+f375,,,limit; limited; limitation; unlimited,
+f376,,,logic; logical; logically,
+f377,,,main; mainly,
+f378,,,mature; immature; maturity,
+f379,,,measure; measurement; measurable,
+f380,,,mental; mentally,
+f381,,,minor; minority,
+f382,,,negotiate; negotiation,
+f383,,,obvious; obviously,
+f384,,,occupy; occupation,
+f385,,,official; officially,
+f386,,,operate; operation; operator,
+f387,,,crowd; overcrowded; overcrowding,
+f388,,,parent[noun]; parenting; parental,
+f389,,,participate; participation; participant,
+f390,,,particular; particularly,
+f391,,,patience; patient; impatient,
+f392,,,pedestrian; pedestrianise,
+f393,,,pension; pensioner,
+f394,,,permanent; permanently,
+f395,,,persuade; persuasive,
+f396,,,physics; physicist,
+f397,,,plan[verb]; planning,
+f398,,,poaching; poacher,
+f399,,,practical; practically,
+f400,,,previous; previously,
+f401,,,priority; prior; prioritise,
+f402,,,programme; programming; programmable,
+f403,,,qualify; qualified; qualification; unqualified; overqualified,
+f404,,,rapid; rapidly,
+f405,,,real[adjective]; realistic; unrealistic; reality,
+f406,,,recover; recovery,
+f407,,,recruit; recruitment,
+f408,,,reflect; reflection,
+f409,,,relevant; irrelevant; relevance,
+f410,,,resident; residential; residence,
+f411,,,resign; resignation,
+f412,,,source; resource,
+f413,,,retail; retailer,
+f414,,,reward; rewarding,
+f415,,,scenery; scenic,
+f416,,,scholar; scholarship,
+f417,,,sculpture; sculptor,
+f418,,,season[noun]; seasonal,
+f419,,,separate; separately,
+f420,,,settle; settlement,
+f421,,,severe; severely,
+f422,,,significant; significance; significantly; insignificant,
+f423,,,slight; slightly,
+f424,,,specialist; specialise,
+f425,,,specific; specify; specification,
+f426,,,standard; standardise,
+f427,,,statistic; statistical,
+f428,,,steady; steadily,
+f429,,,strategy; strategic; strategically,
+f430,,,weak[adjective]; weakness; weaken,
+f431,,,suffer; suffering,
+f432,,,summarise; summary,
+f433,,,supply; supplier,
+f434,,,surgery; surgeon,
+f435,,,suspect; suspicious,
+f436,,,sustainable; sustain; sustainability; unsustainable,
+f437,,,tax; taxation,
+f438,,,temporary; temporarily,
+f439,,,theory; theoretical; theorise,
+f440,,,thought[noun]; thoughtful,
+f441,,,threat; threaten,
+f442,,,certain; uncertain; certainly[adverb]; uncertainty,
+f443,,,urgent; urgency,
+f444,,,vaccine; vaccination; vaccinate,
+f445,,,vary; various; variety; variation; variable,
+f446,,,violence; violent; violation,
+f447,,,virtual; virtually,
+f448,,,wide[adjective]; widely; widespread,
+f449,,,worse[adjective]; worsen,
