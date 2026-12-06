@@ -98,6 +98,28 @@ test("họ từ: Stage 3 thêm dạng đúng của từ (trắc nghiệm nếu �
   assert.equal(p.s, 3, "còn thiếu dạng đúng của từ"); p = L.applyAnswer(p, true, T, { it, kind: "form", opts: OPTS }); assert.equal(p.s, 4);
   assert.equal(L.needOf(it, undefined, OPTS), 11, "thêm 2 câu so với từ không có họ");
 });
+test("học cả họ một lượt: cùng band thấp nhất của họ, cùng chủ đề, đứng liền nhau; mỗi từ một mục", () => {
+  const g = L.groupFamilies(fItems.slice());
+  assert.equal(g.length, fItems.length);
+  for (const f of fams) {
+    const its = f.members.filter((m) => m.id).map((m) => F(m.text));
+    if (!its.length) continue;
+    const lo = Math.min(...its.map((x) => L.BANDS.indexOf(x.ownBand)));
+    assert.ok(its.every((x) => x.band === L.BANDS[lo] && x.topic === its[0].topic), f.members[0].text);
+    const at = its.map((x) => g.indexOf(x)).sort((a, b) => a - b);
+    assert.equal(at[at.length - 1] - at[0], at.length - 1, "liền nhau: " + f.members[0].text);
+  }
+  assert.equal(F("unattractive").ownBand, "5.0-6.0"); assert.equal(F("unattractive").band, "4.0-5.0");
+  assert.equal(F("salary").ownBand, undefined, "từ không có họ giữ band");
+  // Mục mới lấy theo chủ đề ra cả họ; giới hạn mỗi ngày tính từng từ, phần còn lại của họ ra đầu tiên hôm sau.
+  const band = g.filter((x) => x.deck === "words" && x.band === "4.0-5.0"), topics = L.buildTopics(band);
+  const t = topics.find((t) => t.ids.some((id) => byIdOf(g)[id].text === "attract"));
+  const first = Math.min(...["attract", "attraction", "attractive", "unattractive"].map((w) => t.ids.indexOf(F(w).id))), fam = t.ids.slice(first, first + 4).map((id) => byIdOf(g)[id].text);
+  assert.deepEqual(fam.sort(), ["attract", "attraction", "attractive", "unattractive"]);
+  const progress = Object.fromEntries(t.ids.slice(0, first + 2).map((id) => [id, { s: 2, p: 0 }]));
+  assert.deepEqual(L.nextNewIds([t], progress, 2), t.ids.slice(first + 2, first + 4), "hai từ còn lại của họ attract");
+});
+const byIdOf = (list) => Object.fromEntries(list.map((x) => [x.id, x]));
 test("từ mới thêm cho họ từ: câu ví dụ chứa đúng từ", () => {
   for (const x of fItems.filter((y) => y.deck === "words" && Number(y.id.slice(1)) > 5177)) assert.ok(L.cloze(x), x.text);
 });

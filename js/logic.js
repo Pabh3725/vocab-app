@@ -52,6 +52,21 @@ export function attachFamilies(items, families) {
   return out;
 }
 
+// Học cả họ một lượt: mọi từ trong họ học ở band thấp nhất của họ, cùng chủ đề và đứng liền nhau
+// (bắt đầu ở chỗ từ đầu tiên của họ trong kho), nên mục mới lấy theo chủ đề sẽ ra cả họ. Mỗi từ vẫn là một mục.
+// Band gốc của từ giữ ở ownBand. Gọi sau attachFamilies.
+export function groupFamilies(items) {
+  const out = [], done = new Set(), byId = new Map(items.map((x) => [x.id, x]));
+  for (const it of items) {
+    if (done.has(it.id)) continue;
+    if (!it.fam) { out.push(it); continue; }
+    const its = it.fam.members.filter((m) => m.id).map((m) => byId.get(m.id));
+    const anchor = its.reduce((a, x) => (BANDS.indexOf(x.band) < BANDS.indexOf(a.band) ? x : a));
+    for (const x of its) { done.add(x.id); out.push(Object.assign(x, { ownBand: x.ownBand || x.band, band: anchor.band, topic: anchor.topic })); }
+  }
+  return out;
+}
+
 // Chủ đề dưới 15 mục gộp vào "mixed"; trên 60 mục tách thành phần 1, 2, 3…
 export function buildTopics(items) {
   const groups = new Map();

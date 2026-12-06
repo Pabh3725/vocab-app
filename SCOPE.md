@@ -31,6 +31,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
   - Từ cơ bản không có trong kho (happy, travel, visit…) vẫn hiện trong họ để tham khảo, không học. Mỗi từ trong kho thuộc tối đa một họ.
   - Đang làm theo band: xong band 4.0–5.0 (267 họ, 565 từ trong kho), thêm 110 từ còn thiếu (`scripts/add-words.py`, IPA để trống).
   - Thẻ giới thiệu và câu trả lời của dạng đúng của từ hiện họ từ: gốc, cách ghép, các từ trong họ, các họ cùng gốc.
+  - **Học cả họ một lượt:** mọi từ trong họ học ở band thấp nhất của họ (unattractive 5.0–6.0 học cùng attract ở 4.0–5.0), cùng chủ đề với từ ở band đó, và được giới thiệu liền nhau. Mỗi từ vẫn là một mục: số từ mới mỗi ngày tính từng từ, họ chưa giới thiệu hết thì hôm sau học tiếp phần còn lại trước. Band gốc của từ giữ trong dữ liệu; Kho từ ghi "cùng họ, gốc band …". Band 4.0–5.0 hiện có 1.156 từ để học (thêm 144 từ cùng họ từ band cao hơn chuyển xuống).
 
 ## Band và chủ đề
 

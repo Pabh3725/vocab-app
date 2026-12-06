@@ -585,7 +585,7 @@ function Words({ cat, progress, chooseLevel, startFree }) {
     : html`<section className="card list">
       ${list.slice(0, limit).map((x) => { const s = stageOf(x.id); return html`<div key=${x.id} className="wrow">
         ${canListen && html`<button className="icon-btn" aria-label=${"Nghe " + x.text} onClick=${() => speak(x.text)}><${Icon} name="speaker" size=${18} /></button>`}
-        <div className="w"><b>${x.text}</b> <span className="ipa small">${x.ipa}</span><p className="small">${x.vi}</p><p className="muted small">${x.en}</p><p className="muted tiny">Band ${bandLabel(x.band)} · ${posLabel(x.pos)}</p></div>
+        <div className="w"><b>${x.text}</b> <span className="ipa small">${x.ipa}</span><p className="small">${x.vi}</p><p className="muted small">${x.en}</p><p className="muted tiny">Band ${bandLabel(x.band)}${x.ownBand && x.ownBand !== x.band ? " (cùng họ, gốc band " + bandLabel(x.ownBand) + ")" : ""} · ${posLabel(x.pos)}</p></div>
         <button className=${"chip lvl " + STAGE_COLORS[s]} aria-label=${"Đổi mức của " + x.text + ", đang là " + STAGE_NAMES[s]} onClick=${() => setEdit(x)}>${STAGE_NAMES[s]}<${Icon} name="chevron" size=${14} /></button>
       </div>`; })}
     </section>`}
@@ -614,7 +614,7 @@ function FamilyList({ fams, band, setBand, limit, setLimit, cat, stageOf, onEdit
         const x = cat.byId[m.id], s = stageOf(x.id);
         return html`<div key=${x.id} className="wrow">
           ${canListen && html`<button className="icon-btn" aria-label=${"Nghe " + x.text} onClick=${() => speak(x.text)}><${Icon} name="speaker" size=${18} /></button>`}
-          <div className="w"><b>${x.text}</b> <span className="muted small">${posLabel(x.pos)}</span><p className="small">${x.vi}</p><p className="muted tiny">Band ${bandLabel(x.band)}</p></div>
+          <div className="w"><b>${x.text}</b> <span className="muted small">${posLabel(x.pos)}</span><p className="small">${x.vi}</p><p className="muted tiny">Band ${bandLabel(x.band)}${x.ownBand && x.ownBand !== x.band ? " (cùng họ, gốc band " + bandLabel(x.ownBand) + ")" : ""}</p></div>
           <button className=${"chip lvl " + STAGE_COLORS[s]} aria-label=${"Đổi mức của " + x.text + ", đang là " + STAGE_NAMES[s]} onClick=${() => onEdit(x)}>${STAGE_NAMES[s]}<${Icon} name="chevron" size=${14} /></button>
         </div>`; })}</div>
     </section>`)}
@@ -1042,7 +1042,8 @@ async function boot() {
   try {
     const [w, p, f] = await Promise.all([get("data/vocab.json"), get("data/phrases.json"), get("data/families.json")]);
     const items = L.normalizeItems(w, p);
-    root.render(html`<${Root} cat=${makeCatalog(items, L.attachFamilies(items, f))} />`);
+    const fams = L.attachFamilies(items, f);
+    root.render(html`<${Root} cat=${makeCatalog(L.groupFamilies(items), fams)} />`);
   } catch (e) {
     console.error(e);
     root.render(html`<div className="loading"><p>Không tải được dữ liệu. Kiểm tra mạng rồi thử lại.</p><br /><button className="btn" onClick=${boot}>Thử lại</button></div>`);
