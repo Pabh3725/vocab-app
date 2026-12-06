@@ -19,7 +19,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 ## Từ vựng
 
-- Tự chọn từ và tự soạn nội dung. Hiện có **4.627 từ** và **1.766 cụm từ** (lọc ngày 26/11/2026 từ 5.246 cụm).
+- Tự chọn từ và tự soạn nội dung. Hiện có **4.664 từ** và **1.766 cụm từ** (lọc ngày 26/11/2026 từ 5.246 cụm).
 - Mỗi từ có: từ, IPA (từ và cụm từ bổ sung sau để trống), từ loại, nghĩa tiếng Việt, 1 câu ví dụ (Anh + Việt), band. Cụm từ thêm câu ví dụ 2 và 3 (Anh + Việt) cho bài điền câu và chọn khung; đang viết theo từng band (xong band 4.0–5.0).
 - Chia theo 7 band, dùng chung cho từ vựng và cụm từ (xếp lại 26/11/2026): 4.0–5.0 / 5.0–6.0 / 6.0–6.5 / 6.5–7.0 / 7.0–7.5 / 7.5–8.0 / 8.0+.
   - Tiêu chí: 4.0–5.0 đời thường (A2–B1); 5.0–6.0 chủ đề IELTS phổ biến (B1–B2); 6.0–6.5 trừu tượng thông dụng (B2); 6.5–7.0 học thuật, nối ý trang trọng (B2–C1); 7.0–7.5 học thuật ít gặp (C1); 7.5–8.0 tần suất thấp, nhiều sắc thái (C1–C2); 8.0+ hiếm, chuyên sâu (C2).
@@ -29,9 +29,9 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 - **Họ từ** (`data/families.*`, sửa bằng `scripts/add-families.py`), lớp phủ lên từ vựng: tiến độ vẫn tính theo từng từ.
   - Hai tầng: **gốc** Latin / Hy Lạp có nghĩa (tract = kéo) gom các **họ** (attract → attraction, attractive, unattractive; distract → distraction, distracted). Họ không có gốc đáng học thì chỉ là họ từ (care → careful, careless).
   - Từ cơ bản không có trong kho (happy, travel, visit…) vẫn hiện trong họ để tham khảo, không học. Mỗi từ trong kho thuộc tối đa một họ.
-  - Đang làm theo band: xong band 4.0–5.0 và 5.0–6.0 (449 họ, 1.014 từ trong kho), thêm 177 từ còn thiếu (`scripts/add-words.py`, IPA để trống).
+  - Đang làm theo band: xong band 4.0–5.0, 5.0–6.0 và 6.0–6.5 (621 họ, 1.440 từ trong kho), thêm 214 từ còn thiếu (`scripts/add-words.py`, IPA để trống).
   - Thẻ giới thiệu và câu trả lời của dạng đúng của từ hiện họ từ: gốc, cách ghép, các từ trong họ, các họ cùng gốc.
-  - **Học cả họ một lượt:** mọi từ trong họ học ở band thấp nhất của họ (unattractive 5.0–6.0 học cùng attract ở 4.0–5.0), cùng chủ đề với từ ở band đó, và được giới thiệu liền nhau. Mỗi từ vẫn là một mục: số từ mới mỗi ngày tính từng từ, họ chưa giới thiệu hết thì hôm sau học tiếp phần còn lại trước. Band gốc của từ giữ trong dữ liệu; Kho từ ghi "cùng họ, gốc band …". Band 4.0–5.0 hiện có 1.240 từ để học, 5.0–6.0 có 754 từ.
+  - **Học cả họ một lượt:** mọi từ trong họ học ở band thấp nhất của họ (unattractive 5.0–6.0 học cùng attract ở 4.0–5.0), cùng chủ đề với từ ở band đó, và được giới thiệu liền nhau. Mỗi từ vẫn là một mục: số từ mới mỗi ngày tính từng từ, họ chưa giới thiệu hết thì hôm sau học tiếp phần còn lại trước. Band gốc của từ giữ trong dữ liệu; Kho từ ghi "cùng họ, gốc band …". Band 4.0–5.0 hiện có 1.303 từ để học, 5.0–6.0 có 783 từ, 6.0–6.5 có 899 từ.
 
 ## Band và chủ đề
 

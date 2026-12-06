@@ -4626,3 +4626,40 @@ w5351,suspicious,,adjective,đáng ngờ; nghi ngờ,Do not open emails from sus
 w5352,unsustainable,,adjective,không bền vững,The current level of fishing is unsustainable.,Mức đánh bắt cá hiện nay là không bền vững.,6.0-6.5,6.0,6.5,environment,true
 w5353,urgency,,noun,sự cấp bách,Governments must act on climate change with more urgency.,Các chính phủ phải hành động gấp rút hơn về biến đổi khí hậu.,6.0-6.5,6.0,6.5,environment,true
 w5354,variety,,noun,sự đa dạng; nhiều loại,The market sells a wide variety of tropical fruit.,Chợ bán rất nhiều loại trái cây nhiệt đới.,4.0-5.0,4.0,5.0,food,true
+w5355,inaccurate,,adjective,không chính xác,The weather forecast was completely inaccurate.,Dự báo thời tiết hoàn toàn không chính xác.,6.0-6.5,6.0,6.5,environment,true
+w5356,inappropriate,,adjective,"không phù hợp, không đúng mực",It is inappropriate to use your phone during a funeral.,Dùng điện thoại trong đám tang là không đúng mực.,6.0-6.5,6.0,6.5,culture,true
+w5357,unbiased,,adjective,"khách quan, không thiên vị",A good news report should be unbiased.,Một bản tin tốt cần khách quan.,6.0-6.5,6.0,6.5,media,true
+w5358,collaboration,,noun,sự hợp tác,The bridge was built in collaboration with a Japanese company.,Cây cầu được xây nhờ hợp tác với một công ty Nhật Bản.,6.0-6.5,6.0,6.5,work,true
+w5359,incompetent,,adjective,"kém năng lực, bất tài",The company lost money because of an incompetent manager.,Công ty thua lỗ vì một quản lý kém năng lực.,6.0-6.5,6.0,6.5,work,true
+w5360,unconscious,,adjective,bất tỉnh; vô thức,The driver was unconscious when the ambulance arrived.,Tài xế bất tỉnh khi xe cấp cứu đến.,6.0-6.5,6.0,6.5,health,true
+w5361,consciousness,,noun,ý thức; sự tỉnh táo,Public consciousness of plastic waste has grown.,Ý thức của người dân về rác thải nhựa đã tăng lên.,6.5-7.0,6.5,7.0,environment,true
+w5362,consultant,,noun,chuyên viên tư vấn,The company hired a consultant to cut costs.,Công ty thuê một chuyên viên tư vấn để cắt giảm chi phí.,6.0-6.5,6.0,6.5,work,true
+w5363,unconventional,,adjective,"khác thường, không theo lối mòn",She has an unconventional way of teaching grammar.,Cô ấy có cách dạy ngữ pháp khác thường.,6.5-7.0,6.5,7.0,education,true
+w5364,definition,,noun,định nghĩa,Look up the definition of the word in a dictionary.,Hãy tra định nghĩa của từ trong từ điển.,5.0-6.0,5.0,6.0,academic,true
+w5365,detection,,noun,sự phát hiện,Early detection of cancer saves many lives.,Phát hiện sớm ung thư cứu được nhiều mạng sống.,6.0-6.5,6.0,6.5,health,true
+w5366,devoted,,adjective,"tận tụy, hết lòng",She is a devoted mother of three children.,Cô ấy là một người mẹ tận tụy của ba đứa con.,6.0-6.5,6.0,6.5,family,true
+w5367,durability,,noun,độ bền,Customers care about the durability of the product.,Khách hàng quan tâm đến độ bền của sản phẩm.,6.5-7.0,6.5,7.0,shopping,true
+w5368,unethical,,adjective,trái đạo đức,Testing cosmetics on animals is unethical.,Thử mỹ phẩm trên động vật là trái đạo đức.,6.0-6.5,6.0,6.5,science,true
+w5369,evolution,,noun,"sự tiến hoá, phát triển dần",The museum explains the evolution of human beings.,Bảo tàng giải thích quá trình tiến hoá của loài người.,6.0-6.5,6.0,6.5,science,true
+w5370,exaggeration,,noun,sự phóng đại,It is no exaggeration to say that the phone changed our lives.,Nói điện thoại đã thay đổi cuộc sống chúng ta không hề phóng đại.,6.5-7.0,6.5,7.0,opinion,true
+w5371,infinite,,adjective,vô hạn,The earth does not have infinite resources.,Trái đất không có tài nguyên vô hạn.,6.5-7.0,6.5,7.0,environment,true
+w5372,genuinely,,adverb,"thật lòng, thực sự",He seemed genuinely happy to see us.,Anh ấy có vẻ thật lòng vui khi gặp chúng tôi.,6.0-6.5,6.0,6.5,emotion,true
+w5373,hesitation,,noun,sự do dự,She accepted the job offer without hesitation.,Cô ấy nhận lời mời làm việc mà không chút do dự.,6.0-6.5,6.0,6.5,work,true
+w5374,hostility,,noun,sự thù địch,There is growing hostility towards tourists in some cities.,"Ở một số thành phố, thái độ thù ghét du khách ngày càng tăng.",6.5-7.0,6.5,7.0,society,true
+w5375,innocence,,noun,sự vô tội; sự ngây thơ,The lawyer worked hard to prove his innocence.,Luật sư nỗ lực chứng minh sự vô tội của anh ấy.,6.0-6.5,6.0,6.5,society,true
+w5376,institute,,noun,"viện, học viện",She works at a research institute in Hanoi.,Cô ấy làm việc ở một viện nghiên cứu tại Hà Nội.,6.0-6.5,6.0,6.5,science,true
+w5377,interpreter,,noun,phiên dịch viên,The president spoke through an interpreter.,Tổng thống phát biểu qua phiên dịch viên.,6.0-6.5,6.0,6.5,work,true
+w5378,modification,,noun,"sự sửa đổi, điều chỉnh",The plan needs some modification before we start.,Kế hoạch cần điều chỉnh một chút trước khi bắt đầu.,6.5-7.0,6.5,7.0,general,true
+w5379,offensive,,adjective,"xúc phạm, gây khó chịu",Some of his jokes were offensive to women.,Một số câu đùa của anh ta xúc phạm phụ nữ.,6.0-6.5,6.0,6.5,society,true
+w5380,optimism,,noun,sự lạc quan,There is optimism that the economy will grow next year.,Người ta lạc quan rằng kinh tế sẽ tăng trưởng vào năm sau.,6.0-6.5,6.0,6.5,economy,true
+w5381,pessimism,,noun,sự bi quan,His pessimism made the whole team feel worse.,Sự bi quan của anh ấy khiến cả đội nản hơn.,6.5-7.0,6.5,7.0,emotion,true
+w5382,proposal,,noun,đề xuất; lời cầu hôn,The council rejected the proposal to build a new mall.,Hội đồng bác bỏ đề xuất xây trung tâm thương mại mới.,6.0-6.5,6.0,6.5,government,true
+w5383,irrational,,adjective,"phi lý, vô lý",Her fear of flying is irrational.,Nỗi sợ đi máy bay của cô ấy là vô lý.,6.5-7.0,6.5,7.0,emotion,true
+w5384,represent,,verb,đại diện; tượng trưng,She will represent our school in the national competition.,Cô ấy sẽ đại diện trường ta trong cuộc thi toàn quốc.,5.0-6.0,5.0,6.0,education,true
+w5385,sensation,,noun,cảm giác; sự gây chấn động,I had a strange sensation that someone was watching me.,Tôi có cảm giác lạ rằng ai đó đang nhìn mình.,6.0-6.5,6.0,6.5,emotion,true
+w5386,sincerely,,adverb,chân thành,I sincerely hope you get the job.,Tôi chân thành mong bạn được nhận việc.,6.0-6.5,6.0,6.5,emotion,true
+w5387,unstable,,adjective,không ổn định,The internet connection in the village is unstable.,Kết nối mạng ở làng không ổn định.,6.0-6.5,6.0,6.5,technology,true
+w5388,sympathy,,noun,sự cảm thông,We have great sympathy for the families of the victims.,Chúng tôi vô cùng cảm thông với gia đình các nạn nhân.,6.0-6.5,6.0,6.5,emotion,true
+w5389,intolerant,,adjective,không khoan dung; không dung nạp được (thức ăn),Many adults are intolerant of milk.,Nhiều người lớn không dung nạp được sữa.,6.5-7.0,6.5,7.0,health,true
+w5390,thoroughly,,adverb,"kỹ lưỡng, hoàn toàn",Wash the vegetables thoroughly before cooking.,Rửa rau thật kỹ trước khi nấu.,6.0-6.5,6.0,6.5,food,true
+w5391,invalid,,adjective,không hợp lệ,Your ticket is invalid after midnight.,Vé của bạn không còn hợp lệ sau nửa đêm.,6.0-6.5,6.0,6.5,travel,true
