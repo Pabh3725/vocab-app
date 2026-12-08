@@ -84,6 +84,10 @@ test("họ từ: dạng đúng của từ che từ trong câu ví dụ, gợi ý
   assert.equal(L.formCloze(F("salary")), null, "từ không có họ");
   assert.ok(L.formOptions(F("unexpected")).some((m) => m.text === "expect"), "đáp án sai có cả từ đầu họ");
   assert.equal(L.formCloze(F("developed")).hint, "develop");
+  const th = F("threaten"), tz = L.formCloze(th);
+  assert.equal(tz.answer, "threatens"); assert.ok(!L.isCorrectForm("threaten", tz) && L.isCorrectForm("threatens", tz));
+  assert.ok(L.isBareForm(th, "Threaten", tz), "gõ từ chưa chia: cho gõ lại"); assert.ok(!L.isBareForm(th, "threat", tz));
+  assert.ok(!L.isBareForm(F("attractive"), "attractive", L.formCloze(F("attractive"))), "câu dùng đúng dạng gốc thì không cần báo");
 });
 test("họ từ: Stage 3 thêm dạng đúng của từ (trắc nghiệm nếu đủ đáp án), Stage 4 tự gõ", () => {
   assert.deepEqual(L.stageKinds(F("attractive"), 3, OPTS), ["typeMeaning", "form"]);

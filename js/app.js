@@ -796,7 +796,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
       <h3><span className="pop"><${Icon} name=${feedback.ok ? "check" : "x"} size=${26} /></span>${feedback.ok ? "Chính xác!" : "Chưa đúng"}</h3>
       <p><b>${q.it.text}</b> <span className="ipa">${q.it.ipa}</span> — ${q.it.vi}</p>
       <p className="small">${L.exampleAt(q.it, q.ex).en}<br /><span className="muted">${L.exampleAt(q.it, q.ex).vi}</span></p>
-      ${(q.kind === "form" || q.kind === "typeForm") && html`<${Family} it=${q.it} cat=${cat} compact=${true} />`}
+      ${(q.kind === "form" || q.kind === "typeForm") && html`<p className="small">Đáp án trong câu: <b>${L.formCloze(q.it).answer}</b></p><${Family} it=${q.it} cat=${cat} compact=${true} />`}
       <p className="small" style=${{ fontWeight: 600 }}>${feedback.note}</p>
       <button className="btn" data-next="1" onClick=${() => go(cur.list)} ref=${(el) => el && el.focus()}>Tiếp tục</button>
     </div>`}
@@ -936,6 +936,7 @@ function TypeQ({ q, it, cat, locked, onKnow, onAnswer }) {
   const [val, setVal] = useState("");
   const [other, setOther] = useState("");
   const [typo, setTypo] = useState(0); // 1: đang báo gần đúng; 2: đã cho gõ lại một lần
+  const [bare, setBare] = useState(0); // dạng đúng của từ, gõ từ chưa chia: 1 đang báo; 2 đã cho gõ lại một lần
   const [cls, setCls] = useState("");
   const gap = useMemo(() => (q.kind === "typeGap" ? L.pickGap(it, Math.random) : null), []);
   const cz = q.kind === "typeBlank" ? L.cloze(it, (q.ex || EX0).i) : null, fz = q.kind === "typeForm" ? L.formCloze(it) : null;
@@ -948,14 +949,16 @@ function TypeQ({ q, it, cat, locked, onKnow, onAnswer }) {
     const same = !ok && !fz && L.sameMeaning(it, full, cat.items);
     if (same) { setOther(same.text); setVal(""); return; }
     // Sai một chữ: cho gõ lại một lần, không trừ điểm.
+    if (!ok && fz && !bare && L.isBareForm(it, val, fz)) { setBare(1); return; }
     if (!ok && !typo && L.nearMiss(val, gap ? [gap.answer] : cz ? [L.blankAnswer(cz), it.text] : fz ? [fz.answer] : [it.text], cat.items)) { setTypo(1); return; }
     setCls(ok ? "ok" : "bad"); onAnswer(ok);
   };
   return html`<form className="stack" style=${{ gap: 18 }} onSubmit=${check}>
     <${Ask} q=${q} onKnow=${onKnow} label=${gap ? "Gõ từ còn thiếu" : cz ? "Gõ cụm vào chỗ trống" : fz ? "Gõ dạng đúng của từ trong ngoặc" : it.deck === "words" ? "Gõ tiếng Anh" : L.isFrame(it) ? "Gõ cả khung, bỏ qua chỗ …" : "Gõ cả cụm"}>${gap ? html`<${Meaning} it=${it} /><p className="sentence gapline">${gap.before}<span className="blank"> </span>${gap.after}</p>` : cz ? html`<${Blank} it=${it} ex=${q.ex || EX0} />` : fz ? html`<${FormBlank} it=${it} />` : html`<${Meaning} it=${it} />`}</${Ask}>
-    <input className=${"field answer " + cls} value=${val} onInput=${(e) => { setVal(e.target.value); if (typo === 1) setTypo(2); }} readOnly=${locked} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck="false" aria-label="Câu trả lời" placeholder="Gõ ở đây…" autoFocus />
+    <input className=${"field answer " + cls} value=${val} onInput=${(e) => { setVal(e.target.value); if (typo === 1) setTypo(2); if (bare === 1) setBare(2); }} readOnly=${locked} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck="false" aria-label="Câu trả lời" placeholder="Gõ ở đây…" autoFocus />
     <p className="hint">${(gap && gap.particle) || fz ? "" : "Bắt đầu bằng \"" + target[0] + "\" · "}${words > 1 ? words + " từ" : L.normalizeAnswer(target).length + " chữ cái"}</p>
     ${typo === 1 && !locked && html`<p className="notice info" role="status">Gần đúng rồi, có vẻ sai một chữ. Kiểm tra chính tả rồi gõ lại nhé, không bị trừ điểm.</p>`}
+    ${bare === 1 && !locked && html`<p className="notice info" role="status">Đúng từ rồi, nhưng chưa chia cho hợp với câu (số nhiều, ngôi, thì…). Sửa lại nhé, không bị trừ điểm.</p>`}
     ${other && !locked && html`<p className="notice info" role="status">"${other}" đúng nghĩa, nhưng đang hỏi ${it.deck === "words" ? "từ" : "cụm"} khác. Gõ lại nhé, không bị trừ điểm.</p>`}
     <button className="btn" type="submit" disabled=${!val.trim() || locked}>Kiểm tra</button>
   </form>`;

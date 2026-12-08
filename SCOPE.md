@@ -49,7 +49,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 - Stage 2 và 3: **mỗi dạng câu đủ 2 điểm** (đúng +1, sai không trừ điểm và được hỏi lại sau vài câu) thì qua Stage. Mục hay máy không hỏi được dạng nào thì bỏ dạng đó. Gõ đúng từ / cụm khác cùng nghĩa thì cho gõ lại, không trừ điểm.
 - **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ; từ vựng thêm nghe → chọn từ; cụm từ không có câu nghe. Câu đầu tiên sau thẻ giới thiệu luôn hỏi nghĩa.
 - **Stage 3 — Viết lại:**
-  - Từ vựng: nghĩa → gõ từ. Từ có họ (trừ từ đầu họ) thêm **dạng đúng của từ**: câu ví dụ có chỗ trống, gợi ý bằng từ đầu họ viết hoa ("The city is ___ to young people… (ATTRACT)"). Trắc nghiệm với các từ khác trong họ nếu có ít nhất 2 đáp án sai và câu dùng đúng dạng gốc của từ; không thì tự gõ đúng dạng trong câu (supporters).
+  - Từ vựng: nghĩa → gõ từ. Từ có họ (trừ từ đầu họ) thêm **dạng đúng của từ**: câu ví dụ có chỗ trống, gợi ý bằng từ đầu họ viết hoa ("The city is ___ to young people… (ATTRACT)"). Trắc nghiệm với các từ khác trong họ nếu có ít nhất 2 đáp án sai và câu dùng đúng dạng gốc của từ; không thì tự gõ đúng dạng trong câu (supporters). Gõ từ chưa chia (supporter, threaten thay cho threatens) thì báo và cho gõ lại một lần, không trừ điểm; câu trả lời hiện "Đáp án trong câu".
   - Điền câu và chọn khung dùng câu ví dụ 2, 3 (khác câu ở thẻ giới thiệu, tránh câu vừa hỏi); cụm chưa có câu 2, 3 thì dùng câu 1 và giấu bản dịch.
   - Cụm có câu ví dụ: **điền cụm vào câu ví dụ** (chọn 1 trong 4), thêm một dạng viết: cụm ngắn (đến 4 từ) gõ từ còn thiếu, cụm dài (từ 5 từ) xếp từ thành cụm. Cụm ngắn không che được từ nào thì nghĩa → gõ cả cụm.
   - Cụm không có câu ví dụ: gõ từ còn thiếu, và nghĩa → gõ cả cụm (cụm ngắn) hoặc xếp từ thành cụm (cụm dài).
