@@ -27,7 +27,7 @@ for name in sys.argv[1:]:
         n += 1
         have.add(word.lower())
         added.append({"id": "w" + str(n), "word": word, "ipa": "", "part_of_speech": pos, "meaning_vi": vi,
-                      "example_en": en, "example_vi": ex_vi, "band": band, "band_min": float(lo), "band_max": float(hi),
+                      "example_en": en, "example_vi": ex_vi, "explain_vi": "", "usage": "", "band": band, "band_min": float(lo), "band_max": float(hi),
                       "topic": topic, "approved": True})
 
 out = vocab + added

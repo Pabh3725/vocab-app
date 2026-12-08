@@ -102,7 +102,9 @@ test("họ từ: Stage 3 thêm dạng đúng của từ (trắc nghiệm nếu �
   let p = { s: 3, p: 0 }; const it = F("attractive");
   for (const kind of ["typeMeaning", "typeMeaning", "form"]) p = L.applyAnswer(p, true, T, { it, kind, opts: OPTS });
   assert.equal(p.s, 3, "còn thiếu dạng đúng của từ"); p = L.applyAnswer(p, true, T, { it, kind: "form", opts: OPTS }); assert.equal(p.s, 4);
-  assert.equal(L.needOf(it, undefined, OPTS), 11, "thêm 2 câu so với từ không có họ");
+  assert.equal(L.needOf(it, undefined, OPTS), 9, "thêm 2 câu dạng đúng của từ, bớt 2 câu nghe so với từ không có họ");
+  assert.deepEqual(L.stageKinds(it, 2, OPTS), ["w2m", "m2w"], "từ thuộc một họ bỏ câu nghe ở Stage 2");
+  assert.deepEqual(L.stageKinds(F("salary"), 2, OPTS), ["w2m", "m2w", "listen"], "từ không có họ vẫn có câu nghe");
 });
 test("học cả họ một lượt: cùng band thấp nhất của họ, cùng chủ đề, đứng liền nhau; mỗi từ một mục", () => {
   const g = L.groupFamilies(fItems.slice());
@@ -126,6 +128,14 @@ test("học cả họ một lượt: cùng band thấp nhất của họ, cùng 
   assert.deepEqual(L.nextNewIds([t], progress, 2), t.ids.slice(first + 2, first + 4), "hai từ còn lại của họ attract");
 });
 const byIdOf = (list) => Object.fromEntries(list.map((x) => [x.id, x]));
+test("giải thích nghĩa không lộ từ đang học hay từ cùng họ (hiện ở câu nghĩa → từ)", () => {
+  const esc = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const has = (text, w) => new RegExp("(?<![\\p{L}])" + esc(w) + "(?![\\p{L}])", "iu").test(text);
+  for (const x of fItems.filter((y) => y.explain)) {
+    for (const w of [x.text, ...(x.fam ? x.fam.members.map((m) => m.text) : [])]) assert.ok(!has(x.explain, w), x.text + ": giải thích chứa " + w);
+    assert.ok(x.usage, x.text + ": có giải thích thì có cả cách dùng");
+  }
+});
 test("từ mới thêm cho họ từ: câu ví dụ chứa đúng từ", () => {
   for (const x of fItems.filter((y) => y.deck === "words" && Number(y.id.slice(1)) > 5177)) assert.ok(L.cloze(x), x.text);
 });

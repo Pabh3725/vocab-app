@@ -26,6 +26,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
   - Từ vựng: 4.450 từ, band 3.0–3.5 cũ đã xoá. Cụm từ: 1.766 cụm, chỉ giữ cụm hay gặp và cần cho IELTS; bỏ câu khung dài, cụm quá dài, biến thể lặp của cùng một động từ (giữ 1–2 cụm tiêu biểu), cụm quá hiển nhiên và cụm học thuật hiếm. Cụm bị loại để `approved = false` (vẫn còn trong file, mở lại được). Band 3.0–3.5 cũ lọc chung rồi dồn vào 4.0–5.0.
   - Cài đặt cũ tự chuyển tên band: 4.0–4.5 → 4.0–5.0, 5.0 → 5.0–6.0, 7.0+ → 6.5–7.0, 7.5 → 7.0–7.5; 3.0–3.5 bỏ khỏi "đã học" (band đang học về 4.0–5.0). Tiến độ của từ đã xoá bỏ qua.
 - Nghĩa và câu ví dụ tự viết, không chép nguyên văn từ điển hay sách IELTS.
+- **Giải thích nghĩa và cách dùng** cho từ vựng (cột `explain_vi`, `usage`; thêm bằng `scripts/add-notes.py`): giải thích là 1 câu tiếng Việt, không chứa chính từ đó hay từ cùng họ; cách dùng là mẫu câu, từ hay đi kèm, lưu ý. Đang viết theo thứ tự học (xong 2 chủ đề đầu của band 4.0–5.0: 118 từ); từ chưa có thì không hiện.
 - **Họ từ** (`data/families.*`, sửa bằng `scripts/add-families.py`), lớp phủ lên từ vựng: tiến độ vẫn tính theo từng từ.
   - Hai tầng: **gốc** Latin / Hy Lạp có nghĩa (tract = kéo) gom các **họ** (attract → attraction, attractive, unattractive; distract → distraction, distracted). Họ không có gốc đáng học thì chỉ là họ từ (care → careful, careless).
   - Từ cơ bản không có trong kho (happy, travel, visit…) vẫn hiện trong họ để tham khảo, không học. Mỗi từ trong kho thuộc tối đa một họ.
@@ -44,10 +45,10 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 ## Các Stage
 
-- **Stage 1 — Giới thiệu:** chỉ xem thẻ (nghĩa, ví dụ, nút nghe), không có câu hỏi; xem xong vào Stage 2.
+- **Stage 1 — Giới thiệu:** chỉ xem thẻ (nghĩa, giải thích nghĩa, cách dùng, ví dụ, họ từ, nút nghe), không có câu hỏi; xem xong vào Stage 2.
 - Nút **"Tôi đã biết từ này"** ở góc trên bên phải mọi thẻ (Stage 1 đến 4, trước và sau khi trả lời), hỏi có ôn tiếp ở Stage 4 không: có (vào Stage 4 và ôn ngay trong ngày, hỏi lại trong chính set đó; từ đang ôn thì tính là đúng hoặc giữ lịch vừa hẹn) hoặc không (học xong). Cả hai đều bỏ từ khỏi các set đang học. Mức Biết sơ, Biết nghĩa chọn trong Kho từ.
 - Stage 2 và 3: **mỗi dạng câu đủ 2 điểm** (đúng +1, sai không trừ điểm và được hỏi lại sau vài câu) thì qua Stage. Mục hay máy không hỏi được dạng nào thì bỏ dạng đó. Gõ đúng từ / cụm khác cùng nghĩa thì cho gõ lại, không trừ điểm.
-- **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ; từ vựng thêm nghe → chọn từ; cụm từ không có câu nghe. Câu đầu tiên sau thẻ giới thiệu luôn hỏi nghĩa.
+- **Stage 2 — Trắc nghiệm nghĩa:** từ → nghĩa, nghĩa → từ; từ vựng thêm nghe → chọn từ (trừ từ thuộc một họ, vì đã có thêm câu dạng đúng của từ); cụm từ không có câu nghe. Câu đầu tiên sau thẻ giới thiệu luôn hỏi nghĩa. Từ vựng: câu từ → nghĩa hiện thêm câu ví dụ tiếng Anh (không bản dịch); câu nghĩa → từ (cả nghĩa → gõ từ) hiện thêm giải thích nghĩa.
 - **Stage 3 — Viết lại:**
   - Từ vựng: nghĩa → gõ từ. Từ có họ (trừ từ đầu họ) thêm **dạng đúng của từ**: câu ví dụ có chỗ trống, gợi ý bằng từ đầu họ viết hoa ("The city is ___ to young people… (ATTRACT)"). Trắc nghiệm với các từ khác trong họ nếu có ít nhất 2 đáp án sai và câu dùng đúng dạng gốc của từ; không thì tự gõ đúng dạng trong câu (supporters). Gõ từ chưa chia (supporter, threaten thay cho threatens) thì báo và cho gõ lại một lần, không trừ điểm; câu trả lời hiện "Đáp án trong câu".
   - Điền câu và chọn khung dùng câu ví dụ 2, 3 (khác câu ở thẻ giới thiệu, tránh câu vừa hỏi); cụm chưa có câu 2, 3 thì dùng câu 1 và giấu bản dịch.
