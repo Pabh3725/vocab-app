@@ -468,8 +468,8 @@ function Learn(p) {
     <details className="card"><summary><h2>Các Stage hoạt động thế nào?</h2></summary>
       <div className="stack" style=${{ marginTop: 14 }}>
       ${[
-        ["Stage 1", "Giới thiệu", "Xem thẻ: nghĩa, ví dụ, phát âm. Ngày đầu học Stage 1 và 2."],
-        ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ. Từ vựng thêm nghe. Mỗi dạng đủ 2 điểm."],
+        ["Stage 1", "Giới thiệu", "Xem thẻ: nghĩa, giải thích, cách dùng, ví dụ, họ từ, phát âm. Ngày đầu học Stage 1 và 2."],
+        ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ. Từ vựng thêm nghe (trừ từ thuộc một họ). Mỗi dạng đủ 2 điểm."],
         ["Stage 3", "Viết lại", "Từ hôm sau ngày gặp lần đầu. Từ vựng: nghĩa → gõ từ, từ có họ thêm chọn dạng đúng của từ. Cụm từ: điền câu, cùng gõ từ còn thiếu (cụm ngắn) hoặc xếp từ (cụm dài); khung thì gõ từ còn thiếu và chọn khung cho câu. Mỗi dạng đủ 2 điểm."],
         ["Stage 4", "Ôn dài hạn (FSRS 90%)", "Hẹn ôn khi bạn còn nhớ khoảng 90%, cách tối đa 180 ngày. Mỗi lần ôn 1 câu, không trắc nghiệm. Từ có họ thêm gõ dạng đúng của từ. Cụm từ: gõ cả cụm (cụm dài thì xếp từ), và gõ cụm vào câu. Sai thì ôn lại sớm hơn. Đúng ở lần ôn 180 ngày là đã xong. Mỗi ngày ôn tối đa theo Cài đặt (tự động 10 lần số mục mới), còn lại để hôm sau."],
       ].map(([s, t, d]) => html`<div key=${s} className="row" style=${{ alignItems: "flex-start" }}>
@@ -838,7 +838,8 @@ function Intro({ it, cat, shown, onShow, onNext, onKnow }) {
       <div className="panels">
       <button className=${"reveal" + (shown ? "" : " hidden")} data-next="1" onClick=${onShow} aria-expanded=${shown}>
         <div className="content stack" aria-hidden=${!shown}>
-          <div><p className="eyebrow">Nghĩa</p><p style=${{ fontSize: 24, fontWeight: 600 }}>${it.vi}</p></div>
+          <div><p className="eyebrow">Nghĩa</p><p style=${{ fontSize: 24, fontWeight: 600 }}>${it.vi}</p>${it.explain && html`<p className="small" style=${{ marginTop: 4 }}>${it.explain}</p>`}</div>
+          ${it.usage && html`<div><p className="eyebrow">Cách dùng</p><p className="small">${it.usage}</p></div>`}
           <div><p className="eyebrow">Ví dụ</p><p style=${{ fontSize: 17, fontWeight: 500 }}>${it.en}</p><p className="muted small">${it.exVi}</p></div>
           <${Family} it=${it} cat=${cat} />
         </div>
@@ -867,8 +868,9 @@ function FormBlank({ it }) {
   const cz = L.formCloze(it);
   return html`<div><p className="sentence">${cz.before}<span className="blank"> </span>${cz.after} <b className="formhint">(${cz.hint.toUpperCase()})</b></p><p className="muted small" style=${{ marginTop: 6 }}>${it.exVi}</p></div>`;
 }
+// Câu cho nghĩa: nghĩa, giải thích nghĩa (nếu có) và từ loại.
 function Meaning({ it }) {
-  return html`<div><p className="prompt-vi">${it.vi}</p><span className="tag" style=${{ marginTop: 10 }}>${posLabel(it.pos)}</span></div>`;
+  return html`<div><p className="prompt-vi">${it.vi}</p>${it.explain && html`<p className="small" style=${{ marginTop: 6 }}>${it.explain}</p>`}<span className="tag" style=${{ marginTop: 10 }}>${posLabel(it.pos)}</span></div>`;
 }
 const EX0 = { i: 0 }; // phòng câu hỏi thiếu câu ví dụ đã chọn
 // ex: câu ví dụ đã chọn cho câu hỏi; hideVi: không hiện bản dịch (khung, hoặc chỉ còn câu ở thẻ giới thiệu).
@@ -894,7 +896,8 @@ function MCQ({ q, it, cat, locked, answered, onKnow, onAnswer, onNoListen }) {
     return () => window.removeEventListener("keydown", key);
   });
   let prompt;
-  if (q.kind === "w2m") prompt = html`<${WordHead} it=${it} />`;
+  // Câu cho từ: thêm câu ví dụ tiếng Anh (không bản dịch, để không lộ nghĩa).
+  if (q.kind === "w2m") prompt = html`<div className="stack" style=${{ gap: 12 }}><${WordHead} it=${it} />${it.deck === "words" && it.en && html`<p className="small">${it.en}</p>`}</div>`;
   else if (q.kind === "m2w") prompt = html`<${Meaning} it=${it} />`;
   else if (q.kind === "listen") prompt = html`<button className="speak big" aria-label="Nghe lại" onClick=${() => speak(it.text)}><${Icon} name="speaker" size=${40} /></button>`;
   else if (q.kind === "frame") prompt = html`<${FrameBlank} it=${it} ex=${q.ex || EX0} />`;

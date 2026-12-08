@@ -29,6 +29,8 @@ export function normalizeItems(words, phrases) {
     id: x.id, deck, text: deck === "words" ? x.word : x.phrase, ipa: x.ipa || "",
     pos: deck === "words" ? x.part_of_speech : x.kind,
     vi: x.meaning_vi, en: x.example_en, exVi: x.example_vi, note: x.note || "",
+    // Từ vựng: giải thích nghĩa (tiếng Việt, không chứa từ đang học) và cách dùng (mẫu câu, từ hay đi kèm).
+    explain: x.explain_vi || "", usage: x.usage || "",
     // Câu ví dụ: câu 1 ở thẻ giới thiệu; câu 2, 3 (nếu có) dùng cho bài điền câu / chọn khung.
     exs: [[x.example_en, x.example_vi], [x.example2_en, x.example2_vi], [x.example3_en, x.example3_vi]].filter(([en]) => en).map(([en, vi]) => ({ en, vi: vi || "" })),
     band: x.band, topic: x.topic,
@@ -492,7 +494,8 @@ export const exampleAt = (it, ex) => exampleOf(it, ex ? ex.i : 0);
 
 // ---------- Dạng câu hỏi ----------
 export function stageKinds(it, stage, { canListen }) {
-  if (stage === 2) return ["w2m", "m2w", ...(isWord(it) && canListen ? ["listen"] : [])];
+  // Từ thuộc một họ bỏ câu nghe ở Stage 2: đã có thêm câu dạng đúng của từ, học cả họ một lượt đỡ nặng.
+  if (stage === 2) return ["w2m", "m2w", ...(isWord(it) && !it.fam && canListen ? ["listen"] : [])];
   // Từ có họ: thêm dạng đúng của từ, trắc nghiệm ở Stage 3 (nếu đủ đáp án), tự gõ ở Stage 4.
   if (isWord(it)) return formCloze(it) ? ["typeMeaning", stage === 3 && formOptions(it) ? "form" : "typeForm"] : ["typeMeaning"];
   const gap = gapSpots(it).length ? "typeGap" : null, whole = phraseGroup(it) !== "A" && arrangeUnits(it) ? "arrange" : "typeMeaning";
