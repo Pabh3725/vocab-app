@@ -12,9 +12,9 @@ w040,career,/kəˈrɪə(r)/,noun,sự nghiệp,He wants a career in medicine.,An
 w041,colleague,/ˈkɒliːɡ/,noun,đồng nghiệp,My colleagues and I have lunch together.,Tôi và các đồng nghiệp ăn trưa cùng nhau.,Người làm cùng cơ quan hoặc cùng nghề với mình.,a colleague of mine; my colleagues at work,4.0-5.0,4.0,5.0,work,true
 w042,earn,/ɜːn/,verb,kiếm (tiền),Many students earn money by teaching online.,Nhiều sinh viên kiếm tiền bằng cách dạy trực tuyến.,Nhận được tiền nhờ làm việc; hoặc nhận được thứ mình xứng đáng.,earn money / a living / a salary; earn sb's respect,4.0-5.0,4.0,5.0,work,true
 w043,customer,/ˈkʌstəmə(r)/,noun,khách hàng,The shop gives a free bag to every customer.,Cửa hàng tặng một chiếc túi cho mỗi khách hàng.,Người mua hàng ở cửa hàng hoặc doanh nghiệp.,regular / loyal customers; customer service; (khách của dịch vụ chuyên môn là client),4.0-5.0,4.0,5.0,work,true
-w044,public transport,/ˌpʌblɪk ˈtrænspɔːt/,noun,phương tiện giao thông công cộng,Public transport in my city is cheap but slow.,Phương tiện công cộng ở thành phố tôi rẻ nhưng chậm.,,,4.0-5.0,4.0,5.0,city,true
-w045,convenient,/kənˈviːniənt/,adjective,tiện lợi,Online shopping is very convenient.,Mua sắm trực tuyến rất tiện lợi.,,,4.0-5.0,4.0,5.0,technology,true
-w046,modern,/ˈmɒdn/,adjective,hiện đại,The hospital has modern equipment.,Bệnh viện có trang thiết bị hiện đại.,,,4.0-5.0,4.0,5.0,technology,true
+w044,public transport,/ˌpʌblɪk ˈtrænspɔːt/,noun,phương tiện giao thông công cộng,Public transport in my city is cheap but slow.,Phương tiện công cộng ở thành phố tôi rẻ nhưng chậm.,"Xe buýt, tàu điện… mà ai cũng đi được khi trả vé.",use / take public transport; by public transport,4.0-5.0,4.0,5.0,city,true
+w045,convenient,/kənˈviːniənt/,adjective,tiện lợi,Online shopping is very convenient.,Mua sắm trực tuyến rất tiện lợi.,"Dễ dùng, thuận tiện, đỡ mất công.",convenient for sb; a convenient time / location,4.0-5.0,4.0,5.0,technology,true
+w046,modern,/ˈmɒdn/,adjective,hiện đại,The hospital has modern equipment.,Bệnh viện có trang thiết bị hiện đại.,"Thuộc thời nay, mới và tiên tiến.",modern technology / life; modern art,4.0-5.0,4.0,5.0,technology,true
 w047,traditional,/trəˈdɪʃənl/,adjective,truyền thống,Ao dai is a traditional Vietnamese dress.,Áo dài là trang phục truyền thống của Việt Nam.,,,4.0-5.0,4.0,5.0,culture,true
 w048,culture,/ˈkʌltʃə(r)/,noun,văn hóa,Travelling helps you learn about other cultures.,Đi du lịch giúp bạn tìm hiểu các nền văn hóa khác.,,,4.0-5.0,4.0,5.0,culture,true
 w049,festival,/ˈfestɪvl/,noun,lễ hội,The Mid-Autumn Festival is popular with children.,Tết Trung thu được trẻ em rất yêu thích.,,,4.0-5.0,4.0,5.0,culture,true
@@ -24,9 +24,9 @@ w053,diet,/ˈdaɪət/,noun,chế độ ăn uống,A balanced diet includes veget
 w054,stress,/stres/,noun,sự căng thẳng,Too much homework can cause stress.,Quá nhiều bài tập về nhà có thể gây căng thẳng.,,,4.0-5.0,4.0,5.0,health,true
 w055,disease,/dɪˈziːz/,noun,"bệnh, dịch bệnh",Smoking can lead to heart disease.,Hút thuốc có thể dẫn tới bệnh tim.,,,4.0-5.0,4.0,5.0,health,true
 w056,medicine,/ˈmedsn/,noun,thuốc; y học,Take this medicine twice a day.,Uống thuốc này hai lần mỗi ngày.,,,4.0-5.0,4.0,5.0,health,true
-w057,communicate,/kəˈmjuːnɪkeɪt/,verb,giao tiếp,Young people often communicate through social media.,Giới trẻ thường giao tiếp qua mạng xã hội.,,,4.0-5.0,4.0,5.0,technology,true
-w058,social media,/ˌsəʊʃl ˈmiːdiə/,noun,mạng xã hội,I spend too much time on social media.,Tôi dành quá nhiều thời gian cho mạng xã hội.,,,4.0-5.0,4.0,5.0,technology,true
-w059,device,/dɪˈvaɪs/,noun,thiết bị,Children should not use electronic devices before bed.,Trẻ em không nên dùng thiết bị điện tử trước khi ngủ.,,,4.0-5.0,4.0,5.0,technology,true
+w057,communicate,/kəˈmjuːnɪkeɪt/,verb,giao tiếp,Young people often communicate through social media.,Giới trẻ thường giao tiếp qua mạng xã hội.,"Trao đổi thông tin, ý nghĩ với người khác.",communicate with sb; communicate by email,4.0-5.0,4.0,5.0,technology,true
+w058,social media,/ˌsəʊʃl ˈmiːdiə/,noun,mạng xã hội,I spend too much time on social media.,Tôi dành quá nhiều thời gian cho mạng xã hội.,"Các trang mạng và ứng dụng để chia sẻ, kết nối với nhau.",use social media; on social media (thường dùng động từ số ít),4.0-5.0,4.0,5.0,technology,true
+w059,device,/dɪˈvaɪs/,noun,thiết bị,Children should not use electronic devices before bed.,Trẻ em không nên dùng thiết bị điện tử trước khi ngủ.,"Máy móc, dụng cụ nhỏ làm một việc cụ thể.",electronic / mobile devices,4.0-5.0,4.0,5.0,technology,true
 w060,benefit,/ˈbenɪfɪt/,noun,lợi ích,One benefit of cycling is that it costs nothing.,Một lợi ích của việc đi xe đạp là không tốn tiền.,"Điều tốt, có lợi mà một việc mang lại.",the benefits of sth; be of benefit to sb; (động từ) benefit from sth,4.0-5.0,4.0,5.0,society,true
 w061,solution,/səˈluːʃn/,noun,giải pháp,We need a solution to the traffic problem.,Chúng ta cần một giải pháp cho vấn đề giao thông.,Cách xử lý một khó khăn; hoặc đáp án.,a solution to/for a problem; find a solution,4.0-5.0,4.0,5.0,society,true
 w062,government,/ˈɡʌvənmənt/,noun,chính phủ,The government plans to build more schools.,Chính phủ dự định xây thêm trường học.,Nhóm người điều hành một đất nước.,the government should…; local government; government policy,4.0-5.0,4.0,5.0,society,true
@@ -58,7 +58,7 @@ w088,urban,/ˈɜːbən/,adjective,"(thuộc) đô thị, thành thị",Urban are
 w089,rural,/ˈrʊərəl/,adjective,(thuộc) nông thôn,Many people move from rural areas to big cities.,Nhiều người chuyển từ nông thôn lên các thành phố lớn.,,,5.0-6.0,5.0,6.0,city,true
 w090,lifestyle,/ˈlaɪfstaɪl/,noun,lối sống,A busy lifestyle can be bad for your health.,Lối sống bận rộn có thể có hại cho sức khỏe.,,,4.0-5.0,4.0,5.0,health,true
 w091,obesity,/əʊˈbiːsəti/,noun,bệnh béo phì,Fast food is one cause of obesity in children.,Đồ ăn nhanh là một nguyên nhân gây béo phì ở trẻ em.,,,6.0-6.5,6.0,6.5,health,true
-w092,technology,/tekˈnɒlədʒi/,noun,công nghệ,Technology has changed the way we learn.,Công nghệ đã thay đổi cách chúng ta học.,,,4.0-5.0,4.0,5.0,technology,true
+w092,technology,/tekˈnɒlədʒi/,noun,công nghệ,Technology has changed the way we learn.,Công nghệ đã thay đổi cách chúng ta học.,"Ứng dụng khoa học để làm ra máy móc, thiết bị.",modern / information technology; advances in technology,4.0-5.0,4.0,5.0,technology,true
 w093,rely on,/rɪˈlaɪ ɒn/,phrasal verb,"dựa vào, phụ thuộc vào",Many students rely on their phones to find information.,Nhiều học sinh dựa vào điện thoại để tìm thông tin.,,,5.0-6.0,5.0,6.0,technology,true
 w094,access,/ˈækses/,noun,"sự tiếp cận, quyền sử dụng",Everyone should have access to clean water.,Mọi người đều nên được tiếp cận nước sạch.,,,5.0-6.0,5.0,6.0,society,true
 w095,essential,/ɪˈsenʃl/,adjective,"thiết yếu, rất cần thiết",Sleep is essential for good health.,Giấc ngủ là điều thiết yếu cho sức khỏe tốt.,,,5.0-6.0,5.0,6.0,health,true
@@ -91,16 +91,16 @@ w482,mechanic,/məˈkænɪk/,noun,"thợ máy, thợ sửa xe",The mechanic fixe
 w488,part-time,/ˌpɑːt ˈtaɪm/,adjective,bán thời gian,Many students have part-time jobs.,Nhiều sinh viên làm việc bán thời gian.,"Làm ít giờ hơn mức đủ ngày, đủ tuần.",a part-time job; work part-time (dùng như trạng từ),4.0-5.0,4.0,5.0,work,true
 w489,full-time,/ˌfʊl ˈtaɪm/,adjective,toàn thời gian,"After graduation, she found a full-time job.","Sau khi tốt nghiệp, cô ấy tìm được việc toàn thời gian.",Làm đủ giờ của một tuần làm việc bình thường.,a full-time job / student; work full-time,4.0-5.0,4.0,5.0,work,true
 w490,retire,/rɪˈtaɪə(r)/,verb,nghỉ hưu,My grandfather retired at the age of sixty.,Ông tôi nghỉ hưu năm sáu mươi tuổi.,"Thôi làm việc, thường vì đến tuổi già.",retire at 60; retire from work; retire early,4.0-5.0,4.0,5.0,work,true
-w491,accountant,/əˈkaʊntənt/,noun,kế toán,The accountant checks the company's money every month.,Kế toán kiểm tra tiền của công ty mỗi tháng.,,,4.0-5.0,4.0,5.0,work,true
+w491,accountant,/əˈkaʊntənt/,noun,kế toán,The accountant checks the company's money every month.,Kế toán kiểm tra tiền của công ty mỗi tháng.,Người làm nghề quản lý sổ sách tiền bạc.,work as an accountant,4.0-5.0,4.0,5.0,work,true
 w492,architect,/ˈɑːkɪtekt/,noun,kiến trúc sư,An architect designed our new school.,Một kiến trúc sư đã thiết kế ngôi trường mới của chúng tôi.,"Người thiết kế nhà cửa, công trình.",a famous architect; designed by an architect,4.0-5.0,4.0,5.0,work,true
 w493,vet,/vet/,noun,bác sĩ thú y,We took our dog to the vet.,Chúng tôi đưa con chó đến bác sĩ thú y.,Bác sĩ chữa bệnh cho động vật.,take the dog to the vet; (dạng đầy đủ: veterinary surgeon),4.0-5.0,4.0,5.0,work,true
 w496,task,/tɑːsk/,noun,"nhiệm vụ, việc cần làm",My first task each morning is to check emails.,Việc đầu tiên mỗi sáng của tôi là kiểm tra email.,"Một việc cần làm, thường khó hoặc được giao.",a difficult task; carry out / complete a task; set sb a task,4.0-5.0,4.0,5.0,work,true
 w497,shift,/ʃɪft/,noun,ca làm việc,Nurses often work night shifts.,Y tá thường làm ca đêm.,,,5.0-6.0,5.0,6.0,work,true
 w498,employer,/ɪmˈplɔɪə(r)/,noun,"người chủ, nhà tuyển dụng",Employers want staff with good English.,Các nhà tuyển dụng muốn nhân viên giỏi tiếng Anh.,Người hoặc công ty thuê và trả lương cho người khác.,a good / large employer; employers look for…,4.0-5.0,4.0,5.0,work,true
 w500,volunteer,/ˌvɒlənˈtɪə(r)/,noun,tình nguyện viên,Volunteers cleaned the beach on Sunday.,Các tình nguyện viên dọn dẹp bãi biển vào Chủ nhật.,Người làm việc giúp người khác mà không nhận tiền.,work as a volunteer; (động từ) volunteer to do sth; volunteer at…,4.0-5.0,4.0,5.0,society,true
-w532,pavement,/ˈpeɪvmənt/,noun,vỉa hè,Motorbikes should not park on the pavement.,Xe máy không nên đỗ trên vỉa hè.,,,4.0-5.0,4.0,5.0,city,true
+w532,pavement,/ˈpeɪvmənt/,noun,vỉa hè,Motorbikes should not park on the pavement.,Xe máy không nên đỗ trên vỉa hè.,Phần đường lát dành cho người đi bộ bên đường.,walk on the pavement; (tiếng Mỹ: sidewalk),4.0-5.0,4.0,5.0,city,true
 w534,crossroads,/ˈkrɒsrəʊdz/,noun,ngã tư,Turn left at the crossroads.,Rẽ trái ở ngã tư.,,,4.0-5.0,4.0,5.0,transport,true
-w548,skyscraper,/ˈskaɪskreɪpə(r)/,noun,nhà chọc trời,There are many new skyscrapers in Ho Chi Minh City.,Có nhiều nhà chọc trời mới ở TP. Hồ Chí Minh.,,,4.0-5.0,4.0,5.0,city,true
+w548,skyscraper,/ˈskaɪskreɪpə(r)/,noun,nhà chọc trời,There are many new skyscrapers in Ho Chi Minh City.,Có nhiều nhà chọc trời mới ở TP. Hồ Chí Minh.,Tòa nhà rất cao trong thành phố.,modern skyscrapers,4.0-5.0,4.0,5.0,city,true
 w577,delay,/dɪˈleɪ/,noun,sự chậm trễ; (động từ) làm trễ,There was a two-hour delay because of the storm.,Chuyến đi bị trễ hai tiếng vì cơn bão.,,,4.0-5.0,4.0,5.0,transport,true
 w583,petrol,/ˈpetrəl/,noun,xăng,I need to buy some petrol for my motorbike.,Tôi cần đổ xăng cho xe máy.,,,4.0-5.0,4.0,5.0,transport,true
 w598,rush hour,/ˈrʌʃ aʊə(r)/,noun,giờ cao điểm,Avoid driving into the city during rush hour.,Tránh lái xe vào thành phố vào giờ cao điểm.,,,4.0-5.0,4.0,5.0,transport,true
@@ -121,7 +121,7 @@ w717,score,/skɔː(r)/,verb,"ghi bàn; (danh từ) điểm số, tỉ số",He s
 w719,coach,/kəʊtʃ/,noun,huấn luyện viên; xe khách,The coach told the players to stay calm.,Huấn luyện viên bảo các cầu thủ giữ bình tĩnh.,,,4.0-5.0,4.0,5.0,sport,true
 w722,competition,/ˌkɒmpəˈtɪʃn/,noun,cuộc thi; sự cạnh tranh,He won first prize in a singing competition.,Anh ấy đoạt giải nhất trong một cuộc thi hát.,,,4.0-5.0,4.0,5.0,sport,true
 w723,champion,/ˈtʃæmpiən/,noun,nhà vô địch,Vietnam became the champion of the AFF Cup.,Việt Nam trở thành nhà vô địch AFF Cup.,,,4.0-5.0,4.0,5.0,sport,true
-w770,charge,/tʃɑːdʒ/,verb,sạc (pin); tính phí,I charge my phone every night.,Tôi sạc điện thoại mỗi đêm.,,,4.0-5.0,4.0,5.0,technology,true
+w770,charge,/tʃɑːdʒ/,verb,sạc (pin); tính phí,I charge my phone every night.,Tôi sạc điện thoại mỗi đêm.,Nạp điện cho máy; hoặc đòi tiền cho một dịch vụ.,charge your phone; charge sb for sth; free of charge,4.0-5.0,4.0,5.0,technology,true
 w804,lecturer,/ˈlektʃərə(r)/,noun,giảng viên,Our lecturer gives us a lot of reading.,Giảng viên giao cho chúng tôi rất nhiều bài đọc.,Người giảng dạy ở trường đại học.,a university lecturer in history,4.0-5.0,4.0,5.0,education,true
 w805,professor,/prəˈfesə(r)/,noun,giáo sư,The professor has written many books on economics.,Vị giáo sư đã viết nhiều sách về kinh tế.,Giảng viên có chức danh cao nhất ở đại học.,a professor of economics; Professor Smith,4.0-5.0,4.0,5.0,education,true
 w806,tutor,/ˈtjuːtə(r)/,noun,gia sư,Many parents hire a tutor for their children.,Nhiều phụ huynh thuê gia sư cho con.,Người dạy riêng một học sinh hoặc một nhóm nhỏ.,a private tutor; an English tutor,4.0-5.0,4.0,5.0,education,true
@@ -154,19 +154,19 @@ w832,talented,/ˈtæləntɪd/,adjective,có tài,She is a talented young pianist
 w833,hard-working,/ˌhɑːd ˈwɜːkɪŋ/,adjective,chăm chỉ,Vietnamese students are known for being hard-working.,Học sinh Việt Nam nổi tiếng chăm chỉ.,"Làm việc, học hành rất chăm.",a hard-working student / employee,4.0-5.0,4.0,5.0,education,true
 w834,lazy,/ˈleɪzi/,adjective,lười biếng,I feel lazy on rainy Sunday mornings.,Tôi thấy lười vào những sáng Chủ nhật trời mưa.,Không muốn làm việc hay cố gắng.,too lazy to do sth; a lazy afternoon,4.0-5.0,4.0,5.0,education,true
 w835,discipline,/ˈdɪsəplɪn/,noun,kỷ luật,Learning a language needs discipline and patience.,Học một ngôn ngữ cần kỷ luật và kiên nhẫn.,,,5.0-6.0,5.0,6.0,education,true
-w836,punish,/ˈpʌnɪʃ/,verb,trừng phạt,Teachers should not punish students by hitting them.,Giáo viên không nên phạt học sinh bằng cách đánh.,,,4.0-5.0,4.0,5.0,education,true
-w837,reward,/rɪˈwɔːd/,noun,phần thưởng; (động từ) thưởng,The best students received a reward from the school.,Những học sinh giỏi nhất nhận được phần thưởng từ nhà trường.,,,4.0-5.0,4.0,5.0,education,true
+w836,punish,/ˈpʌnɪʃ/,verb,trừng phạt,Teachers should not punish students by hitting them.,Giáo viên không nên phạt học sinh bằng cách đánh.,Bắt người làm sai phải chịu điều khó chịu để răn đe.,punish sb for (doing) sth; be punished severely,4.0-5.0,4.0,5.0,education,true
+w837,reward,/rɪˈwɔːd/,noun,phần thưởng; (động từ) thưởng,The best students received a reward from the school.,Những học sinh giỏi nhất nhận được phần thưởng từ nhà trường.,Thứ nhận được nhờ làm tốt hoặc giúp đỡ.,a reward for sth; (động từ) reward sb for sth,4.0-5.0,4.0,5.0,education,true
 w840,academic,/ˌækəˈdemɪk/,adjective,(thuộc) học thuật,IELTS Academic is for people who want to study abroad.,IELTS học thuật dành cho người muốn du học.,,,5.0-6.0,5.0,6.0,education,true
-w841,literature,/ˈlɪtrətʃə(r)/,noun,văn học,We study Vietnamese literature in high school.,Chúng tôi học văn học Việt Nam ở cấp ba.,,,4.0-5.0,4.0,5.0,education,true
-w842,physics,/ˈfɪzɪks/,noun,vật lý,Physics explains how things move.,Vật lý giải thích cách các vật chuyển động.,,,4.0-5.0,4.0,5.0,education,true
-w843,chemistry,/ˈkemɪstri/,noun,hóa học,She wants to be a chemistry teacher.,Cô ấy muốn trở thành giáo viên hóa học.,,,4.0-5.0,4.0,5.0,education,true
-w844,biology,/baɪˈɒlədʒi/,noun,sinh học,"In biology, we learned about the human heart.","Trong môn sinh học, chúng tôi học về tim người.",,,4.0-5.0,4.0,5.0,education,true
-w845,foreign language,/ˌfɒrən ˈlæŋɡwɪdʒ/,noun,ngoại ngữ,Learning a foreign language opens new opportunities.,Học ngoại ngữ mở ra những cơ hội mới.,,,4.0-5.0,4.0,5.0,education,true
-w846,vocabulary,/vəˈkæbjələri/,noun,từ vựng,Reading is the best way to build your vocabulary.,Đọc là cách tốt nhất để mở rộng vốn từ.,,,4.0-5.0,4.0,5.0,education,true
-w847,grammar,/ˈɡræmə(r)/,noun,ngữ pháp,"My grammar is good, but my speaking is weak.",Ngữ pháp của tôi tốt nhưng kỹ năng nói còn yếu.,,,4.0-5.0,4.0,5.0,education,true
-w848,pronunciation,/prəˌnʌnsiˈeɪʃn/,noun,cách phát âm,Listening to native speakers improves your pronunciation.,Nghe người bản xứ nói giúp cải thiện phát âm.,,,4.0-5.0,4.0,5.0,education,true
-w849,fluent,/ˈfluːənt/,adjective,"trôi chảy, thông thạo",She is fluent in English and Japanese.,Cô ấy nói thông thạo tiếng Anh và tiếng Nhật.,,,4.0-5.0,4.0,5.0,education,true
-w850,translate,/trænzˈleɪt/,verb,dịch,Can you translate this letter into Vietnamese?,Bạn dịch bức thư này sang tiếng Việt được không?,,,4.0-5.0,4.0,5.0,education,true
+w841,literature,/ˈlɪtrətʃə(r)/,noun,văn học,We study Vietnamese literature in high school.,Chúng tôi học văn học Việt Nam ở cấp ba.,"Các tác phẩm viết như tiểu thuyết, thơ, kịch có giá trị nghệ thuật.",English / modern literature; study literature,4.0-5.0,4.0,5.0,education,true
+w842,physics,/ˈfɪzɪks/,noun,vật lý,Physics explains how things move.,Vật lý giải thích cách các vật chuyển động.,"Môn khoa học về vật chất, năng lượng, lực, ánh sáng, âm thanh.",study physics; a physics teacher (danh từ số ít dù có s),4.0-5.0,4.0,5.0,education,true
+w843,chemistry,/ˈkemɪstri/,noun,hóa học,She wants to be a chemistry teacher.,Cô ấy muốn trở thành giáo viên hóa học.,"Môn khoa học về các chất và cách chúng biến đổi, kết hợp.",study chemistry; a chemistry lab,4.0-5.0,4.0,5.0,education,true
+w844,biology,/baɪˈɒlədʒi/,noun,sinh học,"In biology, we learned about the human heart.","Trong môn sinh học, chúng tôi học về tim người.","Môn khoa học về sự sống của người, động vật, cây cối.",study biology; marine biology,4.0-5.0,4.0,5.0,education,true
+w845,foreign language,/ˌfɒrən ˈlæŋɡwɪdʒ/,noun,ngoại ngữ,Learning a foreign language opens new opportunities.,Học ngoại ngữ mở ra những cơ hội mới.,"Tiếng của một nước khác, không phải tiếng mẹ đẻ.",learn / speak a foreign language,4.0-5.0,4.0,5.0,education,true
+w846,vocabulary,/vəˈkæbjələri/,noun,từ vựng,Reading is the best way to build your vocabulary.,Đọc là cách tốt nhất để mở rộng vốn từ.,Tất cả các từ một người biết hoặc một ngôn ngữ có.,a wide / limited vocabulary; expand your vocabulary,4.0-5.0,4.0,5.0,education,true
+w847,grammar,/ˈɡræmə(r)/,noun,ngữ pháp,"My grammar is good, but my speaking is weak.",Ngữ pháp của tôi tốt nhưng kỹ năng nói còn yếu.,Quy tắc ghép từ thành câu đúng trong một ngôn ngữ.,English grammar; grammar mistakes,4.0-5.0,4.0,5.0,education,true
+w848,pronunciation,/prəˌnʌnsiˈeɪʃn/,noun,cách phát âm,Listening to native speakers improves your pronunciation.,Nghe người bản xứ nói giúp cải thiện phát âm.,Cách nói ra âm của một từ hay một ngôn ngữ.,good pronunciation; (chú ý: không có o sau n như động từ),4.0-5.0,4.0,5.0,education,true
+w849,fluent,/ˈfluːənt/,adjective,"trôi chảy, thông thạo",She is fluent in English and Japanese.,Cô ấy nói thông thạo tiếng Anh và tiếng Nhật.,"Nói, viết một ngôn ngữ dễ dàng, không vấp.",fluent in English; fluent English,4.0-5.0,4.0,5.0,education,true
+w850,translate,/trænzˈleɪt/,verb,dịch,Can you translate this letter into Vietnamese?,Bạn dịch bức thư này sang tiếng Việt được không?,"Chuyển lời nói, chữ viết sang ngôn ngữ khác.",translate sth from English into Vietnamese,4.0-5.0,4.0,5.0,education,true
 w851,apply,/əˈplaɪ/,verb,"nộp đơn, ứng tuyển; áp dụng",I applied for a job at a bank.,Tôi đã nộp đơn xin việc ở một ngân hàng.,"Xin việc, xin học bằng cách gửi hồ sơ; hoặc đem một điều vào dùng.",apply for a job; apply to a university; apply a rule to sth,4.0-5.0,4.0,5.0,work,true
 w852,application,/ˌæplɪˈkeɪʃn/,noun,"đơn xin, hồ sơ ứng tuyển; ứng dụng",Send your application before the end of May.,Gửi hồ sơ ứng tuyển trước cuối tháng Năm.,"Giấy tờ, hồ sơ xin việc hay xin học; hoặc phần mềm.",a job application; fill in an application form; a mobile application,4.0-5.0,4.0,5.0,work,true
 w853,CV,/ˌsiː ˈviː/,noun,"sơ yếu lý lịch, CV",Keep your CV short and clear.,Hãy viết CV ngắn gọn và rõ ràng.,Bản tóm tắt học vấn và kinh nghiệm làm việc gửi kèm khi xin việc.,send / update your CV; (tiếng Mỹ: résumé),4.0-5.0,4.0,5.0,work,true
@@ -215,7 +215,7 @@ w895,ambition,/æmˈbɪʃn/,noun,"hoài bão, tham vọng",His ambition is to op
 w896,ambitious,/æmˈbɪʃəs/,adjective,"có hoài bão, tham vọng",Ambitious young people often move to big cities.,Người trẻ có hoài bão thường chuyển đến các thành phố lớn.,Có mong muốn mạnh mẽ được thành công; hoặc (kế hoạch) rất lớn.,an ambitious student / plan,4.0-5.0,4.0,5.0,work,true
 w898,challenge,/ˈtʃælɪndʒ/,noun,thử thách,Moving to a new country is a big challenge.,Chuyển đến một đất nước mới là một thử thách lớn.,"Việc khó, đòi hỏi cố gắng và kỹ năng.",face / meet a challenge; a big challenge for sb,4.0-5.0,4.0,5.0,work,true
 w899,challenging,/ˈtʃælɪndʒɪŋ/,adjective,"đầy thử thách, khó",Teaching young children is challenging but rewarding.,Dạy trẻ nhỏ vất vả nhưng đáng giá.,"Khó nhưng thú vị, buộc mình phải cố gắng.",a challenging job / task,4.0-5.0,4.0,5.0,work,true
-w900,motivation,/ˌməʊtɪˈveɪʃn/,noun,động lực,My motivation for learning English is to study abroad.,Động lực học tiếng Anh của tôi là để đi du học.,,,4.0-5.0,4.0,5.0,education,true
+w900,motivation,/ˌməʊtɪˈveɪʃn/,noun,động lực,My motivation for learning English is to study abroad.,Động lực học tiếng Anh của tôi là để đi du học.,"Mong muốn, lý do khiến mình cố gắng làm gì.",lack motivation; motivation to do sth,4.0-5.0,4.0,5.0,education,true
 w901,illness,/ˈɪlnəs/,noun,"bệnh tật, cơn ốm",She missed a week of school because of illness.,Cô ấy nghỉ học một tuần vì ốm.,,,4.0-5.0,4.0,5.0,health,true
 w902,symptom,/ˈsɪmptəm/,noun,triệu chứng,A high fever is a common symptom of flu.,Sốt cao là một triệu chứng thường gặp của cúm.,,,4.0-5.0,4.0,5.0,health,true
 w903,treatment,/ˈtriːtmənt/,noun,sự điều trị; sự đối xử,The treatment for this disease is expensive.,Việc điều trị bệnh này rất tốn kém.,,,4.0-5.0,4.0,5.0,health,true
@@ -310,38 +310,38 @@ w997,vegan,/ˈviːɡən/,adjective,thuần chay (không dùng sản phẩm từ 
 w998,herb,/hɜːb/,noun,"rau thơm, thảo mộc",Pho is served with fresh herbs and lime.,Phở được ăn kèm rau thơm và chanh.,,,5.0-6.0,5.0,6.0,food,true
 w999,garlic,/ˈɡɑːlɪk/,noun,tỏi,Fry the garlic until it turns golden.,Phi tỏi cho đến khi vàng.,,,4.0-5.0,4.0,5.0,food,true
 w1000,pepper,/ˈpepə(r)/,noun,hạt tiêu; ớt chuông,Phu Quoc is famous for its black pepper.,Phú Quốc nổi tiếng với hạt tiêu đen.,,,4.0-5.0,4.0,5.0,food,true
-w1001,neighbourhood,/ˈneɪbəhʊd/,noun,"khu phố, khu dân cư",Our neighbourhood is quiet and safe.,Khu phố của chúng tôi yên tĩnh và an toàn.,,,4.0-5.0,4.0,5.0,city,true
-w1002,suburb,/ˈsʌbɜːb/,noun,vùng ngoại ô,Many families move to the suburbs for cheaper houses.,Nhiều gia đình chuyển ra ngoại ô để mua nhà rẻ hơn.,,,4.0-5.0,4.0,5.0,city,true
-w1003,city centre,/ˌsɪti ˈsentə(r)/,noun,trung tâm thành phố,Rent in the city centre is very high.,Giá thuê nhà ở trung tâm thành phố rất cao.,,,4.0-5.0,4.0,5.0,city,true
-w1004,resident,/ˈrezɪdənt/,noun,cư dân,Local residents complained about the noise.,Cư dân địa phương phàn nàn về tiếng ồn.,,,4.0-5.0,4.0,5.0,city,true
-w1005,local,/ˈləʊkl/,adjective,(thuộc) địa phương,We bought fruit from a local farmer.,Chúng tôi mua trái cây từ một nông dân địa phương.,,,4.0-5.0,4.0,5.0,city,true
+w1001,neighbourhood,/ˈneɪbəhʊd/,noun,"khu phố, khu dân cư",Our neighbourhood is quiet and safe.,Khu phố của chúng tôi yên tĩnh và an toàn.,Khu vực quanh nơi mình ở.,a quiet neighbourhood; in the neighbourhood,4.0-5.0,4.0,5.0,city,true
+w1002,suburb,/ˈsʌbɜːb/,noun,vùng ngoại ô,Many families move to the suburbs for cheaper houses.,Nhiều gia đình chuyển ra ngoại ô để mua nhà rẻ hơn.,Khu dân cư ở rìa thành phố.,live in the suburbs; a suburb of Hanoi,4.0-5.0,4.0,5.0,city,true
+w1003,city centre,/ˌsɪti ˈsentə(r)/,noun,trung tâm thành phố,Rent in the city centre is very high.,Giá thuê nhà ở trung tâm thành phố rất cao.,Khu trung tâm của thành phố.,in the city centre; (tiếng Mỹ: downtown),4.0-5.0,4.0,5.0,city,true
+w1004,resident,/ˈrezɪdənt/,noun,cư dân,Local residents complained about the noise.,Cư dân địa phương phàn nàn về tiếng ồn.,Người sống ở một nơi.,local residents; residents of the area,4.0-5.0,4.0,5.0,city,true
+w1005,local,/ˈləʊkl/,adjective,(thuộc) địa phương,We bought fruit from a local farmer.,Chúng tôi mua trái cây từ một nông dân địa phương.,Thuộc về khu vực mình đang nói tới.,local people / food / government,4.0-5.0,4.0,5.0,city,true
 w1006,community,/kəˈmjuːnəti/,noun,cộng đồng,The community worked together to clean the river.,Cộng đồng đã cùng nhau làm sạch con sông.,Những người sống chung một khu vực hoặc có chung đặc điểm.,the local community; community service; a sense of community,4.0-5.0,4.0,5.0,society,true
-w1007,housing,/ˈhaʊzɪŋ/,noun,nhà ở,Young people need cheaper housing in big cities.,Người trẻ cần nhà ở giá rẻ hơn ở các thành phố lớn.,,,4.0-5.0,4.0,5.0,city,true
-w1008,block of flats,/ˌblɒk əv ˈflæts/,noun,tòa chung cư,We live on the tenth floor of a block of flats.,Chúng tôi sống ở tầng mười của một tòa chung cư.,,,4.0-5.0,4.0,5.0,city,true
-w1009,landlord,/ˈlændlɔːd/,noun,chủ nhà (cho thuê),Our landlord raised the rent this year.,Chủ nhà đã tăng tiền thuê năm nay.,,,4.0-5.0,4.0,5.0,city,true
-w1010,tenant,/ˈtenənt/,noun,người thuê nhà,The tenants pay rent at the start of each month.,Người thuê nhà trả tiền thuê vào đầu mỗi tháng.,,,4.0-5.0,4.0,5.0,city,true
+w1007,housing,/ˈhaʊzɪŋ/,noun,nhà ở,Young people need cheaper housing in big cities.,Người trẻ cần nhà ở giá rẻ hơn ở các thành phố lớn.,Nhà cửa cho người dân nói chung.,affordable housing; housing costs / shortage,4.0-5.0,4.0,5.0,city,true
+w1008,block of flats,/ˌblɒk əv ˈflæts/,noun,tòa chung cư,We live on the tenth floor of a block of flats.,Chúng tôi sống ở tầng mười của một tòa chung cư.,Tòa nhà nhiều tầng có nhiều căn hộ.,live in a block of flats; (tiếng Mỹ: apartment building),4.0-5.0,4.0,5.0,city,true
+w1009,landlord,/ˈlændlɔːd/,noun,chủ nhà (cho thuê),Our landlord raised the rent this year.,Chủ nhà đã tăng tiền thuê năm nay.,Người cho thuê nhà.,pay rent to the landlord,4.0-5.0,4.0,5.0,city,true
+w1010,tenant,/ˈtenənt/,noun,người thuê nhà,The tenants pay rent at the start of each month.,Người thuê nhà trả tiền thuê vào đầu mỗi tháng.,"Người thuê nhà, thuê phòng.",the tenants of the building,4.0-5.0,4.0,5.0,city,true
 w1011,accommodation,/əˌkɒməˈdeɪʃn/,noun,chỗ ở,Finding cheap accommodation near the university is hard.,Tìm chỗ ở rẻ gần trường đại học rất khó.,,,4.0-5.0,4.0,5.0,travel,true
 w1012,property,/ˈprɒpəti/,noun,"tài sản, bất động sản",Property prices have gone up a lot.,Giá bất động sản đã tăng rất nhiều.,,,5.0-6.0,5.0,6.0,economy,true
 w1014,peaceful,/ˈpiːsfl/,adjective,yên bình,Life in the countryside is peaceful.,Cuộc sống ở nông thôn yên bình.,,,4.0-5.0,4.0,5.0,city,true
-w1015,lively,/ˈlaɪvli/,adjective,"sôi động, nhộn nhịp",The old quarter is very lively at night.,Phố cổ rất sôi động vào ban đêm.,,,4.0-5.0,4.0,5.0,city,true
-w1016,green space,/ˌɡriːn ˈspeɪs/,noun,không gian xanh,Cities need more green spaces for children to play.,Các thành phố cần thêm không gian xanh cho trẻ em vui chơi.,,,4.0-5.0,4.0,5.0,city,true
-w1017,overcrowded,/ˌəʊvəˈkraʊdɪd/,adjective,"quá đông, chật chội",Hospitals in big cities are often overcrowded.,Bệnh viện ở thành phố lớn thường quá tải.,,,5.0-6.0,5.0,6.0,city,true
+w1015,lively,/ˈlaɪvli/,adjective,"sôi động, nhộn nhịp",The old quarter is very lively at night.,Phố cổ rất sôi động vào ban đêm.,"Đông vui, nhiều hoạt động; hoặc nhanh nhẹn.",a lively city / atmosphere; a lively child,4.0-5.0,4.0,5.0,city,true
+w1016,green space,/ˌɡriːn ˈspeɪs/,noun,không gian xanh,Cities need more green spaces for children to play.,Các thành phố cần thêm không gian xanh cho trẻ em vui chơi.,"Khu đất có cây cỏ, công viên trong thành phố.",more green spaces in cities,4.0-5.0,4.0,5.0,city,true
+w1017,overcrowded,/ˌəʊvəˈkraʊdɪd/,adjective,"quá đông, chật chội",Hospitals in big cities are often overcrowded.,Bệnh viện ở thành phố lớn thường quá tải.,Có quá nhiều người so với chỗ.,overcrowded buses / cities / schools,5.0-6.0,5.0,6.0,city,true
 w1018,homeless,/ˈhəʊmləs/,adjective,vô gia cư,The charity gives food to homeless people.,Tổ chức từ thiện phát đồ ăn cho người vô gia cư.,Không có chỗ ở.,homeless people; the homeless; become homeless,4.0-5.0,4.0,5.0,society,true
 w1019,shelter,/ˈʃeltə(r)/,noun,nơi trú ẩn,People found shelter in the school during the storm.,Người dân trú ẩn trong trường học khi có bão.,,,5.0-6.0,5.0,6.0,society,true
-w1020,construction,/kənˈstrʌkʃn/,noun,sự xây dựng,The construction of the metro took many years.,Việc xây dựng tuyến metro mất nhiều năm.,,,4.0-5.0,4.0,5.0,city,true
-w1021,street vendor,/ˈstriːt vendə(r)/,noun,người bán hàng rong,Street vendors sell fruit on bicycles.,Những người bán hàng rong bán trái cây trên xe đạp.,,,4.0-5.0,4.0,5.0,city,true
+w1020,construction,/kənˈstrʌkʃn/,noun,sự xây dựng,The construction of the metro took many years.,Việc xây dựng tuyến metro mất nhiều năm.,Việc xây dựng; hoặc ngành xây dựng.,under construction; the construction industry,4.0-5.0,4.0,5.0,city,true
+w1021,street vendor,/ˈstriːt vendə(r)/,noun,người bán hàng rong,Street vendors sell fruit on bicycles.,Những người bán hàng rong bán trái cây trên xe đạp.,Người bày bán hàng ngoài đường phố.,street vendors selling food,4.0-5.0,4.0,5.0,city,true
 w1022,commuter,/kəˈmjuːtə(r)/,noun,người đi làm xa hằng ngày,Thousands of commuters use this bridge every morning.,Hàng nghìn người đi làm qua cây cầu này mỗi sáng.,Người ngày nào cũng đi một quãng xa giữa nhà và chỗ làm.,daily commuters; commuter trains,5.0-6.0,5.0,6.0,transport,true
 w1023,cost of living,/ˌkɒst əv ˈlɪvɪŋ/,noun,chi phí sinh hoạt,The cost of living in Hanoi is rising.,Chi phí sinh hoạt ở Hà Nội đang tăng.,,,5.0-6.0,5.0,6.0,economy,true
-w1024,crowd,/kraʊd/,noun,đám đông,A large crowd watched the fireworks.,Một đám đông lớn xem bắn pháo hoa.,,,4.0-5.0,4.0,5.0,city,true
+w1024,crowd,/kraʊd/,noun,đám đông,A large crowd watched the fireworks.,Một đám đông lớn xem bắn pháo hoa.,Nhiều người tụ tập ở một nơi.,a large crowd; crowds of tourists; (động từ) crowd around sb,4.0-5.0,4.0,5.0,city,true
 w1025,spacious,/ˈspeɪʃəs/,adjective,rộng rãi,The new flat is bright and spacious.,Căn hộ mới sáng sủa và rộng rãi.,,,4.0-5.0,4.0,5.0,home,true
-w1026,district,/ˈdɪstrɪkt/,noun,"quận, huyện, khu",I live in District 3 of Ho Chi Minh City.,"Tôi sống ở Quận 3, TP. Hồ Chí Minh.",,,4.0-5.0,4.0,5.0,city,true
-w1027,region,/ˈriːdʒən/,noun,"vùng, miền",Each region of Vietnam has its own food.,Mỗi vùng miền Việt Nam có món ăn riêng.,,,4.0-5.0,4.0,5.0,city,true
-w1028,province,/ˈprɒvɪns/,noun,tỉnh,Lam Dong province is famous for flowers.,Tỉnh Lâm Đồng nổi tiếng về hoa.,,,4.0-5.0,4.0,5.0,city,true
+w1026,district,/ˈdɪstrɪkt/,noun,"quận, huyện, khu",I live in District 3 of Ho Chi Minh City.,"Tôi sống ở Quận 3, TP. Hồ Chí Minh.",Một khu vực trong thành phố hay trong nước.,District 1; a business district,4.0-5.0,4.0,5.0,city,true
+w1027,region,/ˈriːdʒən/,noun,"vùng, miền",Each region of Vietnam has its own food.,Mỗi vùng miền Việt Nam có món ăn riêng.,Một vùng lớn của một nước hay thế giới.,the northern region; in the region of…,4.0-5.0,4.0,5.0,city,true
+w1028,province,/ˈprɒvɪns/,noun,tỉnh,Lam Dong province is famous for flowers.,Tỉnh Lâm Đồng nổi tiếng về hoa.,Đơn vị hành chính lớn của một nước.,Quang Ninh province,4.0-5.0,4.0,5.0,city,true
 w1030,architecture,/ˈɑːkɪtektʃə(r)/,noun,kiến trúc,Hoi An is famous for its old architecture.,Hội An nổi tiếng với kiến trúc cổ.,"Nghệ thuật, ngành thiết kế công trình; hoặc phong cách xây dựng.",study architecture; French colonial architecture,5.0-6.0,5.0,6.0,culture,true
 w1031,monument,/ˈmɒnjuːmənt/,noun,"đài tưởng niệm, di tích",The monument was built to remember the soldiers.,Đài tưởng niệm được xây để tưởng nhớ các chiến sĩ.,,,5.0-6.0,5.0,6.0,culture,true
 w1032,landmark,/ˈlændmɑːk/,noun,"địa danh nổi tiếng, cột mốc",The Opera House is a famous landmark in Hanoi.,Nhà hát Lớn là một địa danh nổi tiếng của Hà Nội.,,,4.0-5.0,4.0,5.0,travel,true
-w1033,fountain,/ˈfaʊntən/,noun,đài phun nước,Children play near the fountain in the square.,Trẻ em chơi gần đài phun nước ở quảng trường.,,,4.0-5.0,4.0,5.0,city,true
-w1034,alley,/ˈæli/,noun,"con hẻm, ngõ",My house is at the end of a narrow alley.,Nhà tôi ở cuối một con hẻm nhỏ.,,,4.0-5.0,4.0,5.0,city,true
+w1033,fountain,/ˈfaʊntən/,noun,đài phun nước,Children play near the fountain in the square.,Trẻ em chơi gần đài phun nước ở quảng trường.,"Công trình phun nước lên cao, thường ở quảng trường, công viên.",a fountain in the park,4.0-5.0,4.0,5.0,city,true
+w1034,alley,/ˈæli/,noun,"con hẻm, ngõ",My house is at the end of a narrow alley.,Nhà tôi ở cuối một con hẻm nhỏ.,Lối đi nhỏ hẹp giữa các tòa nhà.,a narrow alley,4.0-5.0,4.0,5.0,city,true
 w1035,parking,/ˈpɑːkɪŋ/,noun,việc đỗ xe; chỗ đỗ xe,Finding parking in the city centre is difficult.,Tìm chỗ đỗ xe ở trung tâm thành phố rất khó.,,,4.0-5.0,4.0,5.0,transport,true
 w1036,vehicle,/ˈviːəkl/,noun,"phương tiện, xe cộ",The number of vehicles on the road keeps rising.,Số lượng xe cộ trên đường liên tục tăng.,,,4.0-5.0,4.0,5.0,transport,true
 w1037,private car,/ˌpraɪvət ˈkɑː(r)/,noun,xe ô tô cá nhân,Private cars cause a lot of traffic in the city.,Xe ô tô cá nhân gây ùn tắc nhiều trong thành phố.,,,4.0-5.0,4.0,5.0,transport,true
@@ -405,26 +405,26 @@ w1097,sunbathe,/ˈsʌnbeɪð/,verb,tắm nắng,Many tourists sunbathe on the be
 w1098,backpack,/ˈbækpæk/,noun,ba lô,Pack light so your backpack is not too heavy.,Mang ít đồ để ba lô không quá nặng.,,,4.0-5.0,4.0,5.0,travel,true
 w1099,room service,/ˈruːm sɜːvɪs/,noun,dịch vụ phòng,We ordered breakfast from room service.,Chúng tôi gọi bữa sáng qua dịch vụ phòng.,,,4.0-5.0,4.0,5.0,travel,true
 w1100,peak season,/ˈpiːk siːzn/,noun,mùa cao điểm,Hotel prices double in peak season.,Giá khách sạn tăng gấp đôi vào mùa cao điểm.,,,5.0-6.0,5.0,6.0,travel,true
-w1101,digital,/ˈdɪdʒɪtl/,adjective,kỹ thuật số,We live in a digital world.,Chúng ta đang sống trong thế giới số.,,,4.0-5.0,4.0,5.0,technology,true
-w1102,data,/ˈdeɪtə/,noun,dữ liệu,Apps collect a lot of data about their users.,Các ứng dụng thu thập rất nhiều dữ liệu về người dùng.,,,4.0-5.0,4.0,5.0,technology,true
-w1103,software,/ˈsɒftweə(r)/,noun,phần mềm,You need to update the software on your laptop.,Bạn cần cập nhật phần mềm trên máy tính.,,,4.0-5.0,4.0,5.0,technology,true
-w1105,network,/ˈnetwɜːk/,noun,"mạng lưới, mạng",The mobile network is slow in the mountains.,Mạng di động ở vùng núi rất chậm.,,,4.0-5.0,4.0,5.0,technology,true
-w1106,connection,/kəˈnekʃn/,noun,"sự kết nối, đường truyền",My internet connection keeps dropping.,Kết nối internet của tôi cứ bị rớt.,,,4.0-5.0,4.0,5.0,technology,true
-w1107,connect,/kəˈnekt/,verb,kết nối,Connect your phone to the speaker.,Kết nối điện thoại với loa.,,,4.0-5.0,4.0,5.0,technology,true
-w1108,browse,/braʊz/,verb,lướt web; xem lướt qua,I browse the internet for an hour before bed.,Tôi lướt mạng một tiếng trước khi ngủ.,,,4.0-5.0,4.0,5.0,technology,true
+w1101,digital,/ˈdɪdʒɪtl/,adjective,kỹ thuật số,We live in a digital world.,Chúng ta đang sống trong thế giới số.,"Dùng máy tính, dữ liệu số.",digital technology / camera; the digital age,4.0-5.0,4.0,5.0,technology,true
+w1102,data,/ˈdeɪtə/,noun,dữ liệu,Apps collect a lot of data about their users.,Các ứng dụng thu thập rất nhiều dữ liệu về người dùng.,"Thông tin, số liệu được thu thập để dùng hoặc phân tích.",collect / analyse data; big data,4.0-5.0,4.0,5.0,technology,true
+w1103,software,/ˈsɒftweə(r)/,noun,phần mềm,You need to update the software on your laptop.,Bạn cần cập nhật phần mềm trên máy tính.,Chương trình chạy trên máy tính.,install software; software developer (không đếm được),4.0-5.0,4.0,5.0,technology,true
+w1105,network,/ˈnetwɜːk/,noun,"mạng lưới, mạng",The mobile network is slow in the mountains.,Mạng di động ở vùng núi rất chậm.,Hệ thống các thứ được nối với nhau.,a computer network; a social network; a rail network,4.0-5.0,4.0,5.0,technology,true
+w1106,connection,/kəˈnekʃn/,noun,"sự kết nối, đường truyền",My internet connection keeps dropping.,Kết nối internet của tôi cứ bị rớt.,Việc kết nối; hoặc mối liên hệ.,an internet connection; a connection between A and B,4.0-5.0,4.0,5.0,technology,true
+w1107,connect,/kəˈnekt/,verb,kết nối,Connect your phone to the speaker.,Kết nối điện thoại với loa.,Nối hai thứ với nhau; hoặc giữ liên lạc.,connect A to/with B; connect to the internet,4.0-5.0,4.0,5.0,technology,true
+w1108,browse,/braʊz/,verb,lướt web; xem lướt qua,I browse the internet for an hour before bed.,Tôi lướt mạng một tiếng trước khi ngủ.,"Xem lướt qua các trang mạng, hàng hóa.",browse the internet; browse in a shop,4.0-5.0,4.0,5.0,technology,true
 w1109,user,/ˈjuːzə(r)/,noun,người dùng,The app has over a million users.,Ứng dụng có hơn một triệu người dùng.,,,4.0-5.0,4.0,5.0,technology,true
-w1110,account,/əˈkaʊnt/,noun,tài khoản,Create an account to save your progress.,Tạo tài khoản để lưu tiến độ học.,,,4.0-5.0,4.0,5.0,technology,true
-w1111,profile,/ˈprəʊfaɪl/,noun,"hồ sơ, trang cá nhân",Update your profile picture.,Cập nhật ảnh đại diện trên trang cá nhân.,,,4.0-5.0,4.0,5.0,technology,true
-w1112,online shopping,/ˌɒnlaɪn ˈʃɒpɪŋ/,noun,mua sắm trực tuyến,Online shopping saves time but it is easy to spend too much.,Mua sắm trực tuyến tiết kiệm thời gian nhưng dễ tiêu quá tay.,,,4.0-5.0,4.0,5.0,technology,true
+w1110,account,/əˈkaʊnt/,noun,tài khoản,Create an account to save your progress.,Tạo tài khoản để lưu tiến độ học.,Tài khoản ngân hàng hoặc tài khoản đăng nhập.,open a bank account; an email account; take sth into account,4.0-5.0,4.0,5.0,technology,true
+w1111,profile,/ˈprəʊfaɪl/,noun,"hồ sơ, trang cá nhân",Update your profile picture.,Cập nhật ảnh đại diện trên trang cá nhân.,Trang thông tin cá nhân; hoặc mô tả ngắn về ai.,update your profile; a high profile,4.0-5.0,4.0,5.0,technology,true
+w1112,online shopping,/ˌɒnlaɪn ˈʃɒpɪŋ/,noun,mua sắm trực tuyến,Online shopping saves time but it is easy to spend too much.,Mua sắm trực tuyến tiết kiệm thời gian nhưng dễ tiêu quá tay.,Việc mua hàng qua mạng.,do online shopping; the growth of online shopping,4.0-5.0,4.0,5.0,technology,true
 w1113,virtual,/ˈvɜːtʃuəl/,adjective,"ảo, trên máy tính",We had a virtual meeting with our partners in Japan.,Chúng tôi họp trực tuyến với đối tác ở Nhật.,,,5.0-6.0,5.0,6.0,technology,true
-w1115,gadget,/ˈɡædʒɪt/,noun,"đồ công nghệ nhỏ, thiết bị tiện ích",My brother loves buying new gadgets.,Anh trai tôi rất thích mua đồ công nghệ mới.,,,4.0-5.0,4.0,5.0,technology,true
-w1117,smartwatch,/ˈsmɑːtwɒtʃ/,noun,đồng hồ thông minh,My smartwatch counts how many steps I walk.,Đồng hồ thông minh đếm số bước tôi đi.,,,4.0-5.0,4.0,5.0,technology,true
-w1119,speaker,/ˈspiːkə(r)/,noun,"cái loa; người nói, diễn giả",The speaker was too loud at the party.,Cái loa ở bữa tiệc quá to.,,,4.0-5.0,4.0,5.0,technology,true
-w1120,invention,/ɪnˈvenʃn/,noun,phát minh,The phone is one of the greatest inventions.,Điện thoại là một trong những phát minh vĩ đại nhất.,,,4.0-5.0,4.0,5.0,technology,true
-w1121,inventor,/ɪnˈventə(r)/,noun,nhà phát minh,Thomas Edison was a famous inventor.,Thomas Edison là một nhà phát minh nổi tiếng.,,,4.0-5.0,4.0,5.0,technology,true
-w1122,invent,/ɪnˈvent/,verb,phát minh,Who invented the internet?,Ai đã phát minh ra internet?,,,4.0-5.0,4.0,5.0,technology,true
+w1115,gadget,/ˈɡædʒɪt/,noun,"đồ công nghệ nhỏ, thiết bị tiện ích",My brother loves buying new gadgets.,Anh trai tôi rất thích mua đồ công nghệ mới.,"Dụng cụ, thiết bị điện tử nhỏ và tiện ích.",the latest gadgets; kitchen gadgets,4.0-5.0,4.0,5.0,technology,true
+w1117,smartwatch,/ˈsmɑːtwɒtʃ/,noun,đồng hồ thông minh,My smartwatch counts how many steps I walk.,Đồng hồ thông minh đếm số bước tôi đi.,Đồng hồ đeo tay có chức năng như điện thoại nhỏ.,wear a smartwatch,4.0-5.0,4.0,5.0,technology,true
+w1119,speaker,/ˈspiːkə(r)/,noun,"cái loa; người nói, diễn giả",The speaker was too loud at the party.,Cái loa ở bữa tiệc quá to.,Thiết bị phát ra âm thanh; hoặc người nói trước đông người.,a Bluetooth speaker; a guest speaker; a native speaker,4.0-5.0,4.0,5.0,technology,true
+w1120,invention,/ɪnˈvenʃn/,noun,phát minh,The phone is one of the greatest inventions.,Điện thoại là một trong những phát minh vĩ đại nhất.,Thứ mới được tạo ra lần đầu; hoặc việc tạo ra nó.,a useful invention; the invention of the printing press,4.0-5.0,4.0,5.0,technology,true
+w1121,inventor,/ɪnˈventə(r)/,noun,nhà phát minh,Thomas Edison was a famous inventor.,Thomas Edison là một nhà phát minh nổi tiếng.,Người tạo ra một thứ mới lần đầu.,a famous inventor,4.0-5.0,4.0,5.0,technology,true
+w1122,invent,/ɪnˈvent/,verb,phát minh,Who invented the internet?,Ai đã phát minh ra internet?,Tạo ra một thứ chưa từng có.,invent a machine; be invented by…,4.0-5.0,4.0,5.0,technology,true
 w1123,electronic,/ɪˌlekˈtrɒnɪk/,adjective,(thuộc) điện tử,Turn off electronic devices during the flight.,Tắt các thiết bị điện tử trong chuyến bay.,,,4.0-5.0,4.0,5.0,technology,true
-w1124,automatic,/ˌɔːtəˈmætɪk/,adjective,tự động,The doors are automatic.,Cửa ra vào tự động.,,,4.0-5.0,4.0,5.0,technology,true
+w1124,automatic,/ˌɔːtəˈmætɪk/,adjective,tự động,The doors are automatic.,Cửa ra vào tự động.,Tự chạy mà không cần người điều khiển.,an automatic door; automatic payments,4.0-5.0,4.0,5.0,technology,true
 w1126,tool,/tuːl/,noun,"công cụ, dụng cụ",The internet is a useful tool for learning.,Internet là một công cụ học tập hữu ích.,,,4.0-5.0,4.0,5.0,technology,true
 w1127,update,/ˌʌpˈdeɪt/,verb,cập nhật,Update the app to get new features.,Cập nhật ứng dụng để có tính năng mới.,,,4.0-5.0,4.0,5.0,technology,true
 w1128,install,/ɪnˈstɔːl/,verb,cài đặt; lắp đặt,We installed solar panels on the roof.,Chúng tôi đã lắp tấm pin mặt trời trên mái nhà.,,,4.0-5.0,4.0,5.0,technology,true
@@ -472,7 +472,7 @@ w1173,review,/rɪˈvjuː/,noun,"bài đánh giá; (động từ) ôn lại, đá
 w1174,subscribe,/səbˈskraɪb/,verb,"đăng ký theo dõi, đăng ký dùng",Subscribe to the channel to see new videos.,Đăng ký kênh để xem video mới.,,,4.0-5.0,4.0,5.0,media,true
 w1175,stream,/striːm/,verb,phát trực tuyến; (danh từ) dòng suối,Many people stream films instead of going to the cinema.,Nhiều người xem phim trực tuyến thay vì ra rạp.,,,4.0-5.0,4.0,5.0,media,true
 w1176,press,/pres/,noun,báo chí; (động từ) ấn,The minister spoke to the press after the meeting.,Bộ trưởng phát biểu với báo chí sau cuộc họp.,,,4.0-5.0,4.0,5.0,media,true
-w1178,communication,/kəˌmjuːnɪˈkeɪʃn/,noun,"sự giao tiếp, liên lạc",Good communication is important in a family.,Giao tiếp tốt rất quan trọng trong gia đình.,,,4.0-5.0,4.0,5.0,society,true
+w1178,communication,/kəˌmjuːnɪˈkeɪʃn/,noun,"sự giao tiếp, liên lạc",Good communication is important in a family.,Giao tiếp tốt rất quan trọng trong gia đình.,Việc trao đổi thông tin; hoặc phương tiện liên lạc.,communication skills; communication between sb and sb,4.0-5.0,4.0,5.0,society,true
 w1179,contact,/ˈkɒntækt/,verb,liên lạc; (danh từ) sự liên lạc,Please contact me if you have any questions.,Vui lòng liên hệ với tôi nếu bạn có câu hỏi.,"Liên lạc với ai bằng điện thoại, thư hoặc gặp mặt.",contact sb (không có with khi là động từ); keep in contact with sb (danh từ),4.0-5.0,4.0,5.0,society,true
 w1180,reply,/rɪˈplaɪ/,verb,"trả lời, hồi đáp",She hasn't replied to my email yet.,Cô ấy vẫn chưa trả lời email của tôi.,"Đáp lại một câu hỏi, thư, tin nhắn.",reply to sb/sth; reply that…; (danh từ) get a reply,4.0-5.0,4.0,5.0,society,true
 w1181,argue,/ˈɑːɡjuː/,verb,tranh cãi; lập luận,My brother and I often argue about small things.,Tôi và anh trai hay cãi nhau về những chuyện nhỏ.,Cãi nhau; hoặc đưa ra lý lẽ để bảo vệ quan điểm.,argue with sb about sth; argue that…; argue for/against sth,4.0-5.0,4.0,5.0,society,true
@@ -579,7 +579,7 @@ w1287,prison,/ˈprɪzn/,noun,nhà tù,He was sent to prison for five years.,Hắ
 w1288,criminal,/ˈkrɪmɪnl/,noun,tội phạm (người),The police caught the criminal at the airport.,Cảnh sát bắt được tên tội phạm ở sân bay.,Người phạm pháp.,a dangerous criminal; (tính từ) criminal activity / record,4.0-5.0,4.0,5.0,society,true
 w1289,thief,/θiːf/,noun,kẻ trộm (số nhiều: thieves),A thief stole my phone on the bus.,Một tên trộm đã lấy điện thoại của tôi trên xe buýt.,Người lấy đồ của người khác một cách lén lút.,a car thief; catch a thief; (số nhiều: thieves),4.0-5.0,4.0,5.0,society,true
 w1290,steal,/stiːl/,verb,"ăn trộm, ăn cắp",Someone stole my bike from outside the shop.,Ai đó đã lấy trộm xe đạp của tôi ở trước cửa hàng.,Lấy thứ của người khác mà không được phép.,"steal sth from sb/somewhere; (bị lấy: have sth stolen); (rob sb, steal sth)",4.0-5.0,4.0,5.0,society,true
-w1291,punishment,/ˈpʌnɪʃmənt/,noun,hình phạt,The punishment for drink driving is very heavy.,Hình phạt cho việc say rượu lái xe rất nặng.,,,5.0-6.0,5.0,6.0,society,true
+w1291,punishment,/ˈpʌnɪʃmənt/,noun,hình phạt,The punishment for drink driving is very heavy.,Hình phạt cho việc say rượu lái xe rất nặng.,Điều khó chịu bắt người làm sai phải chịu.,a harsh punishment; capital punishment; as a punishment,5.0-6.0,5.0,6.0,society,true
 w1292,safety,/ˈseɪfti/,noun,sự an toàn,Wear a helmet for your own safety.,Đội mũ bảo hiểm để đảm bảo an toàn cho chính bạn.,Trạng thái không gặp nguy hiểm.,road safety; for safety reasons; safety measures,4.0-5.0,4.0,5.0,society,true
 w1293,poverty,/ˈpɒvəti/,noun,sự nghèo đói,Education helps people escape poverty.,Giáo dục giúp con người thoát nghèo.,"Tình trạng rất thiếu tiền, không đủ sống.",live in poverty; reduce poverty; the poverty line,4.0-5.0,4.0,5.0,society,true
 w1294,charity,/ˈtʃærəti/,noun,tổ chức từ thiện; lòng từ thiện,The money from the concert went to charity.,Tiền từ buổi hòa nhạc được dành cho từ thiện.,"Tổ chức giúp người khó khăn; hoặc tiền, quà cho người khó khăn.",give money to charity; a charity event; work for a charity,4.0-5.0,4.0,5.0,society,true
@@ -601,7 +601,7 @@ w1309,wildlife,/ˈwaɪldlaɪf/,noun,động vật hoang dã,Cat Tien National Pa
 w1310,solar energy,/ˌsəʊlər ˈenədʒi/,noun,năng lượng mặt trời,Ninh Thuan uses a lot of solar energy.,Ninh Thuận sử dụng nhiều năng lượng mặt trời.,Năng lượng lấy từ ánh nắng mặt trời.,use / produce solar energy,4.0-5.0,4.0,5.0,environment,true
 w1311,wind power,/ˈwɪnd paʊə(r)/,noun,điện gió,Wind power is clean and renewable.,Điện gió sạch và tái tạo được.,Điện tạo ra nhờ sức gió.,generate wind power; wind power stations,4.0-5.0,4.0,5.0,environment,true
 w1312,coal,/kəʊl/,noun,than đá,Burning coal causes air pollution.,Đốt than gây ô nhiễm không khí.,Khoáng chất màu đen đào lên từ lòng đất để đốt lấy nhiệt hoặc làm điện.,burn coal; a coal mine; coal-fired power stations,4.0-5.0,4.0,5.0,environment,true
-w1313,chemical,/ˈkemɪkl/,noun,hóa chất,Farmers use chemicals to kill insects.,Nông dân dùng hóa chất để diệt côn trùng.,,,4.0-5.0,4.0,5.0,environment,true
+w1313,chemical,/ˈkemɪkl/,noun,hóa chất,Farmers use chemicals to kill insects.,Nông dân dùng hóa chất để diệt côn trùng.,"Chất được tạo ra hoặc dùng trong các quá trình khoa học, công nghiệp.",harmful chemicals; (tính từ) chemical reactions,4.0-5.0,4.0,5.0,environment,true
 w1314,smog,/smɒɡ/,noun,"khói bụi, khói mù ô nhiễm",Thick smog covered the city this morning.,Khói bụi dày đặc bao phủ thành phố sáng nay.,,,5.0-6.0,5.0,6.0,environment,true
 w1315,dust,/dʌst/,noun,bụi,Construction sites create a lot of dust.,Các công trường xây dựng tạo ra nhiều bụi.,"Lớp hạt rất nhỏ, khô bám trên bề mặt hoặc bay trong không khí.",covered in dust; dust and dirt,4.0-5.0,4.0,5.0,environment,true
 w1316,air quality,/ˌeə ˈkwɒləti/,noun,chất lượng không khí,Check the air quality before you go jogging.,Kiểm tra chất lượng không khí trước khi đi chạy bộ.,Mức độ sạch hay bẩn của không khí.,poor / good air quality; improve air quality,4.0-5.0,4.0,5.0,environment,true
@@ -840,8 +840,8 @@ w1559,theoretical,/ˌθɪəˈretɪkl/,adjective,(thuộc) lý thuyết,The cours
 w1560,practical,/ˈpræktɪkl/,adjective,"thực tế, thực hành",Students need more practical experience.,Sinh viên cần nhiều kinh nghiệm thực tế hơn.,,,5.0-6.0,5.0,6.0,education,true
 w1561,rote learning,/ˌrəʊt ˈlɜːnɪŋ/,noun,học vẹt,Rote learning does not help students think creatively.,Học vẹt không giúp học sinh tư duy sáng tạo.,,,6.0-6.5,6.0,6.5,education,true
 w1562,self-study,/ˌself ˈstʌdi/,noun,sự tự học,Self-study is important for IELTS success.,Tự học rất quan trọng để đạt kết quả IELTS tốt.,,,5.0-6.0,5.0,6.0,education,true
-w1563,motivate,/ˈməʊtɪveɪt/,verb,tạo động lực,Good teachers motivate their students to learn.,Giáo viên giỏi tạo động lực học tập cho học sinh.,,,5.0-6.0,5.0,6.0,education,true
-w1564,motivated,/ˈməʊtɪveɪtɪd/,adjective,có động lực,She is very motivated to improve her English.,Cô ấy rất có động lực cải thiện tiếng Anh.,,,5.0-6.0,5.0,6.0,education,true
+w1563,motivate,/ˈməʊtɪveɪt/,verb,tạo động lực,Good teachers motivate their students to learn.,Giáo viên giỏi tạo động lực học tập cho học sinh.,Làm cho ai muốn cố gắng làm gì.,motivate sb to do sth; motivate students,5.0-6.0,5.0,6.0,education,true
+w1564,motivated,/ˈməʊtɪveɪtɪd/,adjective,có động lực,She is very motivated to improve her English.,Cô ấy rất có động lực cải thiện tiếng Anh.,"Có ý chí, mong muốn cố gắng.",highly motivated; motivated students,5.0-6.0,5.0,6.0,education,true
 w1565,concentration,/ˌkɒnsnˈtreɪʃn/,noun,sự tập trung,Lack of sleep affects your concentration.,Thiếu ngủ ảnh hưởng đến khả năng tập trung.,Khả năng dồn hết sự chú ý; hoặc mức độ đậm đặc.,lose concentration; a high concentration of sth,5.0-6.0,5.0,6.0,education,true
 w1566,attendance,/əˈtendəns/,noun,"sự có mặt, chuyên cần",Attendance is checked at the start of every class.,Việc điểm danh được thực hiện đầu mỗi buổi học.,Việc có mặt đều đặn; hoặc số người có mặt.,school attendance; attendance is compulsory,5.0-6.0,5.0,6.0,education,true
 w1567,drop out,/ˌdrɒp ˈaʊt/,phrasal verb,bỏ học,Some students drop out of school to work.,Một số học sinh bỏ học để đi làm.,,,5.0-6.0,5.0,6.0,education,true
@@ -857,12 +857,12 @@ w1576,mentor,/ˈmentɔː(r)/,noun,"người cố vấn, người dìu dắt",My 
 w1577,supervise,/ˈsuːpəvaɪz/,verb,"giám sát, hướng dẫn",Teachers supervise students during the exam.,Giáo viên giám sát học sinh trong giờ thi.,,,5.0-6.0,5.0,6.0,education,true
 w1578,literacy,/ˈlɪtərəsi/,noun,khả năng đọc viết,Literacy rates in Vietnam are very high.,Tỉ lệ biết đọc biết viết ở Việt Nam rất cao.,,,6.0-6.5,6.0,6.5,education,true
 w1579,illiterate,/ɪˈlɪtərət/,adjective,mù chữ,Some elderly people in remote areas are illiterate.,Một số người già ở vùng sâu vùng xa bị mù chữ.,,,6.0-6.5,6.0,6.5,education,true
-w1580,gifted,/ˈɡɪftɪd/,adjective,có năng khiếu,Gifted students can join special programmes.,Học sinh có năng khiếu có thể tham gia chương trình đặc biệt.,,,4.0-5.0,4.0,5.0,education,true
+w1580,gifted,/ˈɡɪftɪd/,adjective,có năng khiếu,Gifted students can join special programmes.,Học sinh có năng khiếu có thể tham gia chương trình đặc biệt.,Có tài năng bẩm sinh hơn hẳn người khác.,a gifted student / musician; gifted children,4.0-5.0,4.0,5.0,education,true
 w1581,competitive,/kəmˈpetətɪv/,adjective,"cạnh tranh, có tính cạnh tranh",Getting into a top university is very competitive.,Đỗ vào trường đại học hàng đầu rất cạnh tranh.,,,5.0-6.0,5.0,6.0,education,true
 w1582,extracurricular,/ˌekstrəkəˈrɪkjələ(r)/,adjective,ngoại khóa,Extracurricular activities help students develop social skills.,Hoạt động ngoại khóa giúp học sinh phát triển kỹ năng xã hội.,,,6.0-6.5,6.0,6.5,education,true
-w1583,boarding school,/ˈbɔːdɪŋ skuːl/,noun,trường nội trú,Students at boarding school only go home at weekends.,Học sinh trường nội trú chỉ về nhà vào cuối tuần.,,,4.0-5.0,4.0,5.0,education,true
+w1583,boarding school,/ˈbɔːdɪŋ skuːl/,noun,trường nội trú,Students at boarding school only go home at weekends.,Học sinh trường nội trú chỉ về nhà vào cuối tuần.,Trường mà học sinh ăn ở luôn tại trường.,go to boarding school; at boarding school,4.0-5.0,4.0,5.0,education,true
 w1584,state school,/ˈsteɪt skuːl/,noun,trường công lập,Most children in Vietnam go to state schools.,Phần lớn trẻ em Việt Nam học trường công lập.,,,5.0-6.0,5.0,6.0,education,true
-w1585,online course,/ˌɒnlaɪn ˈkɔːs/,noun,khóa học trực tuyến,Online courses let people study at their own pace.,Khóa học trực tuyến cho phép mọi người học theo tốc độ riêng.,,,4.0-5.0,4.0,5.0,education,true
+w1585,online course,/ˌɒnlaɪn ˈkɔːs/,noun,khóa học trực tuyến,Online courses let people study at their own pace.,Khóa học trực tuyến cho phép mọi người học theo tốc độ riêng.,Khóa học qua mạng.,take / do an online course in sth,4.0-5.0,4.0,5.0,education,true
 w1586,distance learning,/ˌdɪstəns ˈlɜːnɪŋ/,noun,học từ xa,Distance learning became common during the pandemic.,Học từ xa trở nên phổ biến trong đại dịch.,,,5.0-6.0,5.0,6.0,education,true
 w1587,employment,/ɪmˈplɔɪmənt/,noun,"việc làm, sự tuyển dụng","The new factory will create employment for 2,000 people.",Nhà máy mới sẽ tạo việc làm cho 2.000 người.,Việc có công việc làm; hoặc việc thuê người làm.,find / look for employment; full-time employment; employment rate,5.0-6.0,5.0,6.0,work,true
 w1588,recruit,/rɪˈkruːt/,verb,tuyển dụng,The company is recruiting young engineers.,Công ty đang tuyển dụng kỹ sư trẻ.,,,5.0-6.0,5.0,6.0,work,true
@@ -1030,15 +1030,15 @@ w1749,festive,/ˈfestɪv/,adjective,"(thuộc) lễ hội, tươi vui",The stree
 w1750,celebration,/ˌselɪˈbreɪʃn/,noun,"lễ kỷ niệm, sự ăn mừng",The celebration lasted all night.,Lễ ăn mừng kéo dài suốt đêm.,,,4.0-5.0,4.0,5.0,culture,true
 w1751,metropolitan,/ˌmetrəˈpɒlɪtən/,adjective,(thuộc) đô thị lớn,The metropolitan area of Ho Chi Minh City is home to over ten million people.,Vùng đô thị TP. Hồ Chí Minh có hơn mười triệu dân.,,,6.0-6.5,6.0,6.5,city,true
 w1752,city dweller,/ˈsɪti ˌdwelə(r)/,noun,cư dân thành thị,City dwellers often feel stressed by traffic and noise.,Cư dân thành thị thường căng thẳng vì giao thông và tiếng ồn.,,,6.0-6.5,6.0,6.5,city,true
-w1753,high-rise,/ˈhaɪ raɪz/,adjective,cao tầng,More families now live in high-rise buildings.,Ngày càng nhiều gia đình sống trong các tòa nhà cao tầng.,,,4.0-5.0,4.0,5.0,city,true
-w1754,residential,/ˌrezɪˈdenʃl/,adjective,(thuộc) khu dân cư,Factories should not be built in residential areas.,Không nên xây nhà máy trong khu dân cư.,,,5.0-6.0,5.0,6.0,city,true
+w1753,high-rise,/ˈhaɪ raɪz/,adjective,cao tầng,More families now live in high-rise buildings.,Ngày càng nhiều gia đình sống trong các tòa nhà cao tầng.,Có rất nhiều tầng (nhà cao tầng).,high-rise buildings / flats,4.0-5.0,4.0,5.0,city,true
+w1754,residential,/ˌrezɪˈdenʃl/,adjective,(thuộc) khu dân cư,Factories should not be built in residential areas.,Không nên xây nhà máy trong khu dân cư.,"Có nhiều nhà ở, dành cho người dân sống.",a residential area / street,5.0-6.0,5.0,6.0,city,true
 w1755,industrial,/ɪnˈdʌstriəl/,adjective,(thuộc) công nghiệp,Binh Duong has many industrial parks.,Bình Dương có nhiều khu công nghiệp.,,,5.0-6.0,5.0,6.0,city,true
 w1756,zone,/zəʊn/,noun,"khu vực, vùng",This part of the city is a no-car zone.,Khu vực này của thành phố cấm ô tô.,,,5.0-6.0,5.0,6.0,city,true
 w1757,amenities,/əˈmiːnətiz/,noun,tiện ích (công cộng),"The apartment is close to shops, schools and other amenities.","Căn hộ gần cửa hàng, trường học và các tiện ích khác.",,,6.0-6.5,6.0,6.5,city,true
 w1758,slum,/slʌm/,noun,khu ổ chuột,Many poor families live in slums near the river.,Nhiều gia đình nghèo sống trong khu ổ chuột gần sông.,,,6.0-6.5,6.0,6.5,city,true
 w1759,real estate,/ˈrɪəl ɪˌsteɪt/,noun,bất động sản,Many people invest their money in real estate.,Nhiều người đầu tư tiền vào bất động sản.,,,5.0-6.0,5.0,6.0,economy,true
 w1760,mortgage,/ˈmɔːɡɪdʒ/,noun,khoản vay thế chấp (mua nhà),They took out a mortgage to buy their first home.,Họ vay thế chấp để mua căn nhà đầu tiên.,,,5.0-6.0,5.0,6.0,economy,true
-w1761,relocate,/ˌriːləʊˈkeɪt/,verb,"di dời, chuyển đến nơi khác",The company relocated its office to Da Nang.,Công ty đã chuyển văn phòng đến Đà Nẵng.,,,6.0-6.5,6.0,6.5,city,true
+w1761,relocate,/ˌriːləʊˈkeɪt/,verb,"di dời, chuyển đến nơi khác",The company relocated its office to Da Nang.,Công ty đã chuyển văn phòng đến Đà Nẵng.,Chuyển đến nơi khác để ở hoặc làm việc.,relocate to another city; relocate a company,6.0-6.5,6.0,6.5,city,true
 w1762,settle,/ˈsetl/,verb,định cư; giải quyết,"After years abroad, they settled in Hanoi.","Sau nhiều năm ở nước ngoài, họ đã định cư ở Hà Nội.",,,5.0-6.0,5.0,6.0,city,true
 w1763,inhabitant,/ɪnˈhæbɪtənt/,noun,cư dân,"The island has about 2,000 inhabitants.",Hòn đảo có khoảng 2.000 cư dân.,,,6.0-6.5,6.0,6.5,city,true
 w1764,agriculture,/ˈæɡrɪkʌltʃə(r)/,noun,nông nghiệp,Agriculture is still important in Vietnam.,Nông nghiệp vẫn quan trọng ở Việt Nam.,,,5.0-6.0,5.0,6.0,economy,true
@@ -1226,7 +1226,7 @@ w1945,workload,/ˈwɜːkləʊd/,noun,khối lượng công việc,Teachers have 
 w1946,overwhelmed,/ˌəʊvəˈwelmd/,adjective,"bị choáng ngợp, quá tải",I felt overwhelmed by all the new information.,Tôi cảm thấy choáng ngợp trước tất cả thông tin mới.,,,6.0-6.5,6.0,6.5,emotion,true
 w1947,exhausted,/ɪɡˈzɔːstɪd/,adjective,kiệt sức,"After the long trip, we were exhausted.","Sau chuyến đi dài, chúng tôi kiệt sức.",,,4.0-5.0,4.0,5.0,emotion,true
 w1948,frustrated,/frʌˈstreɪtɪd/,adjective,"bực bội, nản lòng",I get frustrated when I can't understand native speakers.,Tôi thấy nản khi không hiểu người bản xứ nói.,,,5.0-6.0,5.0,6.0,emotion,true
-w1949,rewarding,/rɪˈwɔːdɪŋ/,adjective,"đáng làm, mang lại nhiều giá trị",Teaching is a rewarding job.,Dạy học là một công việc đáng làm.,,,5.0-6.0,5.0,6.0,emotion,true
+w1949,rewarding,/rɪˈwɔːdɪŋ/,adjective,"đáng làm, mang lại nhiều giá trị",Teaching is a rewarding job.,Dạy học là một công việc đáng làm.,Mang lại cảm giác hài lòng vì việc làm có ý nghĩa (dù không nhiều tiền).,a rewarding job / experience,5.0-6.0,5.0,6.0,emotion,true
 w1950,satisfying,/ˈsætɪsfaɪɪŋ/,adjective,"làm hài lòng, thỏa mãn",It is very satisfying to finish a difficult task.,Hoàn thành một nhiệm vụ khó thật thỏa mãn.,,,5.0-6.0,5.0,6.0,emotion,true
 w1951,enhance,/ɪnˈhɑːns/,verb,"nâng cao, cải thiện",Reading can enhance your vocabulary.,Đọc sách có thể nâng cao vốn từ vựng.,,,5.0-6.0,5.0,6.0,academic,true
 w1952,boost,/buːst/,verb,"thúc đẩy, làm tăng",Tourism boosts the local economy.,Du lịch thúc đẩy kinh tế địa phương.,,,5.0-6.0,5.0,6.0,academic,true
@@ -1380,19 +1380,19 @@ w2099,renewable energy,/rɪˌnjuːəbl ˈenədʒi/,noun,năng lượng tái tạ
 w2100,ecology,/iˈkɒlədʒi/,noun,sinh thái học; hệ sinh thái,Building the dam could harm the ecology of the river.,Xây đập có thể gây hại cho hệ sinh thái của con sông.,,,6.0-6.5,6.0,6.5,environment,true
 w2101,academia,/ˌækəˈdiːmiə/,noun,giới học thuật,She left academia to work in industry.,Cô ấy rời giới học thuật để làm việc trong ngành công nghiệp.,,,6.0-6.5,6.0,6.5,education,true
 w2102,faculty,/ˈfæklti/,noun,khoa (đại học); đội ngũ giảng viên,He studies at the Faculty of Law.,Anh ấy học ở Khoa Luật.,,,5.0-6.0,5.0,6.0,education,true
-w2103,campus,/ˈkæmpəs/,noun,khuôn viên trường,Most first-year students live on campus.,Phần lớn sinh viên năm nhất sống trong khuôn viên trường.,,,4.0-5.0,4.0,5.0,education,true
-w2104,dormitory,/ˈdɔːmətri/,noun,ký túc xá,The dormitory is a short walk from the library.,Ký túc xá cách thư viện một quãng đi bộ ngắn.,,,4.0-5.0,4.0,5.0,education,true
+w2103,campus,/ˈkæmpəs/,noun,khuôn viên trường,Most first-year students live on campus.,Phần lớn sinh viên năm nhất sống trong khuôn viên trường.,Khu đất và các tòa nhà của một trường đại học.,on campus; live on/off campus,4.0-5.0,4.0,5.0,education,true
+w2104,dormitory,/ˈdɔːmətri/,noun,ký túc xá,The dormitory is a short walk from the library.,Ký túc xá cách thư viện một quãng đi bộ ngắn.,Tòa nhà nơi sinh viên ở trong trường.,live in a dormitory; (viết tắt: dorm),4.0-5.0,4.0,5.0,education,true
 w2105,tuition,/tjuˈɪʃn/,noun,học phí; sự giảng dạy,Tuition fees have risen sharply this year.,Học phí đã tăng mạnh trong năm nay.,,,6.0-6.5,6.0,6.5,education,true
 w2106,bursary,/ˈbɜːsəri/,noun,học bổng (hỗ trợ tài chính),She received a bursary to cover her living costs.,Cô ấy nhận được học bổng để trang trải chi phí sinh hoạt.,,,6.5-7.0,6.5,7.0,education,true
 w2107,grant,/ɡrɑːnt/,noun,"khoản trợ cấp, tài trợ",The team won a research grant from the government.,Nhóm đã giành được khoản tài trợ nghiên cứu từ chính phủ.,,,5.0-6.0,5.0,6.0,education,true
 w2108,alumni,/əˈlʌmnaɪ/,noun,cựu sinh viên,Many alumni return to give talks to students.,Nhiều cựu sinh viên quay lại trường để nói chuyện với sinh viên.,,,6.0-6.5,6.0,6.5,education,true
 w2109,module,/ˈmɒdjuːl/,noun,học phần,I am taking a module in marketing this term.,Kỳ này tôi học một học phần về marketing.,,,5.0-6.0,5.0,6.0,education,true
-w2110,seminar,/ˈsemɪnɑː(r)/,noun,"buổi thảo luận, hội thảo",Students must prepare a short talk for each seminar.,Sinh viên phải chuẩn bị một bài nói ngắn cho mỗi buổi thảo luận.,,,4.0-5.0,4.0,5.0,education,true
+w2110,seminar,/ˈsemɪnɑː(r)/,noun,"buổi thảo luận, hội thảo",Students must prepare a short talk for each seminar.,Sinh viên phải chuẩn bị một bài nói ngắn cho mỗi buổi thảo luận.,Buổi học nhóm nhỏ để thảo luận một chủ đề.,attend a seminar on sth,4.0-5.0,4.0,5.0,education,true
 w2111,tutorial,/tjuːˈtɔːriəl/,noun,buổi học nhóm nhỏ với giảng viên; bài hướng dẫn,We have a tutorial with our professor every Friday.,Chúng tôi có buổi học nhóm nhỏ với giáo sư vào mỗi thứ Sáu.,,,5.0-6.0,5.0,6.0,education,true
 w2112,dissertation,/ˌdɪsəˈteɪʃn/,noun,luận văn,He is writing his dissertation on urban transport.,Anh ấy đang viết luận văn về giao thông đô thị.,,,5.0-6.0,5.0,6.0,education,true
-w2113,coursework,/ˈkɔːswɜːk/,noun,bài tập tính điểm trong khóa học,Coursework counts for 40% of the final grade.,Bài tập trong khóa chiếm 40% điểm cuối cùng.,,,4.0-5.0,4.0,5.0,education,true
+w2113,coursework,/ˈkɔːswɜːk/,noun,bài tập tính điểm trong khóa học,Coursework counts for 40% of the final grade.,Bài tập trong khóa chiếm 40% điểm cuối cùng.,Bài làm trong suốt khóa học được tính vào điểm.,hand in coursework; 30% coursework,4.0-5.0,4.0,5.0,education,true
 w2114,transcript,/ˈtrænskrɪpt/,noun,bảng điểm; bản ghi lời,You need to send your transcript with the application.,Bạn cần gửi bảng điểm kèm hồ sơ.,,,5.0-6.0,5.0,6.0,education,true
-w2115,diploma,/dɪˈpləʊmə/,noun,"văn bằng, bằng cấp",She has a diploma in nursing.,Cô ấy có bằng điều dưỡng.,,,4.0-5.0,4.0,5.0,education,true
+w2115,diploma,/dɪˈpləʊmə/,noun,"văn bằng, bằng cấp",She has a diploma in nursing.,Cô ấy có bằng điều dưỡng.,Văn bằng xác nhận đã học xong một khóa học.,a diploma in nursing; get a diploma,4.0-5.0,4.0,5.0,education,true
 w2116,accreditation,/əˌkredɪˈteɪʃn/,noun,"sự công nhận, kiểm định (chất lượng)",The university has international accreditation.,Trường đại học được kiểm định quốc tế.,,,7.0-7.5,7.0,7.5,education,true
 w2117,apprenticeship,/əˈprentɪʃɪp/,noun,thời gian học nghề,He did a three-year apprenticeship as an electrician.,Anh ấy học nghề thợ điện ba năm.,,,5.0-6.0,5.0,6.0,education,true
 w2118,apprentice,/əˈprentɪs/,noun,người học việc,The chef has two apprentices in his kitchen.,Đầu bếp có hai người học việc trong bếp.,,,6.0-6.5,6.0,6.5,education,true
@@ -1406,7 +1406,7 @@ w2125,aptitude,/ˈæptɪtjuːd/,noun,năng khiếu,He shows a natural aptitude f
 w2126,competence,/ˈkɒmpɪtəns/,noun,năng lực,The course builds competence in data analysis.,Khóa học xây dựng năng lực phân tích dữ liệu.,,,6.0-6.5,6.0,6.5,education,true
 w2127,proficiency,/prəˈfɪʃnsi/,noun,sự thành thạo,IELTS measures English proficiency.,IELTS đo mức độ thành thạo tiếng Anh.,,,6.0-6.5,6.0,6.5,education,true
 w2128,proficient,/prəˈfɪʃnt/,adjective,thành thạo,She is proficient in three languages.,Cô ấy thành thạo ba ngôn ngữ.,,,6.5-7.0,6.5,7.0,education,true
-w2129,fluency,/ˈfluːənsi/,noun,"sự trôi chảy, lưu loát",Speaking every day improves your fluency.,Nói mỗi ngày giúp cải thiện độ lưu loát.,,,6.0-6.5,6.0,6.5,education,true
+w2129,fluency,/ˈfluːənsi/,noun,"sự trôi chảy, lưu loát",Speaking every day improves your fluency.,Nói mỗi ngày giúp cải thiện độ lưu loát.,"Khả năng nói, viết một ngôn ngữ trôi chảy.",improve your fluency; fluency and accuracy,6.0-6.5,6.0,6.5,education,true
 w2130,articulate,/ɑːˈtɪkjələt/,adjective,"diễn đạt rõ ràng, lưu loát",She is an articulate speaker who explains ideas well.,"Cô ấy là người nói lưu loát, giải thích ý tưởng rất tốt.",,,6.5-7.0,6.5,7.0,education,true
 w2131,eloquent,/ˈeləkwənt/,adjective,"hùng hồn, có tài hùng biện",He gave an eloquent speech at graduation.,Anh ấy có bài phát biểu hùng hồn tại lễ tốt nghiệp.,,,7.0-7.5,7.0,7.5,education,true
 w2132,inquisitive,/ɪnˈkwɪzətɪv/,adjective,"ham hiểu biết, tò mò",Inquisitive children ask a lot of questions.,Trẻ ham hiểu biết đặt rất nhiều câu hỏi.,,,6.5-7.0,6.5,7.0,education,true
@@ -1430,16 +1430,16 @@ w2149,outperform,/ˌaʊtpəˈfɔːm/,verb,"làm tốt hơn, vượt trội hơn"
 w2150,expel,/ɪkˈspel/,verb,"đuổi học, trục xuất",He was expelled for cheating in the exam.,Cậu ấy bị đuổi học vì gian lận trong kỳ thi.,,,6.0-6.5,6.0,6.5,education,true
 w2151,truancy,/ˈtruːənsi/,noun,việc trốn học,Truancy is often linked to problems at home.,Việc trốn học thường liên quan đến vấn đề trong gia đình.,,,6.5-7.0,6.5,7.0,education,true
 w2152,truant,/ˈtruːənt/,noun,học sinh trốn học,Truants often fall behind in their studies.,Học sinh trốn học thường bị tụt lại trong học tập.,,,6.5-7.0,6.5,7.0,education,true
-w2153,bullying,/ˈbʊliɪŋ/,noun,nạn bắt nạt,Schools must take action against bullying.,Nhà trường phải có biện pháp chống bắt nạt.,,,4.0-5.0,4.0,5.0,education,true
+w2153,bullying,/ˈbʊliɪŋ/,noun,nạn bắt nạt,Schools must take action against bullying.,Nhà trường phải có biện pháp chống bắt nạt.,"Việc dùng sức mạnh hay lời nói để làm hại, đe dọa người yếu hơn.",school bullying; online bullying; stop bullying,4.0-5.0,4.0,5.0,education,true
 w2154,standardised test,/ˌstændədaɪzd ˈtest/,noun,bài kiểm tra chuẩn hóa,Standardised tests do not measure creativity.,Các bài kiểm tra chuẩn hóa không đo được sự sáng tạo.,,,6.0-6.5,6.0,6.5,education,true
-w2155,grading,/ˈɡreɪdɪŋ/,noun,"việc chấm điểm, xếp loại",The grading of essays can be subjective.,Việc chấm bài luận có thể mang tính chủ quan.,,,6.0-6.5,6.0,6.5,education,true
-w2156,feedback,/ˈfiːdbæk/,noun,"phản hồi, nhận xét",Teachers should give feedback quickly.,Giáo viên nên đưa ra nhận xét nhanh chóng.,,,4.0-5.0,4.0,5.0,education,true
-w2157,constructive,/kənˈstrʌktɪv/,adjective,mang tính xây dựng,She gave me some constructive criticism on my essay.,Cô ấy góp ý mang tính xây dựng cho bài luận của tôi.,,,6.0-6.5,6.0,6.5,education,true
+w2155,grading,/ˈɡreɪdɪŋ/,noun,"việc chấm điểm, xếp loại",The grading of essays can be subjective.,Việc chấm bài luận có thể mang tính chủ quan.,"Việc chấm điểm, xếp loại.",a grading system; fair grading,6.0-6.5,6.0,6.5,education,true
+w2156,feedback,/ˈfiːdbæk/,noun,"phản hồi, nhận xét",Teachers should give feedback quickly.,Giáo viên nên đưa ra nhận xét nhanh chóng.,"Nhận xét về một việc ai đó đã làm, để cải thiện.",give / get feedback on sth; positive feedback (không đếm được),4.0-5.0,4.0,5.0,education,true
+w2157,constructive,/kənˈstrʌktɪv/,adjective,mang tính xây dựng,She gave me some constructive criticism on my essay.,Cô ấy góp ý mang tính xây dựng cho bài luận của tôi.,"Có ích, giúp cải thiện.",constructive feedback / criticism,6.0-6.5,6.0,6.5,education,true
 w2158,peer review,/ˌpɪə rɪˈvjuː/,noun,bình duyệt (bởi đồng nghiệp/bạn học),All articles go through peer review before publication.,Mọi bài báo đều qua bình duyệt trước khi xuất bản.,,,6.0-6.5,6.0,6.5,education,true
 w2159,homeschooling,/ˈhəʊmskuːlɪŋ/,noun,việc học tại nhà,Homeschooling is becoming more popular.,Việc học tại nhà ngày càng phổ biến.,,,6.0-6.5,6.0,6.5,education,true
 w2160,co-educational,/ˌkəʊ edʒuˈkeɪʃənl/,adjective,(trường) nam nữ học chung,Most schools in Vietnam are co-educational.,Phần lớn trường học ở Việt Nam là trường nam nữ học chung.,,,6.0-6.5,6.0,6.5,education,true
 w2161,single-sex school,/ˌsɪŋɡl seks ˈskuːl/,noun,trường chỉ dành cho nam hoặc nữ,Some parents prefer single-sex schools.,Một số phụ huynh thích trường chỉ dành cho nam hoặc nữ.,,,6.0-6.5,6.0,6.5,education,true
-w2162,gap year,/ˈɡæp jɪə(r)/,noun,năm nghỉ trước khi vào đại học,He took a gap year to travel and work.,Anh ấy nghỉ một năm để đi du lịch và làm việc.,,,4.0-5.0,4.0,5.0,education,true
+w2162,gap year,/ˈɡæp jɪə(r)/,noun,năm nghỉ trước khi vào đại học,He took a gap year to travel and work.,Anh ấy nghỉ một năm để đi du lịch và làm việc.,"Một năm nghỉ học (thường giữa phổ thông và đại học) để đi làm, đi chơi.",take a gap year,4.0-5.0,4.0,5.0,education,true
 w2163,tertiary,/ˈtɜːʃəri/,adjective,"(giáo dục) bậc đại học, cao đẳng",More young people are entering tertiary education.,Ngày càng nhiều người trẻ vào học bậc đại học.,,,6.5-7.0,6.5,7.0,education,true
 w2164,doctorate,/ˈdɒktərət/,noun,bằng tiến sĩ,She earned her doctorate in biology.,Cô ấy lấy bằng tiến sĩ sinh học.,,,6.0-6.5,6.0,6.5,education,true
 w2165,PhD,/ˌpiː eɪtʃ ˈdiː/,noun,bằng tiến sĩ,He is doing a PhD in economics in Australia.,Anh ấy đang học tiến sĩ kinh tế ở Úc.,,,6.0-6.5,6.0,6.5,education,true
@@ -1475,7 +1475,7 @@ w2194,assessment criteria,/əˈsesmənt kraɪˌtɪəriə/,noun,tiêu chí đánh
 w2195,educational attainment,/ˌedʒukeɪʃənl əˈteɪnmənt/,noun,trình độ học vấn,Educational attainment is linked to higher income.,Trình độ học vấn gắn liền với thu nhập cao hơn.,,,6.0-6.5,6.0,6.5,education,true
 w2196,critical analysis,/ˌkrɪtɪkl əˈnæləsɪs/,noun,phân tích phản biện,The essay needs more critical analysis.,Bài luận cần thêm phần phân tích phản biện.,,,6.0-6.5,6.0,6.5,education,true
 w2197,academic performance,/ˌækədemɪk pəˈfɔːməns/,noun,kết quả học tập,Lack of sleep can harm academic performance.,Thiếu ngủ có thể ảnh hưởng xấu đến kết quả học tập.,,,6.0-6.5,6.0,6.5,education,true
-w2198,pupil,/ˈpjuːpl/,noun,học sinh,The school has about 800 pupils.,Trường có khoảng 800 học sinh.,,,4.0-5.0,4.0,5.0,education,true
+w2198,pupil,/ˈpjuːpl/,noun,học sinh,The school has about 800 pupils.,Trường có khoảng 800 học sinh.,"Học sinh, nhất là ở trường tiểu học, trung học (Anh).",primary school pupils,4.0-5.0,4.0,5.0,education,true
 w2199,scholarly,/ˈskɒləli/,adjective,(mang tính) học thuật,The library has many scholarly journals.,Thư viện có nhiều tạp chí học thuật.,,,6.5-7.0,6.5,7.0,education,true
 w2200,certify,/ˈsɜːtɪfaɪ/,verb,chứng nhận,The course will certify you as a fitness trainer.,Khóa học sẽ cấp chứng nhận huấn luyện viên thể hình cho bạn.,,,6.0-6.5,6.0,6.5,education,true
 w2201,occupation,/ˌɒkjuˈpeɪʃn/,noun,nghề nghiệp,Please write your name and occupation on the form.,Vui lòng ghi tên và nghề nghiệp vào mẫu đơn.,,,5.0-6.0,5.0,6.0,work,true
@@ -1683,8 +1683,8 @@ w2402,state-of-the-art,/ˌsteɪt əv ði ˈɑːt/,adjective,"tân tiến nhất,
 w2403,high-tech,/ˌhaɪ ˈtek/,adjective,công nghệ cao,Hoa Lac is a high-tech park near Hanoi.,Hòa Lạc là một khu công nghệ cao gần Hà Nội.,,,5.0-6.0,5.0,6.0,technology,true
 w2404,obsolete,/ˈɒbsəliːt/,adjective,"lỗi thời, không còn dùng",CDs are almost obsolete now.,Đĩa CD giờ gần như đã lỗi thời.,,,6.5-7.0,6.5,7.0,technology,true
 w2405,outdated,/ˌaʊtˈdeɪtɪd/,adjective,"lạc hậu, cũ",The school still uses outdated computers.,Trường vẫn dùng máy tính lạc hậu.,,,6.0-6.5,6.0,6.5,technology,true
-w2406,digitise,/ˈdɪdʒɪtaɪz/,verb,số hóa,The library is digitising its old books.,Thư viện đang số hóa những cuốn sách cũ.,,,6.0-6.5,6.0,6.5,technology,true
-w2407,automate,/ˈɔːtəmeɪt/,verb,tự động hóa,Many factory jobs have been automated.,Nhiều công việc trong nhà máy đã được tự động hóa.,,,6.0-6.5,6.0,6.5,technology,true
+w2406,digitise,/ˈdɪdʒɪtaɪz/,verb,số hóa,The library is digitising its old books.,Thư viện đang số hóa những cuốn sách cũ.,"Chuyển tài liệu, hình ảnh sang dạng dữ liệu số.",digitise old books / records,6.0-6.5,6.0,6.5,technology,true
+w2407,automate,/ˈɔːtəmeɪt/,verb,tự động hóa,Many factory jobs have been automated.,Nhiều công việc trong nhà máy đã được tự động hóa.,Dùng máy móc thay con người làm việc.,automate a process / factory,6.0-6.5,6.0,6.5,technology,true
 w2408,robotics,/rəʊˈbɒtɪks/,noun,ngành chế tạo rô-bốt,Students compete in robotics contests.,Học sinh tham gia các cuộc thi rô-bốt.,,,5.0-6.0,5.0,6.0,technology,true
 w2409,database,/ˈdeɪtəbeɪs/,noun,cơ sở dữ liệu,All customer details are stored in a database.,Mọi thông tin khách hàng được lưu trong cơ sở dữ liệu.,,,5.0-6.0,5.0,6.0,technology,true
 w2410,cloud computing,/ˌklaʊd kəmˈpjuːtɪŋ/,noun,điện toán đám mây,Cloud computing lets you work from any device.,Điện toán đám mây cho phép bạn làm việc trên mọi thiết bị.,,,5.0-6.0,5.0,6.0,technology,true
@@ -1717,12 +1717,12 @@ w2436,telescope,/ˈtelɪskəʊp/,noun,kính thiên văn,We looked at the moon th
 w2437,orbit,/ˈɔːbɪt/,noun,quỹ đạo,The satellite is now in orbit around the Earth.,Vệ tinh hiện đang ở trên quỹ đạo quanh Trái Đất.,,,6.0-6.5,6.0,6.5,technology,true
 w2438,galaxy,/ˈɡæləksi/,noun,thiên hà,There are billions of stars in our galaxy.,Có hàng tỷ ngôi sao trong thiên hà của chúng ta.,,,5.0-6.0,5.0,6.0,technology,true
 w2439,astronomy,/əˈstrɒnəmi/,noun,thiên văn học,He has been interested in astronomy since childhood.,Anh ấy đã thích thiên văn học từ nhỏ.,,,5.0-6.0,5.0,6.0,technology,true
-w2440,physicist,/ˈfɪzɪsɪst/,noun,nhà vật lý,Einstein is the most famous physicist in history.,Einstein là nhà vật lý nổi tiếng nhất lịch sử.,,,5.0-6.0,5.0,6.0,technology,true
-w2441,chemist,/ˈkemɪst/,noun,nhà hóa học; dược sĩ,The chemist explained how the reaction works.,Nhà hóa học giải thích cách phản ứng diễn ra.,,,5.0-6.0,5.0,6.0,technology,true
-w2442,biologist,/baɪˈɒlədʒɪst/,noun,nhà sinh học,Biologists discovered a new species of frog.,Các nhà sinh học phát hiện một loài ếch mới.,,,5.0-6.0,5.0,6.0,technology,true
+w2440,physicist,/ˈfɪzɪsɪst/,noun,nhà vật lý,Einstein is the most famous physicist in history.,Einstein là nhà vật lý nổi tiếng nhất lịch sử.,"Nhà khoa học nghiên cứu vật chất, năng lượng, lực.",a famous physicist,5.0-6.0,5.0,6.0,technology,true
+w2441,chemist,/ˈkemɪst/,noun,nhà hóa học; dược sĩ,The chemist explained how the reaction works.,Nhà hóa học giải thích cách phản ứng diễn ra.,"Nhà khoa học về các chất; ở Anh còn là người bán thuốc, hiệu thuốc.",go to the chemist's; (tiếng Mỹ: pharmacist / drugstore),5.0-6.0,5.0,6.0,technology,true
+w2442,biologist,/baɪˈɒlədʒɪst/,noun,nhà sinh học,Biologists discovered a new species of frog.,Các nhà sinh học phát hiện một loài ếch mới.,Nhà khoa học nghiên cứu sinh vật.,a marine biologist,5.0-6.0,5.0,6.0,technology,true
 w2443,engineering,/ˌendʒɪˈnɪərɪŋ/,noun,ngành kỹ thuật,She studies civil engineering at university.,Cô ấy học kỹ thuật xây dựng ở đại học.,,,5.0-6.0,5.0,6.0,technology,true
 w2444,mechanism,/ˈmekənɪzəm/,noun,cơ chế; bộ máy,Scientists do not fully understand the mechanism.,Các nhà khoa học chưa hiểu hết cơ chế này.,Bộ phận máy làm một việc; hoặc cách thức một hệ thống vận hành.,a safety mechanism; a mechanism for doing sth,6.0-6.5,6.0,6.5,technology,true
-w2445,technological,/ˌteknəˈlɒdʒɪkl/,adjective,(thuộc) công nghệ,Technological change is happening very fast.,Thay đổi công nghệ đang diễn ra rất nhanh.,,,6.0-6.5,6.0,6.5,technology,true
+w2445,technological,/ˌteknəˈlɒdʒɪkl/,adjective,(thuộc) công nghệ,Technological change is happening very fast.,Thay đổi công nghệ đang diễn ra rất nhanh.,"Liên quan đến máy móc, thiết bị khoa học kỹ thuật.",technological advances / change,6.0-6.5,6.0,6.5,technology,true
 w2446,technician,/tekˈnɪʃn/,noun,kỹ thuật viên,A technician came to fix the air conditioner.,Một kỹ thuật viên đến sửa điều hòa.,,,5.0-6.0,5.0,6.0,technology,true
 w2447,digital divide,/ˌdɪdʒɪtl dɪˈvaɪd/,noun,khoảng cách số,The digital divide between cities and villages is shrinking.,Khoảng cách số giữa thành thị và nông thôn đang thu hẹp.,,,6.0-6.5,6.0,6.5,technology,true
 w2448,connectivity,/ˌkɒnekˈtɪvəti/,noun,khả năng kết nối,Internet connectivity is poor in the mountains.,Kết nối Internet ở vùng núi còn kém.,,,6.5-7.0,6.5,7.0,technology,true
@@ -1881,7 +1881,7 @@ w2600,adolescent,/ˌædəˈlesnt/,noun,thanh thiếu niên,Adolescents need abou
 w2601,urban planning,/ˌɜːbən ˈplænɪŋ/,noun,quy hoạch đô thị,Good urban planning reduces traffic jams.,Quy hoạch đô thị tốt giúp giảm ùn tắc.,,,6.0-6.5,6.0,6.5,urban,true
 w2602,skyline,/ˈskaɪlaɪn/,noun,đường chân trời (in bóng nhà cao tầng),The Landmark 81 tower dominates the city skyline.,Tòa Landmark 81 nổi bật trên đường chân trời thành phố.,,,5.0-6.0,5.0,6.0,urban,true
 w2603,cityscape,/ˈsɪtiskeɪp/,noun,cảnh quan thành phố,From the rooftop you can see the whole cityscape.,Từ sân thượng bạn có thể ngắm toàn cảnh thành phố.,,,6.0-6.5,6.0,6.5,urban,true
-w2604,suburban,/səˈbɜːbən/,adjective,(thuộc) ngoại ô,They moved to a quiet suburban area.,Họ chuyển đến một khu ngoại ô yên tĩnh.,,,5.0-6.0,5.0,6.0,urban,true
+w2604,suburban,/səˈbɜːbən/,adjective,(thuộc) ngoại ô,They moved to a quiet suburban area.,Họ chuyển đến một khu ngoại ô yên tĩnh.,Thuộc khu dân cư ở rìa thành phố.,suburban areas / life,5.0-6.0,5.0,6.0,urban,true
 w2605,inner city,/ˌɪnə ˈsɪti/,noun,khu trung tâm (thường cũ và đông đúc),Housing in the inner city is very expensive.,Nhà ở khu trung tâm rất đắt.,,,6.0-6.5,6.0,6.5,urban,true
 w2606,outskirts,/ˈaʊtskɜːts/,noun,"vùng ven, ngoại ô",The new factory is on the outskirts of the city.,Nhà máy mới nằm ở vùng ven thành phố.,,,5.0-6.0,5.0,6.0,urban,true
 w2607,congestion charge,/kənˈdʒestʃən tʃɑːdʒ/,noun,phí chống ùn tắc,London introduced a congestion charge in 2003.,London áp dụng phí chống ùn tắc từ năm 2003.,,,6.0-6.5,6.0,6.5,urban,true
@@ -1898,7 +1898,7 @@ w2617,restore,/rɪˈstɔː(r)/,verb,"khôi phục, trùng tu",Experts are restor
 w2618,renovation,/ˌrenəˈveɪʃn/,noun,"sự cải tạo, sửa sang",The hotel is closed for renovation.,Khách sạn đóng cửa để cải tạo.,,,6.0-6.5,6.0,6.5,urban,true
 w2619,architectural,/ˌɑːkɪˈtektʃərəl/,adjective,(thuộc) kiến trúc,Hoi An is famous for its architectural beauty.,Hội An nổi tiếng với vẻ đẹp kiến trúc.,Thuộc về việc thiết kế và phong cách công trình.,architectural design / style / heritage,6.0-6.5,6.0,6.5,urban,true
 w2620,dwelling,/ˈdwelɪŋ/,noun,"nơi ở, nhà ở",Most dwellings in the village are made of wood.,Phần lớn nhà ở trong làng làm bằng gỗ.,,,6.0-6.5,6.0,6.5,urban,true
-w2621,overcrowding,/ˌəʊvəˈkraʊdɪŋ/,noun,tình trạng quá đông đúc,Overcrowding is a problem in city schools.,Quá tải là vấn đề ở các trường trong thành phố.,,,6.0-6.5,6.0,6.5,urban,true
+w2621,overcrowding,/ˌəʊvəˈkraʊdɪŋ/,noun,tình trạng quá đông đúc,Overcrowding is a problem in city schools.,Quá tải là vấn đề ở các trường trong thành phố.,Tình trạng có quá nhiều người trong một chỗ.,prison overcrowding,6.0-6.5,6.0,6.5,urban,true
 w2622,recreational,/ˌrekriˈeɪʃənl/,adjective,(thuộc) giải trí,The park has many recreational facilities.,Công viên có nhiều tiện ích giải trí.,,,6.0-6.5,6.0,6.5,urban,true
 w2623,tourist trap,/ˈtʊərɪst træp/,noun,nơi chặt chém khách du lịch,That restaurant is a tourist trap; the food is expensive and bad.,Nhà hàng đó chặt chém khách du lịch; đồ ăn đắt mà dở.,,,6.0-6.5,6.0,6.5,travel,true
 w2624,off the beaten track,/ˌɒf ðə ˌbiːtn ˈtræk/,phrase,"ít người biết đến, hẻo lánh",We stayed in a village off the beaten track.,Chúng tôi ở một ngôi làng ít người biết đến.,,,6.0-6.5,6.0,6.5,travel,true
@@ -2178,7 +2178,7 @@ w2897,accordingly,/əˈkɔːdɪŋli/,adverb,"theo đó, cho phù hợp","The pla
 w2898,readily,/ˈredɪli/,adverb,dễ dàng; sẵn sàng,Information is readily available online.,Thông tin có sẵn dễ dàng trên mạng.,,,6.5-7.0,6.5,7.0,academic,true
 w2899,substantially,/səbˈstænʃəli/,adverb,"đáng kể, phần lớn",Costs have increased substantially.,Chi phí đã tăng đáng kể.,,,6.0-6.5,6.0,6.5,academic,true
 w2900,relatively,/ˈrelətɪvli/,adverb,tương đối,The test was relatively easy.,Bài kiểm tra tương đối dễ.,,,6.0-6.5,6.0,6.5,academic,true
-w2901,accountability,/əˌkaʊntəˈbɪləti/,noun,trách nhiệm giải trình,There must be more accountability in government.,Chính phủ cần có trách nhiệm giải trình nhiều hơn.,,,6.5-7.0,6.5,7.0,academic,true
+w2901,accountability,/əˌkaʊntəˈbɪləti/,noun,trách nhiệm giải trình,There must be more accountability in government.,Chính phủ cần có trách nhiệm giải trình nhiều hơn.,Việc phải chịu trách nhiệm và giải thích về hành động của mình.,government accountability,6.5-7.0,6.5,7.0,academic,true
 w2902,acknowledgement,/əkˈnɒlɪdʒmənt/,noun,sự thừa nhận; lời cảm ơn,The book begins with acknowledgements to her family.,Cuốn sách mở đầu bằng lời cảm ơn gửi gia đình cô ấy.,,,6.5-7.0,6.5,7.0,academic,true
 w2903,advancement,/ədˈvɑːnsmənt/,noun,sự tiến bộ; sự thăng tiến,Advancements in medicine have saved many lives.,Những tiến bộ trong y học đã cứu nhiều mạng sống.,,,6.0-6.5,6.0,6.5,academic,true
 w2904,allocation,/ˌæləˈkeɪʃn/,noun,sự phân bổ,The allocation of funds to schools is unfair.,Việc phân bổ ngân sách cho trường học chưa công bằng.,,,6.0-6.5,6.0,6.5,academic,true
@@ -2210,7 +2210,7 @@ w2929,intervention,/ˌɪntəˈvenʃn/,noun,sự can thiệp,Early intervention c
 w2930,justification,/ˌdʒʌstɪfɪˈkeɪʃn/,noun,"lý do chính đáng, sự biện minh",There is no justification for violence.,Không có lý do nào biện minh cho bạo lực.,,,6.0-6.5,6.0,6.5,academic,true
 w2931,legacy,/ˈleɡəsi/,noun,"di sản, thứ để lại",The Olympics left a legacy of new sports facilities.,Thế vận hội để lại di sản là các cơ sở thể thao mới.,,,6.5-7.0,6.5,7.0,academic,true
 w2932,momentum,/məˈmentəm/,noun,"đà, động lực",The campaign is gaining momentum.,Chiến dịch đang có thêm đà.,,,6.5-7.0,6.5,7.0,academic,true
-w2933,motive,/ˈməʊtɪv/,noun,động cơ,Police are still looking for a motive for the crime.,Cảnh sát vẫn đang tìm động cơ gây án.,,,6.0-6.5,6.0,6.5,academic,true
+w2933,motive,/ˈməʊtɪv/,noun,động cơ,Police are still looking for a motive for the crime.,Cảnh sát vẫn đang tìm động cơ gây án.,"Lý do khiến ai làm một việc, nhất là việc xấu.",the motive for the crime; a hidden motive,6.0-6.5,6.0,6.5,academic,true
 w2934,notion,/ˈnəʊʃn/,noun,"khái niệm, quan niệm",The notion that money brings happiness is too simple.,Quan niệm tiền mang lại hạnh phúc là quá đơn giản.,,,6.5-7.0,6.5,7.0,academic,true
 w2935,obligation,/ˌɒblɪˈɡeɪʃn/,noun,nghĩa vụ,Parents have an obligation to send children to school.,Cha mẹ có nghĩa vụ cho con đi học.,,,6.5-7.0,6.5,7.0,academic,true
 w2936,obstacle,/ˈɒbstəkl/,noun,trở ngại,Lack of money is the main obstacle to studying abroad.,Thiếu tiền là trở ngại chính để đi du học.,,,6.0-6.5,6.0,6.5,academic,true
@@ -2424,14 +2424,14 @@ w3143,dropout rate,/ˈdrɒpaʊt reɪt/,noun,tỉ lệ bỏ học,The dropout rat
 w3144,mentoring,/ˈmentərɪŋ/,noun,"sự kèm cặp, cố vấn",The company offers mentoring for new graduates.,Công ty có chương trình kèm cặp cho sinh viên mới tốt nghiệp.,,,6.0-6.5,6.0,6.5,education,true
 w3145,mentee,/ˌmenˈtiː/,noun,người được kèm cặp,Each mentor has two mentees.,Mỗi người cố vấn kèm hai người.,,,6.5-7.0,6.5,7.0,education,true
 w3146,invigilator,/ɪnˈvɪdʒɪleɪtə(r)/,noun,giám thị (phòng thi),The invigilator collected the papers at noon.,Giám thị thu bài lúc mười hai giờ.,,,7.0-7.5,7.0,7.5,education,true
-w3147,examiner,/ɪɡˈzæmɪnə(r)/,noun,giám khảo,The IELTS examiner asked about my hometown.,Giám khảo IELTS hỏi về quê tôi.,,,5.0-6.0,5.0,6.0,education,true
+w3147,examiner,/ɪɡˈzæmɪnə(r)/,noun,giám khảo,The IELTS examiner asked about my hometown.,Giám khảo IELTS hỏi về quê tôi.,Người ra đề hoặc chấm thi.,the IELTS examiner,5.0-6.0,5.0,6.0,education,true
 w3148,valedictorian,/ˌvælɪdɪkˈtɔːriən/,noun,thủ khoa (phát biểu lễ tốt nghiệp),The valedictorian gave a moving speech.,Thủ khoa có bài phát biểu xúc động.,,,7.5-8.0,7.5,8.0,education,true
 w3149,commencement,/kəˈmensmənt/,noun,sự bắt đầu; lễ tốt nghiệp (Mỹ),The commencement of the course was delayed.,Việc bắt đầu khóa học bị hoãn lại.,,,7.0-7.5,7.0,7.5,education,true
 w3150,fresher,/ˈfreʃə(r)/,noun,sinh viên năm nhất,Freshers often feel lost in the first week.,Sinh viên năm nhất thường thấy bỡ ngỡ tuần đầu.,,,6.0-6.5,6.0,6.5,education,true
 w3151,sabbatical,/səˈbætɪkl/,noun,kỳ nghỉ phép dài (để nghiên cứu),The professor is on sabbatical in Japan.,Giáo sư đang nghỉ phép nghiên cứu ở Nhật Bản.,,,7.0-7.5,7.0,7.5,education,true
 w3152,tenure,/ˈtenjə(r)/,noun,biên chế lâu dài; nhiệm kỳ,She was granted tenure after ten years of teaching.,Bà được vào biên chế sau mười năm giảng dạy.,,,7.0-7.5,7.0,7.5,education,true
 w3153,professorship,/prəˈfesəʃɪp/,noun,chức giáo sư,He was offered a professorship at Oxford.,Ông được mời giữ chức giáo sư ở Oxford.,,,6.5-7.0,6.5,7.0,education,true
-w3154,student loan,/ˌstjuːdnt ˈləʊn/,noun,khoản vay sinh viên,Many graduates struggle to repay student loans.,Nhiều người tốt nghiệp chật vật trả nợ vay sinh viên.,,,4.0-5.0,4.0,5.0,education,true
+w3154,student loan,/ˌstjuːdnt ˈləʊn/,noun,khoản vay sinh viên,Many graduates struggle to repay student loans.,Nhiều người tốt nghiệp chật vật trả nợ vay sinh viên.,"Tiền sinh viên vay để trả học phí, sinh hoạt.",take out / pay back a student loan,4.0-5.0,4.0,5.0,education,true
 w3155,tuition-free,/tjuˌɪʃn ˈfriː/,adjective,miễn học phí,Primary education is tuition-free in Vietnam.,Giáo dục tiểu học được miễn học phí ở Việt Nam.,,,6.5-7.0,6.5,7.0,education,true
 w3156,literacy rate,/ˈlɪtərəsi reɪt/,noun,tỉ lệ biết chữ,The adult literacy rate is over 95%.,Tỉ lệ người lớn biết chữ trên 95%.,,,6.0-6.5,6.0,6.5,education,true
 w3157,adult education,/ˌædʌlt edʒuˈkeɪʃn/,noun,giáo dục người lớn,Adult education helps workers learn new skills.,Giáo dục người lớn giúp người lao động học kỹ năng mới.,,,6.0-6.5,6.0,6.5,education,true
@@ -2458,7 +2458,7 @@ w3177,comprehend,/ˌkɒmprɪˈhend/,verb,"hiểu, lĩnh hội",Some students can
 w3178,bilingual,/ˌbaɪˈlɪŋɡwəl/,adjective,song ngữ,She grew up bilingual in Vietnamese and English.,Cô ấy lớn lên nói song ngữ Việt – Anh.,,,5.0-6.0,5.0,6.0,education,true
 w3179,bilingualism,/ˌbaɪˈlɪŋɡwəlɪzəm/,noun,sự song ngữ,Bilingualism may delay memory loss in old age.,Song ngữ có thể làm chậm suy giảm trí nhớ khi về già.,,,6.0-6.5,6.0,6.5,education,true
 w3180,multilingual,/ˌmʌltiˈlɪŋɡwəl/,adjective,đa ngôn ngữ,Singapore is a multilingual country.,Singapore là một quốc gia đa ngôn ngữ.,,,6.0-6.5,6.0,6.5,education,true
-w3181,mother tongue,/ˌmʌðə ˈtʌŋ/,noun,tiếng mẹ đẻ,Children should first learn to read in their mother tongue.,Trẻ nên học đọc bằng tiếng mẹ đẻ trước.,,,4.0-5.0,4.0,5.0,education,true
+w3181,mother tongue,/ˌmʌðə ˈtʌŋ/,noun,tiếng mẹ đẻ,Children should first learn to read in their mother tongue.,Trẻ nên học đọc bằng tiếng mẹ đẻ trước.,Tiếng mình học đầu tiên từ nhỏ.,my mother tongue is Vietnamese,4.0-5.0,4.0,5.0,education,true
 w3182,lingua franca,/ˌlɪŋɡwə ˈfræŋkə/,noun,ngôn ngữ chung (giữa người khác tiếng),English is the lingua franca of business.,Tiếng Anh là ngôn ngữ chung trong kinh doanh.,,,6.5-7.0,6.5,7.0,education,true
 w3183,proficiency test,/prəˈfɪʃnsi test/,noun,bài thi năng lực (ngôn ngữ),IELTS is an English proficiency test.,IELTS là một bài thi năng lực tiếng Anh.,,,6.0-6.5,6.0,6.5,education,true
 w3184,benchmark,/ˈbentʃmɑːk/,noun,"chuẩn mực, mốc so sánh",Band 6.5 is a common benchmark for university entry.,Band 6.5 là mốc phổ biến để vào đại học.,,,6.5-7.0,6.5,7.0,education,true
@@ -2477,7 +2477,7 @@ w3196,peer tutoring,/ˈpɪə ˌtjuːtərɪŋ/,noun,học kèm giữa bạn bè,P
 w3197,educational inequality,/ˌedʒuˌkeɪʃənl ˌɪnɪˈkwɒləti/,noun,bất bình đẳng giáo dục,Educational inequality starts before primary school.,Bất bình đẳng giáo dục bắt đầu trước cả tiểu học.,,,6.5-7.0,6.5,7.0,education,true
 w3198,out-of-school children,/ˌaʊt əv ˌskuːl ˈtʃɪldrən/,noun,trẻ em không được đến trường,Millions of out-of-school children live in conflict zones.,Hàng triệu trẻ không được đến trường sống ở vùng xung đột.,,,6.5-7.0,6.5,7.0,education,true
 w3199,tuition centre,/tjuˈɪʃn ˌsentə(r)/,noun,trung tâm dạy thêm,Many pupils go to a tuition centre after school.,Nhiều học sinh đến trung tâm dạy thêm sau giờ học.,,,6.0-6.5,6.0,6.5,education,true
-w3200,extra classes,/ˌekstrə ˈklɑːsɪz/,noun,các lớp học thêm,Parents spend a lot on extra classes.,Phụ huynh chi nhiều tiền cho các lớp học thêm.,,,4.0-5.0,4.0,5.0,education,true
+w3200,extra classes,/ˌekstrə ˈklɑːsɪz/,noun,các lớp học thêm,Parents spend a lot on extra classes.,Phụ huynh chi nhiều tiền cho các lớp học thêm.,Buổi học thêm ngoài giờ chính khóa.,take / go to extra classes in maths,4.0-5.0,4.0,5.0,education,true
 w3201,deflation,/diːˈfleɪʃn/,noun,giảm phát,Deflation can make people delay spending.,Giảm phát có thể khiến người dân trì hoãn chi tiêu.,,,6.0-6.5,6.0,6.5,economy,true
 w3202,stagflation,/stæɡˈfleɪʃn/,noun,lạm phát đi kèm đình trệ,Stagflation combines high prices with slow growth.,Lạm phát đình trệ là giá cao cùng tăng trưởng chậm.,,,7.5-8.0,7.5,8.0,economy,true
 w3203,austerity,/ɒˈsterəti/,noun,thắt lưng buộc bụng (cắt giảm chi tiêu công),Austerity measures led to cuts in public services.,Các biện pháp thắt lưng buộc bụng dẫn đến cắt giảm dịch vụ công.,,,7.0-7.5,7.0,7.5,economy,true
@@ -2758,7 +2758,7 @@ w3477,troll,/trəʊl/,noun,kẻ phá rối trên mạng,Don't reply to trolls; j
 w3478,anonymity,/ˌænəˈnɪməti/,noun,sự ẩn danh,Online anonymity makes some people rude.,Sự ẩn danh trên mạng khiến một số người trở nên thô lỗ.,,,7.0-7.5,7.0,7.5,media,true
 w3479,digitalisation,/ˌdɪdʒɪtəlaɪˈzeɪʃn/,noun,sự số hóa,Digitalisation of public services is a priority.,Số hóa dịch vụ công là ưu tiên.,,,6.5-7.0,6.5,7.0,technology,true
 w3480,digital transformation,/ˌdɪdʒɪtl ˌtrænsfəˈmeɪʃn/,noun,chuyển đổi số,Many firms are going through digital transformation.,Nhiều công ty đang trải qua chuyển đổi số.,,,6.5-7.0,6.5,7.0,technology,true
-w3481,automated,/ˈɔːtəmeɪtɪd/,adjective,được tự động hóa,The warehouse is fully automated.,Nhà kho được tự động hóa hoàn toàn.,,,6.0-6.5,6.0,6.5,technology,true
+w3481,automated,/ˈɔːtəmeɪtɪd/,adjective,được tự động hóa,The warehouse is fully automated.,Nhà kho được tự động hóa hoàn toàn.,Được máy móc làm thay con người.,automated systems / checkouts,6.0-6.5,6.0,6.5,technology,true
 w3482,autonomous vehicle,/ɔːˌtɒnəməs ˈviːəkl/,noun,phương tiện tự hành,Autonomous vehicles may reduce accidents.,Phương tiện tự hành có thể giảm tai nạn.,,,6.0-6.5,6.0,6.5,technology,true
 w3483,robotic,/rəʊˈbɒtɪk/,adjective,"(thuộc) rô-bốt; máy móc, vô cảm",Robotic arms assemble the cars.,Cánh tay rô-bốt lắp ráp ô tô.,,,6.0-6.5,6.0,6.5,technology,true
 w3484,encrypt,/ɪnˈkrɪpt/,verb,mã hóa,Messages are encrypted from end to end.,Tin nhắn được mã hóa đầu cuối.,,,6.5-7.0,6.5,7.0,technology,true
@@ -2966,7 +2966,7 @@ w3685,dubbed,/dʌbd/,adjective,được lồng tiếng,I prefer original films t
 w3686,narrative,/ˈnærətɪv/,noun,"câu chuyện, lời kể; lối kể",The film has a strong narrative.,Bộ phim có mạch truyện chặt chẽ.,,,6.0-6.5,6.0,6.5,arts,true
 w3687,narrator,/nəˈreɪtə(r)/,noun,người kể chuyện,The narrator is a young boy.,Người kể chuyện là một cậu bé.,,,6.0-6.5,6.0,6.5,arts,true
 w3688,genre fiction,/ˈʒɒnrə ˌfɪkʃn/,noun,"tiểu thuyết thể loại (trinh thám, lãng mạn…)",Genre fiction sells more than literary fiction.,Tiểu thuyết thể loại bán chạy hơn văn học hàn lâm.,,,6.5-7.0,6.5,7.0,arts,true
-w3689,literary,/ˈlɪtərəri/,adjective,(thuộc) văn học,The book won a major literary prize.,Cuốn sách đoạt một giải thưởng văn học lớn.,,,6.5-7.0,6.5,7.0,arts,true
+w3689,literary,/ˈlɪtərəri/,adjective,(thuộc) văn học,The book won a major literary prize.,Cuốn sách đoạt một giải thưởng văn học lớn.,Thuộc về sáng tác văn chương.,a literary work / prize; literary style,6.5-7.0,6.5,7.0,arts,true
 w3690,anthology,/ænˈθɒlədʒi/,noun,tuyển tập,The anthology includes poems by 50 writers.,Tuyển tập gồm thơ của 50 tác giả.,,,7.0-7.5,7.0,7.5,arts,true
 w3691,manuscript,/ˈmænjuskrɪpt/,noun,"bản thảo, bản viết tay",She sent her manuscript to three publishers.,Cô ấy gửi bản thảo đến ba nhà xuất bản.,,,6.5-7.0,6.5,7.0,arts,true
 w3692,patron,/ˈpeɪtrən/,noun,nhà bảo trợ; khách quen,Rich patrons supported artists in the past.,"Ngày xưa, các nhà bảo trợ giàu có hỗ trợ nghệ sĩ.",,,6.5-7.0,6.5,7.0,arts,true
@@ -3291,9 +3291,9 @@ w4010,organisation,/ˌɔːɡənaɪˈzeɪʃn/,noun,tổ chức,"In practice, peop
 w4011,commuting,/kəˈmjuːtɪŋ/,noun,việc đi lại hằng ngày,Transport policies should reduce commuting times.,Chính sách giao thông nên giảm thời gian đi lại.,Việc đi lại hằng ngày giữa nhà và chỗ làm.,commuting time / costs,5.0-6.0,5.0,6.0,urban,true
 w4012,expansion,/ɪkˈspænʃn/,noun,sự mở rộng,The article discusses urban expansion.,Bài viết đề cập đến sự mở rộng đô thị.,,,6.0-6.5,6.0,6.5,urban,true
 w4013,accuracy,/ˈækjərəsi/,noun,độ chính xác,We should verify the accuracy.,Chúng ta nên xác minh độ chính xác.,,,6.0-6.5,6.0,6.5,education,true
-w4014,examination,/ɪɡˌzæmɪˈneɪʃn/,noun,kỳ thi,"On closer examination, the figures tell a different story.","Khi xem kỹ hơn, các con số cho thấy điều khác.",,,4.0-5.0,4.0,5.0,education,true
-w4015,grade,/ɡreɪd/,noun,điểm số,We need to get a good grade.,Chúng ta cần đạt điểm cao.,,,4.0-5.0,4.0,5.0,education,true
-w4016,instruction,/ɪnˈstrʌkʃn/,noun,lời hướng dẫn,Universities aim to tailor instruction to individual needs.,Các trường đại học hướng đến việc điều chỉnh việc dạy theo nhu cầu cá nhân.,,,4.0-5.0,4.0,5.0,education,true
+w4014,examination,/ɪɡˌzæmɪˈneɪʃn/,noun,kỳ thi,"On closer examination, the figures tell a different story.","Khi xem kỹ hơn, các con số cho thấy điều khác.",Bài kiểm tra chính thức; hoặc việc xem xét kỹ.,take / pass an examination (thường nói: exam); a medical examination,4.0-5.0,4.0,5.0,education,true
+w4015,grade,/ɡreɪd/,noun,điểm số,We need to get a good grade.,Chúng ta cần đạt điểm cao.,"Điểm số đánh giá bài làm; hoặc lớp học, mức độ.",get good grades; grade A; (tiếng Mỹ) the fifth grade,4.0-5.0,4.0,5.0,education,true
+w4016,instruction,/ɪnˈstrʌkʃn/,noun,lời hướng dẫn,Universities aim to tailor instruction to individual needs.,Các trường đại học hướng đến việc điều chỉnh việc dạy theo nhu cầu cá nhân.,Lời chỉ dẫn cách làm; hoặc việc dạy.,follow the instructions; instructions on how to…,4.0-5.0,4.0,5.0,education,true
 w4017,revision,/rɪˈvɪʒn/,noun,sự ôn tập,They may set aside time for revision.,Họ có thể dành thời gian ôn tập.,Việc ôn tập để thi; hoặc việc sửa đổi.,do revision for exams; make revisions to sth,4.0-5.0,4.0,5.0,education,true
 w4018,category,/ˈkætəɡəri/,noun,nhóm phân loại,Cars remained the dominant category despite a slight decline.,Ô tô vẫn là nhóm chủ đạo dù giảm nhẹ.,,,4.0-5.0,4.0,5.0,science,true
 w4019,comparison,/kəmˈpærɪsn/,noun,sự so sánh,"In comparison with cars, buses are cheaper.","So với ô tô, xe buýt rẻ hơn.",Việc đặt hai thứ cạnh nhau để thấy giống và khác.,in comparison with/to sth; make a comparison between A and B,4.0-5.0,4.0,5.0,science,true
@@ -3336,7 +3336,7 @@ w4057,coordinate,/kəʊˈɔːdɪneɪt/,verb,phối hợp,Policymakers should coo
 w4058,deliver,/dɪˈlɪvə(r)/,verb,cung cấp hoặc bàn giao,We should deliver measurable results.,Chúng ta nên mang lại kết quả có thể đo lường.,"Mang hàng, thư đến nơi; hoặc thực hiện được điều đã hứa.",deliver goods / a parcel; deliver a speech; deliver results,4.0-5.0,4.0,5.0,work,true
 w4059,distribute,/dɪˈstrɪbjuːt/,verb,phân phối,We should distribute tasks fairly.,Chúng ta nên phân chia nhiệm vụ công bằng.,,,6.0-6.5,6.0,6.5,work,true
 w4060,establish,/ɪˈstæblɪʃ/,verb,thành lập hoặc thiết lập,The evidence is not sufficient to establish a causal link.,Bằng chứng chưa đủ xác lập quan hệ nhân quả.,,,6.0-6.5,6.0,6.5,work,true
-w4061,present,/prɪˈzent/,verb,trình bày,"At present, I study English daily.","Hiện tại, tôi học tiếng Anh mỗi ngày.",,,4.0-5.0,4.0,5.0,education,true
+w4061,present,/prɪˈzent/,verb,trình bày,"At present, I study English daily.","Hiện tại, tôi học tiếng Anh mỗi ngày.","Đưa ra, trình bày; hoặc trao cho ai.",present a report / idea; present sb with sth,4.0-5.0,4.0,5.0,education,true
 w4062,calculate,/ˈkælkjuleɪt/,verb,tính toán,We should calculate the average.,Chúng ta nên tính giá trị trung bình.,,,4.0-5.0,4.0,5.0,science,true
 w4063,capture,/ˈkæptʃə(r)/,verb,thu nhận,We should capture attention.,Chúng ta nên thu hút sự chú ý.,,,6.0-6.5,6.0,6.5,science,true
 w4064,combine,/kəmˈbaɪn/,verb,kết hợp,A viable strategy would combine regulation with education.,Chiến lược khả thi kết hợp quy định với giáo dục.,,,4.0-5.0,4.0,5.0,science,true
@@ -3353,7 +3353,7 @@ w4074,limit,/ˈlɪmɪt/,verb,giới hạn,Communities need to limit biodiversity
 w4075,acknowledge,/əkˈnɒlɪdʒ/,verb,thừa nhận,The researchers need to acknowledge a limitation.,Các nhà nghiên cứu cần thừa nhận một hạn chế.,,,6.0-6.5,6.0,6.5,academic,true
 w4076,believe,/bɪˈliːv/,verb,tin rằng,I believe that education changes lives.,Tôi tin rằng giáo dục thay đổi cuộc sống.,,,4.0-5.0,4.0,5.0,academic,true
 w4077,doubt,/daʊt/,verb,nghi ngờ,She is without doubt a talented student.,"Không nghi ngờ gì, cô ấy là học sinh tài năng.",,,4.0-5.0,4.0,5.0,academic,true
-w4078,examine,/ɪɡˈzæmɪn/,verb,xem xét kỹ,We should examine the evidence.,Chúng ta nên xem xét bằng chứng.,,,5.0-6.0,5.0,6.0,academic,true
+w4078,examine,/ɪɡˈzæmɪn/,verb,xem xét kỹ,We should examine the evidence.,Chúng ta nên xem xét bằng chứng.,"Xem xét kỹ; hoặc kiểm tra sức khỏe, kiến thức.",examine sth carefully; examine a patient,5.0-6.0,5.0,6.0,academic,true
 w4079,reflect,/rɪˈflekt/,verb,suy ngẫm,The series may reflect a gradual transition.,Chuỗi số liệu có thể phản ánh một quá trình chuyển đổi dần dần.,,,5.0-6.0,5.0,6.0,academic,true
 w4080,active,/ˈæktɪv/,adjective,năng động,Schools should encourage active knowledge construction.,Các trường học nên khuyến khích chủ động kiến tạo kiến thức.,"Hoạt động nhiều, năng nổ; hoặc tích cực tham gia.",an active lifestyle; be active in sth; stay active,4.0-5.0,4.0,5.0,society,true
 w4081,cautious,/ˈkɔːʃəs/,adjective,thận trọng,I would be cautious about assuming that technology always helps.,Tôi thận trọng với giả định công nghệ lúc nào cũng có ích.,,,6.0-6.5,6.0,6.5,society,true
@@ -3455,10 +3455,10 @@ w4180,accessibility,/əkˌsesəˈbɪləti/,noun,khả năng tiếp cận,The des
 w4181,congestion,/kənˈdʒestʃən/,noun,tình trạng ùn tắc,Traffic congestion increases travel times.,Ùn tắc giao thông làm tăng thời gian di chuyển.,,,6.0-6.5,6.0,6.5,urban,true
 w4182,junction,/ˈdʒʌŋkʃn/,noun,ngã giao,The accident happened at a busy junction.,Tai nạn xảy ra ở một ngã ba đông xe.,,,5.0-6.0,5.0,6.0,urban,true
 w4183,lane,/leɪn/,noun,làn đường,Cyclists should use the designated bike lane.,Người đi xe đạp nên đi đúng làn dành cho xe đạp.,,,4.0-5.0,4.0,5.0,urban,true
-w4184,location,/ləʊˈkeɪʃn/,noun,vị trí,The location is convenient for commuters.,Địa điểm này thuận tiện cho người đi làm.,,,4.0-5.0,4.0,5.0,urban,true
+w4184,location,/ləʊˈkeɪʃn/,noun,vị trí,The location is convenient for commuters.,Địa điểm này thuận tiện cho người đi làm.,"Nơi, vị trí của một thứ.",a convenient location; the location of sth,4.0-5.0,4.0,5.0,urban,true
 w4185,runway,/ˈrʌnweɪ/,noun,đường băng,The aircraft waited beside the runway.,Máy bay chờ bên cạnh đường băng.,,,4.0-5.0,4.0,5.0,urban,true
 w4186,admission,/ədˈmɪʃn/,noun,sự tuyển sinh,Admission to the programme is competitive.,Việc xét tuyển vào chương trình rất cạnh tranh.,,,5.0-6.0,5.0,6.0,education,true
-w4187,instructor,/ɪnˈstrʌktə(r)/,noun,người hướng dẫn,The instructor demonstrated how to use the equipment.,Người hướng dẫn đã làm mẫu cách sử dụng thiết bị.,,,4.0-5.0,4.0,5.0,education,true
+w4187,instructor,/ɪnˈstrʌktə(r)/,noun,người hướng dẫn,The instructor demonstrated how to use the equipment.,Người hướng dẫn đã làm mẫu cách sử dụng thiết bị.,Người dạy một kỹ năng thực hành.,a driving / swimming / yoga instructor,4.0-5.0,4.0,5.0,education,true
 w4188,requirement,/rɪˈkwaɪəmənt/,noun,yêu cầu,English proficiency is a basic entry requirement.,Trình độ tiếng Anh là yêu cầu đầu vào cơ bản.,,,5.0-6.0,5.0,6.0,education,true
 w4189,technique,/tekˈniːk/,noun,kỹ thuật,This technique helps students remember new words.,Kỹ thuật này giúp học sinh nhớ từ mới.,,,5.0-6.0,5.0,6.0,education,true
 w4190,workshop,/ˈwɜːkʃɒp/,noun,buổi học thực hành,The workshop taught students practical skills.,Buổi hội thảo dạy cho học sinh các kỹ năng thực hành.,,,5.0-6.0,5.0,6.0,education,true
@@ -3499,17 +3499,17 @@ w4224,innovate,/ˈɪnəveɪt/,verb,đổi mới,Businesses need to innovate to r
 w4225,manufacture,/ˌmænjuˈfæktʃə(r)/,verb,sản xuất,The plant manufactures electronic components.,Nhà máy sản xuất linh kiện điện tử.,,,6.0-6.5,6.0,6.5,work,true
 w4226,operate,/ˈɒpəreɪt/,verb,vận hành,The equipment operates safely at low temperatures.,Thiết bị vận hành an toàn ở nhiệt độ thấp.,,,5.0-6.0,5.0,6.0,work,true
 w4227,educate,/ˈedʒukeɪt/,verb,giáo dục,The campaign aims to educate the public.,Chiến dịch nhằm giáo dục công chúng.,"Dạy dỗ, truyền kiến thức cho ai.",educate children; educate people about sth; be educated at…,5.0-6.0,5.0,6.0,education,true
-w4228,guide,/ɡaɪd/,verb,hướng dẫn,The mentor guided her through the application process.,Người cố vấn đã hướng dẫn cô ấy qua quá trình nộp hồ sơ.,,,4.0-5.0,4.0,5.0,education,true
-w4229,instruct,/ɪnˈstrʌkt/,verb,chỉ dẫn,The technician instructed us to restart the device.,Kỹ thuật viên hướng dẫn chúng tôi khởi động lại thiết bị.,,,6.0-6.5,6.0,6.5,education,true
-w4230,interrupt,/ˌɪntəˈrʌpt/,verb,ngắt lời,Please do not interrupt the speaker.,Vui lòng không ngắt lời người nói.,,,4.0-5.0,4.0,5.0,education,true
+w4228,guide,/ɡaɪd/,verb,hướng dẫn,The mentor guided her through the application process.,Người cố vấn đã hướng dẫn cô ấy qua quá trình nộp hồ sơ.,"Dẫn đường hoặc giúp ai hiểu, làm điều gì.",guide sb through sth; (danh từ) a tour guide,4.0-5.0,4.0,5.0,education,true
+w4229,instruct,/ɪnˈstrʌkt/,verb,chỉ dẫn,The technician instructed us to restart the device.,Kỹ thuật viên hướng dẫn chúng tôi khởi động lại thiết bị.,Bảo ai làm gì một cách chính thức; hoặc dạy một kỹ năng.,instruct sb to do sth; instruct sb in sth,6.0-6.5,6.0,6.5,education,true
+w4230,interrupt,/ˌɪntəˈrʌpt/,verb,ngắt lời,Please do not interrupt the speaker.,Vui lòng không ngắt lời người nói.,Cắt ngang khi người khác đang nói hay làm.,"interrupt sb; Sorry to interrupt, but…",4.0-5.0,4.0,5.0,education,true
 w4231,paraphrase,/ˈpærəfreɪz/,verb,diễn đạt lại,Try to paraphrase the question in your own words.,Hãy cố diễn đạt lại câu hỏi bằng lời của bạn.,,,6.0-6.5,6.0,6.5,education,true
-w4232,pronounce,/prəˈnaʊns/,verb,phát âm,Many learners find this word difficult to pronounce.,Nhiều người học thấy từ này khó phát âm.,,,4.0-5.0,4.0,5.0,education,true
+w4232,pronounce,/prəˈnaʊns/,verb,phát âm,Many learners find this word difficult to pronounce.,Nhiều người học thấy từ này khó phát âm.,Nói ra âm của một từ.,pronounce a word correctly; How do you pronounce…?,4.0-5.0,4.0,5.0,education,true
 w4233,quote,/kwəʊt/,verb,trích dẫn,The journalist quoted a local resident.,Nhà báo đã trích dẫn lời một người dân địa phương.,,,5.0-6.0,5.0,6.0,education,true
 w4234,activate,/ˈæktɪveɪt/,verb,kích hoạt,Press the button to activate the alarm.,Nhấn nút để kích hoạt chuông báo động.,,,6.0-6.5,6.0,6.5,science,true
 w4235,classify,/ˈklæsɪfaɪ/,verb,phân loại,Researchers classify the samples into three groups.,Các nhà nghiên cứu phân loại mẫu thành ba nhóm.,,,6.0-6.5,6.0,6.5,science,true
 w4236,compute,/kəmˈpjuːt/,verb,tính toán,The programme computes the total automatically.,Chương trình tự động tính tổng.,,,6.5-7.0,6.5,7.0,science,true
 w4237,configure,/kənˈfɪɡə(r)/,verb,cấu hình,Users can configure the system settings.,Người dùng có thể cấu hình các thiết lập hệ thống.,,,6.5-7.0,6.5,7.0,science,true
-w4238,construct,/kənˈstrʌkt/,verb,xây dựng,The company will construct a new bridge.,Công ty sẽ xây dựng một cây cầu mới.,,,6.0-6.5,6.0,6.5,science,true
+w4238,construct,/kənˈstrʌkt/,verb,xây dựng,The company will construct a new bridge.,Công ty sẽ xây dựng một cây cầu mới.,"Xây, dựng lên.",construct a bridge / building (trang trọng hơn build),6.0-6.5,6.0,6.5,science,true
 w4239,extract,/ɪkˈstrækt/,verb,trích xuất,The software extracts data from the file.,Phần mềm trích xuất dữ liệu từ tệp.,,,6.0-6.5,6.0,6.5,science,true
 w4240,reproduce,/ˌriːprəˈdjuːs/,verb,tái tạo,Other scientists could not reproduce the result.,Các nhà khoa học khác không thể tái tạo kết quả đó.,,,6.0-6.5,6.0,6.5,science,true
 w4241,simulate,/ˈsɪmjuleɪt/,verb,mô phỏng,The software simulates traffic conditions.,Phần mềm mô phỏng tình trạng giao thông.,,,6.5-7.0,6.5,7.0,science,true
@@ -3544,7 +3544,7 @@ w4269,distinctive,/dɪˈstɪŋktɪv/,adjective,mang nét riêng,The town has a d
 w4270,hypothetical,/ˌhaɪpəˈθetɪkl/,adjective,giả định,The question describes a hypothetical situation.,Câu hỏi mô tả một tình huống giả định.,,,6.5-7.0,6.5,7.0,academic,true
 w4271,internal,/ɪnˈtɜːnl/,adjective,bên trong,The company conducted an internal review.,Công ty đã tiến hành một cuộc rà soát nội bộ.,,,6.0-6.5,6.0,6.5,academic,true
 w4272,optional,/ˈɒpʃənl/,adjective,không bắt buộc,Attendance at the extra workshop is optional.,Việc tham dự buổi hội thảo thêm là không bắt buộc.,,,6.0-6.5,6.0,6.5,academic,true
-w4273,biological,/ˌbaɪəˈlɒdʒɪkl/,adjective,thuộc sinh học,Biological diversity supports healthy ecosystems.,Đa dạng sinh học giúp hệ sinh thái khỏe mạnh.,,,5.0-6.0,5.0,6.0,science,true
+w4273,biological,/ˌbaɪəˈlɒdʒɪkl/,adjective,thuộc sinh học,Biological diversity supports healthy ecosystems.,Đa dạng sinh học giúp hệ sinh thái khỏe mạnh.,Liên quan đến sự sống và cơ thể sinh vật.,biological processes; biological parents,5.0-6.0,5.0,6.0,science,true
 w4274,durable,/ˈdjʊərəbl/,adjective,bền,Durable materials can reduce maintenance costs.,Vật liệu bền có thể giảm chi phí bảo trì.,,,6.0-6.5,6.0,6.5,science,true
 w4275,electric,/ɪˈlektrɪk/,adjective,thuộc điện,Electric vehicles produce no exhaust emissions.,Xe điện không thải ra khí xả.,,,4.0-5.0,4.0,5.0,science,true
 w4276,experimental,/ɪkˌsperɪˈmentl/,adjective,thuộc thí nghiệm,The treatment is still experimental.,Phương pháp điều trị này vẫn đang trong giai đoạn thử nghiệm.,,,6.0-6.5,6.0,6.5,science,true
@@ -3603,7 +3603,7 @@ w4328,sufficiently,/səˈfɪʃntli/,adverb,đủ,The sample was sufficiently lar
 w4329,temporarily,/ˈtemprərəli/,adverb,tạm thời,The road was temporarily closed.,Con đường tạm thời bị đóng.,"Trong một thời gian ngắn, không lâu dài.",temporarily closed / unavailable,5.0-6.0,5.0,6.0,abstract,true
 w4330,totally,/ˈtəʊtəli/,adverb,hoàn toàn,The two approaches are totally different.,Hai cách tiếp cận hoàn toàn khác nhau.,,,4.0-5.0,4.0,5.0,abstract,true
 w4331,typically,/ˈtɪpɪkli/,adverb,thường là,Students typically submit assignments online.,Sinh viên thường nộp bài tập trực tuyến.,,,4.0-5.0,4.0,5.0,abstract,true
-w4332,automatically,/ˌɔːtəˈmætɪkli/,adverb,một cách tự động,The device automatically adjusts the temperature.,Thiết bị tự động điều chỉnh nhiệt độ.,,,5.0-6.0,5.0,6.0,time,true
+w4332,automatically,/ˌɔːtəˈmætɪkli/,adverb,một cách tự động,The device automatically adjusts the temperature.,Thiết bị tự động điều chỉnh nhiệt độ.,"Một cách tự chạy, tự xảy ra.",update automatically,5.0-6.0,5.0,6.0,time,true
 w4333,collectively,/kəˈlektɪvli/,adverb,mang tính tập thể,The group collectively agreed on the final proposal.,Cả nhóm cùng nhau thống nhất đề xuất cuối cùng.,,,6.0-6.5,6.0,6.5,time,true
 w4334,continuously,/kənˈtɪnjuəsli/,adverb,liên tục,The system monitors air quality continuously.,Hệ thống liên tục theo dõi chất lượng không khí.,,,5.0-6.0,5.0,6.0,time,true
 w4335,currently,/ˈkʌrəntli/,adverb,hiện tại,The company is currently testing the software.,Công ty hiện đang thử nghiệm phần mềm.,,,4.0-5.0,4.0,5.0,time,true
@@ -3615,7 +3615,7 @@ w4340,independently,/ˌɪndɪˈpendəntli/,adverb,một cách độc lập,Stude
 w4341,indirectly,/ˌɪndəˈrektli/,adverb,gián tiếp,Noise can indirectly affect sleep quality.,Tiếng ồn có thể gián tiếp ảnh hưởng đến chất lượng giấc ngủ.,,,6.0-6.5,6.0,6.5,time,true
 w4342,instantly,/ˈɪnstəntli/,adverb,ngay lập tức,The device responded instantly to the signal.,Thiết bị phản hồi tín hiệu ngay lập tức.,,,5.0-6.0,5.0,6.0,time,true
 w4343,internationally,/ˌɪntəˈnæʃnəli/,adverb,trên phạm vi quốc tế,The company operates internationally.,Công ty hoạt động trên phạm vi quốc tế.,,,5.0-6.0,5.0,6.0,time,true
-w4344,locally,/ˈləʊkəli/,adverb,tại địa phương,Most of the food is produced locally.,Phần lớn thực phẩm được sản xuất tại địa phương.,,,5.0-6.0,5.0,6.0,time,true
+w4344,locally,/ˈləʊkəli/,adverb,tại địa phương,Most of the food is produced locally.,Phần lớn thực phẩm được sản xuất tại địa phương.,Ở trong vùng hoặc khu vực gần đó.,locally grown vegetables; buy locally,5.0-6.0,5.0,6.0,time,true
 w4345,manually,/ˈmænjuəli/,adverb,bằng tay,The data were entered manually.,Dữ liệu được nhập thủ công.,,,5.0-6.0,5.0,6.0,time,true
 w4346,officially,/əˈfɪʃəli/,adverb,một cách chính thức,The programme officially began in September.,Chương trình chính thức bắt đầu vào tháng Chín.,,,5.0-6.0,5.0,6.0,time,true
 w4347,permanently,/ˈpɜːmənəntli/,adverb,vĩnh viễn,The factory closed permanently last year.,Nhà máy đã đóng cửa vĩnh viễn năm ngoái.,"Mãi mãi, không thay đổi về sau.",live / move permanently; permanently damaged,5.0-6.0,5.0,6.0,time,true
@@ -3641,7 +3641,7 @@ w4366,fewer,/ˈfjuːə(r)/,determiner,ít hơn (đếm được),Fewer students 
 w4367,whatever,/wɒtˈevə(r)/,determiner,bất cứ điều gì,"Whatever the outcome, we will publish the findings.","Dù kết quả thế nào, chúng tôi cũng sẽ công bố.",,,4.0-5.0,4.0,5.0,linking,true
 w4368,whichever,/wɪtʃˈevə(r)/,determiner,bất kể cái nào,Choose whichever method works best for you.,Hãy chọn bất kỳ phương pháp nào hiệu quả nhất với bạn.,,,4.0-5.0,4.0,5.0,linking,true
 w4369,whoever,/huːˈevə(r)/,pronoun,bất cứ ai,Whoever wins the contract must meet safety standards.,Bất kỳ ai giành được hợp đồng đều phải đáp ứng tiêu chuẩn an toàn.,,,4.0-5.0,4.0,5.0,linking,true
-w4370,guidance,/ˈɡaɪdns/,noun,sự hướng dẫn,The teacher gave clear guidance on how to write the essay.,Giáo viên đưa ra sự hướng dẫn rõ ràng về cách viết bài luận.,,,6.0-6.5,6.0,6.5,education,true
+w4370,guidance,/ˈɡaɪdns/,noun,sự hướng dẫn,The teacher gave clear guidance on how to write the essay.,Giáo viên đưa ra sự hướng dẫn rõ ràng về cách viết bài luận.,"Lời khuyên, sự giúp đỡ về cách làm (không đếm được).",guidance on sth; under the guidance of sb,6.0-6.5,6.0,6.5,education,true
 w4371,investigation,/ɪnˌvestɪˈɡeɪʃn/,noun,sự điều tra,The police have started an investigation into the fire.,Cảnh sát đã bắt đầu điều tra vụ hỏa hoạn.,,,5.0-6.0,5.0,6.0,science,true
 w4372,general,/ˈdʒenrəl/,adjective,chung,There is general agreement that the plan is too expensive.,Có sự đồng thuận chung rằng kế hoạch quá tốn kém.,,,4.0-5.0,4.0,5.0,academic,true
 w4373,explicitly,/ɪkˈsplɪsɪtli/,adverb,một cách rõ ràng,The rules explicitly ban phones during the exam.,Quy định cấm rõ ràng việc dùng điện thoại trong giờ thi.,,,6.5-7.0,6.5,7.0,opinion,true
@@ -4010,7 +4010,7 @@ w4735,norm,/nɔːm/,noun,chuẩn mực,Working from home has become the norm for
 w4736,opportunism,/ˌɒpəˈtjuːnɪzəm/,noun,chủ nghĩa cơ hội,Critics accused the politician of opportunism.,Giới phê bình cáo buộc chính trị gia đó theo chủ nghĩa cơ hội.,"Lối hành xử chớp mọi dịp để có lợi cho mình, bất kể đúng sai.",political opportunism (thường mang nghĩa chê),8.0+,8.0,9.0,society,true
 w4737,privilege,/ˈprɪvəlɪdʒ/,noun,đặc quyền,"Education should be a right, not a privilege.","Giáo dục nên là một quyền, không phải một đặc quyền.",,,6.0-6.5,6.0,6.5,society,true
 w4738,reconciliation,/ˌrekənsɪliˈeɪʃn/,noun,sự hòa giải,The leaders called for reconciliation after the war.,Các nhà lãnh đạo kêu gọi hòa giải sau chiến tranh.,,,7.0-7.5,7.0,7.5,society,true
-w4739,relocation,/ˌriːləʊˈkeɪʃn/,noun,việc chuyển địa điểm,The relocation of the factory cost hundreds of jobs.,Việc chuyển nhà máy đi nơi khác đã làm mất hàng trăm việc làm.,,,6.0-6.5,6.0,6.5,society,true
+w4739,relocation,/ˌriːləʊˈkeɪʃn/,noun,việc chuyển địa điểm,The relocation of the factory cost hundreds of jobs.,Việc chuyển nhà máy đi nơi khác đã làm mất hàng trăm việc làm.,Việc chuyển đến địa điểm mới.,the relocation of the factory,6.0-6.5,6.0,6.5,society,true
 w4740,reparations,/ˌrepəˈreɪʃnz/,noun,việc bồi thường thiệt hại lịch sử,Some groups are demanding reparations for past injustices.,Một số nhóm đang đòi bồi thường cho những bất công trong quá khứ.,,,7.5-8.0,7.5,8.0,society,true
 w4741,resurgence,/rɪˈsɜːdʒəns/,noun,sự trỗi dậy trở lại,There has been a resurgence of interest in vinyl records.,Đã có sự trỗi dậy trở lại của mối quan tâm đến đĩa than.,,,7.0-7.5,7.0,7.5,society,true
 w4742,secularisation,/ˌsekjələraɪˈzeɪʃn/,noun,thế tục hóa,The secularisation of society has reduced church attendance.,Sự thế tục hóa xã hội đã làm giảm số người đi nhà thờ.,,,8.0+,8.0,9.0,society,true
@@ -4064,7 +4064,7 @@ w4789,bottleneck,/ˈbɒtlnek/,noun,điểm nghẽn,The port has become a bottlen
 w4790,consolidation,/kənˌsɒlɪˈdeɪʃn/,noun,sự hợp nhất,The consolidation of small banks created a larger company.,Sự hợp nhất các ngân hàng nhỏ đã tạo ra một công ty lớn hơn.,,,7.0-7.5,7.0,7.5,economy,true
 w4791,contraction,/kənˈtrækʃn/,noun,sự thu hẹp,The economy suffered a sharp contraction last quarter.,Nền kinh tế bị thu hẹp mạnh trong quý vừa qua.,,,7.0-7.5,7.0,7.5,economy,true
 w4792,depreciation,/dɪˌpriːʃiˈeɪʃn/,noun,sự mất giá hoặc khấu hao,Cars suffer rapid depreciation in their first year.,Ô tô bị mất giá nhanh trong năm đầu tiên.,,,7.0-7.5,7.0,7.5,economy,true
-w4793,digitisation,/ˌdɪdʒɪtaɪˈzeɪʃn/,noun,số hóa,The digitisation of old books protects them for the future.,Việc số hóa sách cũ giúp bảo tồn chúng cho tương lai.,,,7.0-7.5,7.0,7.5,economy,true
+w4793,digitisation,/ˌdɪdʒɪtaɪˈzeɪʃn/,noun,số hóa,The digitisation of old books protects them for the future.,Việc số hóa sách cũ giúp bảo tồn chúng cho tương lai.,Việc chuyển thông tin sang dạng dữ liệu số.,the digitisation of libraries,7.0-7.5,7.0,7.5,economy,true
 w4794,diversification,/daɪˌvɜːsɪfɪˈkeɪʃn/,noun,sự đa dạng hóa,Diversification reduces the risk of losing money.,Đa dạng hóa làm giảm nguy cơ mất tiền.,,,7.0-7.5,7.0,7.5,economy,true
 w4795,indebtedness,/ɪnˈdetɪdnəs/,noun,tình trạng mắc nợ,Household indebtedness has reached record levels.,Tình trạng mắc nợ của hộ gia đình đã đạt mức kỷ lục.,,,8.0+,8.0,9.0,economy,true
 w4796,insolvency,/ɪnˈsɒlvənsi/,noun,tình trạng mất khả năng thanh toán,The airline is facing insolvency after months of losses.,Hãng hàng không đang đứng trước nguy cơ mất khả năng thanh toán sau nhiều tháng thua lỗ.,,,7.5-8.0,7.5,8.0,economy,true
@@ -4414,7 +4414,7 @@ w5139,structural,/ˈstrʌktʃərəl/,adjective,thuộc cấu trúc,Unemployment 
 w5140,subversive,/səbˈvɜːsɪv/,adjective,mang tính lật đổ,The book was banned for being subversive.,Cuốn sách bị cấm vì mang tính lật đổ.,,,7.5-8.0,7.5,8.0,society,true
 w5141,systemic,/sɪˈstemɪk/,adjective,thuộc toàn hệ thống,The report found systemic problems in the health service.,Báo cáo phát hiện những vấn đề mang tính hệ thống trong ngành y tế.,,,7.0-7.5,7.0,7.5,society,true
 w5142,technocratic,/ˌteknəˈkrætɪk/,adjective,theo giới kỹ trị,Critics say the technocratic government ignores ordinary people.,Giới phê bình cho rằng chính phủ kỹ trị phớt lờ người dân bình thường.,,,8.0+,8.0,9.0,society,true
-w5143,unaccountable,/ˌʌnəˈkaʊntəbl/,adjective,thiếu trách nhiệm giải trình,Powerful companies can become unaccountable.,Các công ty quyền lực có thể trở nên thiếu trách nhiệm giải trình.,,,7.0-7.5,7.0,7.5,society,true
+w5143,unaccountable,/ˌʌnəˈkaʊntəbl/,adjective,thiếu trách nhiệm giải trình,Powerful companies can become unaccountable.,Các công ty quyền lực có thể trở nên thiếu trách nhiệm giải trình.,Không phải chịu trách nhiệm trước ai; hoặc không giải thích được.,unaccountable officials,7.0-7.5,7.0,7.5,society,true
 w5144,unconstitutional,/ˌʌnˌkɒnstɪˈtjuːʃənl/,adjective,vi hiến,The court ruled that the law was unconstitutional.,Tòa án phán quyết rằng đạo luật là vi hiến.,,,7.0-7.5,7.0,7.5,society,true
 w5145,unilateral,/ˌjuːnɪˈlætrəl/,adjective,đơn phương,The country took unilateral action without consulting its allies.,Quốc gia đó hành động đơn phương mà không tham vấn đồng minh.,,,7.5-8.0,7.5,8.0,society,true
 w5146,anecdotally,/ˌænɪkˈdəʊtəli/,adverb,dựa trên chuyện kể cá nhân,"Anecdotally, many teachers report that pupils read less.","Theo lời kể cá nhân, nhiều giáo viên cho biết học sinh đọc ít hơn.",,,7.0-7.5,7.0,7.5,opinion,true
@@ -4483,7 +4483,7 @@ w5208,container,/kənˈteɪnə(r)/,noun,"đồ đựng, hộp chứa; công-te-n
 w5209,entertaining,/ˌentəˈteɪnɪŋ/,adjective,"thú vị, mang tính giải trí","The film was not deep, but it was very entertaining.",Bộ phim không sâu sắc nhưng rất giải trí.,,,4.0-5.0,4.0,5.0,leisure,true
 w5210,photography,/fəˈtɒɡrəfi/,noun,nhiếp ảnh,She took up photography after she bought a new camera.,Cô ấy bắt đầu chụp ảnh sau khi mua máy ảnh mới.,,,4.0-5.0,4.0,5.0,arts,true
 w5211,announcement,/əˈnaʊnsmənt/,noun,thông báo,There was an announcement that the flight was delayed.,Có thông báo rằng chuyến bay bị hoãn.,Lời thông báo chính thức.,make an announcement; an announcement about sth,4.0-5.0,4.0,5.0,travel,true
-w5212,locate,/ləʊˈkeɪt/,verb,xác định vị trí; đặt ở (be located),The app can locate the nearest bus stop.,Ứng dụng có thể tìm trạm xe buýt gần nhất.,,,5.0-6.0,5.0,6.0,technology,true
+w5212,locate,/ləʊˈkeɪt/,verb,xác định vị trí; đặt ở (be located),The app can locate the nearest bus stop.,Ứng dụng có thể tìm trạm xe buýt gần nhất.,Tìm ra vị trí; hoặc (bị động) nằm ở.,be located in/near…; locate the problem,5.0-6.0,5.0,6.0,technology,true
 w5213,recyclable,/ˌriːˈsaɪkləbl/,adjective,tái chế được,Most of this packaging is recyclable.,Phần lớn bao bì này tái chế được.,Có thể đem xử lý để dùng lại.,recyclable materials / packaging,5.0-6.0,5.0,6.0,environment,true
 w5214,movement,/ˈmuːvmənt/,noun,phong trào; sự chuyển động,The green movement has grown fast among young people.,Phong trào sống xanh lan nhanh trong giới trẻ.,,,5.0-6.0,5.0,6.0,society,true
 w5215,remove,/rɪˈmuːv/,verb,"gỡ bỏ, lấy đi",Please remove your shoes before you enter the house.,Vui lòng bỏ giày ra trước khi vào nhà.,,,4.0-5.0,4.0,5.0,home,true
@@ -4569,7 +4569,7 @@ w5294,psychology,/saɪˈkɒlədʒi/,noun,tâm lý học,She studied psychology b
 w5295,survival,/səˈvaɪvl/,noun,"sự sống sót, sự tồn tại",Clean water is necessary for survival.,Nước sạch là điều cần thiết để sống sót.,,,5.0-6.0,5.0,6.0,environment,true
 w5296,survivor,/səˈvaɪvə(r)/,noun,người sống sót,There was only one survivor of the plane crash.,Chỉ có một người sống sót trong vụ rơi máy bay.,,,5.0-6.0,5.0,6.0,society,true
 w5297,insensitive,/ɪnˈsensətɪv/,adjective,"vô tâm, thiếu tế nhị",It was insensitive of him to joke about her illness.,Anh ta thật vô tâm khi đùa về bệnh của cô ấy.,,,6.0-6.5,6.0,6.5,personality,true
-w5298,fluently,/ˈfluːəntli/,adverb,(nói) trôi chảy,"After a year in London, he speaks English fluently.","Sau một năm ở London, anh ấy nói tiếng Anh trôi chảy.",,,4.0-5.0,4.0,5.0,education,true
+w5298,fluently,/ˈfluːəntli/,adverb,(nói) trôi chảy,"After a year in London, he speaks English fluently.","Sau một năm ở London, anh ấy nói tiếng Anh trôi chảy.","Một cách trôi chảy, không ngập ngừng.",speak English fluently,4.0-5.0,4.0,5.0,education,true
 w5299,strictly,/ˈstrɪktli/,adverb,"nghiêm ngặt, tuyệt đối",Smoking is strictly forbidden in the hospital.,Hút thuốc bị cấm tuyệt đối trong bệnh viện.,,,5.0-6.0,5.0,6.0,health,true
 w5300,adaptable,/əˈdæptəbl/,adjective,dễ thích nghi,Employers want staff who are adaptable to change.,Nhà tuyển dụng muốn nhân viên dễ thích nghi với thay đổi.,,,6.0-6.5,6.0,6.5,work,true
 w5301,analyst,/ˈænəlɪst/,noun,nhà phân tích,A data analyst studies numbers to find trends.,Nhà phân tích dữ liệu nghiên cứu các con số để tìm xu hướng.,,,5.0-6.0,5.0,6.0,work,true
@@ -4612,7 +4612,7 @@ w5337,unrealistic,/ˌʌnrɪəˈlɪstɪk/,adjective,thiếu thực tế,It is unr
 w5338,reflection,/rɪˈflekʃn/,noun,sự suy ngẫm; hình phản chiếu,The essay asks for a short reflection on your own learning.,Bài luận yêu cầu một đoạn suy ngẫm ngắn về việc học của bạn.,,,6.0-6.5,6.0,6.5,education,true
 w5339,irrelevant,/ɪˈreləvənt/,adjective,không liên quan,Do not include irrelevant details in your answer.,Đừng đưa chi tiết không liên quan vào câu trả lời.,,,6.0-6.5,6.0,6.5,academic,true
 w5340,relevance,/ˈreləvəns/,noun,sự liên quan,Students often question the relevance of history lessons.,Học sinh thường thắc mắc môn lịch sử có liên quan gì.,,,6.0-6.5,6.0,6.5,education,true
-w5341,residence,/ˈrezɪdəns/,noun,"nơi cư trú, dinh thự",The palace was once the residence of the king.,Cung điện từng là nơi ở của nhà vua.,,,6.0-6.5,6.0,6.5,culture,true
+w5341,residence,/ˈrezɪdəns/,noun,"nơi cư trú, dinh thự",The palace was once the residence of the king.,Cung điện từng là nơi ở của nhà vua.,"Nơi ở, nhất là nhà lớn, chính thức; hoặc việc sinh sống ở đâu.",the president's residence; a residence permit,6.0-6.5,6.0,6.5,culture,true
 w5342,separate,/ˈseprət/,adjective,"riêng, tách biệt",The children sleep in separate rooms.,Bọn trẻ ngủ ở các phòng riêng.,,,4.0-5.0,4.0,5.0,home,true
 w5343,severely,/sɪˈvɪəli/,adverb,"nghiêm trọng, nặng nề",The town was severely damaged by the flood.,Thị trấn bị lũ tàn phá nặng nề.,,,5.0-6.0,5.0,6.0,environment,true
 w5344,significantly,/sɪɡˈnɪfɪkəntli/,adverb,đáng kể,House prices have risen significantly in the last five years.,Giá nhà đã tăng đáng kể trong năm năm qua.,,,5.0-6.0,5.0,6.0,economy,true
