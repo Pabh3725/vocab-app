@@ -473,6 +473,8 @@ export function formOptions(it) {
   return others.length >= 2 ? others : null;
 }
 export const isCorrectForm = (value, cz) => normalizeAnswer(value) === normalizeAnswer(cz.answer);
+// Gõ đúng từ nhưng chưa chia cho hợp câu (threaten thay cho threatens): báo để gõ lại, không chấm.
+export const isBareForm = (it, value, cz) => normalizeAnswer(value) === normalizeAnswer(it.text) && normalizeAnswer(cz.answer) !== normalizeAnswer(it.text);
 
 // Các câu ví dụ ra được bài điền câu (blank, typeBlank) hoặc chọn khung (frame).
 const usable = (it, kind) => { const f = kind === "frame" ? frameCloze : cloze, out = []; for (let i = 0; i < exampleCount(it); i++) if (f(it, i)) out.push(i); return out; };
