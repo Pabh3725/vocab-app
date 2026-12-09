@@ -264,52 +264,52 @@ w947,heal,/hiːl/,verb,lành (vết thương); chữa lành,The cut on my hand h
 w948,bandage,/ˈbændɪdʒ/,noun,"băng (cá nhân), băng gạc",The nurse put a bandage on my arm.,Y tá băng vết thương trên tay tôi.,Dải vải quấn quanh vết thương.,put a bandage on sth,4.0-5.0,4.0,5.0,health,true
 w949,sore throat,/ˌsɔː ˈθrəʊt/,noun,đau họng,Drink warm water with honey for a sore throat.,Uống nước ấm pha mật ong khi bị đau họng.,Cổ họng đau rát khi ốm.,have a sore throat,4.0-5.0,4.0,5.0,health,true
 w950,sneeze,/sniːz/,verb,hắt hơi,Cover your mouth when you sneeze.,Che miệng khi bạn hắt hơi.,Bật hơi mạnh ra mũi một cách tự nhiên.,sneeze loudly; (danh từ) a sneeze,4.0-5.0,4.0,5.0,health,true
-w951,ingredient,/ɪnˈɡriːdiənt/,noun,nguyên liệu (nấu ăn),Fresh ingredients make the dish taste better.,Nguyên liệu tươi làm món ăn ngon hơn.,,,4.0-5.0,4.0,5.0,food,true
+w951,ingredient,/ɪnˈɡriːdiənt/,noun,nguyên liệu (nấu ăn),Fresh ingredients make the dish taste better.,Nguyên liệu tươi làm món ăn ngon hơn.,Một trong các thứ để nấu món ăn; hoặc yếu tố tạo nên thành công.,the main ingredients; a key ingredient of/in success,4.0-5.0,4.0,5.0,food,true
 w953,cuisine,/kwɪˈziːn/,noun,ẩm thực,Vietnamese cuisine uses lots of fresh herbs.,Ẩm thực Việt Nam dùng nhiều rau thơm tươi.,,,5.0-6.0,5.0,6.0,food,true
-w954,flavour,/ˈfleɪvə(r)/,noun,hương vị,Fish sauce gives the soup a strong flavour.,Nước mắm làm món canh đậm đà hơn.,,,4.0-5.0,4.0,5.0,food,true
-w955,boil,/bɔɪl/,verb,"luộc, đun sôi",Boil the eggs for ten minutes.,Luộc trứng trong mười phút.,,,4.0-5.0,4.0,5.0,food,true
-w956,fry,/fraɪ/,verb,"chiên, rán",My mother fried some spring rolls for dinner.,Mẹ tôi chiên nem cho bữa tối.,,,4.0-5.0,4.0,5.0,food,true
-w957,bake,/beɪk/,verb,nướng (bằng lò),She bakes bread every weekend.,Cô ấy nướng bánh mì mỗi cuối tuần.,,,4.0-5.0,4.0,5.0,food,true
-w958,grill,/ɡrɪl/,verb,nướng (trên vĩ),They grill pork over charcoal for bun cha.,Họ nướng thịt trên than để làm bún chả.,,,4.0-5.0,4.0,5.0,food,true
-w959,steam,/stiːm/,verb,hấp,Steamed fish is healthier than fried fish.,Cá hấp tốt cho sức khỏe hơn cá chiên.,,,4.0-5.0,4.0,5.0,food,true
-w960,chop,/tʃɒp/,verb,"băm, chặt",Chop the onions into small pieces.,Băm hành tây thành miếng nhỏ.,,,4.0-5.0,4.0,5.0,food,true
-w961,mix,/mɪks/,verb,trộn,Mix the flour with water and sugar.,Trộn bột với nước và đường.,,,4.0-5.0,4.0,5.0,food,true
-w962,slice,/slaɪs/,noun,lát mỏng; (động từ) thái lát,Would you like a slice of cake?,Bạn có muốn một miếng bánh không?,,,4.0-5.0,4.0,5.0,food,true
-w963,raw,/rɔː/,adjective,sống (chưa nấu),Some people do not like raw fish.,Một số người không thích cá sống.,,,4.0-5.0,4.0,5.0,food,true
-w964,frozen,/ˈfrəʊzn/,adjective,đông lạnh,Frozen vegetables are quick to cook.,Rau đông lạnh nấu rất nhanh.,,,4.0-5.0,4.0,5.0,food,true
-w965,organic,/ɔːˈɡænɪk/,adjective,hữu cơ,Organic vegetables are more expensive.,Rau hữu cơ đắt hơn.,,,4.0-5.0,4.0,5.0,food,true
-w966,vegetarian,/ˌvedʒəˈteəriən/,adjective,ăn chay; (danh từ) người ăn chay,Many Buddhists eat vegetarian food on the 1st and 15th of each lunar month.,Nhiều phật tử ăn chay vào ngày rằm và mùng một.,,,4.0-5.0,4.0,5.0,food,true
-w967,seafood,/ˈsiːfuːd/,noun,hải sản,Seafood in Quy Nhon is fresh and cheap.,Hải sản ở Quy Nhơn tươi và rẻ.,,,4.0-5.0,4.0,5.0,food,true
-w968,dairy,/ˈdeəri/,adjective,(thuộc) sữa và các sản phẩm từ sữa,Yoghurt and cheese are dairy products.,Sữa chua và phô mai là các sản phẩm từ sữa.,,,4.0-5.0,4.0,5.0,food,true
+w954,flavour,/ˈfleɪvə(r)/,noun,hương vị,Fish sauce gives the soup a strong flavour.,Nước mắm làm món canh đậm đà hơn.,"Mùi vị của thức ăn, đồ uống.",strong flavour; add flavour to sth; (tiếng Mỹ: flavor),4.0-5.0,4.0,5.0,food,true
+w955,boil,/bɔɪl/,verb,"luộc, đun sôi",Boil the eggs for ten minutes.,Luộc trứng trong mười phút.,Đun nước đến sôi; hoặc nấu trong nước sôi.,boil water / eggs; boiled rice,4.0-5.0,4.0,5.0,food,true
+w956,fry,/fraɪ/,verb,"chiên, rán",My mother fried some spring rolls for dinner.,Mẹ tôi chiên nem cho bữa tối.,"Nấu trong dầu, mỡ nóng.",fry an egg; fried chicken,4.0-5.0,4.0,5.0,food,true
+w957,bake,/beɪk/,verb,nướng (bằng lò),She bakes bread every weekend.,Cô ấy nướng bánh mì mỗi cuối tuần.,Nấu trong lò bằng hơi nóng khô.,bake bread / a cake,4.0-5.0,4.0,5.0,food,true
+w958,grill,/ɡrɪl/,verb,nướng (trên vĩ),They grill pork over charcoal for bun cha.,Họ nướng thịt trên than để làm bún chả.,Nấu trên lửa hoặc dưới sức nóng trực tiếp.,grill fish / meat; grilled pork,4.0-5.0,4.0,5.0,food,true
+w959,steam,/stiːm/,verb,hấp,Steamed fish is healthier than fried fish.,Cá hấp tốt cho sức khỏe hơn cá chiên.,Nấu bằng hơi nước.,steam vegetables / fish; steamed rice,4.0-5.0,4.0,5.0,food,true
+w960,chop,/tʃɒp/,verb,"băm, chặt",Chop the onions into small pieces.,Băm hành tây thành miếng nhỏ.,Cắt thành miếng nhỏ.,chop onions; chop sth into pieces,4.0-5.0,4.0,5.0,food,true
+w961,mix,/mɪks/,verb,trộn,Mix the flour with water and sugar.,Trộn bột với nước và đường.,Trộn các thứ lại với nhau.,mix A with B; mix flour and eggs,4.0-5.0,4.0,5.0,food,true
+w962,slice,/slaɪs/,noun,lát mỏng; (động từ) thái lát,Would you like a slice of cake?,Bạn có muốn một miếng bánh không?,Miếng mỏng cắt ra.,a slice of bread / cake; (động từ) slice sth,4.0-5.0,4.0,5.0,food,true
+w963,raw,/rɔː/,adjective,sống (chưa nấu),Some people do not like raw fish.,Một số người không thích cá sống.,Chưa nấu chín; hoặc chưa qua chế biến.,raw meat / fish; raw materials,4.0-5.0,4.0,5.0,food,true
+w964,frozen,/ˈfrəʊzn/,adjective,đông lạnh,Frozen vegetables are quick to cook.,Rau đông lạnh nấu rất nhanh.,Được làm lạnh đến cứng.,frozen food / vegetables,4.0-5.0,4.0,5.0,food,true
+w965,organic,/ɔːˈɡænɪk/,adjective,hữu cơ,Organic vegetables are more expensive.,Rau hữu cơ đắt hơn.,"Trồng trọt, chăn nuôi không dùng hóa chất.",organic food / farming,4.0-5.0,4.0,5.0,food,true
+w966,vegetarian,/ˌvedʒəˈteəriən/,adjective,ăn chay; (danh từ) người ăn chay,Many Buddhists eat vegetarian food on the 1st and 15th of each lunar month.,Nhiều phật tử ăn chay vào ngày rằm và mùng một.,"Người không ăn thịt, cá; hoặc món không có thịt, cá.",a vegetarian dish; be vegetarian,4.0-5.0,4.0,5.0,food,true
+w967,seafood,/ˈsiːfuːd/,noun,hải sản,Seafood in Quy Nhon is fresh and cheap.,Hải sản ở Quy Nhơn tươi và rẻ.,"Cá, tôm, cua, mực… dùng làm thức ăn.",fresh seafood; seafood restaurant (không đếm được),4.0-5.0,4.0,5.0,food,true
+w968,dairy,/ˈdeəri/,adjective,(thuộc) sữa và các sản phẩm từ sữa,Yoghurt and cheese are dairy products.,Sữa chua và phô mai là các sản phẩm từ sữa.,Liên quan đến sữa và các thứ làm từ sữa.,dairy products; dairy farm,4.0-5.0,4.0,5.0,food,true
 w969,grain,/ɡreɪn/,noun,ngũ cốc; hạt,Rice is the main grain grown in Vietnam.,Lúa gạo là loại ngũ cốc chính được trồng ở Việt Nam.,,,5.0-6.0,5.0,6.0,food,true
-w970,bean,/biːn/,noun,hạt đậu,Green bean soup is a popular summer dessert.,Chè đậu xanh là món tráng miệng phổ biến mùa hè.,,,4.0-5.0,4.0,5.0,food,true
-w971,tofu,/ˈtəʊfuː/,noun,đậu phụ,Fried tofu with tomato sauce is cheap and tasty.,Đậu sốt cà chua vừa rẻ vừa ngon.,,,4.0-5.0,4.0,5.0,food,true
-w972,spice,/spaɪs/,noun,gia vị,Star anise and cinnamon are spices used in pho.,Hoa hồi và quế là những gia vị dùng trong phở.,,,4.0-5.0,4.0,5.0,food,true
-w973,sauce,/sɔːs/,noun,"nước sốt, nước chấm",Fish sauce is used in almost every Vietnamese dish.,Nước mắm được dùng trong hầu hết các món ăn Việt.,,,4.0-5.0,4.0,5.0,food,true
-w975,takeaway,/ˈteɪkəweɪ/,noun,đồ ăn mang đi,We ordered a takeaway because we were too tired to cook.,Chúng tôi gọi đồ ăn mang về vì quá mệt để nấu.,,,4.0-5.0,4.0,5.0,food,true
-w976,portion,/ˈpɔːʃn/,noun,"khẩu phần, phần ăn",The portions at this restaurant are very large.,Phần ăn ở nhà hàng này rất lớn.,,,4.0-5.0,4.0,5.0,food,true
+w970,bean,/biːn/,noun,hạt đậu,Green bean soup is a popular summer dessert.,Chè đậu xanh là món tráng miệng phổ biến mùa hè.,Hạt hoặc quả của một số loại cây họ đậu dùng làm thức ăn.,green beans; coffee beans; soy beans,4.0-5.0,4.0,5.0,food,true
+w971,tofu,/ˈtəʊfuː/,noun,đậu phụ,Fried tofu with tomato sauce is cheap and tasty.,Đậu sốt cà chua vừa rẻ vừa ngon.,Món làm từ sữa đậu nành ép thành bánh mềm.,fried tofu; tofu with tomato sauce,4.0-5.0,4.0,5.0,food,true
+w972,spice,/spaɪs/,noun,gia vị,Star anise and cinnamon are spices used in pho.,Hoa hồi và quế là những gia vị dùng trong phở.,"Chất bột, hạt từ cây dùng để tạo mùi vị cho món ăn.",add spices; spicy food (tính từ),4.0-5.0,4.0,5.0,food,true
+w973,sauce,/sɔːs/,noun,"nước sốt, nước chấm",Fish sauce is used in almost every Vietnamese dish.,Nước mắm được dùng trong hầu hết các món ăn Việt.,Chất lỏng sệt ăn kèm hoặc nêm vào món ăn.,fish sauce; soy sauce; tomato sauce,4.0-5.0,4.0,5.0,food,true
+w975,takeaway,/ˈteɪkəweɪ/,noun,đồ ăn mang đi,We ordered a takeaway because we were too tired to cook.,Chúng tôi gọi đồ ăn mang về vì quá mệt để nấu.,Đồ ăn mua mang về; hoặc quán bán đồ ăn mang về.,order a takeaway; (tiếng Mỹ: takeout),4.0-5.0,4.0,5.0,food,true
+w976,portion,/ˈpɔːʃn/,noun,"khẩu phần, phần ăn",The portions at this restaurant are very large.,Phần ăn ở nhà hàng này rất lớn.,"Một phần, nhất là phần thức ăn cho một người.",a large portion; portion size,4.0-5.0,4.0,5.0,food,true
 w977,appetite,/ˈæpɪtaɪt/,noun,"sự thèm ăn, khẩu vị",I lost my appetite when I was ill.,Tôi mất cảm giác thèm ăn khi bị ốm.,,,5.0-6.0,5.0,6.0,food,true
-w979,bitter,/ˈbɪtə(r)/,adjective,đắng,Bitter melon soup is good for health.,Canh mướp đắng tốt cho sức khỏe.,,,4.0-5.0,4.0,5.0,food,true
-w980,sour,/ˈsaʊə(r)/,adjective,chua,Canh chua is a sour soup from the south.,Canh chua là món canh có vị chua của miền Nam.,,,4.0-5.0,4.0,5.0,food,true
-w981,salty,/ˈsɔːlti/,adjective,mặn,The soup is too salty. Add some water.,Canh mặn quá. Thêm chút nước vào.,,,4.0-5.0,4.0,5.0,food,true
+w979,bitter,/ˈbɪtə(r)/,adjective,đắng,Bitter melon soup is good for health.,Canh mướp đắng tốt cho sức khỏe.,"Vị đắng; hoặc cay đắng, tức giận.",bitter taste; feel bitter about sth,4.0-5.0,4.0,5.0,food,true
+w980,sour,/ˈsaʊə(r)/,adjective,chua,Canh chua is a sour soup from the south.,Canh chua là món canh có vị chua của miền Nam.,Vị chua.,sour fruit; turn sour,4.0-5.0,4.0,5.0,food,true
+w981,salty,/ˈsɔːlti/,adjective,mặn,The soup is too salty. Add some water.,Canh mặn quá. Thêm chút nước vào.,Có vị mặn.,salty food / snacks,4.0-5.0,4.0,5.0,food,true
 w983,bland,/blænd/,adjective,"nhạt, không có vị",Hospital food is often bland.,Đồ ăn bệnh viện thường nhạt nhẽo.,,,6.0-6.5,6.0,6.5,food,true
 w984,hygiene,/ˈhaɪdʒiːn/,noun,vệ sinh,Food hygiene is a big concern at street stalls.,Vệ sinh thực phẩm là mối lo lớn ở các hàng quán vỉa hè.,,,5.0-6.0,5.0,6.0,food,true
 w985,processed food,/ˌprəʊsest ˈfuːd/,noun,thực phẩm chế biến sẵn,Processed food often contains a lot of salt.,Thực phẩm chế biến sẵn thường chứa nhiều muối.,,,5.0-6.0,5.0,6.0,food,true
-w986,canned,/kænd/,adjective,đóng hộp,Canned fish is useful when you go camping.,Cá hộp rất tiện khi đi cắm trại.,,,4.0-5.0,4.0,5.0,food,true
-w987,soft drink,/ˌsɒft ˈdrɪŋk/,noun,nước ngọt (không cồn),Soft drinks contain a lot of sugar.,Nước ngọt chứa rất nhiều đường.,,,4.0-5.0,4.0,5.0,food,true
-w988,tip,/tɪp/,noun,tiền boa; mẹo,Giving a tip is not common in Vietnam.,Cho tiền boa không phổ biến ở Việt Nam.,,,4.0-5.0,4.0,5.0,food,true
-w989,reservation,/ˌrezəˈveɪʃn/,noun,sự đặt chỗ trước,I made a reservation for six people at 7 p.m.,Tôi đã đặt bàn cho sáu người lúc 7 giờ tối.,,,4.0-5.0,4.0,5.0,food,true
+w986,canned,/kænd/,adjective,đóng hộp,Canned fish is useful when you go camping.,Cá hộp rất tiện khi đi cắm trại.,Được đóng trong hộp kim loại.,canned food / fish; (tiếng Anh cũng dùng tinned),4.0-5.0,4.0,5.0,food,true
+w987,soft drink,/ˌsɒft ˈdrɪŋk/,noun,nước ngọt (không cồn),Soft drinks contain a lot of sugar.,Nước ngọt chứa rất nhiều đường.,"Đồ uống có ga, ngọt, không có cồn.",cut down on soft drinks,4.0-5.0,4.0,5.0,food,true
+w988,tip,/tɪp/,noun,tiền boa; mẹo,Giving a tip is not common in Vietnam.,Cho tiền boa không phổ biến ở Việt Nam.,Tiền thêm cho người phục vụ; hoặc lời mẹo nhỏ.,leave a tip; useful tips for/on sth,4.0-5.0,4.0,5.0,food,true
+w989,reservation,/ˌrezəˈveɪʃn/,noun,sự đặt chỗ trước,I made a reservation for six people at 7 p.m.,Tôi đã đặt bàn cho sáu người lúc 7 giờ tối.,Việc đặt chỗ trước.,make a reservation; have a reservation for two,4.0-5.0,4.0,5.0,food,true
 w990,beverage,/ˈbevərɪdʒ/,noun,đồ uống,The price includes food and beverages.,Giá đã bao gồm đồ ăn và đồ uống.,,,5.0-6.0,5.0,6.0,food,true
 w991,nutritious,/njuˈtrɪʃəs/,adjective,bổ dưỡng,Soy milk is cheap and nutritious.,Sữa đậu nành rẻ và bổ dưỡng.,,,5.0-6.0,5.0,6.0,food,true
-w992,peel,/piːl/,verb,"gọt vỏ, bóc vỏ",Peel the potatoes before you cook them.,Gọt vỏ khoai tây trước khi nấu.,,,4.0-5.0,4.0,5.0,food,true
-w993,pour,/pɔː(r)/,verb,"rót, đổ",Pour the hot water into the cup.,Rót nước nóng vào cốc.,,,4.0-5.0,4.0,5.0,food,true
-w994,stir,/stɜː(r)/,verb,khuấy,Stir the soup so it doesn't burn.,Khuấy nồi canh để không bị cháy.,,,4.0-5.0,4.0,5.0,food,true
-w995,lunchbox,/ˈlʌntʃbɒks/,noun,hộp cơm,Many office workers bring a lunchbox to save money.,Nhiều nhân viên văn phòng mang cơm hộp để tiết kiệm.,,,4.0-5.0,4.0,5.0,food,true
-w996,leftovers,/ˈleftəʊvəz/,noun,đồ ăn thừa,We had the leftovers from the party for lunch.,Chúng tôi ăn trưa bằng đồ ăn thừa từ bữa tiệc.,,,4.0-5.0,4.0,5.0,food,true
-w997,vegan,/ˈviːɡən/,adjective,thuần chay (không dùng sản phẩm từ động vật),This café serves vegan cakes.,Quán cà phê này có bánh thuần chay.,,,4.0-5.0,4.0,5.0,food,true
+w992,peel,/piːl/,verb,"gọt vỏ, bóc vỏ",Peel the potatoes before you cook them.,Gọt vỏ khoai tây trước khi nấu.,Gọt bỏ lớp vỏ ngoài.,peel an orange / potato,4.0-5.0,4.0,5.0,food,true
+w993,pour,/pɔː(r)/,verb,"rót, đổ",Pour the hot water into the cup.,Rót nước nóng vào cốc.,Rót chất lỏng; hoặc mưa rất to.,pour water into a glass; It's pouring (with rain),4.0-5.0,4.0,5.0,food,true
+w994,stir,/stɜː(r)/,verb,khuấy,Stir the soup so it doesn't burn.,Khuấy nồi canh để không bị cháy.,Khuấy chất lỏng bằng thìa.,stir the soup / coffee,4.0-5.0,4.0,5.0,food,true
+w995,lunchbox,/ˈlʌntʃbɒks/,noun,hộp cơm,Many office workers bring a lunchbox to save money.,Nhiều nhân viên văn phòng mang cơm hộp để tiết kiệm.,Hộp đựng cơm trưa mang đi.,pack a lunchbox,4.0-5.0,4.0,5.0,food,true
+w996,leftovers,/ˈleftəʊvəz/,noun,đồ ăn thừa,We had the leftovers from the party for lunch.,Chúng tôi ăn trưa bằng đồ ăn thừa từ bữa tiệc.,Thức ăn còn lại sau bữa (số nhiều).,eat leftovers; reduce food waste by using leftovers,4.0-5.0,4.0,5.0,food,true
+w997,vegan,/ˈviːɡən/,adjective,thuần chay (không dùng sản phẩm từ động vật),This café serves vegan cakes.,Quán cà phê này có bánh thuần chay.,"Không ăn, không dùng bất cứ thứ gì từ động vật.",a vegan diet; be vegan,4.0-5.0,4.0,5.0,food,true
 w998,herb,/hɜːb/,noun,"rau thơm, thảo mộc",Pho is served with fresh herbs and lime.,Phở được ăn kèm rau thơm và chanh.,,,5.0-6.0,5.0,6.0,food,true
-w999,garlic,/ˈɡɑːlɪk/,noun,tỏi,Fry the garlic until it turns golden.,Phi tỏi cho đến khi vàng.,,,4.0-5.0,4.0,5.0,food,true
-w1000,pepper,/ˈpepə(r)/,noun,hạt tiêu; ớt chuông,Phu Quoc is famous for its black pepper.,Phú Quốc nổi tiếng với hạt tiêu đen.,,,4.0-5.0,4.0,5.0,food,true
+w999,garlic,/ˈɡɑːlɪk/,noun,tỏi,Fry the garlic until it turns golden.,Phi tỏi cho đến khi vàng.,"Củ có nhiều tép, mùi hăng, dùng nêm món ăn.",a clove of garlic; garlic bread,4.0-5.0,4.0,5.0,food,true
+w1000,pepper,/ˈpepə(r)/,noun,hạt tiêu; ớt chuông,Phu Quoc is famous for its black pepper.,Phú Quốc nổi tiếng với hạt tiêu đen.,Hạt tiêu; hoặc quả ớt chuông.,salt and pepper; red / green pepper,4.0-5.0,4.0,5.0,food,true
 w1001,neighbourhood,/ˈneɪbəhʊd/,noun,"khu phố, khu dân cư",Our neighbourhood is quiet and safe.,Khu phố của chúng tôi yên tĩnh và an toàn.,Khu vực quanh nơi mình ở.,a quiet neighbourhood; in the neighbourhood,4.0-5.0,4.0,5.0,city,true
 w1002,suburb,/ˈsʌbɜːb/,noun,vùng ngoại ô,Many families move to the suburbs for cheaper houses.,Nhiều gia đình chuyển ra ngoại ô để mua nhà rẻ hơn.,Khu dân cư ở rìa thành phố.,live in the suburbs; a suburb of Hanoi,4.0-5.0,4.0,5.0,city,true
 w1003,city centre,/ˌsɪti ˈsentə(r)/,noun,trung tâm thành phố,Rent in the city centre is very high.,Giá thuê nhà ở trung tâm thành phố rất cao.,Khu trung tâm của thành phố.,in the city centre; (tiếng Mỹ: downtown),4.0-5.0,4.0,5.0,city,true
@@ -655,57 +655,57 @@ w1365,allow,/əˈlaʊ/,verb,cho phép,Phones are not allowed in the exam room.,K
 w1366,avoid,/əˈvɔɪd/,verb,tránh,Leave early to avoid the rush hour.,Đi sớm để tránh giờ cao điểm.,Tránh xa hoặc tránh làm gì.,avoid doing sth (không dùng to do); avoid traffic,4.0-5.0,4.0,5.0,general,true
 w1367,belong,/bɪˈlɒŋ/,verb,thuộc về,This bag belongs to my sister.,Cái túi này là của chị tôi.,Thuộc sở hữu; hoặc thấy mình hợp với một nơi.,belong to sb/sth; feel like you belong,4.0-5.0,4.0,5.0,general,true
 w1368,compete,/kəmˈpiːt/,verb,"cạnh tranh, thi đấu",Small shops cannot compete with big supermarkets.,Cửa hàng nhỏ không thể cạnh tranh với siêu thị lớn.,,,5.0-6.0,5.0,6.0,general,true
-w1369,consider,/kənˈsɪdə(r)/,verb,"cân nhắc, xem xét",I am considering studying in Canada.,Tôi đang cân nhắc việc du học Canada.,,,4.0-5.0,4.0,5.0,general,true
-w1370,contain,/kənˈteɪn/,verb,"chứa, bao gồm",This drink contains no sugar.,Đồ uống này không chứa đường.,,,4.0-5.0,4.0,5.0,general,true
-w1371,continue,/kənˈtɪnjuː/,verb,tiếp tục,Prices will continue to rise next year.,Giá cả sẽ tiếp tục tăng vào năm sau.,,,4.0-5.0,4.0,5.0,general,true
+w1369,consider,/kənˈsɪdə(r)/,verb,"cân nhắc, xem xét",I am considering studying in Canada.,Tôi đang cân nhắc việc du học Canada.,Suy nghĩ kỹ về điều gì; hoặc cho rằng.,consider doing sth (không dùng to do); consider sb/sth (to be) sth,4.0-5.0,4.0,5.0,general,true
+w1370,contain,/kənˈteɪn/,verb,"chứa, bao gồm",This drink contains no sugar.,Đồ uống này không chứa đường.,Có bên trong; hoặc kiềm chế.,contain sugar / information; contain your anger,4.0-5.0,4.0,5.0,general,true
+w1371,continue,/kənˈtɪnjuː/,verb,tiếp tục,Prices will continue to rise next year.,Giá cả sẽ tiếp tục tăng vào năm sau.,Tiếp tục làm hoặc kéo dài.,continue to do / doing sth; continue with sth,4.0-5.0,4.0,5.0,general,true
 w1372,create,/kriˈeɪt/,verb,"tạo ra, sáng tạo",Tourism creates many jobs for local people.,Du lịch tạo ra nhiều việc làm cho người dân địa phương.,Làm ra một thứ mới.,create jobs / problems / a new product,4.0-5.0,4.0,5.0,general,true
 w1373,depend on,/dɪˈpend ɒn/,phrasal verb,"phụ thuộc vào, tùy thuộc vào",Our plans depend on the weather.,Kế hoạch của chúng tôi tùy thuộc vào thời tiết.,Cần ai hay cái gì để tồn tại; hoặc tùy theo điều gì.,depend on sb for sth; It depends on the weather,4.0-5.0,4.0,5.0,general,true
-w1374,destroy,/dɪˈstrɔɪ/,verb,phá hủy,The fire destroyed the whole building.,Ngọn lửa đã phá hủy cả tòa nhà.,,,4.0-5.0,4.0,5.0,general,true
-w1375,disappear,/ˌdɪsəˈpɪə(r)/,verb,biến mất,Many traditional crafts are disappearing.,Nhiều nghề thủ công truyền thống đang biến mất.,,,4.0-5.0,4.0,5.0,general,true
-w1376,divide,/dɪˈvaɪd/,verb,"chia, phân chia",The teacher divided the class into four groups.,Cô giáo chia lớp thành bốn nhóm.,,,4.0-5.0,4.0,5.0,general,true
-w1377,exist,/ɪɡˈzɪst/,verb,tồn tại,This problem has existed for many years.,Vấn đề này đã tồn tại nhiều năm.,,,4.0-5.0,4.0,5.0,general,true
-w1378,expect,/ɪkˈspekt/,verb,"mong đợi, dự đoán",We expect more tourists this summer.,Chúng tôi dự kiến có nhiều khách du lịch hơn hè này.,,,4.0-5.0,4.0,5.0,general,true
-w1379,follow,/ˈfɒləʊ/,verb,"đi theo, làm theo",Follow the instructions carefully.,Làm theo hướng dẫn một cách cẩn thận.,,,4.0-5.0,4.0,5.0,general,true
-w1380,gain,/ɡeɪn/,verb,"đạt được, thu được; tăng (cân)",You can gain experience from part-time jobs.,Bạn có thể có thêm kinh nghiệm từ việc làm thêm.,,,4.0-5.0,4.0,5.0,general,true
-w1381,grow,/ɡrəʊ/,verb,lớn lên; trồng; tăng,The city's population is growing fast.,Dân số thành phố đang tăng nhanh.,,,4.0-5.0,4.0,5.0,general,true
-w1382,include,/ɪnˈkluːd/,verb,bao gồm,The price includes breakfast.,Giá đã bao gồm bữa sáng.,,,4.0-5.0,4.0,5.0,general,true
-w1383,introduce,/ˌɪntrəˈdjuːs/,verb,giới thiệu; đưa vào,The school introduced a new English programme.,Nhà trường đưa vào một chương trình tiếng Anh mới.,,,4.0-5.0,4.0,5.0,general,true
+w1374,destroy,/dɪˈstrɔɪ/,verb,phá hủy,The fire destroyed the whole building.,Ngọn lửa đã phá hủy cả tòa nhà.,Phá hủy hoàn toàn.,destroy a building / forests / evidence,4.0-5.0,4.0,5.0,general,true
+w1375,disappear,/ˌdɪsəˈpɪə(r)/,verb,biến mất,Many traditional crafts are disappearing.,Nhiều nghề thủ công truyền thống đang biến mất.,Không còn nhìn thấy hoặc không còn tồn tại.,disappear from view; species disappearing,4.0-5.0,4.0,5.0,general,true
+w1376,divide,/dɪˈvaɪd/,verb,"chia, phân chia",The teacher divided the class into four groups.,Cô giáo chia lớp thành bốn nhóm.,Chia thành nhiều phần; hoặc làm chia rẽ.,divide sth into…; divide 10 by 2; divide opinion,4.0-5.0,4.0,5.0,general,true
+w1377,exist,/ɪɡˈzɪst/,verb,tồn tại,This problem has existed for many years.,Vấn đề này đã tồn tại nhiều năm.,"Có thật, có mặt.",exist in nature; still exist today,4.0-5.0,4.0,5.0,general,true
+w1378,expect,/ɪkˈspekt/,verb,"mong đợi, dự đoán",We expect more tourists this summer.,Chúng tôi dự kiến có nhiều khách du lịch hơn hè này.,Nghĩ rằng điều gì sẽ xảy ra; hoặc mong ai làm gì.,expect to do sth; expect sb to do sth; expect that…,4.0-5.0,4.0,5.0,general,true
+w1379,follow,/ˈfɒləʊ/,verb,"đi theo, làm theo",Follow the instructions carefully.,Làm theo hướng dẫn một cách cẩn thận.,Đi theo sau; làm theo; hoặc theo dõi.,follow sb; follow the rules / instructions; follow sb on social media,4.0-5.0,4.0,5.0,general,true
+w1380,gain,/ɡeɪn/,verb,"đạt được, thu được; tăng (cân)",You can gain experience from part-time jobs.,Bạn có thể có thêm kinh nghiệm từ việc làm thêm.,"Có thêm, đạt được điều gì.",gain experience / weight / confidence; gain from sth,4.0-5.0,4.0,5.0,general,true
+w1381,grow,/ɡrəʊ/,verb,lớn lên; trồng; tăng,The city's population is growing fast.,Dân số thành phố đang tăng nhanh.,Lớn lên; trồng cây; hoặc tăng lên.,grow up; grow vegetables; grow by 5%,4.0-5.0,4.0,5.0,general,true
+w1382,include,/ɪnˈkluːd/,verb,bao gồm,The price includes breakfast.,Giá đã bao gồm bữa sáng.,"Có ai, cái gì ở trong như một phần.",include sb/sth; Breakfast is included.,4.0-5.0,4.0,5.0,general,true
+w1383,introduce,/ˌɪntrəˈdjuːs/,verb,giới thiệu; đưa vào,The school introduced a new English programme.,Nhà trường đưa vào một chương trình tiếng Anh mới.,Giới thiệu người này với người kia; hoặc đưa vào sử dụng lần đầu.,introduce A to B; introduce a new law / system,4.0-5.0,4.0,5.0,general,true
 w1384,involve,/ɪnˈvɒlv/,verb,"liên quan đến, bao hàm",The job involves a lot of travelling.,Công việc này đòi hỏi đi lại nhiều.,,,5.0-6.0,5.0,6.0,general,true
-w1386,notice,/ˈnəʊtɪs/,verb,"nhận thấy, để ý",Did you notice anything strange?,Bạn có để ý thấy điều gì lạ không?,,,4.0-5.0,4.0,5.0,general,true
-w1387,offer,/ˈɒfə(r)/,verb,"đề nghị, mời, cung cấp",The company offered me a job.,Công ty đã mời tôi vào làm.,,,4.0-5.0,4.0,5.0,general,true
-w1388,own,/əʊn/,verb,sở hữu; (tính từ) của riêng,Most families in Vietnam own a motorbike.,Phần lớn gia đình Việt Nam có xe máy.,,,4.0-5.0,4.0,5.0,general,true
+w1386,notice,/ˈnəʊtɪs/,verb,"nhận thấy, để ý",Did you notice anything strange?,Bạn có để ý thấy điều gì lạ không?,"Nhìn thấy, nhận ra.",notice sth / that…; notice sb doing sth; (danh từ) a notice board,4.0-5.0,4.0,5.0,general,true
+w1387,offer,/ˈɒfə(r)/,verb,"đề nghị, mời, cung cấp",The company offered me a job.,Công ty đã mời tôi vào làm.,Đưa ra để người khác nhận nếu muốn.,offer sb sth; offer to do sth; (danh từ) a job offer,4.0-5.0,4.0,5.0,general,true
+w1388,own,/əʊn/,verb,sở hữu; (tính từ) của riêng,Most families in Vietnam own a motorbike.,Phần lớn gia đình Việt Nam có xe máy.,Là chủ của một thứ; (tính từ) của chính mình.,own a car / house; my own room; on your own (một mình),4.0-5.0,4.0,5.0,general,true
 w1390,produce,/prəˈdjuːs/,verb,"sản xuất, tạo ra",Vietnam produces a lot of coffee.,Việt Nam sản xuất rất nhiều cà phê.,"Làm ra, sản xuất; hoặc gây ra.",produce goods / food / energy; produce results,4.0-5.0,4.0,5.0,general,true
-w1391,provide,/prəˈvaɪd/,verb,cung cấp,The hotel provides free breakfast.,Khách sạn cung cấp bữa sáng miễn phí.,,,4.0-5.0,4.0,5.0,general,true
-w1392,realise,/ˈriːəlaɪz/,verb,nhận ra,I didn't realise it was so late.,Tôi không nhận ra là đã muộn như vậy.,,,4.0-5.0,4.0,5.0,general,true
-w1393,replace,/rɪˈpleɪs/,verb,thay thế,Robots may replace some workers in factories.,Rô bốt có thể thay thế một số công nhân trong nhà máy.,,,4.0-5.0,4.0,5.0,general,true
+w1391,provide,/prəˈvaɪd/,verb,cung cấp,The hotel provides free breakfast.,Khách sạn cung cấp bữa sáng miễn phí.,Cung cấp cho ai thứ họ cần.,provide sb with sth; provide sth for/to sb,4.0-5.0,4.0,5.0,general,true
+w1392,realise,/ˈriːəlaɪz/,verb,nhận ra,I didn't realise it was so late.,Tôi không nhận ra là đã muộn như vậy.,Bỗng hiểu ra điều gì; hoặc biến điều mong muốn thành thật.,realise that…; realise your dream; (tiếng Mỹ: realize),4.0-5.0,4.0,5.0,general,true
+w1393,replace,/rɪˈpleɪs/,verb,thay thế,Robots may replace some workers in factories.,Rô bốt có thể thay thế một số công nhân trong nhà máy.,Thay thế cho; hoặc đặt lại chỗ cũ.,replace A with B; replace sb as…,4.0-5.0,4.0,5.0,general,true
 w1394,require,/rɪˈkwaɪə(r)/,verb,"yêu cầu, đòi hỏi",This job requires good computer skills.,Công việc này đòi hỏi kỹ năng máy tính tốt.,,,5.0-6.0,5.0,6.0,general,true
-w1395,spread,/spred/,verb,"lan truyền, lan rộng",News spreads quickly on social media.,Tin tức lan truyền nhanh trên mạng xã hội.,,,4.0-5.0,4.0,5.0,general,true
+w1395,spread,/spred/,verb,"lan truyền, lan rộng",News spreads quickly on social media.,Tin tức lan truyền nhanh trên mạng xã hội.,Lan ra rộng hơn; hoặc trải ra.,spread rumours / disease; the virus spread quickly; (quá khứ: spread),4.0-5.0,4.0,5.0,general,true
 w1396,suffer,/ˈsʌfə(r)/,verb,"chịu đựng, bị (bệnh)",Many people suffer from back pain.,Nhiều người bị đau lưng.,,,5.0-6.0,5.0,6.0,general,true
 w1397,supply,/səˈplaɪ/,verb,cung cấp; (danh từ) nguồn cung,The farm supplies vegetables to local schools.,Trang trại cung cấp rau cho các trường học địa phương.,,,5.0-6.0,5.0,6.0,general,true
-w1398,survive,/səˈvaɪv/,verb,"sống sót, tồn tại",Plants cannot survive without water.,Cây không thể sống thiếu nước.,,,4.0-5.0,4.0,5.0,general,true
+w1398,survive,/səˈvaɪv/,verb,"sống sót, tồn tại",Plants cannot survive without water.,Cây không thể sống thiếu nước.,Còn sống sau nguy hiểm; hoặc tiếp tục tồn tại.,survive an accident; survive on little money,4.0-5.0,4.0,5.0,general,true
 w1399,treat,/triːt/,verb,đối xử; điều trị; chiêu đãi,We should treat everyone with respect.,Chúng ta nên đối xử với mọi người một cách tôn trọng.,Đối xử; hoặc chữa bệnh; hoặc mời ai ăn uống.,treat sb well / badly; treat a disease; treat sb to dinner,4.0-5.0,4.0,5.0,general,true
-w1400,wonder,/ˈwʌndə(r)/,verb,"tự hỏi, thắc mắc",I wonder why she didn't come.,Tôi tự hỏi tại sao cô ấy không đến.,,,4.0-5.0,4.0,5.0,general,true
-w1401,available,/əˈveɪləbl/,adjective,có sẵn; rảnh,Free Wi-Fi is available in the library.,Thư viện có sẵn Wi-Fi miễn phí.,,,4.0-5.0,4.0,5.0,general,true
-w1402,basic,/ˈbeɪsɪk/,adjective,cơ bản,Everyone should learn basic first aid.,Ai cũng nên học sơ cứu cơ bản.,,,4.0-5.0,4.0,5.0,general,true
-w1403,common,/ˈkɒmən/,adjective,"phổ biến, chung",Nguyen is the most common family name in Vietnam.,Nguyễn là họ phổ biến nhất ở Việt Nam.,,,4.0-5.0,4.0,5.0,general,true
-w1404,various,/ˈveəriəs/,adjective,"khác nhau, đa dạng",The market sells various kinds of fruit.,Chợ bán nhiều loại trái cây khác nhau.,,,4.0-5.0,4.0,5.0,general,true
-w1405,similar,/ˈsɪmələ(r)/,adjective,"tương tự, giống",My sister and I have similar tastes in music.,Tôi và chị gái có gu âm nhạc giống nhau.,,,4.0-5.0,4.0,5.0,general,true
-w1406,simple,/ˈsɪmpl/,adjective,đơn giản,The rules of the game are very simple.,Luật chơi rất đơn giản.,,,4.0-5.0,4.0,5.0,general,true
-w1407,suitable,/ˈsuːtəbl/,adjective,phù hợp,This film is not suitable for young children.,Bộ phim này không phù hợp với trẻ nhỏ.,,,4.0-5.0,4.0,5.0,general,true
-w1408,typical,/ˈtɪpɪkl/,adjective,điển hình,Pho is a typical Vietnamese breakfast.,Phở là món ăn sáng điển hình của người Việt.,,,4.0-5.0,4.0,5.0,general,true
-w1409,unusual,/ʌnˈjuːʒuəl/,adjective,"khác thường, bất thường",It is unusual to see snow in Vietnam.,Thấy tuyết ở Việt Nam là chuyện hiếm gặp.,,,4.0-5.0,4.0,5.0,general,true
+w1400,wonder,/ˈwʌndə(r)/,verb,"tự hỏi, thắc mắc",I wonder why she didn't come.,Tôi tự hỏi tại sao cô ấy không đến.,"Tự hỏi, muốn biết; (danh từ) điều kỳ diệu.",wonder why / if / whether…; I wonder if you could…,4.0-5.0,4.0,5.0,general,true
+w1401,available,/əˈveɪləbl/,adjective,có sẵn; rảnh,Free Wi-Fi is available in the library.,Thư viện có sẵn Wi-Fi miễn phí.,"Có thể lấy, mua, dùng; hoặc có thời gian rảnh.",available to sb; available online; Are you available on Monday?,4.0-5.0,4.0,5.0,general,true
+w1402,basic,/ˈbeɪsɪk/,adjective,cơ bản,Everyone should learn basic first aid.,Ai cũng nên học sơ cứu cơ bản.,"Đơn giản nhất, nền tảng.",basic needs / skills / knowledge,4.0-5.0,4.0,5.0,general,true
+w1403,common,/ˈkɒmən/,adjective,"phổ biến, chung",Nguyen is the most common family name in Vietnam.,Nguyễn là họ phổ biến nhất ở Việt Nam.,Hay gặp; hoặc chung của nhiều người.,a common mistake; common sense; have sth in common,4.0-5.0,4.0,5.0,general,true
+w1404,various,/ˈveəriəs/,adjective,"khác nhau, đa dạng",The market sells various kinds of fruit.,Chợ bán nhiều loại trái cây khác nhau.,Nhiều loại khác nhau.,for various reasons; various kinds of…,4.0-5.0,4.0,5.0,general,true
+w1405,similar,/ˈsɪmələ(r)/,adjective,"tương tự, giống",My sister and I have similar tastes in music.,Tôi và chị gái có gu âm nhạc giống nhau.,Giống nhưng không hoàn toàn như nhau.,similar to sth; similar in size,4.0-5.0,4.0,5.0,general,true
+w1406,simple,/ˈsɪmpl/,adjective,đơn giản,The rules of the game are very simple.,Luật chơi rất đơn giản.,"Dễ hiểu, dễ làm; hoặc không cầu kỳ.",a simple question / life,4.0-5.0,4.0,5.0,general,true
+w1407,suitable,/ˈsuːtəbl/,adjective,phù hợp,This film is not suitable for young children.,Bộ phim này không phù hợp với trẻ nhỏ.,"Phù hợp với người, mục đích hoặc hoàn cảnh.",suitable for sb/sth; a suitable time,4.0-5.0,4.0,5.0,general,true
+w1408,typical,/ˈtɪpɪkl/,adjective,điển hình,Pho is a typical Vietnamese breakfast.,Phở là món ăn sáng điển hình của người Việt.,Mang đặc điểm thường thấy của một loại.,typical of sb/sth; a typical day,4.0-5.0,4.0,5.0,general,true
+w1409,unusual,/ʌnˈjuːʒuəl/,adjective,"khác thường, bất thường",It is unusual to see snow in Vietnam.,Thấy tuyết ở Việt Nam là chuyện hiếm gặp.,"Khác lạ, không thường gặp.",it's unusual for sb to do sth; an unusual name,4.0-5.0,4.0,5.0,general,true
 w1411,useless,/ˈjuːsləs/,adjective,vô dụng,This old phone is useless now.,Chiếc điện thoại cũ này giờ vô dụng rồi.,"Không có ích, không dùng được.",useless information; be useless at sth (rất kém),4.0-5.0,4.0,5.0,general,true
 w1412,valuable,/ˈvæljuəbl/,adjective,"có giá trị, quý giá",Time is more valuable than money.,Thời gian quý hơn tiền bạc.,,,4.0-5.0,4.0,5.0,general,true
-w1413,necessary,/ˈnesəsəri/,adjective,cần thiết,Is it necessary to book a table?,Có cần đặt bàn trước không?,,,4.0-5.0,4.0,5.0,general,true
-w1415,main,/meɪn/,adjective,chính,The main reason for the delay was the storm.,Lý do chính của sự chậm trễ là cơn bão.,,,4.0-5.0,4.0,5.0,general,true
-w1416,huge,/hjuːdʒ/,adjective,"khổng lồ, rất lớn",There was a huge crowd at the concert.,Có một đám đông khổng lồ tại buổi hòa nhạc.,,,4.0-5.0,4.0,5.0,general,true
-w1417,tiny,/ˈtaɪni/,adjective,"tí hon, rất nhỏ",They live in a tiny flat in the old quarter.,Họ sống trong một căn hộ tí hon ở phố cổ.,,,4.0-5.0,4.0,5.0,general,true
-w1418,ordinary,/ˈɔːdnri/,adjective,"bình thường, thông thường",It was just an ordinary day at work.,Đó chỉ là một ngày làm việc bình thường.,,,4.0-5.0,4.0,5.0,general,true
-w1419,normal,/ˈnɔːml/,adjective,bình thường,It is normal to feel nervous before an exam.,Cảm thấy hồi hộp trước kỳ thi là bình thường.,,,4.0-5.0,4.0,5.0,general,true
+w1413,necessary,/ˈnesəsəri/,adjective,cần thiết,Is it necessary to book a table?,Có cần đặt bàn trước không?,Cần phải có hoặc phải làm.,necessary for sb/sth; it's necessary to do sth,4.0-5.0,4.0,5.0,general,true
+w1415,main,/meɪn/,adjective,chính,The main reason for the delay was the storm.,Lý do chính của sự chậm trễ là cơn bão.,"Quan trọng nhất, lớn nhất.",the main reason / problem; main course,4.0-5.0,4.0,5.0,general,true
+w1416,huge,/hjuːdʒ/,adjective,"khổng lồ, rất lớn",There was a huge crowd at the concert.,Có một đám đông khổng lồ tại buổi hòa nhạc.,Rất lớn.,a huge amount / difference,4.0-5.0,4.0,5.0,general,true
+w1417,tiny,/ˈtaɪni/,adjective,"tí hon, rất nhỏ",They live in a tiny flat in the old quarter.,Họ sống trong một căn hộ tí hon ở phố cổ.,Rất nhỏ.,a tiny room; tiny amounts,4.0-5.0,4.0,5.0,general,true
+w1418,ordinary,/ˈɔːdnri/,adjective,"bình thường, thông thường",It was just an ordinary day at work.,Đó chỉ là một ngày làm việc bình thường.,"Thường, không có gì đặc biệt.",ordinary people; out of the ordinary,4.0-5.0,4.0,5.0,general,true
+w1419,normal,/ˈnɔːml/,adjective,bình thường,It is normal to feel nervous before an exam.,Cảm thấy hồi hộp trước kỳ thi là bình thường.,"Như thường lệ, đúng mức bình thường.",normal life; back to normal; it's normal to…,4.0-5.0,4.0,5.0,general,true
 w1421,particular,/pəˈtɪkjələ(r)/,adjective,"cụ thể, đặc biệt",Is there a particular reason you chose this school?,Có lý do cụ thể nào khiến bạn chọn trường này không?,,,5.0-6.0,5.0,6.0,general,true
-w1422,public,/ˈpʌblɪk/,adjective,công cộng; (danh từ) công chúng,Smoking in public places is not allowed.,Không được hút thuốc ở nơi công cộng.,,,4.0-5.0,4.0,5.0,general,true
+w1422,public,/ˈpʌblɪk/,adjective,công cộng; (danh từ) công chúng,Smoking in public places is not allowed.,Không được hút thuốc ở nơi công cộng.,Dành cho mọi người; hoặc thuộc nhà nước.,public transport / places; in public; the public,4.0-5.0,4.0,5.0,general,true
 w1423,official,/əˈfɪʃl/,adjective,chính thức,Vietnamese is the official language of Vietnam.,Tiếng Việt là ngôn ngữ chính thức của Việt Nam.,,,5.0-6.0,5.0,6.0,general,true
-w1424,natural,/ˈnætʃrəl/,adjective,tự nhiên,Ha Long Bay is a natural wonder.,Vịnh Hạ Long là một kỳ quan thiên nhiên.,,,4.0-5.0,4.0,5.0,general,true
+w1424,natural,/ˈnætʃrəl/,adjective,tự nhiên,Ha Long Bay is a natural wonder.,Vịnh Hạ Long là một kỳ quan thiên nhiên.,"Có sẵn trong tự nhiên; hoặc bình thường, dễ hiểu.",natural resources; It's natural to…,4.0-5.0,4.0,5.0,general,true
 w1425,global,/ˈɡləʊbl/,adjective,toàn cầu,Climate change is a global problem.,Biến đổi khí hậu là vấn đề toàn cầu.,,,5.0-6.0,5.0,6.0,general,true
 w1426,national,/ˈnæʃnəl/,adjective,(thuộc) quốc gia,September 2 is Vietnam's National Day.,Ngày 2 tháng 9 là Quốc khánh Việt Nam.,Thuộc về cả nước.,a national park / holiday; national identity,4.0-5.0,4.0,5.0,general,true
 w1427,however,/haʊˈevə(r)/,adverb,tuy nhiên,"The hotel was expensive. However, the service was excellent.","Khách sạn đắt. Tuy nhiên, dịch vụ rất tuyệt.",,,4.0-5.0,4.0,5.0,linking,true
@@ -1101,7 +1101,7 @@ w1820,beneficial,/ˌbenɪˈfɪʃl/,adjective,có lợi,Learning a second languag
 w1821,crucial,/ˈkruːʃl/,adjective,"cực kỳ quan trọng, then chốt",Sleep is crucial for good memory.,Giấc ngủ cực kỳ quan trọng cho trí nhớ tốt.,,,5.0-6.0,5.0,6.0,academic,true
 w1822,vital,/ˈvaɪtl/,adjective,"thiết yếu, sống còn",Clean water is vital for life.,Nước sạch là thiết yếu cho sự sống.,,,5.0-6.0,5.0,6.0,academic,true
 w1823,fundamental,/ˌfʌndəˈmentl/,adjective,"cơ bản, nền tảng",Education is a fundamental right.,Giáo dục là một quyền cơ bản.,,,6.0-6.5,6.0,6.5,academic,true
-w1824,considerable,/kənˈsɪdərəbl/,adjective,đáng kể,The project cost a considerable amount of money.,Dự án tốn một khoản tiền đáng kể.,,,5.0-6.0,5.0,6.0,academic,true
+w1824,considerable,/kənˈsɪdərəbl/,adjective,đáng kể,The project cost a considerable amount of money.,Dự án tốn một khoản tiền đáng kể.,"Lớn, nhiều đến mức đáng chú ý.",a considerable amount of time / money,5.0-6.0,5.0,6.0,academic,true
 w1825,substantial,/səbˈstænʃl/,adjective,"lớn, đáng kể",There was a substantial rise in house prices.,Giá nhà đã tăng đáng kể.,,,6.0-6.5,6.0,6.5,academic,true
 w1826,widespread,/ˈwaɪdspred/,adjective,"phổ biến, lan rộng",Smartphone use is widespread among students.,Việc dùng điện thoại thông minh rất phổ biến trong học sinh.,,,5.0-6.0,5.0,6.0,academic,true
 w1827,increasingly,/ɪnˈkriːsɪŋli/,adverb,ngày càng,Online shopping is becoming increasingly popular.,Mua sắm trực tuyến ngày càng phổ biến.,"Ngày càng nhiều, ngày càng hơn.",increasingly popular / important,5.0-6.0,5.0,6.0,academic,true
@@ -1167,7 +1167,7 @@ w1886,uncertain,/ʌnˈsɜːtn/,adjective,không chắc chắn,The future of the 
 w1887,determined,/dɪˈtɜːmɪnd/,adjective,quyết tâm,She is determined to get IELTS 7.0.,Cô ấy quyết tâm đạt IELTS 7.0.,,,5.0-6.0,5.0,6.0,personality,true
 w1888,mature,/məˈtʃʊə(r)/,adjective,"trưởng thành, chín chắn",He is very mature for his age.,Cậu ấy rất chín chắn so với tuổi.,,,5.0-6.0,5.0,6.0,personality,true
 w1889,immature,/ˌɪməˈtʃʊə(r)/,adjective,"non nớt, chưa trưởng thành",Some teenagers are too immature to manage money.,Một số thanh thiếu niên còn quá non nớt để quản lý tiền.,,,6.0-6.5,6.0,6.5,personality,true
-w1890,considerate,/kənˈsɪdərət/,adjective,"chu đáo, ân cần",It was considerate of you to call me.,Bạn thật chu đáo khi đã gọi cho tôi.,,,6.0-6.5,6.0,6.5,personality,true
+w1890,considerate,/kənˈsɪdərət/,adjective,"chu đáo, ân cần",It was considerate of you to call me.,Bạn thật chu đáo khi đã gọi cho tôi.,Biết nghĩ cho người khác.,considerate of/towards others; it's considerate of you to…,6.0-6.5,6.0,6.5,personality,true
 w1891,thoughtful,/ˈθɔːtfl/,adjective,"chu đáo, sâu sắc",Thank you for the thoughtful gift.,Cảm ơn bạn vì món quà chu đáo.,,,5.0-6.0,5.0,6.0,personality,true
 w1892,arrogant,/ˈærəɡənt/,adjective,kiêu ngạo,He is clever but arrogant.,Anh ta thông minh nhưng kiêu ngạo.,,,6.0-6.5,6.0,6.5,personality,true
 w1893,modest,/ˈmɒdɪst/,adjective,khiêm tốn; vừa phải,"Despite her success, she remains modest.","Dù thành công, cô ấy vẫn khiêm tốn.",,,6.0-6.5,6.0,6.5,personality,true
@@ -1192,10 +1192,10 @@ w1911,balance,/ˈbæləns/,noun,sự cân bằng,It is important to keep a balan
 w1912,stability,/stəˈbɪləti/,noun,sự ổn định,Many people want a job with stability.,Nhiều người muốn một công việc ổn định.,,,6.0-6.5,6.0,6.5,abstract,true
 w1913,progress,/ˈprəʊɡres/,noun,sự tiến bộ,You have made great progress in English this year.,Năm nay bạn đã tiến bộ rất nhiều trong tiếng Anh.,,,4.0-5.0,4.0,5.0,abstract,true
 w1914,development,/dɪˈveləpmənt/,noun,sự phát triển,Play is important for a child's development.,Vui chơi rất quan trọng cho sự phát triển của trẻ.,"Quá trình lớn lên, thay đổi; hoặc cái mới được tạo ra.",child development; economic development; new developments,5.0-6.0,5.0,6.0,abstract,true
-w1915,growth,/ɡrəʊθ/,noun,"sự tăng trưởng, phát triển",Tourism has helped the growth of the local economy.,Du lịch đã giúp kinh tế địa phương tăng trưởng.,,,5.0-6.0,5.0,6.0,abstract,true
+w1915,growth,/ɡrəʊθ/,noun,"sự tăng trưởng, phát triển",Tourism has helped the growth of the local economy.,Du lịch đã giúp kinh tế địa phương tăng trưởng.,Sự lớn lên hoặc tăng lên.,economic / population growth; growth in sth,5.0-6.0,5.0,6.0,abstract,true
 w1916,improvement,/ɪmˈpruːvmənt/,noun,sự cải thiện,There has been a big improvement in air quality.,Chất lượng không khí đã cải thiện đáng kể.,Sự thay đổi theo hướng tốt hơn.,an improvement in sth; make improvements to sth; room for improvement,4.0-5.0,4.0,5.0,abstract,true
 w1917,achievement,/əˈtʃiːvmənt/,noun,"thành tích, thành tựu",Getting a scholarship was a great achievement.,Giành được học bổng là một thành tích lớn.,"Điều làm được nhờ cố gắng hoặc tài năng, đáng tự hào.",a great achievement; a sense of achievement; academic achievement,5.0-6.0,5.0,6.0,abstract,true
-w1918,expectation,/ˌekspekˈteɪʃn/,noun,sự kỳ vọng,Parents often have high expectations of their children.,Cha mẹ thường kỳ vọng cao vào con cái.,,,5.0-6.0,5.0,6.0,abstract,true
+w1918,expectation,/ˌekspekˈteɪʃn/,noun,sự kỳ vọng,Parents often have high expectations of their children.,Cha mẹ thường kỳ vọng cao vào con cái.,Điều mình nghĩ hoặc mong sẽ xảy ra.,high expectations; meet / live up to expectations,5.0-6.0,5.0,6.0,abstract,true
 w1919,value,/ˈvæljuː/,noun,giá trị; (động từ) coi trọng,Vietnamese people value family very highly.,Người Việt rất coi trọng gia đình.,,,4.0-5.0,4.0,5.0,abstract,true
 w1920,principle,/ˈprɪnsəpl/,noun,nguyên tắc,Honesty is an important principle in business.,Trung thực là một nguyên tắc quan trọng trong kinh doanh.,,,6.0-6.5,6.0,6.5,abstract,true
 w1921,purpose,/ˈpɜːpəs/,noun,mục đích,What is the purpose of your visit?,Mục đích chuyến đi của bạn là gì?,,,4.0-5.0,4.0,5.0,abstract,true
@@ -1249,7 +1249,7 @@ w1968,occur,/əˈkɜː(r)/,verb,xảy ra,Most accidents occur at night.,Phần l
 w1969,emerge,/iˈmɜːdʒ/,verb,"xuất hiện, nổi lên",New problems emerged after the change.,Những vấn đề mới xuất hiện sau thay đổi.,,,6.0-6.5,6.0,6.5,academic,true
 w1970,expand,/ɪkˈspænd/,verb,mở rộng,The company plans to expand into Thailand.,Công ty dự định mở rộng sang Thái Lan.,,,5.0-6.0,5.0,6.0,academic,true
 w1971,extend,/ɪkˈstend/,verb,"kéo dài, gia hạn",I need to extend my visa for another month.,Tôi cần gia hạn thị thực thêm một tháng.,,,5.0-6.0,5.0,6.0,academic,true
-w1972,vary,/ˈveəri/,verb,"thay đổi, khác nhau",Prices vary from shop to shop.,Giá cả khác nhau tùy cửa hàng.,,,5.0-6.0,5.0,6.0,academic,true
+w1972,vary,/ˈveəri/,verb,"thay đổi, khác nhau",Prices vary from shop to shop.,Giá cả khác nhau tùy cửa hàng.,Khác nhau; hoặc thay đổi.,vary from A to B; prices vary,5.0-6.0,5.0,6.0,academic,true
 w1973,differ,/ˈdɪfə(r)/,verb,"khác, khác biệt",Customs differ from region to region.,Phong tục khác nhau giữa các vùng miền.,,,5.0-6.0,5.0,6.0,academic,true
 w1974,distinguish,/dɪˈstɪŋɡwɪʃ/,verb,phân biệt,Can you distinguish between fact and opinion?,Bạn có phân biệt được sự thật với ý kiến không?,,,6.0-6.5,6.0,6.5,academic,true
 w1975,identify,/aɪˈdentɪfaɪ/,verb,"xác định, nhận ra","First, identify the main idea of the paragraph.","Trước tiên, hãy xác định ý chính của đoạn văn.",,,5.0-6.0,5.0,6.0,academic,true
@@ -2160,7 +2160,7 @@ w2879,ultimate,/ˈʌltɪmət/,adjective,"cuối cùng, tối thượng",Our ulti
 w2880,unprecedented,/ʌnˈpresɪdentɪd/,adjective,chưa từng có,The pandemic caused unprecedented changes.,Đại dịch gây ra những thay đổi chưa từng có.,,,6.5-7.0,6.5,7.0,academic,true
 w2881,valid,/ˈvælɪd/,adjective,"có giá trị, hợp lệ; có căn cứ",Your passport must be valid for six months.,Hộ chiếu của bạn phải còn hạn sáu tháng.,,,6.0-6.5,6.0,6.5,academic,true
 w2882,viable,/ˈvaɪəbl/,adjective,"khả thi, có thể tồn tại",Solar power is now a viable alternative to coal.,Điện mặt trời nay là lựa chọn khả thi thay than đá.,,,6.5-7.0,6.5,7.0,academic,true
-w2883,considerably,/kənˈsɪdərəbli/,adverb,đáng kể,Prices have risen considerably this year.,Giá cả đã tăng đáng kể trong năm nay.,,,6.0-6.5,6.0,6.5,academic,true
+w2883,considerably,/kənˈsɪdərəbli/,adverb,đáng kể,Prices have risen considerably this year.,Giá cả đã tăng đáng kể trong năm nay.,"Ở mức lớn, đáng chú ý.",considerably cheaper / higher,6.0-6.5,6.0,6.5,academic,true
 w2884,conversely,/ˈkɒnvɜːsli/,adverb,ngược lại,"Some people love cities; conversely, others prefer villages.","Một số người thích thành phố; ngược lại, số khác thích làng quê.",,,6.5-7.0,6.5,7.0,academic,true
 w2885,essentially,/ɪˈsenʃəli/,adverb,"về cơ bản, về bản chất",The two plans are essentially the same.,Hai kế hoạch về cơ bản là giống nhau.,,,6.0-6.5,6.0,6.5,academic,true
 w2886,evidently,/ˈevɪdəntli/,adverb,rõ ràng là,He was evidently tired after the trip.,Rõ ràng anh ấy mệt sau chuyến đi.,,,6.5-7.0,6.5,7.0,academic,true
@@ -2220,7 +2220,7 @@ w2939,perception,/pəˈsepʃn/,noun,"nhận thức, cách nhìn",Social media sh
 w2940,phenomenon,/fəˈnɒmɪnən/,noun,hiện tượng,Online shopping is a global phenomenon.,Mua sắm trực tuyến là hiện tượng toàn cầu.,,,6.5-7.0,6.5,7.0,academic,true
 w2941,precedent,/ˈpresɪdənt/,noun,tiền lệ,The decision set a precedent for future cases.,Quyết định này tạo tiền lệ cho các vụ việc sau.,,,7.0-7.5,7.0,7.5,academic,true
 w2942,proportion,/prəˈpɔːʃn/,noun,"tỉ lệ, phần",A large proportion of students work part-time.,Một tỉ lệ lớn sinh viên làm thêm.,,,6.0-6.5,6.0,6.5,academic,true
-w2943,provision,/prəˈvɪʒn/,noun,sự cung cấp; điều khoản,The provision of clean water is a priority.,Cung cấp nước sạch là ưu tiên hàng đầu.,,,6.5-7.0,6.5,7.0,academic,true
+w2943,provision,/prəˈvɪʒn/,noun,sự cung cấp; điều khoản,The provision of clean water is a priority.,Cung cấp nước sạch là ưu tiên hàng đầu.,Việc cung cấp; hoặc điều khoản trong văn bản.,the provision of healthcare / services,6.5-7.0,6.5,7.0,academic,true
 w2944,rationale,/ˌræʃəˈnɑːl/,noun,"lý do cơ bản, cơ sở lý luận",Explain the rationale behind your decision.,Hãy giải thích lý do đằng sau quyết định của bạn.,,,7.0-7.5,7.0,7.5,academic,true
 w2945,reluctance,/rɪˈlʌktəns/,noun,sự miễn cưỡng,There is a reluctance among young people to marry early.,Giới trẻ ngần ngại kết hôn sớm.,,,6.0-6.5,6.0,6.5,academic,true
 w2946,scenario,/səˈnɑːriəʊ/,noun,"kịch bản, tình huống","In the worst scenario, the project will be cancelled.","Trong tình huống xấu nhất, dự án sẽ bị hủy.",,,6.0-6.5,6.0,6.5,academic,true
@@ -2260,7 +2260,7 @@ w2979,shed light on,/ˌʃed ˈlaɪt ɒn/,phrase,làm sáng tỏ,The study sheds 
 w2980,on the contrary,/ɒn ðə ˈkɒntrəri/,phrase,ngược lại,"The test wasn't hard; on the contrary, it was very easy.","Bài kiểm tra không khó; ngược lại, nó rất dễ.",,,6.0-6.5,6.0,6.5,linking,true
 w2981,nonetheless,/ˌnʌnðəˈles/,adverb,"tuy nhiên, dù vậy","The task was difficult; nonetheless, we finished it.","Nhiệm vụ khó; dù vậy, chúng tôi đã hoàn thành.",,,6.0-6.5,6.0,6.5,linking,true
 w2982,likewise,/ˈlaɪkwaɪz/,adverb,"tương tự, cũng vậy","My father loves reading; likewise, my brother spends hours with books.","Bố tôi mê đọc sách; tương tự, anh tôi cũng dành hàng giờ bên sách.",,,6.0-6.5,6.0,6.5,linking,true
-w2983,similarly,/ˈsɪmələli/,adverb,tương tự,"Similarly, older people also benefit from exercise.","Tương tự, người lớn tuổi cũng được lợi từ tập thể dục.",,,6.0-6.5,6.0,6.5,linking,true
+w2983,similarly,/ˈsɪmələli/,adverb,tương tự,"Similarly, older people also benefit from exercise.","Tương tự, người lớn tuổi cũng được lợi từ tập thể dục.",Theo cách giống vậy.,"Similarly, … (dùng để nối ý trong bài viết)",6.0-6.5,6.0,6.5,linking,true
 w2984,meanwhile,/ˈmiːnwaɪl/,adverb,trong khi đó,"Prices rose; meanwhile, wages stayed the same.","Giá cả tăng; trong khi đó, lương vẫn giữ nguyên.",,,4.0-5.0,4.0,5.0,linking,true
 w2985,thus,/ðʌs/,adverb,"vì vậy, do đó",He studied hard and thus passed the exam.,Anh ấy học chăm và vì vậy đã thi đỗ.,,,6.0-6.5,6.0,6.5,linking,true
 w2986,whilst,/waɪlst/,conjunction,trong khi (= while),"Whilst some people like cities, others prefer the country.","Trong khi một số người thích thành phố, những người khác thích nông thôn.",,,6.0-6.5,6.0,6.5,linking,true
@@ -3308,8 +3308,8 @@ w4027,observation,/ˌɒbzəˈveɪʃn/,noun,sự quan sát,We need to make an obs
 w4028,prediction,/prɪˈdɪkʃn/,noun,dự đoán,We need to make a prediction.,Chúng ta cần đưa ra dự đoán.,,,5.0-6.0,5.0,6.0,science,true
 w4029,procedure,/prəˈsiːdʒə(r)/,noun,quy trình,The analysis examines robust validation procedure.,Bản phân tích xem xét quy trình kiểm chứng vững chắc.,,,6.0-6.5,6.0,6.5,science,true
 w4030,sample,/ˈsɑːmpl/,noun,mẫu,The article discusses a representative sample.,Bài viết đề cập đến một mẫu có tính đại diện.,,,5.0-6.0,5.0,6.0,science,true
-w4031,variable,/ˈveəriəbl/,noun,biến số,The team could zero in on the crucial variable.,Nhóm có thể tập trung đúng vào biến số then chốt.,,,6.0-6.5,6.0,6.5,science,true
-w4032,variation,/ˌveəriˈeɪʃn/,noun,sự biến thiên,There seems to be considerable variation in students' results.,Dường như kết quả học sinh có khác biệt đáng kể.,,,6.0-6.5,6.0,6.5,science,true
+w4031,variable,/ˈveəriəbl/,noun,biến số,The team could zero in on the crucial variable.,Nhóm có thể tập trung đúng vào biến số then chốt.,Yếu tố có thể thay đổi trong nghiên cứu hay phép tính.,dependent / independent variables,6.0-6.5,6.0,6.5,science,true
+w4032,variation,/ˌveəriˈeɪʃn/,noun,sự biến thiên,There seems to be considerable variation in students' results.,Dường như kết quả học sinh có khác biệt đáng kể.,"Sự khác biệt, thay đổi nhỏ.",variation in sth; regional variations,6.0-6.5,6.0,6.5,science,true
 w4033,affordability,/əˌfɔːdəˈbɪləti/,noun,khả năng chi trả,Transport policies should address housing affordability.,Chính sách giao thông nên giải quyết khả năng chi trả nhà ở.,,,6.5-7.0,6.5,7.0,economy,true
 w4034,sector,/ˈsektə(r)/,noun,lĩnh vực kinh tế,We learned about private sector today.,Hôm nay chúng tôi đã học về khu vực tư nhân.,,,6.0-6.5,6.0,6.5,economy,true
 w4035,shortage,/ˈʃɔːtɪdʒ/,noun,sự thiếu hụt,The research points to a severe housing shortage.,Nghiên cứu chỉ ra tình trạng thiếu nhà ở trầm trọng.,,,6.0-6.5,6.0,6.5,economy,true
@@ -3367,7 +3367,7 @@ w4088,clear,/klɪə(r)/,adjective,rõ ràng,It is clear that demand is increasin
 w4089,convincing,/kənˈvɪnsɪŋ/,adjective,có sức thuyết phục,The argument becomes less convincing when rural areas are considered.,Lập luận kém thuyết phục nếu xét vùng nông thôn.,,,5.0-6.0,5.0,6.0,academic,true
 w4090,detailed,/ˈdiːteɪld/,adjective,chi tiết,We learned about a detailed description today.,Hôm nay chúng tôi đã học về mô tả chi tiết.,,,4.0-5.0,4.0,5.0,academic,true
 w4091,effective,/ɪˈfektɪv/,adjective,có hiệu quả,A more effective approach might be to improve public services.,Cách tiếp cận hiệu quả hơn có thể là cải thiện dịch vụ công.,Mang lại kết quả như mong muốn.,an effective way / method; effective in doing sth,4.0-5.0,4.0,5.0,academic,true
-w4092,existing,/ɪɡˈzɪstɪŋ/,adjective,hiện có,The change is permitted under existing regulations.,Thay đổi được cho phép theo quy định hiện hành.,,,5.0-6.0,5.0,6.0,academic,true
+w4092,existing,/ɪɡˈzɪstɪŋ/,adjective,hiện có,The change is permitted under existing regulations.,Thay đổi được cho phép theo quy định hiện hành.,Hiện đang có.,existing laws / customers,5.0-6.0,5.0,6.0,academic,true
 w4093,external,/ɪkˈstɜːnl/,adjective,bên ngoài,The team proceeded without recourse to external funding.,Nhóm đã tiến hành không cần viện đến nguồn tài trợ bên ngoài.,,,6.0-6.5,6.0,6.5,academic,true
 w4094,minor,/ˈmaɪnə(r)/,adjective,nhỏ hoặc thứ yếu,They may get caught up in minor details.,Họ có thể mải mê vào các chi tiết nhỏ.,,,5.0-6.0,5.0,6.0,academic,true
 w4095,original,/əˈrɪdʒənl/,adjective,nguyên gốc,They may stick to the original plan.,Họ có thể tuân theo kế hoạch ban đầu.,,,4.0-5.0,4.0,5.0,academic,true
@@ -3403,11 +3403,11 @@ w4124,universal,/ˌjuːnɪˈvɜːsl/,adjective,phổ quát,"In the discussion, s
 w4125,accurately,/ˈækjərətli/,adverb,một cách chính xác,"More accurately speaking, the figure reflects applications, not approvals.","Nói chính xác hơn, số liệu phản ánh đơn đăng ký, không phải số được duyệt.",,,5.0-6.0,5.0,6.0,opinion,true
 w4126,clearly,/ˈklɪəli/,adverb,rõ ràng,I should have explained that more clearly at the beginning.,Lẽ ra tôi nên giải thích rõ hơn ngay từ đầu.,,,4.0-5.0,4.0,5.0,opinion,true
 w4127,fundamentally,/ˌfʌndəˈmentəli/,adverb,về cơ bản,"More fundamentally, the system needs better oversight.","Căn bản hơn, hệ thống cần giám sát tốt hơn.",,,6.0-6.5,6.0,6.5,opinion,true
-w4128,necessarily,/ˌnesəˈserəli/,adverb,nhất thiết,It is not necessarily the case that cheaper means worse.,Không nhất thiết rẻ hơn là kém hơn.,,,6.0-6.5,6.0,6.5,opinion,true
+w4128,necessarily,/ˌnesəˈserəli/,adverb,nhất thiết,It is not necessarily the case that cheaper means worse.,Không nhất thiết rẻ hơn là kém hơn.,"Chắc chắn, tất yếu (thường dùng với not).",not necessarily true,6.0-6.5,6.0,6.5,opinion,true
 w4129,precisely,/prɪˈsaɪsli/,adverb,một cách chính xác,Perhaps I should put that more precisely.,Có lẽ tôi nên nói chính xác hơn.,,,6.0-6.5,6.0,6.5,opinion,true
 w4130,previously,/ˈpriːviəsli/,adverb,trước đây,The team sought to open up previously excluded opportunities.,Nhóm cố gắng mở ra những cơ hội trước đây bị loại trừ.,Trước một thời điểm được nói đến.,previously unknown; I had previously worked in…,5.0-6.0,5.0,6.0,opinion,true
 w4131,reasonably,/ˈriːznəbli/,adverb,một cách hợp lý,"In the discussion, she said: “I see why people might reasonably disagree.”","Trong cuộc thảo luận, cô ấy nói: “Tôi hiểu vì sao người ta có thể bất đồng một cách hợp lý.”",,,6.0-6.5,6.0,6.5,opinion,true
-w4132,unexpectedly,/ˌʌnɪkˈspektɪdli/,adverb,bất ngờ,The machine may break down unexpectedly.,Máy có thể đột ngột hỏng.,,,6.0-6.5,6.0,6.5,opinion,true
+w4132,unexpectedly,/ˌʌnɪkˈspektɪdli/,adverb,bất ngờ,The machine may break down unexpectedly.,Máy có thể đột ngột hỏng.,Một cách không ngờ tới.,arrive unexpectedly,6.0-6.5,6.0,6.5,opinion,true
 w4133,unfortunately,/ʌnˈfɔːtʃənətli/,adverb,không may,"Unfortunately, the museum was closed.","Thật không may, bảo tàng đã đóng cửa.",,,4.0-5.0,4.0,5.0,opinion,true
 w4134,absolutely,/ˈæbsəluːtli/,adverb,hoàn toàn,You're absolutely right.,Bạn hoàn toàn đúng.,,,4.0-5.0,4.0,5.0,abstract,true
 w4135,entirely,/ɪnˈtaɪəli/,adverb,hoàn toàn,I'm not entirely convinced that this measure will work.,Tôi chưa hoàn toàn tin rằng biện pháp này sẽ hiệu quả.,,,6.0-6.5,6.0,6.5,abstract,true
@@ -3415,7 +3415,7 @@ w4136,fairly,/ˈfeəli/,adverb,khá,We should distribute tasks fairly.,Chúng ta
 w4137,fully,/ˈfʊli/,adverb,hoàn toàn,No single intervention can fully address climate change.,Không biện pháp đơn lẻ nào xử lý hết biến đổi khí hậu.,,,5.0-6.0,5.0,6.0,abstract,true
 w4138,highly,/ˈhaɪli/,adverb,rất hoặc ở mức cao,The research points to a highly specialised occupation.,Nghiên cứu chỉ ra nghề nghiệp chuyên môn hóa cao.,Rất; hoặc ở mức cao.,highly effective / recommended; think highly of sb,5.0-6.0,5.0,6.0,abstract,true
 w4139,largely,/ˈlɑːdʒli/,adverb,phần lớn,It would depend largely on the total cost.,Điều đó chủ yếu phụ thuộc vào tổng chi phí.,,,6.0-6.5,6.0,6.5,abstract,true
-w4140,mainly,/ˈmeɪnli/,adverb,chủ yếu,This is mainly due to population growth.,Điều này chủ yếu do gia tăng dân số.,,,5.0-6.0,5.0,6.0,abstract,true
+w4140,mainly,/ˈmeɪnli/,adverb,chủ yếu,This is mainly due to population growth.,Điều này chủ yếu do gia tăng dân số.,"Phần lớn, chủ yếu.",mainly because…; consist mainly of…,5.0-6.0,5.0,6.0,abstract,true
 w4141,particularly,/pəˈtɪkjələli/,adverb,đặc biệt,What is particularly striking is that the gap widened.,Điều đặc biệt nổi bật là khoảng cách đã nới rộng.,,,5.0-6.0,5.0,6.0,abstract,true
 w4142,roughly,/ˈrʌfli/,adverb,xấp xỉ,"Roughly speaking, half the participants were students.","Nói gần đúng, nửa số người tham gia là sinh viên.",,,6.0-6.5,6.0,6.5,abstract,true
 w4143,somewhat,/ˈsʌmwɒt/,adverb,phần nào,That strikes me as somewhat misleading.,Điều đó có vẻ hơi gây hiểu lầm đối với tôi.,,,6.0-6.5,6.0,6.5,abstract,true
@@ -3431,7 +3431,7 @@ w4152,throughout,/θruːˈaʊt/,preposition,xuyên suốt,The library is open th
 w4153,towards,/təˈwɔːdz/,preposition,hướng tới,She works towards her long-term goal.,Cô ấy nỗ lực hướng tới mục tiêu dài hạn.,,,4.0-5.0,4.0,5.0,linking,true
 w4154,within,/wɪˈðɪn/,preposition,trong phạm vi,The work must be completed within a given period.,Công việc phải hoàn thành trong khoảng thời gian quy định.,,,5.0-6.0,5.0,6.0,linking,true
 w4156,assuming,/əˈsjuːmɪŋ/,conjunction,giả sử rằng,I would be cautious about assuming that technology always helps.,Tôi thận trọng với giả định công nghệ lúc nào cũng có ích.,,,6.0-6.5,6.0,6.5,linking,true
-w4157,provided,/prəˈvaɪdɪd/,conjunction,miễn là,"The plan may work, provided that funding is available.","Kế hoạch có thể thành công, miễn là có kinh phí.",,,6.0-6.5,6.0,6.5,linking,true
+w4157,provided,/prəˈvaɪdɪd/,conjunction,miễn là,"The plan may work, provided that funding is available.","Kế hoạch có thể thành công, miễn là có kinh phí.",Với điều kiện là.,provided (that) you finish on time… (giống as long as),6.0-6.5,6.0,6.5,linking,true
 w4158,whenever,/wenˈevə(r)/,conjunction,bất cứ khi nào,"Whenever I feel stressed, I take a walk.","Bất cứ khi nào căng thẳng, tôi đi dạo.",,,4.0-5.0,4.0,5.0,linking,true
 w4162,either,/ˈaɪðə(r)/,determiner,một trong hai,You can study either at home or at school.,Bạn có thể học ở nhà hoặc ở trường.,,,4.0-5.0,4.0,5.0,linking,true
 w4163,less,/les/,determiner,ít hơn (không đếm được),The report is more or less complete.,Báo cáo gần như đã hoàn thành.,,,4.0-5.0,4.0,5.0,linking,true
@@ -3479,15 +3479,15 @@ w4204,reservoir,/ˈrezəvwɑː(r)/,noun,hồ chứa nước,The reservoir suppli
 w4205,bacteria,/bækˈtɪəriə/,noun,vi khuẩn,"Some bacteria are useful, while others cause disease.","Một số vi khuẩn có ích, trong khi số khác gây bệnh.","Những sinh vật cực nhỏ, có loại gây bệnh, có loại có ích (số nhiều).",harmful bacteria; kill bacteria,4.0-5.0,4.0,5.0,health,true
 w4206,prevention,/prɪˈvenʃn/,noun,sự phòng ngừa,Prevention is often better than treatment.,Phòng bệnh thường tốt hơn chữa bệnh.,Việc ngăn ngừa điều xấu xảy ra.,crime / disease prevention; Prevention is better than cure.,5.0-6.0,5.0,6.0,health,true
 w4207,publication,/ˌpʌblɪˈkeɪʃn/,noun,ấn phẩm,The publication reports new research findings.,Ấn phẩm này đăng tải những kết quả nghiên cứu mới.,,,5.0-6.0,5.0,6.0,media,true
-w4208,publicity,/pʌbˈlɪsəti/,noun,sự quảng bá,The campaign generated positive publicity.,Chiến dịch đã tạo ra hiệu ứng truyền thông tích cực.,,,6.0-6.5,6.0,6.5,media,true
+w4208,publicity,/pʌbˈlɪsəti/,noun,sự quảng bá,The campaign generated positive publicity.,Chiến dịch đã tạo ra hiệu ứng truyền thông tích cực.,Sự chú ý của công chúng; hoặc việc quảng bá.,get publicity; a publicity campaign,6.0-6.5,6.0,6.5,media,true
 w4209,reputation,/ˌrepjuˈteɪʃn/,noun,danh tiếng,The company has a strong reputation for quality.,Công ty có danh tiếng vững chắc về chất lượng.,,,5.0-6.0,5.0,6.0,media,true
 w4210,subscription,/səbˈskrɪpʃn/,noun,gói đăng ký,The streaming subscription costs ten dollars monthly.,Gói đăng ký dịch vụ xem phim có giá mười đô la mỗi tháng.,Khoản tiền trả định kỳ để dùng dịch vụ.,a monthly subscription; cancel your subscription,5.0-6.0,5.0,6.0,media,true
 w4211,concept,/ˈkɒnsept/,noun,khái niệm,The lecturer explained the concept clearly.,Giảng viên đã giải thích khái niệm một cách rõ ràng.,,,5.0-6.0,5.0,6.0,academic,true
 w4212,tradeoff,/ˈtreɪdɒf/,noun,sự đánh đổi,There is a tradeoff between cost and performance.,Có sự đánh đổi giữa chi phí và hiệu năng.,,,6.0-6.5,6.0,6.5,academic,true
 w4213,viewpoint,/ˈvjuːpɔɪnt/,noun,góc nhìn,We should consider a different viewpoint.,Chúng ta nên cân nhắc một quan điểm khác.,,,5.0-6.0,5.0,6.0,academic,true
 w4214,adulthood,/ˈædʌlthʊd/,noun,tuổi trưởng thành,Healthy habits can continue into adulthood.,Thói quen lành mạnh có thể duy trì đến tuổi trưởng thành.,,,5.0-6.0,5.0,6.0,society,true
-w4215,belonging,/bɪˈlɒŋɪŋ/,noun,cảm giác thuộc về,Community activities can create a sense of belonging.,Các hoạt động cộng đồng có thể tạo ra cảm giác gắn bó.,,,6.0-6.5,6.0,6.5,society,true
-w4216,inclusion,/ɪnˈkluːʒn/,noun,sự hòa nhập,Schools should promote inclusion for all students.,Trường học nên thúc đẩy sự hòa nhập cho mọi học sinh.,,,6.0-6.5,6.0,6.5,society,true
+w4215,belonging,/bɪˈlɒŋɪŋ/,noun,cảm giác thuộc về,Community activities can create a sense of belonging.,Các hoạt động cộng đồng có thể tạo ra cảm giác gắn bó.,"Cảm giác mình là một phần của một nhóm, một nơi.",a sense of belonging; (số nhiều belongings: đồ đạc cá nhân),6.0-6.5,6.0,6.5,society,true
+w4216,inclusion,/ɪnˈkluːʒn/,noun,sự hòa nhập,Schools should promote inclusion for all students.,Trường học nên thúc đẩy sự hòa nhập cho mọi học sinh.,Việc đưa vào; hoặc việc không để ai bị gạt ra.,social inclusion; inclusion in sth,6.0-6.5,6.0,6.5,society,true
 w4217,youth,/juːθ/,noun,thanh niên,Youth unemployment remains a serious concern.,Thất nghiệp ở thanh niên vẫn là mối lo nghiêm trọng.,Thời còn trẻ; hoặc những người trẻ nói chung.,in my youth; youth unemployment; a youth club,4.0-5.0,4.0,5.0,society,true
 w4218,accomplish,/əˈkʌmplɪʃ/,verb,hoàn thành,The team accomplished its main objective.,Nhóm đã hoàn thành mục tiêu chính.,,,6.0-6.5,6.0,6.5,work,true
 w4219,appoint,/əˈpɔɪnt/,verb,bổ nhiệm,The board appointed a new director.,Hội đồng quản trị đã bổ nhiệm một giám đốc mới.,Chọn ai đó chính thức làm một chức vụ.,appoint sb (as) director; be appointed to a post,6.0-6.5,6.0,6.5,work,true
@@ -3581,7 +3581,7 @@ w4306,fortunately,/ˈfɔːtʃənətli/,adverb,may mắn thay,"Fortunately, no on
 w4307,ideally,/aɪˈdiːəli/,adverb,lý tưởng là,"Ideally, public transport should be affordable and reliable.","Lý tưởng nhất, giao thông công cộng nên rẻ và đáng tin cậy.",,,6.0-6.5,6.0,6.5,opinion,true
 w4308,initially,/ɪˈnɪʃəli/,adverb,ban đầu,"Initially, the project faced several difficulties.","Ban đầu, dự án gặp một số khó khăn.",,,6.0-6.5,6.0,6.5,opinion,true
 w4309,logically,/ˈlɒdʒɪkli/,adverb,một cách hợp lý,The argument is logically consistent.,Lập luận này nhất quán về mặt logic.,,,6.0-6.5,6.0,6.5,opinion,true
-w4310,naturally,/ˈnætʃrəli/,adverb,một cách tự nhiên,Children naturally learn through play.,Trẻ em tự nhiên học hỏi thông qua vui chơi.,,,4.0-5.0,4.0,5.0,opinion,true
+w4310,naturally,/ˈnætʃrəli/,adverb,một cách tự nhiên,Children naturally learn through play.,Trẻ em tự nhiên học hỏi thông qua vui chơi.,Theo lẽ tự nhiên; hoặc tất nhiên.,"naturally curly hair; Naturally, I agreed",4.0-5.0,4.0,5.0,opinion,true
 w4311,obviously,/ˈɒbviəsli/,adverb,rõ ràng,"Obviously, more evidence is needed before deciding.",Rõ ràng là cần thêm bằng chứng trước khi quyết định.,,,4.0-5.0,4.0,5.0,opinion,true
 w4312,potentially,/pəˈtenʃəli/,adverb,có khả năng,The technology could potentially lower costs.,Công nghệ này có khả năng giảm chi phí.,,,6.0-6.5,6.0,6.5,opinion,true
 w4313,practically,/ˈpræktɪkli/,adverb,trên thực tế,The solution is practically impossible to implement.,Giải pháp này gần như không thể thực hiện được.,,,6.0-6.5,6.0,6.5,opinion,true
@@ -3602,10 +3602,10 @@ w4327,seldom,/ˈseldəm/,adverb,hiếm khi,The device seldom requires maintenanc
 w4328,sufficiently,/səˈfɪʃntli/,adverb,đủ,The sample was sufficiently large for the study.,Mẫu nghiên cứu đủ lớn cho cuộc nghiên cứu.,,,6.0-6.5,6.0,6.5,abstract,true
 w4329,temporarily,/ˈtemprərəli/,adverb,tạm thời,The road was temporarily closed.,Con đường tạm thời bị đóng.,"Trong một thời gian ngắn, không lâu dài.",temporarily closed / unavailable,5.0-6.0,5.0,6.0,abstract,true
 w4330,totally,/ˈtəʊtəli/,adverb,hoàn toàn,The two approaches are totally different.,Hai cách tiếp cận hoàn toàn khác nhau.,,,4.0-5.0,4.0,5.0,abstract,true
-w4331,typically,/ˈtɪpɪkli/,adverb,thường là,Students typically submit assignments online.,Sinh viên thường nộp bài tập trực tuyến.,,,4.0-5.0,4.0,5.0,abstract,true
+w4331,typically,/ˈtɪpɪkli/,adverb,thường là,Students typically submit assignments online.,Sinh viên thường nộp bài tập trực tuyến.,Thường thì; hoặc đúng kiểu đặc trưng.,"Typically, students… ; typically British",4.0-5.0,4.0,5.0,abstract,true
 w4332,automatically,/ˌɔːtəˈmætɪkli/,adverb,một cách tự động,The device automatically adjusts the temperature.,Thiết bị tự động điều chỉnh nhiệt độ.,"Một cách tự chạy, tự xảy ra.",update automatically,5.0-6.0,5.0,6.0,time,true
 w4333,collectively,/kəˈlektɪvli/,adverb,mang tính tập thể,The group collectively agreed on the final proposal.,Cả nhóm cùng nhau thống nhất đề xuất cuối cùng.,,,6.0-6.5,6.0,6.5,time,true
-w4334,continuously,/kənˈtɪnjuəsli/,adverb,liên tục,The system monitors air quality continuously.,Hệ thống liên tục theo dõi chất lượng không khí.,,,5.0-6.0,5.0,6.0,time,true
+w4334,continuously,/kənˈtɪnjuəsli/,adverb,liên tục,The system monitors air quality continuously.,Hệ thống liên tục theo dõi chất lượng không khí.,Không ngừng nghỉ.,work continuously for hours,5.0-6.0,5.0,6.0,time,true
 w4335,currently,/ˈkʌrəntli/,adverb,hiện tại,The company is currently testing the software.,Công ty hiện đang thử nghiệm phần mềm.,,,4.0-5.0,4.0,5.0,time,true
 w4336,directly,/dəˈrektli/,adverb,trực tiếp,The policy directly affects small businesses.,Chính sách này ảnh hưởng trực tiếp đến các doanh nghiệp nhỏ.,,,4.0-5.0,4.0,5.0,time,true
 w4337,efficiently,/ɪˈfɪʃntli/,adverb,một cách hiệu quả,The machines operate efficiently.,Máy móc vận hành hiệu quả.,,,5.0-6.0,5.0,6.0,time,true
@@ -3621,7 +3621,7 @@ w4346,officially,/əˈfɪʃəli/,adverb,một cách chính thức,The programme 
 w4347,permanently,/ˈpɜːmənəntli/,adverb,vĩnh viễn,The factory closed permanently last year.,Nhà máy đã đóng cửa vĩnh viễn năm ngoái.,"Mãi mãi, không thay đổi về sau.",live / move permanently; permanently damaged,5.0-6.0,5.0,6.0,time,true
 w4348,privately,/ˈpraɪvətli/,adverb,một cách riêng tư,The two managers discussed the matter privately.,Hai quản lý đã bàn riêng về vấn đề này.,"Riêng tư, không công khai; hoặc do tư nhân.",speak privately; privately owned,5.0-6.0,5.0,6.0,time,true
 w4349,professionally,/prəˈfeʃənəli/,adverb,một cách chuyên nghiệp,The document was professionally translated.,Tài liệu được dịch một cách chuyên nghiệp.,Theo cách đúng chuẩn mực nghề nghiệp.,behave / dress professionally; trained professionally,5.0-6.0,5.0,6.0,time,true
-w4350,publicly,/ˈpʌblɪkli/,adverb,công khai,The results were publicly available.,Kết quả được công bố công khai.,,,5.0-6.0,5.0,6.0,time,true
+w4350,publicly,/ˈpʌblɪkli/,adverb,công khai,The results were publicly available.,Kết quả được công bố công khai.,Một cách công khai.,publicly funded; say sth publicly,5.0-6.0,5.0,6.0,time,true
 w4351,recently,/ˈriːsntli/,adverb,gần đây,A new study was recently published.,Một nghiên cứu mới vừa được công bố gần đây.,,,4.0-5.0,4.0,5.0,time,true
 w4352,separately,/ˈseprətli/,adverb,riêng rẽ,The two groups were analysed separately.,Hai nhóm được phân tích riêng biệt.,,,5.0-6.0,5.0,6.0,time,true
 w4353,simultaneously,/ˌsɪmlˈteɪniəsli/,adverb,đồng thời,The two sensors operate simultaneously.,Hai cảm biến hoạt động đồng thời.,,,6.5-7.0,6.5,7.0,time,true
@@ -3632,7 +3632,7 @@ w4357,voluntarily,/ˈvɒləntrəli/,adverb,một cách tự nguyện,Residents v
 w4358,beneath,/bɪˈniːθ/,preposition,ở bên dưới,The pipes run beneath the road.,Đường ống chạy bên dưới con đường.,,,6.0-6.5,6.0,6.5,linking,true
 w4359,concerning,/kənˈsɜːnɪŋ/,preposition,liên quan đến,We received new information concerning the project.,Chúng tôi nhận được thông tin mới liên quan đến dự án.,,,6.0-6.5,6.0,6.5,linking,true
 w4360,excluding,/ɪkˈskluːdɪŋ/,preposition,không bao gồm,"The price is $50, excluding tax.","Giá là 50 đô la, chưa tính thuế.",,,6.0-6.5,6.0,6.5,linking,true
-w4361,including,/ɪnˈkluːdɪŋ/,preposition,bao gồm,"Several countries, including Japan, joined the study.","Một số quốc gia, bao gồm Nhật Bản, đã tham gia nghiên cứu.",,,4.0-5.0,4.0,5.0,linking,true
+w4361,including,/ɪnˈkluːdɪŋ/,preposition,bao gồm,"Several countries, including Japan, joined the study.","Một số quốc gia, bao gồm Nhật Bản, đã tham gia nghiên cứu.","Có cả, kể cả.","ten people, including two children",4.0-5.0,4.0,5.0,linking,true
 w4362,underneath,/ˌʌndəˈniːθ/,preposition,ở phía dưới,The cable runs underneath the floor.,Dây cáp chạy bên dưới sàn nhà.,,,4.0-5.0,4.0,5.0,linking,true
 w4363,versus,/ˈvɜːsəs/,preposition,so với hoặc đối đầu,The debate focused on public transport versus private cars.,Cuộc tranh luận tập trung vào giao thông công cộng so với xe cá nhân.,,,6.0-6.5,6.0,6.5,linking,true
 w4364,via,/ˈvaɪə/,preposition,thông qua,You can submit the application via email.,Bạn có thể nộp hồ sơ qua email.,,,6.0-6.5,6.0,6.5,linking,true
@@ -3871,7 +3871,7 @@ w4596,discriminatory,/dɪˈskrɪmɪnətəri/,adjective,mang tính phân biệt �
 w4597,equitable,/ˈekwɪtəbl/,adjective,công bằng,We need a more equitable tax system.,Chúng ta cần một hệ thống thuế công bằng hơn.,,,7.0-7.5,7.0,7.5,society,true
 w4598,exploitative,/ɪkˈsplɔɪtətɪv/,adjective,mang tính bóc lột,The factory was criticised for exploitative working conditions.,Nhà máy bị chỉ trích vì điều kiện làm việc mang tính bóc lột.,,,7.0-7.5,7.0,7.5,society,true
 w4599,hierarchical,/ˌhaɪəˈrɑːkɪkl/,adjective,theo thứ bậc,The company has a very hierarchical structure.,Công ty có cơ cấu rất phân cấp theo thứ bậc.,,,6.5-7.0,6.5,7.0,society,true
-w4600,inclusive,/ɪnˈkluːsɪv/,adjective,bao trùm,The school aims to be inclusive of children with disabilities.,Trường hướng đến việc bao trùm cả trẻ khuyết tật.,,,6.0-6.5,6.0,6.5,society,true
+w4600,inclusive,/ɪnˈkluːsɪv/,adjective,bao trùm,The school aims to be inclusive of children with disabilities.,Trường hướng đến việc bao trùm cả trẻ khuyết tật.,Không loại trừ ai; hoặc bao gồm mọi thứ.,an inclusive society / school; inclusive of tax,6.0-6.5,6.0,6.5,society,true
 w4601,institutional,/ˌɪnstɪˈtjuːʃənl/,adjective,thuộc thể chế,Institutional racism is hard to remove.,Phân biệt chủng tộc mang tính thể chế rất khó loại bỏ.,,,6.5-7.0,6.5,7.0,society,true
 w4602,participatory,/pɑːˌtɪsɪˈpeɪtəri/,adjective,có sự tham gia,The city uses participatory budgeting to involve residents.,Thành phố áp dụng lập ngân sách có sự tham gia để thu hút cư dân.,,,6.5-7.0,6.5,7.0,society,true
 w4603,polarised,/ˈpəʊləraɪzd/,adjective,bị phân cực,Social media has made public opinion more polarised.,Mạng xã hội đã khiến dư luận bị phân cực hơn.,,,6.5-7.0,6.5,7.0,society,true
@@ -3888,7 +3888,7 @@ w4613,implicitly,/ɪmˈplɪsɪtli/,adverb,một cách ngầm định,The speech 
 w4614,intuitively,/ɪnˈtjuːɪtɪvli/,adverb,theo trực giác,She intuitively knew something was wrong.,Cô ấy biết theo trực giác rằng có điều gì đó không ổn.,,,6.5-7.0,6.5,7.0,opinion,true
 w4615,objectively,/əbˈdʒektɪvli/,adverb,một cách khách quan,Judges must assess each case objectively.,Thẩm phán phải đánh giá từng vụ việc một cách khách quan.,,,6.0-6.5,6.0,6.5,opinion,true
 w4616,plausibly,/ˈplɔːzəbli/,adverb,một cách hợp lý,The rise in prices could plausibly be explained by the drought.,Việc tăng giá có thể được giải thích một cách hợp lý bằng đợt hạn hán.,,,7.0-7.5,7.0,7.5,opinion,true
-w4617,provisionally,/prəˈvɪʒənəli/,adverb,tạm thời,The meeting has been provisionally set for Friday.,Cuộc họp tạm thời được ấn định vào thứ Sáu.,,,7.0-7.5,7.0,7.5,opinion,true
+w4617,provisionally,/prəˈvɪʒənəli/,adverb,tạm thời,The meeting has been provisionally set for Friday.,Cuộc họp tạm thời được ấn định vào thứ Sáu.,Một cách tạm thời.,provisionally booked / accepted,7.0-7.5,7.0,7.5,opinion,true
 w4618,rationally,/ˈræʃnəli/,adverb,một cách lý trí,It is hard to think rationally when you are angry.,Thật khó suy nghĩ lý trí khi bạn đang tức giận.,,,6.5-7.0,6.5,7.0,opinion,true
 w4619,selectively,/sɪˈlektɪvli/,adverb,một cách chọn lọc,The media selectively reported the facts.,Truyền thông đã đưa tin về các sự kiện một cách chọn lọc.,,,6.5-7.0,6.5,7.0,opinion,true
 w4620,subjectively,/səbˈdʒektɪvli/,adverb,một cách chủ quan,Beauty is judged subjectively.,Cái đẹp được đánh giá một cách chủ quan.,,,6.5-7.0,6.5,7.0,opinion,true
@@ -4136,7 +4136,7 @@ w4861,robustness,/rəʊˈbʌstnəs/,noun,độ vững chắc,The researchers tes
 w4862,subjectivity,/ˌsʌbdʒekˈtɪvəti/,noun,tính chủ quan,Art criticism always involves some subjectivity.,Phê bình nghệ thuật luôn có phần chủ quan.,,,7.0-7.5,7.0,7.5,academic,true
 w4863,substantiation,/səbˌstænʃiˈeɪʃn/,noun,sự chứng minh bằng bằng chứng,The claims were made without substantiation.,Các tuyên bố được đưa ra mà không có bằng chứng chứng minh.,,,8.0+,8.0,9.0,academic,true
 w4864,triangulation,/traɪˌæŋɡjuˈleɪʃn/,noun,kiểm chứng bằng nhiều nguồn,Triangulation of data makes the study more reliable.,Kiểm chứng dữ liệu bằng nhiều nguồn giúp nghiên cứu đáng tin cậy hơn.,,,8.0+,8.0,9.0,academic,true
-w4865,variance,/ˈveəriəns/,noun,phương sai hoặc độ biến thiên,There was little variance in the students' scores.,Điểm số của học sinh có rất ít biến thiên.,,,7.0-7.5,7.0,7.5,academic,true
+w4865,variance,/ˈveəriəns/,noun,phương sai hoặc độ biến thiên,There was little variance in the students' scores.,Điểm số của học sinh có rất ít biến thiên.,Mức độ khác nhau (trong thống kê); hoặc sự bất đồng.,at variance with sth (trang trọng),7.0-7.5,7.0,7.5,academic,true
 w4866,comorbidity,/ˌkəʊmɔːˈbɪdəti/,noun,tình trạng đồng mắc bệnh,Comorbidity makes treatment more complicated.,Tình trạng đồng mắc bệnh khiến việc điều trị phức tạp hơn.,,,8.0+,8.0,9.0,health,true
 w4867,compulsivity,/ˌkɒmpʌlˈsɪvəti/,noun,tính cưỡng bách,Compulsivity is a feature of some gambling problems.,Tính cưỡng bách là một đặc điểm của một số vấn đề cờ bạc.,,,8.0+,8.0,9.0,health,true
 w4868,desensitisation,/diːˌsensətaɪˈzeɪʃn/,noun,sự giảm nhạy cảm,Some fear violent games lead to desensitisation.,Một số người lo ngại trò chơi bạo lực dẫn đến sự giảm nhạy cảm.,,,7.5-8.0,7.5,8.0,health,true
@@ -4180,7 +4180,7 @@ w4905,containerise,/kənˈteɪnəraɪz/,verb,đóng gói vào container,The team
 w4906,deduplicate,/diːˈdjuːplɪkeɪt/,verb,loại trùng dữ liệu,The script deduplicates customer records automatically.,Đoạn mã tự động loại bỏ các hồ sơ khách hàng trùng lặp.,,,8.0+,8.0,9.0,technology,true
 w4907,downsample,/ˈdaʊnsɑːmpl/,verb,lấy mẫu thưa hơn,We downsampled the images to save storage space.,Chúng tôi đã giảm độ phân giải mẫu của ảnh để tiết kiệm dung lượng.,,,8.0+,8.0,9.0,technology,true
 w4908,encode,/ɪnˈkəʊd/,verb,mã hóa,Messages are encoded before they are sent.,Tin nhắn được mã hóa trước khi gửi.,,,7.0-7.5,7.0,7.5,technology,true
-w4909,normalise,/ˈnɔːməlaɪz/,verb,chuẩn hóa,You should normalise the data before comparing groups.,Bạn nên chuẩn hóa dữ liệu trước khi so sánh các nhóm.,,,7.0-7.5,7.0,7.5,technology,true
+w4909,normalise,/ˈnɔːməlaɪz/,verb,chuẩn hóa,You should normalise the data before comparing groups.,Bạn nên chuẩn hóa dữ liệu trước khi so sánh các nhóm.,Đưa về trạng thái bình thường; hoặc làm cho điều gì được coi là bình thường.,normalise relations; normalise violence,7.0-7.5,7.0,7.5,technology,true
 w4910,parallelise,/ˈpærəlelaɪz/,verb,song song hóa,Engineers parallelised the task to finish it faster.,Các kỹ sư đã song song hóa nhiệm vụ để hoàn thành nhanh hơn.,,,8.0+,8.0,9.0,technology,true
 w4911,parameterise,/pəˈræmɪtəraɪz/,verb,tham số hóa,We parameterised the model so users can adjust it.,Chúng tôi đã tham số hóa mô hình để người dùng có thể điều chỉnh.,,,8.0+,8.0,9.0,technology,true
 w4912,preprocess,/ˌpriːˈprəʊses/,verb,tiền xử lý,The text was preprocessed to remove errors.,Văn bản đã được tiền xử lý để loại bỏ lỗi.,,,7.0-7.5,7.0,7.5,technology,true
@@ -4371,7 +4371,7 @@ w5096,multifaceted,/ˌmʌltiˈfæsɪtɪd/,adjective,có nhiều khía cạnh,Pov
 w5097,ontological,/ˌɒntəˈlɒdʒɪkl/,adjective,thuộc bản thể luận,The lecture raised ontological questions about the nature of reality.,Bài giảng đặt ra những câu hỏi bản thể luận về bản chất của thực tại.,,,8.0+,8.0,9.0,academic,true
 w5098,overarching,/ˌəʊvərˈɑːtʃɪŋ/,adjective,bao trùm,The overarching aim of the policy is to reduce poverty.,Mục tiêu bao trùm của chính sách là giảm nghèo.,,,7.0-7.5,7.0,7.5,academic,true
 w5099,parsimonious,/ˌpɑːsɪˈməʊniəs/,adjective,tiết kiệm giả định,Scientists prefer the most parsimonious explanation.,Các nhà khoa học ưa thích lời giải thích dùng ít giả định nhất.,,,8.0+,8.0,9.0,academic,true
-w5100,provisional,/prəˈvɪʒənl/,adjective,tạm thời,These figures are provisional and may change.,Những số liệu này là tạm thời và có thể thay đổi.,,,7.0-7.5,7.0,7.5,academic,true
+w5100,provisional,/prəˈvɪʒənl/,adjective,tạm thời,These figures are provisional and may change.,Những số liệu này là tạm thời và có thể thay đổi.,"Tạm thời, có thể thay đổi sau.",a provisional date / licence,7.0-7.5,7.0,7.5,academic,true
 w5101,replicable,/ˈreplɪkəbl/,adjective,có thể lặp lại,A good experiment should be replicable by other researchers.,Một thí nghiệm tốt phải có thể được các nhà nghiên cứu khác lặp lại.,,,8.0+,8.0,9.0,academic,true
 w5102,reproducible,/ˌriːprəˈdjuːsəbl/,adjective,có thể tái lập,The findings were reproducible in three different labs.,Kết quả có thể tái lập tại ba phòng thí nghiệm khác nhau.,Có thể làm lại và ra cùng kết quả.,reproducible results / experiments,7.0-7.5,7.0,7.5,academic,true
 w5103,stochastic,/stəˈkæstɪk/,adjective,có tính ngẫu nhiên,Stock prices follow a stochastic pattern.,Giá cổ phiếu biến động theo mô hình ngẫu nhiên.,,,8.0+,8.0,9.0,academic,true
@@ -4389,7 +4389,7 @@ w5114,decisive,/dɪˈsaɪsɪv/,adjective,có tính quyết định,Education pla
 w5115,divergent,/daɪˈvɜːdʒənt/,adjective,phân kỳ,The two experts hold divergent views on the issue.,Hai chuyên gia có quan điểm trái chiều về vấn đề.,,,7.0-7.5,7.0,7.5,abstract,true
 w5116,exhaustive,/ɪɡˈzɔːstɪv/,adjective,toàn diện đầy đủ,The report includes an exhaustive list of sources.,Báo cáo có một danh sách nguồn đầy đủ toàn diện.,,,7.0-7.5,7.0,7.5,abstract,true
 w5117,inalienable,/ɪnˈeɪliənəbl/,adjective,không thể tước đoạt,Freedom of speech is an inalienable right.,Tự do ngôn luận là một quyền không thể tước đoạt.,,,7.5-8.0,7.5,8.0,abstract,true
-w5118,invariable,/ɪnˈveəriəbl/,adjective,không thay đổi,His morning routine is invariable.,Thói quen buổi sáng của anh ấy không bao giờ thay đổi.,,,7.0-7.5,7.0,7.5,abstract,true
+w5118,invariable,/ɪnˈveəriəbl/,adjective,không thay đổi,His morning routine is invariable.,Thói quen buổi sáng của anh ấy không bao giờ thay đổi.,Không bao giờ thay đổi.,an invariable rule (thường dùng invariably: luôn luôn),7.0-7.5,7.0,7.5,abstract,true
 w5119,normative,/ˈnɔːmətɪv/,adjective,thuộc chuẩn tắc,Ethics deals with normative questions about right and wrong.,Đạo đức học bàn về những câu hỏi chuẩn tắc về đúng và sai.,,,8.0+,8.0,9.0,abstract,true
 w5120,perennial,/pəˈreniəl/,adjective,kéo dài thường xuyên,Traffic is a perennial problem in Ho Chi Minh City.,Giao thông là vấn đề dai dẳng ở Thành phố Hồ Chí Minh.,,,7.5-8.0,7.5,8.0,abstract,true
 w5121,potent,/ˈpəʊtnt/,adjective,có tác động mạnh,Television is a potent tool for shaping opinions.,Truyền hình là công cụ có tác động mạnh trong việc định hình dư luận.,,,7.0-7.5,7.0,7.5,abstract,true
@@ -4458,13 +4458,13 @@ w5183,unpredictable,/ˌʌnprɪˈdɪktəbl/,adjective,"khó đoán trước, th�
 w5184,transportation,/ˌtrænspɔːˈteɪʃn/,noun,sự vận chuyển; phương tiện đi lại,Cheap transportation helps farmers sell their crops in the city.,Vận chuyển rẻ giúp nông dân bán nông sản ở thành phố.,"Việc chở người, hàng; ở Mỹ dùng như cách gọi các phương tiện đi lại.",the transportation of goods; public transportation (Mỹ),5.0-6.0,5.0,6.0,transport,true
 w5185,supporter,/səˈpɔːtə(r)/,noun,người ủng hộ; cổ động viên,Thousands of supporters waited outside the stadium.,Hàng nghìn cổ động viên chờ bên ngoài sân vận động.,,,4.0-5.0,4.0,5.0,sport,true
 w5186,reduction,/rɪˈdʌkʃn/,noun,"sự giảm, sự cắt giảm",The city has seen a large reduction in traffic since the new metro opened.,Thành phố giảm hẳn lượng xe cộ từ khi tuyến metro mới mở.,"Việc làm cho số lượng, mức độ ít đi.",a reduction in sth; a 20% reduction,5.0-6.0,5.0,6.0,environment,true
-w5187,introduction,/ˌɪntrəˈdʌkʃn/,noun,sự giới thiệu; phần mở đầu,Keep the introduction of your essay short and clear.,Hãy viết phần mở bài ngắn gọn và rõ ràng.,,,4.0-5.0,4.0,5.0,education,true
+w5187,introduction,/ˌɪntrəˈdʌkʃn/,noun,sự giới thiệu; phần mở đầu,Keep the introduction of your essay short and clear.,Hãy viết phần mở bài ngắn gọn và rõ ràng.,Việc giới thiệu; hoặc phần mở đầu.,the introduction of sth; an introduction to…; essay introduction,4.0-5.0,4.0,5.0,education,true
 w5188,respectful,/rɪˈspektfl/,adjective,"lễ phép, biết tôn trọng",Children should be respectful to older people.,Trẻ em nên lễ phép với người lớn tuổi.,,,5.0-6.0,5.0,6.0,personality,true
-w5189,unexpected,/ˌʌnɪkˈspektɪd/,adjective,"bất ngờ, không lường trước",We had to pay an unexpected bill for the car repair.,Chúng tôi phải trả một hoá đơn sửa xe ngoài dự tính.,,,4.0-5.0,4.0,5.0,general,true
+w5189,unexpected,/ˌʌnɪkˈspektɪd/,adjective,"bất ngờ, không lường trước",We had to pay an unexpected bill for the car repair.,Chúng tôi phải trả một hoá đơn sửa xe ngoài dự tính.,Không ngờ tới.,an unexpected visit / result,4.0-5.0,4.0,5.0,general,true
 w5190,vision,/ˈvɪʒn/,noun,thị lực; tầm nhìn,Reading in the dark can be bad for your vision.,Đọc sách trong bóng tối có thể hại mắt.,,,5.0-6.0,5.0,6.0,health,true
 w5191,structure,/ˈstrʌktʃə(r)/,noun,cấu trúc,A good essay needs a clear structure.,Một bài luận tốt cần cấu trúc rõ ràng.,,,5.0-6.0,5.0,6.0,academic,true
-w5192,destruction,/dɪˈstrʌkʃn/,noun,"sự phá huỷ, sự tàn phá",The storm caused great destruction along the coast.,Cơn bão gây tàn phá nặng nề dọc bờ biển.,,,5.0-6.0,5.0,6.0,environment,true
-w5193,destructive,/dɪˈstrʌktɪv/,adjective,"có sức tàn phá, có hại",Some tourists have a destructive effect on coral reefs.,Một số du khách gây tác hại cho các rạn san hô.,,,6.0-6.5,6.0,6.5,environment,true
+w5192,destruction,/dɪˈstrʌkʃn/,noun,"sự phá huỷ, sự tàn phá",The storm caused great destruction along the coast.,Cơn bão gây tàn phá nặng nề dọc bờ biển.,Sự phá hủy hoàn toàn.,the destruction of the rainforest; cause destruction,5.0-6.0,5.0,6.0,environment,true
+w5193,destructive,/dɪˈstrʌktɪv/,adjective,"có sức tàn phá, có hại",Some tourists have a destructive effect on coral reefs.,Một số du khách gây tác hại cho các rạn san hô.,"Gây phá hủy, tổn hại lớn.",destructive behaviour; destructive storms,6.0-6.5,6.0,6.5,environment,true
 w5194,impress,/ɪmˈpres/,verb,gây ấn tượng,She tried to impress the interviewer with her English.,Cô ấy cố gây ấn tượng với người phỏng vấn bằng vốn tiếng Anh.,"Làm người khác thấy ngưỡng mộ, đánh giá cao.",impress sb with sth; be impressed by/with sth,4.0-5.0,4.0,5.0,work,true
 w5195,impressive,/ɪmˈpresɪv/,adjective,ấn tượng,The view from the top of the tower is impressive.,Quang cảnh từ đỉnh tháp rất ấn tượng.,"Đáng ngưỡng mộ vì lớn, đẹp hay giỏi.",an impressive building / result,4.0-5.0,4.0,5.0,travel,true
 w5196,impression,/ɪmˈpreʃn/,noun,"ấn tượng, cảm nhận",My first impression of Hanoi was that it was very busy.,Ấn tượng đầu tiên của tôi về Hà Nội là rất đông đúc.,"Cảm nhận, ý kiến về ai hay điều gì, thường lúc đầu.",first impressions; make a good impression on sb; have the impression that…,5.0-6.0,5.0,6.0,travel,true
@@ -4474,12 +4474,12 @@ w5199,performer,/pəˈfɔːmə(r)/,noun,người biểu diễn,Street performers
 w5200,adventurous,/ədˈventʃərəs/,adjective,"thích phiêu lưu, mạo hiểm",My adventurous sister wants to travel alone across Africa.,"Chị tôi ưa mạo hiểm, muốn đi một mình khắp châu Phi.","Thích thử điều mới lạ, mạo hiểm.",an adventurous traveller; adventurous food,4.0-5.0,4.0,5.0,personality,true
 w5201,unacceptable,/ˌʌnəkˈseptəbl/,adjective,không thể chấp nhận,Being late three times a week is unacceptable.,Đi muộn ba lần một tuần là không thể chấp nhận.,Không thể đồng ý hay cho phép được.,unacceptable behaviour,5.0-6.0,5.0,6.0,work,true
 w5202,reception,/rɪˈsepʃn/,noun,quầy lễ tân; tiệc chiêu đãi,Please leave your key at reception when you go out.,Vui lòng để lại chìa khoá ở quầy lễ tân khi ra ngoài.,"Quầy tiếp khách ở khách sạn, công ty; hoặc bữa tiệc chào đón.",at reception; a wedding reception,4.0-5.0,4.0,5.0,travel,true
-w5203,existence,/ɪɡˈzɪstəns/,noun,sự tồn tại,Many people doubt the existence of ghosts.,Nhiều người nghi ngờ sự tồn tại của ma quỷ.,,,5.0-6.0,5.0,6.0,abstract,true
+w5203,existence,/ɪɡˈzɪstəns/,noun,sự tồn tại,Many people doubt the existence of ghosts.,Nhiều người nghi ngờ sự tồn tại của ma quỷ.,"Việc có thật, có mặt; hoặc cuộc sống.",the existence of God; come into existence,5.0-6.0,5.0,6.0,abstract,true
 w5204,assistant,/əˈsɪstənt/,noun,"trợ lý, người phụ việc",The shop assistant helped me find a smaller size.,Nhân viên bán hàng giúp tôi tìm cỡ nhỏ hơn.,Người phụ giúp công việc cho người khác.,a shop assistant; a personal assistant; a teaching assistant,4.0-5.0,4.0,5.0,work,true
 w5205,assistance,/əˈsɪstəns/,noun,"sự giúp đỡ, hỗ trợ",Elderly passengers can ask for assistance at the airport.,Hành khách cao tuổi có thể nhờ hỗ trợ ở sân bay.,"Sự giúp đỡ (trang trọng, không đếm được).",ask for / need / provide assistance; financial assistance,5.0-6.0,5.0,6.0,travel,true
 w5206,successful,/səkˈsesfl/,adjective,thành công,He runs a successful restaurant in the city centre.,Anh ấy điều hành một nhà hàng làm ăn tốt ở trung tâm thành phố.,Đạt được kết quả tốt hoặc được nhiều người biết đến.,a successful business; be successful in doing sth,4.0-5.0,4.0,5.0,work,true
 w5207,unsuccessful,/ˌʌnsəkˈsesfl/,adjective,không thành công,Her first attempt to pass the driving test was unsuccessful.,Lần đầu thi bằng lái của cô ấy không thành công.,Không đạt được kết quả mong muốn.,an unsuccessful attempt; be unsuccessful in doing sth,5.0-6.0,5.0,6.0,general,true
-w5208,container,/kənˈteɪnə(r)/,noun,"đồ đựng, hộp chứa; công-te-nơ",Put the leftovers in a plastic container.,Hãy cho đồ ăn thừa vào hộp nhựa.,,,4.0-5.0,4.0,5.0,food,true
+w5208,container,/kənˈteɪnə(r)/,noun,"đồ đựng, hộp chứa; công-te-nơ",Put the leftovers in a plastic container.,Hãy cho đồ ăn thừa vào hộp nhựa.,"Vật dùng để đựng; hoặc thùng hàng lớn chở trên tàu, xe.",a plastic container; container ships,4.0-5.0,4.0,5.0,food,true
 w5209,entertaining,/ˌentəˈteɪnɪŋ/,adjective,"thú vị, mang tính giải trí","The film was not deep, but it was very entertaining.",Bộ phim không sâu sắc nhưng rất giải trí.,,,4.0-5.0,4.0,5.0,leisure,true
 w5210,photography,/fəˈtɒɡrəfi/,noun,nhiếp ảnh,She took up photography after she bought a new camera.,Cô ấy bắt đầu chụp ảnh sau khi mua máy ảnh mới.,,,4.0-5.0,4.0,5.0,arts,true
 w5211,announcement,/əˈnaʊnsmənt/,noun,thông báo,There was an announcement that the flight was delayed.,Có thông báo rằng chuyến bay bị hoãn.,Lời thông báo chính thức.,make an announcement; an announcement about sth,4.0-5.0,4.0,5.0,travel,true
@@ -4494,14 +4494,14 @@ w5219,collection,/kəˈlekʃn/,noun,bộ sưu tập,The museum has a large colle
 w5220,select,/sɪˈlekt/,verb,"lựa chọn, chọn lọc",Only ten students were selected for the trip.,Chỉ mười học sinh được chọn cho chuyến đi.,,,5.0-6.0,5.0,6.0,education,true
 w5221,selection,/sɪˈlekʃn/,noun,sự lựa chọn; hàng để chọn,The shop has a good selection of local fruit.,Cửa hàng có nhiều loại trái cây địa phương để chọn.,,,5.0-6.0,5.0,6.0,shopping,true
 w5222,elect,/ɪˈlekt/,verb,"bầu, bầu chọn",People elect a new president every five years.,Người dân bầu tổng thống mới mỗi năm năm.,Chọn ra người giữ chức vụ bằng cách bỏ phiếu.,elect sb (as) president; be elected to…,5.0-6.0,5.0,6.0,government,true
-w5223,reserve,/rɪˈzɜːv/,verb,"đặt trước, giữ chỗ",I have reserved a table for four at seven o'clock.,Tôi đã đặt bàn bốn người lúc bảy giờ.,,,5.0-6.0,5.0,6.0,travel,true
+w5223,reserve,/rɪˈzɜːv/,verb,"đặt trước, giữ chỗ",I have reserved a table for four at seven o'clock.,Tôi đã đặt bàn bốn người lúc bảy giờ.,Đặt giữ chỗ trước.,reserve a table / room; (danh từ) nature reserve,5.0-6.0,5.0,6.0,travel,true
 w5224,signature,/ˈsɪɡnətʃə(r)/,noun,chữ ký,The form is not valid without your signature.,Mẫu đơn không có giá trị nếu thiếu chữ ký của bạn.,,,5.0-6.0,5.0,6.0,general,true
 w5225,designer,/dɪˈzaɪnə(r)/,noun,nhà thiết kế,She works as a fashion designer in Ho Chi Minh City.,Cô ấy làm nhà thiết kế thời trang ở Thành phố Hồ Chí Minh.,"Người làm nghề vẽ, lên kế hoạch cho sản phẩm, quần áo, công trình.",a fashion / graphic designer,4.0-5.0,4.0,5.0,arts,true
 w5226,invaluable,/ɪnˈvæljuəbl/,adjective,"vô giá, cực kỳ quý",Her advice was invaluable when I started my business.,Lời khuyên của cô ấy cực kỳ quý khi tôi mới khởi nghiệp.,,,6.0-6.5,6.0,6.5,abstract,true
 w5227,response,/rɪˈspɒns/,noun,"sự phản hồi, câu trả lời",I sent the email last week but I have had no response.,Tôi gửi email tuần trước nhưng chưa có phản hồi.,Câu trả lời hoặc phản ứng trước một việc.,a response to sth; in response to sth; get no response,5.0-6.0,5.0,6.0,general,true
 w5228,intend,/ɪnˈtend/,verb,"định, có ý định",I intend to study abroad after I finish school.,Tôi định đi du học sau khi học xong.,,,5.0-6.0,5.0,6.0,education,true
 w5229,ineffective,/ˌɪnɪˈfektɪv/,adjective,không hiệu quả,The new rule proved ineffective at reducing noise.,Quy định mới tỏ ra không hiệu quả trong việc giảm tiếng ồn.,Không mang lại kết quả như mong muốn.,an ineffective policy / treatment,6.0-6.5,6.0,6.5,society,true
-w5230,incredible,/ɪnˈkredəbl/,adjective,khó tin; tuyệt vời,The food at that tiny restaurant was incredible.,Đồ ăn ở quán nhỏ đó ngon tuyệt.,,,4.0-5.0,4.0,5.0,general,true
+w5230,incredible,/ɪnˈkredəbl/,adjective,khó tin; tuyệt vời,The food at that tiny restaurant was incredible.,Đồ ăn ở quán nhỏ đó ngon tuyệt.,Khó tin; hoặc rất tuyệt.,an incredible story / view,4.0-5.0,4.0,5.0,general,true
 w5231,harmless,/ˈhɑːmləs/,adjective,vô hại,Most spiders in this area are harmless.,Hầu hết nhện ở khu vực này đều vô hại.,Không gây tổn thương hay nguy hiểm gì.,harmless to humans; a harmless joke,5.0-6.0,5.0,6.0,animals,true
 w5232,fortunate,/ˈfɔːtʃənət/,adjective,may mắn,We were fortunate to have such good teachers.,Chúng tôi may mắn có những thầy cô tốt như vậy.,,,5.0-6.0,5.0,6.0,general,true
 w5233,creation,/kriˈeɪʃn/,noun,sự tạo ra; tác phẩm,The government supports the creation of new jobs in rural areas.,Chính phủ hỗ trợ tạo việc làm mới ở nông thôn.,Việc làm ra; hoặc thứ được làm ra.,job creation; the creation of sth,5.0-6.0,5.0,6.0,work,true
@@ -4511,7 +4511,7 @@ w5236,developed,/dɪˈveləpt/,adjective,phát triển (nước phát triển),P
 w5237,injured,/ˈɪndʒəd/,adjective,bị thương,Two people were injured in the accident.,Hai người bị thương trong vụ tai nạn.,Bị tổn thương trên cơ thể.,injured people / players; the injured,4.0-5.0,4.0,5.0,health,true
 w5238,protection,/prəˈtekʃn/,noun,sự bảo vệ,Sunscreen gives your skin protection from the sun.,Kem chống nắng bảo vệ da khỏi ánh nắng.,"Việc giữ an toàn, che chắn khỏi nguy hại.",protection from/against sth; environmental protection,5.0-6.0,5.0,6.0,health,true
 w5239,recommendation,/ˌrekəmenˈdeɪʃn/,noun,"lời khuyên, lời giới thiệu",We chose this hotel on a friend's recommendation.,Chúng tôi chọn khách sạn này theo lời giới thiệu của bạn.,"Lời khuyên nên làm gì; hoặc lời giới thiệu ai, cái gì tốt.",make a recommendation; on sb's recommendation,5.0-6.0,5.0,6.0,travel,true
-w5240,similarity,/ˌsɪməˈlærəti/,noun,điểm giống nhau,There is a strong similarity between the two languages.,Hai ngôn ngữ này có nhiều điểm giống nhau.,,,5.0-6.0,5.0,6.0,culture,true
+w5240,similarity,/ˌsɪməˈlærəti/,noun,điểm giống nhau,There is a strong similarity between the two languages.,Hai ngôn ngữ này có nhiều điểm giống nhau.,Điểm giống nhau.,a similarity between A and B; similarities and differences,5.0-6.0,5.0,6.0,culture,true
 w5241,unfriendly,/ʌnˈfrendli/,adjective,không thân thiện,The staff at the hotel were cold and unfriendly.,Nhân viên khách sạn lạnh lùng và không thân thiện.,"Lạnh lùng, không cởi mở với người khác.",unfriendly staff; be unfriendly to/towards sb,4.0-5.0,4.0,5.0,personality,true
 w5242,loneliness,/ˈləʊnlinəs/,noun,sự cô đơn,Many elderly people suffer from loneliness.,Nhiều người cao tuổi phải chịu cảnh cô đơn.,Cảm giác buồn vì không có ai bên cạnh.,suffer from loneliness,5.0-6.0,5.0,6.0,emotion,true
 w5243,honesty,/ˈɒnəsti/,noun,sự trung thực,Honesty is the most important thing in a friendship.,Trung thực là điều quan trọng nhất trong tình bạn.,"Tính nói thật, không gian dối.",value honesty,5.0-6.0,5.0,6.0,personality,true
@@ -4548,10 +4548,10 @@ w5273,exploration,/ˌekspləˈreɪʃn/,noun,"sự thám hiểm, khám phá",Spac
 w5274,inactive,/ɪnˈæktɪv/,adjective,"ít vận động, không hoạt động",Children who are inactive are more likely to gain weight.,Trẻ ít vận động dễ tăng cân hơn.,Ít vận động; hoặc không còn hoạt động.,physically inactive; an inactive account,5.0-6.0,5.0,6.0,health,true
 w5275,pleasure,/ˈpleʒə(r)/,noun,"niềm vui, sự thích thú",Reading is one of the great pleasures of life.,Đọc sách là một trong những thú vui lớn của cuộc sống.,Niềm vui; hoặc điều mang lại niềm vui.,for pleasure; It's a pleasure; with pleasure,4.0-5.0,4.0,5.0,leisure,true
 w5276,agreement,/əˈɡriːmənt/,noun,sự đồng ý; thoả thuận,The two companies reached an agreement after long talks.,Hai công ty đạt được thoả thuận sau những cuộc đàm phán dài.,,,4.0-5.0,4.0,5.0,work,true
-w5277,appearance,/əˈpɪərəns/,noun,"ngoại hình, vẻ bề ngoài; sự xuất hiện",Young people care a lot about their appearance.,Người trẻ rất quan tâm đến ngoại hình.,,,5.0-6.0,5.0,6.0,society,true
+w5277,appearance,/əˈpɪərəns/,noun,"ngoại hình, vẻ bề ngoài; sự xuất hiện",Young people care a lot about their appearance.,Người trẻ rất quan tâm đến ngoại hình.,Vẻ ngoài; hoặc việc xuất hiện.,physical appearance; make an appearance,5.0-6.0,5.0,6.0,society,true
 w5278,unreliable,/ˌʌnrɪˈlaɪəbl/,adjective,không đáng tin cậy,Public transport in my town is cheap but unreliable.,Phương tiện công cộng ở thị trấn tôi rẻ nhưng không đáng tin.,Không thể tin tưởng.,unreliable information / transport,5.0-6.0,5.0,6.0,transport,true
-w5279,uncomfortable,/ʌnˈkʌmftəbl/,adjective,"không thoải mái, khó chịu",These shoes look nice but they are uncomfortable.,Đôi giày này trông đẹp nhưng đi không thoải mái.,,,4.0-5.0,4.0,5.0,general,true
-w5280,unnecessary,/ʌnˈnesəsəri/,adjective,không cần thiết,Try to avoid unnecessary trips by car.,Hãy tránh những chuyến đi không cần thiết bằng ô tô.,,,4.0-5.0,4.0,5.0,environment,true
+w5279,uncomfortable,/ʌnˈkʌmftəbl/,adjective,"không thoải mái, khó chịu",These shoes look nice but they are uncomfortable.,Đôi giày này trông đẹp nhưng đi không thoải mái.,Không thoải mái về cơ thể hoặc cảm xúc.,uncomfortable shoes; feel uncomfortable,4.0-5.0,4.0,5.0,general,true
+w5280,unnecessary,/ʌnˈnesəsəri/,adjective,không cần thiết,Try to avoid unnecessary trips by car.,Hãy tránh những chuyến đi không cần thiết bằng ô tô.,Không cần thiết.,unnecessary costs / risks,4.0-5.0,4.0,5.0,environment,true
 w5281,intelligence,/ɪnˈtelɪdʒəns/,noun,trí thông minh,Some people think that intelligence is not fixed.,Một số người cho rằng trí thông minh không cố định.,"Khả năng học hỏi, hiểu và suy nghĩ.",high intelligence; artificial intelligence (AI),5.0-6.0,5.0,6.0,science,true
 w5282,inexperienced,/ˌɪnɪkˈspɪəriənst/,adjective,thiếu kinh nghiệm,Inexperienced drivers cause many accidents.,Tài xế thiếu kinh nghiệm gây ra nhiều tai nạn.,"Mới làm, chưa có nhiều trải nghiệm thực tế.",inexperienced drivers / staff; inexperienced in sth,5.0-6.0,5.0,6.0,transport,true
 w5283,payment,/ˈpeɪmənt/,noun,"sự thanh toán, khoản thanh toán",Most shops now accept payment by phone.,Hầu hết cửa hàng giờ nhận thanh toán bằng điện thoại.,,,4.0-5.0,4.0,5.0,shopping,true
@@ -4566,8 +4566,8 @@ w5291,recognition,/ˌrekəɡˈnɪʃn/,noun,sự công nhận; sự nhận ra,Nur
 w5292,microscope,/ˈmaɪkrəskəʊp/,noun,kính hiển vi,Bacteria are too small to see without a microscope.,Vi khuẩn quá nhỏ để nhìn thấy nếu không có kính hiển vi.,,,5.0-6.0,5.0,6.0,science,true
 w5293,astronomer,/əˈstrɒnəmə(r)/,noun,nhà thiên văn học,The astronomer discovered a new comet last year.,Nhà thiên văn học phát hiện một sao chổi mới vào năm ngoái.,,,5.0-6.0,5.0,6.0,science,true
 w5294,psychology,/saɪˈkɒlədʒi/,noun,tâm lý học,She studied psychology because she wanted to help people.,Cô ấy học tâm lý học vì muốn giúp đỡ mọi người.,,,5.0-6.0,5.0,6.0,science,true
-w5295,survival,/səˈvaɪvl/,noun,"sự sống sót, sự tồn tại",Clean water is necessary for survival.,Nước sạch là điều cần thiết để sống sót.,,,5.0-6.0,5.0,6.0,environment,true
-w5296,survivor,/səˈvaɪvə(r)/,noun,người sống sót,There was only one survivor of the plane crash.,Chỉ có một người sống sót trong vụ rơi máy bay.,,,5.0-6.0,5.0,6.0,society,true
+w5295,survival,/səˈvaɪvl/,noun,"sự sống sót, sự tồn tại",Clean water is necessary for survival.,Nước sạch là điều cần thiết để sống sót.,Việc còn sống hoặc tiếp tục tồn tại.,the struggle for survival; survival skills,5.0-6.0,5.0,6.0,environment,true
+w5296,survivor,/səˈvaɪvə(r)/,noun,người sống sót,There was only one survivor of the plane crash.,Chỉ có một người sống sót trong vụ rơi máy bay.,"Người còn sống sau tai nạn, thảm họa.",the only survivor of the crash,5.0-6.0,5.0,6.0,society,true
 w5297,insensitive,/ɪnˈsensətɪv/,adjective,"vô tâm, thiếu tế nhị",It was insensitive of him to joke about her illness.,Anh ta thật vô tâm khi đùa về bệnh của cô ấy.,,,6.0-6.5,6.0,6.5,personality,true
 w5298,fluently,/ˈfluːəntli/,adverb,(nói) trôi chảy,"After a year in London, he speaks English fluently.","Sau một năm ở London, anh ấy nói tiếng Anh trôi chảy.","Một cách trôi chảy, không ngập ngừng.",speak English fluently,4.0-5.0,4.0,5.0,education,true
 w5299,strictly,/ˈstrɪktli/,adverb,"nghiêm ngặt, tuyệt đối",Smoking is strictly forbidden in the hospital.,Hút thuốc bị cấm tuyệt đối trong bệnh viện.,"Một cách nghiêm ngặt, chặt chẽ.",strictly forbidden; strictly speaking,5.0-6.0,5.0,6.0,health,true
@@ -4580,7 +4580,7 @@ w5305,incapable,/ɪnˈkeɪpəbl/,adjective,không có khả năng,Some old peopl
 w5306,complexity,/kəmˈpleksəti/,noun,sự phức tạp,The complexity of the tax system confuses many people.,Sự phức tạp của hệ thống thuế làm nhiều người bối rối.,,,6.0-6.5,6.0,6.5,economy,true
 w5307,concerned,/kənˈsɜːnd/,adjective,"lo lắng, quan ngại",Parents are concerned about how much time children spend online.,Cha mẹ lo lắng về thời gian con cái dành cho mạng.,,,5.0-6.0,5.0,6.0,family,true
 w5308,constant,/ˈkɒnstənt/,adjective,"liên tục, không ngừng",The constant noise from the road keeps me awake.,Tiếng ồn liên tục từ ngoài đường khiến tôi không ngủ được.,,,5.0-6.0,5.0,6.0,city,true
-w5309,continuous,/kənˈtɪnjuəs/,adjective,"liên tục, không gián đoạn",Learning a language needs continuous practice.,Học ngoại ngữ cần luyện tập liên tục.,,,5.0-6.0,5.0,6.0,education,true
+w5309,continuous,/kənˈtɪnjuəs/,adjective,"liên tục, không gián đoạn",Learning a language needs continuous practice.,Học ngoại ngữ cần luyện tập liên tục.,"Không ngừng, không bị gián đoạn.",continuous rain / improvement; continuous assessment,5.0-6.0,5.0,6.0,education,true
 w5310,contributor,/kənˈtrɪbjətə(r)/,noun,người đóng góp; tác nhân,Cars are a major contributor to air pollution.,Ô tô là tác nhân lớn gây ô nhiễm không khí.,,,6.0-6.5,6.0,6.5,environment,true
 w5311,convinced,/kənˈvɪnst/,adjective,tin chắc,I am convinced that reading every day improves your English.,Tôi tin chắc rằng đọc mỗi ngày giúp tiếng Anh tiến bộ.,,,5.0-6.0,5.0,6.0,opinion,true
 w5312,determination,/dɪˌtɜːmɪˈneɪʃn/,noun,sự quyết tâm,"With hard work and determination, she passed the exam.","Nhờ chăm chỉ và quyết tâm, cô ấy đã thi đỗ.",,,5.0-6.0,5.0,6.0,personality,true
@@ -4625,7 +4625,7 @@ w5350,summary,/ˈsʌməri/,noun,bản tóm tắt,Write a short summary of the ar
 w5351,suspicious,/səˈspɪʃəs/,adjective,đáng ngờ; nghi ngờ,Do not open emails from suspicious addresses.,Đừng mở email từ những địa chỉ đáng ngờ.,,,5.0-6.0,5.0,6.0,technology,true
 w5352,unsustainable,/ˌʌnsəˈsteɪnəbl/,adjective,không bền vững,The current level of fishing is unsustainable.,Mức đánh bắt cá hiện nay là không bền vững.,,,6.0-6.5,6.0,6.5,environment,true
 w5353,urgency,/ˈɜːdʒənsi/,noun,sự cấp bách,Governments must act on climate change with more urgency.,Các chính phủ phải hành động gấp rút hơn về biến đổi khí hậu.,,,6.0-6.5,6.0,6.5,environment,true
-w5354,variety,/vəˈraɪəti/,noun,sự đa dạng; nhiều loại,The market sells a wide variety of tropical fruit.,Chợ bán rất nhiều loại trái cây nhiệt đới.,,,4.0-5.0,4.0,5.0,food,true
+w5354,variety,/vəˈraɪəti/,noun,sự đa dạng; nhiều loại,The market sells a wide variety of tropical fruit.,Chợ bán rất nhiều loại trái cây nhiệt đới.,Nhiều loại khác nhau; hoặc sự đa dạng.,a variety of sth; variety is the spice of life,4.0-5.0,4.0,5.0,food,true
 w5355,inaccurate,/ɪnˈækjərət/,adjective,không chính xác,The weather forecast was completely inaccurate.,Dự báo thời tiết hoàn toàn không chính xác.,,,6.0-6.5,6.0,6.5,environment,true
 w5356,inappropriate,/ˌɪnəˈprəʊpriət/,adjective,"không phù hợp, không đúng mực",It is inappropriate to use your phone during a funeral.,Dùng điện thoại trong đám tang là không đúng mực.,,,6.0-6.5,6.0,6.5,culture,true
 w5357,unbiased,/ʌnˈbaɪəst/,adjective,"khách quan, không thiên vị",A good news report should be unbiased.,Một bản tin tốt cần khách quan.,,,6.0-6.5,6.0,6.5,media,true
