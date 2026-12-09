@@ -43,12 +43,13 @@ const canListen = "speechSynthesis" in window;
 const SPEAK_FIRST = ["listen", "w2m"]; // dạng câu đã đọc từ ngay lúc hiện ra
 let listenOff = false; // người học bấm "Không nghe được": bỏ dạng nghe tới khi tải lại trang
 const listenOpts = () => ({ canListen: canListen && !listenOff });
-const KIND_NAMES = { w2m: "Từ → nghĩa", m2w: "Nghĩa → từ", listen: "Nghe → chọn từ", blank: "Điền câu", typeBlank: "Gõ cụm vào câu", typeMeaning: "Nghĩa → gõ từ", frame: "Chọn khung", typeGap: "Gõ từ còn thiếu", arrange: "Xếp từ", form: "Dạng đúng của từ", typeForm: "Gõ dạng đúng của từ" };
-function speak(text) {
+const KIND_NAMES = { reply: "Chọn câu đáp", dialog: "Điền vào hội thoại", w2m: "Từ → nghĩa", m2w: "Nghĩa → từ", listen: "Nghe → chọn từ", blank: "Điền câu", typeBlank: "Gõ cụm vào câu", typeMeaning: "Nghĩa → gõ từ", frame: "Chọn khung", typeGap: "Gõ từ còn thiếu", arrange: "Xếp từ", form: "Dạng đúng của từ", typeForm: "Gõ dạng đúng của từ" };
+let accent = "en-GB"; // Giao tiếp đọc giọng Mỹ
+function speak(text, queue) {
   try {
-    window.speechSynthesis.cancel();
+    if (!queue) window.speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text.replace(/\.\.\./g, ", "));
-    u.lang = "en-GB"; u.rate = 0.9;
+    u.lang = accent; u.rate = 0.9;
     window.speechSynthesis.speak(u);
   } catch (e) {}
 }
@@ -60,8 +61,12 @@ const STAGE_COLORS = ["c-slate", "c-blue", "c-violet", "c-peach", "c-pink", "c-m
 const stageColorOf = (name) => STAGE_COLORS[Object.keys(STAGE_NAMES).find((k) => STAGE_NAMES[k] === name)] || "c-slate";
 // Màu thẻ chủ đề xoay vòng theo vị trí, không mang nghĩa Stage.
 const TOPIC_COLORS = ["c-peach", "c-mint", "c-violet", "c-blue", "c-pink"];
-const DECKS = { words: "Từ vựng", phrases: "Cụm từ" };
-const unit = (deck) => (deck === "words" ? "từ" : "cụm");
+const DECKS = { words: "Từ vựng", phrases: "Cụm từ" }; // hai loại nội dung của lộ trình IELTS
+const PATHS = { ...DECKS, talk: "Giao tiếp" }; // pk: khoá lộ trình (words / phrases / talk) cho band, số mục mới, ôn tối đa
+const unit = (deck) => (deck === "words" ? "từ" : deck === "talk" ? "mục" : "cụm");
+const pathLabel = (pk, band) => (pk === "talk" ? "Giao tiếp · " + band : DECKS[pk] + " · Band " + bandLabel(band));
+const REGISTER_COLORS = { "thân mật": "c-peach", "trung tính": "c-slate", "lịch sự": "c-blue", "trang trọng": "c-violet" };
+let SIT_NAMES = {}; // tên tình huống của Giao tiếp, nạp lúc khởi động
 const nf = (n) => n.toLocaleString("vi");
 const LEVELS = [
   [1, "Chưa biết", "Học từ đầu, Stage 1"],
@@ -74,14 +79,16 @@ const GROUPS = [["active", "Đang học", "c-violet"], ["review", "Đang ôn", "
 const GROUP_EMPTY = { new: "Bạn đã gặp hết các mục.", active: "Không có mục nào đang học.", review: "Chưa có mục nào vào ôn dài hạn.", done: "Chưa có mục nào đã xong." };
 const TOPIC_VI = { family: "Gia đình", city: "Thành phố", nature: "Thiên nhiên", travel: "Du lịch", health: "Sức khoẻ", shopping: "Mua sắm", food: "Ăn uống", leisure: "Giải trí", education: "Giáo dục", work: "Công việc", technology: "Công nghệ", body: "Cơ thể", emotion: "Cảm xúc", home: "Nhà cửa", time: "Thời gian", transport: "Giao thông", sport: "Thể thao", animals: "Động vật", daily: "Hằng ngày", mixed: "Tổng hợp", environment: "Môi trường", society: "Xã hội", media: "Truyền thông", personality: "Tính cách", science: "Khoa học", general: "Từ thông dụng", linking: "Từ nối", economy: "Kinh tế", culture: "Văn hoá", academic: "Học thuật", government: "Nhà nước", opinion: "Quan điểm", abstract: "Khái niệm trừu tượng", "phrasal verbs": "Phrasal verb", urban: "Đô thị", arts: "Nghệ thuật", collocation: "Collocation", "sentence frames": "Mẫu câu", "functional expressions": "Câu giao tiếp", "prepositional phrases": "Cụm giới từ", "fixed expressions": "Cụm cố định", idioms: "Thành ngữ", "dependent prepositions": "Giới từ đi kèm" };
 function topicLabel(name) {
+  if (SIT_NAMES[name]) return SIT_NAMES[name];
   const m = /^(.*?)( \d+)?$/.exec(name);
   return (TOPIC_VI[m[1]] || cap(m[1])) + (m[2] || "");
 }
-const POS_VI = { noun: "danh từ", verb: "động từ", adjective: "tính từ", adverb: "trạng từ", preposition: "giới từ", conjunction: "liên từ", determiner: "từ hạn định", pronoun: "đại từ", phrase: "cụm từ", "prepositional phrase": "cụm giới từ", "functional expression": "câu giao tiếp", "sentence frame": "mẫu câu", linking: "từ nối", "fixed phrase": "cụm cố định", idiom: "thành ngữ", "dependent preposition": "giới từ đi kèm" };
+const POS_VI = { noun: "danh từ", verb: "động từ", adjective: "tính từ", adverb: "trạng từ", preposition: "giới từ", conjunction: "liên từ", determiner: "từ hạn định", pronoun: "đại từ", phrase: "cụm từ", "prepositional phrase": "cụm giới từ", "functional expression": "câu giao tiếp", "sentence frame": "mẫu câu", linking: "từ nối", "fixed phrase": "cụm cố định", idiom: "thành ngữ", "dependent preposition": "giới từ đi kèm", pattern: "mẫu câu" };
 const posLabel = (p) => POS_VI[p] || p;
 const POS_SHORT = { noun: "n", verb: "v", adjective: "adj", adverb: "adv", "phrasal verb": "phr v" };
 
-function makeCatalog(items, families) {
+// us: cách hiện của lộ trình Giao tiếp (chính tả, IPA Mỹ). talk: cấp và tình huống (L.buildTalk).
+function makeCatalog(items, families, talk, us) {
   const byId = {}, bands = {}, topics = {};
   for (const it of items) byId[it.id] = it;
   for (const deck of Object.keys(DECKS)) {
@@ -93,11 +100,20 @@ function makeCatalog(items, families) {
       topics[deck + "|" + band] = L.buildTopics(list);
     }
   }
+  bands.talk = talk.levels;
+  for (const l of talk.levels) topics["talk|" + l.band] = talk.topics[l.band];
   const idsUpTo = (deck, upTo) => {
     const set = new Set(L.knownBands(upTo)); // một mốc "đến band" hoặc danh sách band
     return bands[deck].filter((b) => set.has(b.band)).flatMap((b) => b.ids);
   };
-  return { items, byId, bands, idsUpTo, topicsOf: (deck, band) => topics[deck + "|" + band], families };
+  return { items, byId, bands, idsUpTo, topicsOf: (deck, band) => topics[deck + "|" + band], families, talk, us };
+}
+
+// Nơi của mục trong kho: band IELTS, cấp Giao tiếp, hoặc cả hai (mục dùng chung).
+function placeOf(x) {
+  const talk = x.talk ? "Giao tiếp " + x.talk.level + " · " + topicLabel(x.talk.sit) : "";
+  if (x.deck === "talk") return talk;
+  return "Band " + bandLabel(x.band) + (x.ownBand && x.ownBand !== x.band ? " (cùng họ, gốc band " + bandLabel(x.ownBand) + ")" : "") + (talk ? " · " + talk : "");
 }
 
 // Màn hình nằm ở #hash để nút Back của trình duyệt dùng được.
@@ -105,7 +121,7 @@ const SCREENS = ["home", "learn", "progress", "words", "settings", "session", "r
 const readHash = () => { const h = location.hash.slice(1); return SCREENS.includes(h) ? h : "home"; };
 
 // ---------- App ----------
-function App({ cat, account, onSignOut, onDeleted }) {
+function App({ cats, account, onSignOut, onDeleted }) {
   const [data, setData] = useState(() => account.load());
   const [tab, setTabState] = useState(() => { const h = readHash(); return h === "session" || h === "result" ? "home" : h; });
   const [theme, setTheme] = useState(() => store.getPref("va-theme", "system"));
@@ -163,14 +179,19 @@ function App({ cat, account, onSignOut, onDeleted }) {
     return () => { document.removeEventListener("visibilitychange", check); clearInterval(t); };
   }, []);
 
+  // Lộ trình: IELTS (từ vựng / cụm từ, theo band) hoặc Giao tiếp (theo cấp). pk là khoá cài đặt của lộ trình đang học.
+  const track = state.settings.track === "talk" ? "talk" : "ielts", cat = cats[track];
+  accent = track === "talk" ? "en-US" : "en-GB";
   const progress = getProgress();
-  const { deck, perDay, known } = state.settings, newPerDay = L.perDayOf(perDay[deck]), reviewMax = L.reviewCapOf(newPerDay, (state.settings.reviewMax || {})[deck]);
-  const bands = cat.bands[deck];
-  const band = bands.some((b) => b.band === state.settings.bands[deck]) ? state.settings.bands[deck] : bands[0].band;
-  const topics = cat.topicsOf(deck, band);
+  const { deck, perDay, known } = state.settings, pk = track === "talk" ? "talk" : deck;
+  const newPerDay = L.perDayOf(perDay[pk]), reviewMax = L.reviewCapOf(newPerDay, (state.settings.reviewMax || {})[pk]);
+  const bands = cat.bands[pk];
+  const band = bands.some((b) => b.band === state.settings.bands[pk]) ? state.settings.bands[pk] : bands[0].band;
+  const topics = cat.topicsOf(pk, band);
   const tstates = useMemo(() => L.topicStates(topics, progress), [topics, progress]);
   const setSettings = (patch) => update((s) => ({ ...s, settings: { ...s.settings, ...patch } }));
-  const setBand = (b) => update((s) => ({ ...s, settings: { ...s.settings, bands: { ...s.settings.bands, [s.settings.deck]: b } } }));
+  const setBand = (b) => update((s) => ({ ...s, settings: { ...s.settings, bands: { ...s.settings.bands, [pk]: b } } }));
+  const setTrack = (t) => setSettings({ track: t });
   // Một lần đánh dấu: ghi lại để hoàn tác được, kể cả sau khi tải lại trang.
   const saveUndos = (list) => { setUndos(list); store.setPref(undoKey(account.user.id), list); };
   const act = (text, fn, meta) => {
@@ -223,12 +244,13 @@ function App({ cat, account, onSignOut, onDeleted }) {
   const streak = useMemo(() => L.streak(state.days, day), [state.days, day]);
   const setSize = L.setSizeOf(state.settings.setSize);
   const pathIds = bands.find((b) => b.band === band).ids;
-  const planNow = () => L.dayPlan({ progress: getProgress(), topics, today: today(), daily: { n: L.newToday(latest.current.progress, pathIds, today()) }, newPerDay, reviewMax, byId: cat.byId, opts: listenOpts(), deck, band });
+  const scope = pk === "talk" ? { inDeck: (id) => Object.hasOwn(cat.talk.levelOf, id), inBand: (id) => cat.talk.levelOf[id] === band } : {};
+  const planNow = () => L.dayPlan({ progress: getProgress(), topics, today: today(), daily: { n: L.newToday(latest.current.progress, pathIds, today()) }, newPerDay, reviewMax, byId: cat.byId, opts: listenOpts(), deck: pk, band, ...scope });
   const work = useMemo(planNow, [progress, topics, day, state.days, newPerDay, reviewMax, listenOff]);
-  const others = useMemo(() => L.otherPaths({ progress, byId: cat.byId, today: day, deck, bands: { ...state.settings.bands, [deck]: band } }), [progress, day, deck, band, state.settings.bands]);
+  const others = useMemo(() => L.otherPaths({ progress, byId: cat.byId, today: day, deck: pk, bands: { ...state.settings.bands, [pk]: band } }), [progress, day, pk, band, state.settings.bands]);
   const setPerDay = (d, n) => update((s) => ({ ...s, settings: { ...s.settings, perDay: { ...s.settings.perDay, [d]: n } } }));
   const setReviewMax = (d, n) => update((s) => ({ ...s, settings: { ...s.settings, reviewMax: { ...s.settings.reviewMax, [d]: n } } }));
-  const setPath = (d, b) => update((s) => ({ ...s, settings: { ...s.settings, deck: d, bands: { ...s.settings.bands, [d]: b } } }));
+  const setPath = (d, b) => update((s) => ({ ...s, settings: { ...s.settings, ...(d === "talk" ? { track: "talk" } : { track: "ielts", deck: d }), bands: { ...s.settings.bands, [d]: b } } }));
   const plan = { due: work.due.length, held: work.held, cut: work.cut, fresh: work.fresh.length, practice: work.started.length + work.practice.length, waiting: work.waiting, questions: work.questions, sets: L.setCount(work.questions, setSize) };
   plan.any = plan.questions > 0;
 
@@ -239,7 +261,7 @@ function App({ cat, account, onSignOut, onDeleted }) {
   };
   const startFree = (ids) => open(L.buildFreeSession(ids, Math.random));
 
-  const props = { cat, account, onSignOut, onDeleted, state, progress, deck, band, bands, known, tstates, setSettings, setPerDay, setReviewMax, setBand, setKnown, markBand, undos, undo, onReset, chooseLevel, setItem, setTab, theme, setTheme, streak, counts, plan, others, setPath, perDay, setSize, startSession, startFree, setToast, day, saveOk: ok };
+  const props = { cat, account, onSignOut, onDeleted, state, progress, deck, pk, track, setTrack, band, bands, known, tstates, setSettings, setPerDay, setReviewMax, setBand, setKnown, markBand, undos, undo, onReset, chooseLevel, setItem, setTab, theme, setTheme, streak, counts, plan, others, setPath, perDay, setSize, startSession, startFree, setToast, day, saveOk: ok };
   if (!state.settings.welcomed) return html`<div className="app solo"><main><${Welcome} ...${props} /></main>${toast && html`<div className="toast" role="status">${toast.text || toast}</div>`}</div>`;
   let screen;
   if (tab === "home") screen = html`<${Home} ...${props} />`;
@@ -287,11 +309,15 @@ function Seg({ value, onChange, options, label }) {
 function DeckPicker({ deck, setSettings }) {
   return html`<${Seg} value=${deck} onChange=${(k) => setSettings({ deck: k })} options=${Object.entries(DECKS)} label="Loại nội dung" />`;
 }
-function BandPicker({ deck, band, bands, known, setBand }) {
-  const marked = L.knownBands(known[deck]);
-  return html`<div className="bandpick" role="group" aria-label="Band muốn học">
+// IELTS (rồi chọn từ vựng / cụm từ) hoặc Giao tiếp
+function PathPicker(p) {
+  return html`<${Seg} value=${p.track} onChange=${p.setTrack} options=${[["ielts", "IELTS"], ["talk", "Giao tiếp"]]} label="Lộ trình" />${p.track === "ielts" && html`<${DeckPicker} ...${p} />`}`;
+}
+function BandPicker({ pk, band, bands, known, setBand }) {
+  const marked = L.knownBands(known[pk]);
+  return html`<div className="bandpick" role="group" aria-label=${pk === "talk" ? "Cấp muốn học" : "Band muốn học"}>
     ${bands.map((b) => html`<button key=${b.band} aria-pressed=${band === b.band} className=${band === b.band ? "on" : ""} onClick=${() => setBand(b.band)}>
-      <b>${bandLabel(b.band)}</b><span>${marked.includes(b.band) ? "✓ đã học" : nf(b.total) + " " + unit(deck)}</span></button>`)}
+      <b>${bandLabel(b.band)}</b><span>${marked.includes(b.band) ? "✓ đã học" : nf(b.total) + " " + unit(pk)}</span></button>`)}
   </div>`;
 }
 // Màn chào: đã học đến band nào
@@ -346,9 +372,10 @@ function BandSheet({ deck, b, rows, marked, onPick, onClose }) {
 function Stars({ n }) {
   return html`<span className="tstars" role="img" aria-label=${n + " trên 3 sao"}>${[0, 1, 2].map((i) => html`<span key=${i} className=${i < n ? "" : "off"}><${Icon} name="star" size=${18} fill="currentColor" /></span>`)}</span>`;
 }
-function TopicPath({ deck, tstates, plan, startSession }) {
-  const u = unit(deck);
+function TopicPath({ pk, cat, tstates, plan, startSession }) {
+  const u = unit(pk), talk = pk === "talk";
   const [all, setAll] = useState(false);
+  const [read, setRead] = useState(null); // tình huống đang xem hội thoại
   const ci = tstates.findIndex((t) => t.status === "current");
   const from = all || ci < 0 ? 0 : Math.max(0, ci - 1), to = all ? tstates.length : Math.min(tstates.length, from + 6);
   return html`<div className="stack"><ol className="path">
@@ -356,21 +383,41 @@ function TopicPath({ deck, tstates, plan, startSession }) {
       <div className=${"tint " + TOPIC_COLORS[i % TOPIC_COLORS.length]}>
         <div className="row between"><span className="pill">${{ done: "Đã xong", current: "Đang học", locked: "Chưa mở" }[t.status]}</span>
           ${t.status === "locked" ? html`<span className="tnode"><${Icon} name="lock" size=${16} /></span>` : html`<${Stars} n=${t.stars} />`}</div>
-        <div><p className="small">Chủ đề ${i + 1}</p><h3>${topicLabel(t.name)}</h3></div>
+        <div><p className="small">${talk ? "Tình huống" : "Chủ đề"} ${i + 1}</p><h3>${topicLabel(t.name)}</h3></div>
         <${Dots} value=${t.seen / t.total} />
       </div>
-      <div className="foot"><span className="small muted num">${t.status === "locked" ? t.total + " " + u + " · mở khi xong chủ đề trước" : t.seen + " / " + t.total + " " + u + " đã gặp"}</span>
-        ${t.status === "current" && html`<button className="btn mini" disabled=${!plan.any} onClick=${startSession}>${plan.any ? "Học tiếp" : "Đã xong"}</button>`}</div>
+      <div className="foot"><span className="small muted num">${t.status === "locked" ? t.total + " " + u + " · mở khi xong " + (talk ? "tình huống" : "chủ đề") + " trước" : t.seen + " / " + t.total + " " + u + " đã gặp"}</span>
+        <span className="row" style=${{ gap: 8 }}>${talk && t.status !== "locked" && dialoguesOf(cat, t.name).length > 0 && html`<button className="btn btn-secondary mini" onClick=${() => setRead(t.name)}>Hội thoại</button>`}
+        ${t.status === "current" && html`<button className="btn mini" disabled=${!plan.any} onClick=${startSession}>${plan.any ? "Học tiếp" : "Đã xong"}</button>`}</span></div>
     </li>`; })}
   </ol>
-  ${tstates.length > 6 && html`<button className="btn btn-secondary" aria-expanded=${all} onClick=${() => setAll(!all)}>${all ? "Thu gọn" : "Xem cả " + tstates.length + " chủ đề"}</button>`}</div>`;
+  ${read && html`<${DialogueSheet} sit=${read} cat=${cat} onClose=${() => setRead(null)} />`}
+  ${tstates.length > 6 && html`<button className="btn btn-secondary" aria-expanded=${all} onClick=${() => setAll(!all)}>${all ? "Thu gọn" : "Xem cả " + tstates.length + (talk ? " tình huống" : " chủ đề")}</button>`}</div>`;
+}
+const dialoguesOf = (cat, sit) => { const s = cat.talk.situations.find((x) => x.id === sit); return s ? s.dialogues : []; };
+// Hội thoại của một tình huống: bài đọc, nghe từng lượt hoặc cả bài; bản dịch ẩn, chạm để hiện.
+function DialogueSheet({ sit, cat, onClose }) {
+  const list = dialoguesOf(cat, sit), [k, setK] = useState(0), [vi, setVi] = useState(false), d = list[k];
+  useEffect(() => () => { try { window.speechSynthesis.cancel(); } catch (e) {} }, []);
+  const playAll = () => { try { window.speechSynthesis.cancel(); } catch (e) {} d.lines.forEach((l) => speak(l.en, true)); };
+  return html`<${Sheet} label=${"Hội thoại: " + topicLabel(sit)} title=${topicLabel(sit)} onClose=${onClose}>
+    ${list.length > 1 && html`<div className="dialogtabs" role="group" aria-label="Chọn hội thoại">${list.map((x, i) => html`<button key=${x.id} className=${"chip" + (i === k ? " c-violet" : "")} aria-pressed=${i === k} onClick=${() => setK(i)}>${i + 1}. ${x.title}</button>`)}</div>`}
+    <div className="row between wrap"><h3>${d.title}</h3><span className="row" style=${{ gap: 8 }}>
+      <button className="btn btn-secondary mini" aria-pressed=${vi} onClick=${() => setVi(!vi)}>${vi ? "Ẩn bản dịch" : "Hiện bản dịch"}</button>
+      ${canListen && html`<button className="btn mini" onClick=${playAll}><${Icon} name="speaker" size=${16} /> Nghe cả bài</button>`}</span></div>
+    <div className="dialog">${d.lines.map((l, i) => html`<div key=${d.id + i} className=${"dline" + (i % 2 ? " right" : "")}>
+      <span className="who small">${l.who}</span>
+      <div className="bubble">${canListen && html`<button className="icon-btn" aria-label=${"Nghe: " + l.en} onClick=${() => speak(l.en)}><${Icon} name="speaker" size=${16} /></button>`}
+        <div><p>${l.en}</p>${vi && html`<p className="muted small">${l.vi}</p>`}</div></div>
+    </div>`)}</div>
+  </${Sheet}>`;
 }
 // Các lộ trình khác đang học dở: bấm để chuyển sang
 function OtherPaths({ others, setPath, setTab }) {
   if (!others.length) return null;
   return html`<section className="card stack"><h2>Lộ trình khác đang học</h2>
     <div className="bandlist">${others.map((o) => html`<button key=${o.deck + o.band} onClick=${() => { setPath(o.deck, o.band); setTab("learn"); window.scrollTo(0, 0); }}>
-      <span className="grow"><b>${DECKS[o.deck]} · Band ${bandLabel(o.band)}</b><span className="muted tiny num">${[o.active && nf(o.active) + " đang học", o.due && nf(o.due) + " cần ôn"].filter(Boolean).join(" · ")}</span></span><${Icon} name="chevron" size=${18} /></button>`)}</div>
+      <span className="grow"><b>${pathLabel(o.deck, o.band)}</b><span className="muted tiny num">${[o.active && nf(o.active) + " đang học", o.due && nf(o.due) + " cần ôn"].filter(Boolean).join(" · ")}</span></span><${Icon} name="chevron" size=${18} /></button>`)}</div>
   </section>`;
 }
 function ThemeButton({ theme, setTheme }) {
@@ -393,7 +440,7 @@ function Welcome(p) {
       <${KnownPicker} ...${p} deck="words" />
       <${KnownPicker} ...${p} deck="phrases" />
     </section>
-    <section className="card stack"><p className="label">Muốn học trước</p><${DeckPicker} ...${p} /></section>
+    <section className="card stack"><p className="label">Muốn học trước</p><${PathPicker} ...${p} /></section>
     <section className="card stack"><p className="label">Số mục mới mỗi ngày</p>
       ${Object.entries(DECKS).map(([d, name]) => html`<${React.Fragment} key=${d}><p><b>${name}</b></p>
         <${Seg} value=${perDay[d]} onChange=${(n) => setPerDay(d, n)} options=${[0, 5, 10, 15, 20].map((n) => [n, String(n)])} label=${name + " mới mỗi ngày"} /></${React.Fragment}>`)}
@@ -403,7 +450,8 @@ function Welcome(p) {
 }
 
 function Home(p) {
-  const { cat, counts, deck, band, plan, streak, state, day, tstates, startSession, setTab, theme, setTheme, setSize } = p;
+  const { cat, counts, pk, band, plan, streak, state, day, tstates, startSession, setTab, theme, setTheme, setSize } = p;
+  const [read, setRead] = useState(false);
   const studied = !!state.days[day];
   const ci = tstates.findIndex((t) => t.status === "current"), cur = tstates[ci], nxt = tstates[ci + 1];
   const cta = !plan.any ? "Hôm nay đã xong" : studied ? "Học set tiếp" : "Bắt đầu học";
@@ -414,21 +462,23 @@ function Home(p) {
       <div className="row"><button className="btn" disabled=${!plan.any} onClick=${startSession}>${cta}</button><${ThemeButton} theme=${theme} setTheme=${setTheme} /></div>
     </div>
     <${SaveNotice} saveOk=${p.saveOk} /><${SyncNotice} account=${p.account} />
-    <p className="muted num">${DECKS[deck]} · Band ${bandLabel(band)}: ${plan.any ? "hôm nay còn khoảng " + nf(plan.questions) + " câu, chia " + nf(plan.sets) + " set (mỗi set " + setSize + " câu)" : "bạn đã xong mọi câu của hôm nay."}${plan.waiting > 0 && " " + nf(plan.waiting) + " " + unit(deck) + " đã xong Stage 2, ngày mai học Stage 3."}</p>
+    <p className="muted num">${pathLabel(pk, band)}: ${plan.any ? "hôm nay còn khoảng " + nf(plan.questions) + " câu, chia " + nf(plan.sets) + " set (mỗi set " + setSize + " câu)" : "bạn đã xong mọi câu của hôm nay."}${plan.waiting > 0 && " " + nf(plan.waiting) + " " + unit(pk) + " đã xong Stage 2, ngày mai học Stage 3."}</p>
     ${plan.cut && html`<p className="notice info" role="status">${plan.held ? "Còn " + nf(plan.held) + " mục đến hạn để ngày mai. Hôm nay tạm dừng mục mới để bắt kịp bài ôn." : "Đang tồn nhiều mục cần ôn nên hôm nay học nửa số mục mới."}</p>`}
     <section className="today" aria-label="Hôm nay">
-      ${[["c-blue", "Cần ôn", plan.due, plan.held ? "Trộn vào các set · còn " + nf(plan.held) + " mục để ngày mai" : "Trộn vào các set"], ["c-pink", "Đang học", plan.practice, "Stage 1 đến Stage 3 của band"],
-        ["c-mint", "Mục mới", plan.fresh, plan.cut === "none" ? "Tạm dừng vì còn nhiều mục cần ôn" : plan.cut === "half" ? "Giảm một nửa vì còn nhiều mục cần ôn" : "Còn lại hôm nay của band"]].map(([c, t, n, desc]) => html`
+      ${[["c-blue", "Cần ôn", plan.due, plan.held ? "Trộn vào các set · còn " + nf(plan.held) + " mục để ngày mai" : "Trộn vào các set"], ["c-pink", "Đang học", plan.practice, "Stage 1 đến Stage 3 của " + (pk === "talk" ? "cấp" : "band")],
+        ["c-mint", "Mục mới", plan.fresh, plan.cut === "none" ? "Tạm dừng vì còn nhiều mục cần ôn" : plan.cut === "half" ? "Giảm một nửa vì còn nhiều mục cần ôn" : "Còn lại hôm nay của " + (pk === "talk" ? "cấp" : "band")]].map(([c, t, n, desc]) => html`
         <div key=${t} className="frame"><div className=${"tint " + c}><span className="pill">${t}</span><div><span className="big num">${nf(n)}</span><p className="small desc">${desc}</p></div></div></div>`)}
     </section>
     <div className="cols">
-    <section className="frame" aria-label="Chủ đề đang học">
+    <section className="frame" aria-label=${pk === "talk" ? "Tình huống đang học" : "Chủ đề đang học"}>
       <div className="tint c-violet">
-        <div className="row between"><span className="pill">${DECKS[deck]} · Band ${bandLabel(band)}</span>${cur && html`<span className="small num">${Math.floor(cur.seen / cur.total * 100)}%</span>`}</div>
-        ${cur ? html`<div><p className="small">Chủ đề ${ci + 1} / ${tstates.length}</p><h3>${topicLabel(cur.name)}</h3></div><${Dots} value=${cur.seen / cur.total} />`
-        : html`<p><b>Bạn đã đi hết band này.</b> Chọn band khác để học mục mới.</p>`}
+        <div className="row between"><span className="pill">${pathLabel(pk, band)}</span>${cur && html`<span className="small num">${Math.floor(cur.seen / cur.total * 100)}%</span>`}</div>
+        ${cur ? html`<div><p className="small">${pk === "talk" ? "Tình huống" : "Chủ đề"} ${ci + 1} / ${tstates.length}</p><h3>${topicLabel(cur.name)}</h3></div><${Dots} value=${cur.seen / cur.total} />`
+        : html`<p><b>Bạn đã đi hết ${pk === "talk" ? "cấp" : "band"} này.</b> Chọn ${pk === "talk" ? "cấp" : "band"} khác để học mục mới.</p>`}
       </div>
-      <div className="foot"><span className="small muted num">${cur ? cur.seen + " / " + cur.total + " " + unit(deck) + " đã gặp" + (nxt ? " · tiếp theo: " + topicLabel(nxt.name) : "") : ""}</span><button className="btn btn-secondary mini" onClick=${() => setTab("learn")}>Đổi band</button></div>
+      <div className="foot"><span className="small muted num">${cur ? cur.seen + " / " + cur.total + " " + unit(pk) + " đã gặp" + (nxt ? " · tiếp theo: " + topicLabel(nxt.name) : "") : ""}</span>
+        <span className="row" style=${{ gap: 8 }}>${pk === "talk" && cur && dialoguesOf(cat, cur.name).length > 0 && html`<button className="btn btn-secondary mini" onClick=${() => setRead(true)}>Hội thoại</button>`}<button className="btn btn-secondary mini" onClick=${() => setTab("learn")}>${pk === "talk" ? "Đổi lộ trình" : "Đổi band"}</button></span></div>
+      ${read && cur && html`<${DialogueSheet} sit=${cur.name} cat=${cat} onClose=${() => setRead(false)} />`}
     </section>
     <section className="frame" aria-label="Chuỗi ngày học">
       <div className="tint c-peach">
@@ -444,33 +494,34 @@ function Home(p) {
 }
 
 function Learn(p) {
-  const { plan, deck, band, tstates, startSession, setSize } = p;
+  const { plan, pk, band, tstates, startSession, setSize } = p, talk = pk === "talk";
   return html`<div className="screen">
     <h1>Học</h1>
-    <section className="card stack"><h2>Nội dung và band</h2><${DeckPicker} ...${p} /><${BandPicker} ...${p} /></section>
+    <section className="card stack"><h2>Lộ trình và ${talk ? "cấp" : "band"}</h2><${PathPicker} ...${p} />
+      ${talk && html`<p className="muted small">Tiếng Anh hằng ngày, giọng Mỹ. Từ đã học bên IELTS dùng chung tiến độ, đã học xong thì không giới thiệu lại.</p>`}<${BandPicker} ...${p} /></section>
     <section className="card stack">
       <div className="row between"><h2>Kế hoạch hôm nay</h2><span className="count num">${nf(plan.sets)} set</span></div>
-      <p><span className="chip c-violet">${DECKS[deck]} · Band ${bandLabel(band)}</span></p>
+      <p><span className="chip c-violet">${pathLabel(pk, band)}</span></p>
       <p className="muted small num">Khoảng ${nf(plan.questions)} thẻ và câu hỏi, mỗi set ${setSize} câu, trộn đều ba phần dưới đây.</p>
       <div className="steps">
-        <div className="step c-blue"><span className="n">1</span><div><b>Ôn mục đến hạn</b><p className="muted small">${plan.due} ${unit(deck)} cần ôn ở mọi band, nhiều hơn ở các set đầu</p></div></div>
-        <div className="step c-pink"><span className="n">2</span><div><b>Luyện Stage 2–3</b><p className="muted small">${plan.practice} ${unit(deck)} đang học ở band này${plan.waiting > 0 && ", " + nf(plan.waiting) + " " + unit(deck) + " chờ ngày mai học Stage 3"}</p></div></div>
-        <div className="step c-mint"><span className="n">3</span><div><b>Mục mới</b><p className="muted small">Còn ${plan.fresh} ${unit(deck)} mới hôm nay ở band này</p></div></div>
+        <div className="step c-blue"><span className="n">1</span><div><b>Ôn mục đến hạn</b><p className="muted small">${plan.due} ${unit(pk)} cần ôn ${talk ? "trong lộ trình Giao tiếp" : "ở mọi band"}, nhiều hơn ở các set đầu</p></div></div>
+        <div className="step c-pink"><span className="n">2</span><div><b>Luyện Stage 2–3</b><p className="muted small">${plan.practice} ${unit(pk)} đang học ở ${talk ? "cấp" : "band"} này${plan.waiting > 0 && ", " + nf(plan.waiting) + " " + unit(pk) + " chờ ngày mai học Stage 3"}</p></div></div>
+        <div className="step c-mint"><span className="n">3</span><div><b>Mục mới</b><p className="muted small">Còn ${plan.fresh} ${unit(pk)} mới hôm nay ở ${talk ? "cấp" : "band"} này</p></div></div>
       </div>
       <button className="btn" disabled=${!plan.any} onClick=${startSession}>${plan.any ? "Bắt đầu học" : "Hôm nay đã xong"}</button>
     </section>
     <${OtherPaths} ...${p} />
     <section className="stack">
-      <div className="row between"><h2>Lộ trình chủ đề</h2><span className="count num">${tstates.filter((t) => t.status === "done").length} / ${tstates.length} xong</span></div>
+      <div className="row between"><h2>${talk ? "Các tình huống" : "Lộ trình chủ đề"}</h2><span className="count num">${tstates.filter((t) => t.status === "done").length} / ${tstates.length} xong</span></div>
       <p className="muted small">1 sao: gặp hết · 2 sao: tất cả vào Stage 4 · 3 sao: học xong hết</p>
-      <${TopicPath} key=${deck + p.band} ...${p} />
+      <${TopicPath} key=${pk + p.band} ...${p} />
     </section>
     <details className="card"><summary><h2>Các Stage hoạt động thế nào?</h2></summary>
       <div className="stack" style=${{ marginTop: 14 }}>
       ${[
         ["Stage 1", "Giới thiệu", "Xem thẻ: nghĩa, giải thích, cách dùng, ví dụ, họ từ, phát âm. Ngày đầu học Stage 1 và 2."],
-        ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ. Từ vựng thêm nghe (trừ từ thuộc một họ). Mỗi dạng đủ 2 điểm."],
-        ["Stage 3", "Viết lại", "Từ hôm sau ngày gặp lần đầu. Từ vựng: nghĩa → gõ từ, từ có họ thêm chọn dạng đúng của từ. Cụm từ: điền câu, cùng gõ từ còn thiếu (cụm ngắn) hoặc xếp từ (cụm dài); khung thì gõ từ còn thiếu và chọn khung cho câu. Mỗi dạng đủ 2 điểm."],
+        ["Stage 2", "Trắc nghiệm nghĩa", "Chọn nghĩa, chọn từ. Từ vựng thêm nghe (trừ từ thuộc một họ). Giao tiếp: mẫu câu thêm chọn câu đáp phù hợp. Mỗi dạng đủ 2 điểm."],
+        ["Stage 3", "Viết lại", "Từ hôm sau ngày gặp lần đầu. Từ vựng: nghĩa → gõ từ, từ có họ thêm chọn dạng đúng của từ. Cụm từ: điền câu, cùng gõ từ còn thiếu (cụm ngắn) hoặc xếp từ (cụm dài); khung thì gõ từ còn thiếu và chọn khung cho câu. Giao tiếp: mục có trong hội thoại thêm điền vào hội thoại. Mỗi dạng đủ 2 điểm."],
         ["Stage 4", "Ôn dài hạn (FSRS 90%)", "Hẹn ôn khi bạn còn nhớ khoảng 90%, cách tối đa 180 ngày. Mỗi lần ôn 1 câu, không trắc nghiệm. Từ có họ thêm gõ dạng đúng của từ. Cụm từ: gõ cả cụm (cụm dài thì xếp từ), và gõ cụm vào câu. Sai thì ôn lại sớm hơn. Đúng ở lần ôn 180 ngày là đã xong. Mỗi ngày ôn tối đa theo Cài đặt (tự động 10 lần số mục mới), còn lại để hôm sau."],
       ].map(([s, t, d]) => html`<div key=${s} className="row" style=${{ alignItems: "flex-start" }}>
           <span className=${"chip " + stageColorOf(s)}>${s}</span><div><b>${t}</b><p className="muted small">${d}</p></div>
@@ -480,12 +531,13 @@ function Learn(p) {
   </div>`;
 }
 
-function Progress({ cat, progress, deck, bands, known, counts, streak, setTab, setSettings }) {
-  const marked = L.knownBands(known[deck]);
+function Progress(p) {
+  const { cat, progress, pk, bands, known, counts, streak, setTab } = p;
+  const marked = L.knownBands(known[pk]);
   const rows = useMemo(() => bands.map((b) => {
-    const ts = L.topicStates(cat.topicsOf(deck, b.band), progress);
+    const ts = L.topicStates(cat.topicsOf(pk, b.band), progress);
     return { ...b, learned: b.ids.filter((id) => progress[id] && progress[id].s === L.LEARNED).length, stars: ts.reduce((a, t) => a + t.stars, 0), max: ts.length * 3 };
-  }), [deck, progress]);
+  }), [pk, progress]);
   return html`<div className="screen">
     <h1>Tiến độ</h1>
     <section className="card stack" aria-label="Số mục theo Stage"><div className="row between"><h2>Theo Stage</h2><span className="count num">${nf(cat.items.length)}</span></div><${StageTiles} cat=${cat} counts=${counts} /></section>
@@ -495,8 +547,8 @@ function Progress({ cat, progress, deck, bands, known, counts, streak, setTab, s
       <section className="frame"><div className="tint c-violet"><div className="row between"><span className="pill">Chuỗi dài nhất</span><${Icon} name="star" /></div><p><span className="big num">${streak.best}</span> ngày</p></div></section>
     </div>
     <section className="card stack">
-      <h2>Đã xong theo band</h2>
-      <${DeckPicker} deck=${deck} setSettings=${setSettings} />
+      <h2>Đã xong theo ${pk === "talk" ? "cấp" : "band"}</h2>
+      <${PathPicker} ...${p} />
       ${rows.map((b) => { const raw = b.learned / b.total * 100, pct = Math.floor(raw); const hit = [100, 75, 50, 25].find((m) => raw >= m); return html`<div key=${b.band} className="bandrow">
         <b>${bandLabel(b.band)}</b>
         <${Dots} value=${raw / 100} n=${20} color="c-mint" aria-label=${pct + "% đã xong"} />
@@ -536,6 +588,8 @@ function KnowSheet({ title, next, stage4, onPick, onClose }) {
   </${Sheet}>`;
 }
 
+// Lọc band: band IELTS ("4.0-5.0") hoặc cấp Giao tiếp ("talk:A2", gồm cả mục dùng chung).
+const inBand = (x, b) => (b.startsWith("talk:") ? !!x.talk && x.talk.level === b.slice(5) : x.deck !== "talk" && x.band === b);
 function Words({ cat, progress, chooseLevel, startFree }) {
   const [f, setFState] = useState({ q: "", deck: "all", band: "all", st: "active", view: "items" });
   const [limit, setLimit] = useState(50);
@@ -546,7 +600,7 @@ function Words({ cat, progress, chooseLevel, startFree }) {
   const groups = useMemo(() => {
     const k = f.q.trim().toLowerCase(), g = { all: [], new: [], active: [], review: [], done: [] };
     for (const x of cat.items) {
-      if ((f.deck !== "all" && x.deck !== f.deck) || (f.band !== "all" && x.band !== f.band)) continue;
+      if ((f.deck !== "all" && x.deck !== f.deck) || (f.band !== "all" && !inBand(x, f.band))) continue;
       if (k && !x.text.toLowerCase().includes(k) && !x.vi.toLowerCase().includes(k)) continue;
       g.all.push(x); g[L.groupOf(stageOf(x.id))].push(x);
     }
@@ -572,10 +626,10 @@ function Words({ cat, progress, chooseLevel, startFree }) {
     </div>
     <div className="filters">
       <select className="field" value=${f.band} onChange=${(e) => setF({ band: e.target.value })} aria-label="Lọc theo band">
-        <option value="all">Mọi band</option>${L.BANDS.map((b) => html`<option key=${b} value=${b}>Band ${bandLabel(b)}</option>`)}
+        <option value="all">Mọi band, cấp</option>${L.BANDS.map((b) => html`<option key=${b} value=${b}>Band ${bandLabel(b)}</option>`)}${cat.talk.levels.map((l) => html`<option key=${l.band} value=${"talk:" + l.band}>Giao tiếp ${l.band}</option>`)}
       </select>
       <select className="field" value=${f.deck} onChange=${(e) => setF({ deck: e.target.value })} aria-label="Lọc theo loại">
-        <option value="all">Từ và cụm</option>${Object.entries(DECKS).map(([k, t]) => html`<option key=${k} value=${k}>${t}</option>`)}
+        <option value="all">Mọi loại</option>${Object.entries(DECKS).map(([k, t]) => html`<option key=${k} value=${k}>${t}</option>`)}<option value="talk">Mục riêng của Giao tiếp</option>
       </select>
     </div>
     <div className="row between wrap"><p className="muted small num">${nf(list.length)} mục</p>
@@ -585,7 +639,7 @@ function Words({ cat, progress, chooseLevel, startFree }) {
     : html`<section className="card list">
       ${list.slice(0, limit).map((x) => { const s = stageOf(x.id); return html`<div key=${x.id} className="wrow">
         ${canListen && html`<button className="icon-btn" aria-label=${"Nghe " + x.text} onClick=${() => speak(x.text)}><${Icon} name="speaker" size=${18} /></button>`}
-        <div className="w"><b>${x.text}</b> <span className="ipa small">${x.ipa}</span><p className="small">${x.vi}</p><p className="muted small">${x.en}</p><p className="muted tiny">Band ${bandLabel(x.band)}${x.ownBand && x.ownBand !== x.band ? " (cùng họ, gốc band " + bandLabel(x.ownBand) + ")" : ""} · ${posLabel(x.pos)}</p></div>
+        <div className="w"><b>${x.text}</b> <span className="ipa small">${x.ipa}</span><p className="small">${x.vi}</p><p className="muted small">${x.en}</p><p className="muted tiny">${placeOf(x)} · ${posLabel(x.pos)}</p></div>
         <button className=${"chip lvl " + STAGE_COLORS[s]} aria-label=${"Đổi mức của " + x.text + ", đang là " + STAGE_NAMES[s]} onClick=${() => setEdit(x)}>${STAGE_NAMES[s]}<${Icon} name="chevron" size=${14} /></button>
       </div>`; })}
     </section>`}
@@ -633,11 +687,11 @@ function NumberStepper({ value, range, label, onChange }) {
   </div>`;
 }
 function PerDay({ d, cat, progress, perDay, setPerDay, setReviewMax, state }) {
-  const n = perDay[d], list = cat.bands[d], b = list.find((x) => x.band === state.settings.bands[d]) || list[0];
+  const n = perDay[d] ?? L.PER_DAY.usual, list = cat.bands[d], b = list.find((x) => x.band === state.settings.bands[d]) || list[0];
   const left = b.ids.filter((id) => !progress[id] || progress[id].s === 0).length, rm = (state.settings.reviewMax || {})[d] || 0;
-  return html`<div className="tint c-slate perday"><b>${DECKS[d]}</b>
+  return html`<div className="tint c-slate perday"><b>${PATHS[d]}</b>
     <${NumberStepper} value=${n} range=${L.PER_DAY} label=${"số " + unit(d) + " mới mỗi ngày"} onChange=${(x) => setPerDay(d, x)} />
-    <p className="small center">${n ? html`<span className="num">≈ ${L.minutesPerDay(n)} phút</span> mỗi ngày · <span className="num">≈ ${nf(Math.ceil(left / n))} ngày</span> để gặp hết band ${bandLabel(b.band)}` : "Không học " + unit(d) + " mới, chỉ ôn và luyện"}</p>
+    <p className="small center">${n ? html`<span className="num">≈ ${L.minutesPerDay(n)} phút</span> mỗi ngày · <span className="num">≈ ${nf(Math.ceil(left / n))} ngày</span> để gặp hết ${d === "talk" ? "cấp " + b.band : "band " + bandLabel(b.band)}` : "Không học " + unit(d) + " mới, chỉ ôn và luyện"}</p>
     <label className="pickline"><span className="small">Ôn tối đa mỗi ngày</span>
       <select className="field" value=${rm} onChange=${(e) => setReviewMax(d, Number(e.target.value))} aria-label=${"Số " + unit(d) + " ôn tối đa mỗi ngày"}>
         <option value="0">Tự động (${nf(L.reviewCapOf(n, 0))})</option>${L.REVIEW_MAX.choices.map((x) => html`<option key=${x} value=${x}>${x}</option>`)}
@@ -650,8 +704,8 @@ function Settings(p) {
     <${SaveNotice} saveOk=${p.saveOk} />
     <${BandManager} ...${p} />
     <section className="card stack">
-      <h2 className="center">Số mục mới mỗi ngày</h2><p className="muted small center">Từ vựng và cụm từ đặt riêng, tính cho từng band. Ôn tối đa: tự động là 10 lần số mục mới (ít nhất 50); quá mức thì phần còn lại để hôm sau và tạm dừng mục mới.</p>
-      <div className="perdays">${Object.keys(DECKS).map((d) => html`<${PerDay} key=${d} d=${d} ...${p} />`)}</div>
+      <h2 className="center">Số mục mới mỗi ngày</h2><p className="muted small center">Từ vựng, cụm từ và Giao tiếp đặt riêng, tính cho từng band, cấp. Ôn tối đa: tự động là 10 lần số mục mới (ít nhất 50); quá mức thì phần còn lại để hôm sau và tạm dừng mục mới.</p>
+      <div className="perdays">${Object.keys(PATHS).map((d) => html`<${PerDay} key=${d} d=${d} ...${p} />`)}</div>
     </section>
     <section className="card stack">
       <h2 className="center">Số câu mỗi set</h2>
@@ -791,7 +845,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
     <div key=${R.pos + "-" + R.shown} className="stack" style=${{ gap: 18, animation: "enter .25s ease" }}>
       ${body}
     </div>
-    ${know && html`<${KnowSheet} stage4=${q.stage === 4} title=${feedback || q.kind === "intro" || q.kind === "w2m" ? q.it.text : q.it.deck === "words" ? "Từ này" : "Cụm này"} next=${knowNext()} onPick=${pickLevel} onClose=${() => setKnow(false)} />`}
+    ${know && html`<${KnowSheet} stage4=${q.stage === 4} title=${feedback || q.kind === "intro" || q.kind === "w2m" ? q.it.text : L.isWord(q.it) ? "Từ này" : q.it.pos === "pattern" ? "Câu này" : "Cụm này"} next=${knowNext()} onPick=${pickLevel} onClose=${() => setKnow(false)} />`}
     ${feedback && !confirmExit && !know && html`<div className=${"sheet " + (feedback.ok ? "ok" : "bad")} role="status">
       <h3><span className="pop"><${Icon} name=${feedback.ok ? "check" : "x"} size=${26} /></span>${feedback.ok ? "Chính xác!" : "Chưa đúng"}</h3>
       <p><b>${q.it.text}</b> <span className="ipa">${q.it.ipa}</span> — ${q.it.vi}</p>
@@ -811,7 +865,7 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
 
 // Thẻ câu hỏi: màu theo Stage của mục.
 function KnowButton({ it, onKnow }) {
-  return html`<button type="button" className="knowbtn" aria-label=${"Tôi đã biết " + (it.deck === "words" ? "từ" : "cụm") + " này"} onClick=${onKnow}><${Icon} name="check" size=${16} />Tôi đã biết</button>`;
+  return html`<button type="button" className="knowbtn" aria-label=${"Tôi đã biết " + (L.isWord(it) ? "từ" : it.pos === "pattern" ? "câu" : "cụm") + " này"} onClick=${onKnow}><${Icon} name="check" size=${16} />Tôi đã biết</button>`;
 }
 function Ask({ q, label, onKnow, children }) {
   return html`<div className="frame ask"><div className=${"tint " + STAGE_COLORS[q.stage]}>
@@ -834,12 +888,13 @@ function Intro({ it, cat, shown, onShow, onNext, onKnow }) {
   useEffect(() => { speak(it.text); }, []);
   return html`<div className="stack" style=${{ gap: 18 }}>
     <div className="frame ask">
-      <div className="tint c-blue"><div className="cardtop"><span className="pill">Stage 1 · ${it.deck === "words" ? "từ mới" : "cụm từ mới"}</span><${KnowButton} it=${it} onKnow=${onKnow} /></div><${WordHead} it=${it} /></div>
+      <div className="tint c-blue"><div className="cardtop"><span className="pill">Stage 1 · ${L.isWord(it) ? "từ mới" : it.pos === "pattern" ? "mẫu câu mới" : "cụm từ mới"}</span><${KnowButton} it=${it} onKnow=${onKnow} /></div><${WordHead} it=${it} /></div>
       <div className="panels">
       <button className=${"reveal" + (shown ? "" : " hidden")} data-next="1" onClick=${onShow} aria-expanded=${shown}>
         <div className="content stack" aria-hidden=${!shown}>
           <div><p className="eyebrow">Nghĩa</p><p style=${{ fontSize: 24, fontWeight: 600 }}>${it.vi}</p>${it.explain && html`<p className="small" style=${{ marginTop: 4 }}>${it.explain}</p>`}</div>
           ${it.usage && html`<div><p className="eyebrow">Cách dùng</p><p className="small">${it.usage}</p></div>`}
+          <${TalkNotes} it=${it} cat=${cat} />
           <div><p className="eyebrow">Ví dụ</p><p style=${{ fontSize: 17, fontWeight: 500 }}>${it.en}</p><p className="muted small">${it.exVi}</p></div>
           <${Family} it=${it} cat=${cat} />
         </div>
@@ -849,6 +904,17 @@ function Intro({ it, cat, shown, onShow, onNext, onKnow }) {
     </div>
     <button className="btn" onClick=${onNext}>Tiếp tục</button>
   </div>`;
+}
+// Giao tiếp: câu người kia nói, sắc thái và cách nói khác, Anh-Anh / Anh-Mỹ khác nhau.
+function TalkNotes({ it, cat }) {
+  const uk = it.uk || (cat.us && it.spell) || "", us = !cat.us && it.spell;
+  if (!it.cue && !it.register && !it.others && !uk && !us) return null;
+  return html`<${React.Fragment}>
+    ${it.cue && html`<div><p className="eyebrow">Dùng để đáp lại</p><p className="small">"${it.cue.en}" <span className="muted">${it.cue.vi}</span></p></div>`}
+    ${(it.register || it.others) && html`<div><p className="eyebrow">Sắc thái</p><p className="small">${it.register && html`<span className=${"chip " + (REGISTER_COLORS[it.register] || "c-slate")}>${cap(it.register)}</span> `}${it.others}</p></div>`}
+    ${uk && html`<p className="small"><span className="eyebrow">Anh-Anh:</span> ${uk}</p>`}
+    ${us && html`<p className="small"><span className="eyebrow">Anh-Mỹ viết:</span> ${us}</p>`}
+  </${React.Fragment}>`;
 }
 // Họ từ của mục: gốc và cách ghép, các từ trong họ (từ đang học tô màu, từ cơ bản không có trong kho chỉ để xem), họ khác cùng gốc.
 function Family({ it, cat, compact }) {
@@ -884,11 +950,14 @@ function FrameBlank({ it, ex }) {
 }
 function MCQ({ q, it, cat, locked, answered, onKnow, onAnswer, onNoListen }) {
   const [picked, setPicked] = useState(null);
+  const gap = useMemo(() => (q.kind === "dialog" ? L.dialogGap(it, Math.random) : null), []);
   const options = useMemo(() => L.shuffle(q.kind === "form"
     ? [it, ...L.shuffle(L.formOptions(it), Math.random).slice(0, 3).map((m) => ({ id: m.id || "basic:" + m.text, text: m.text }))]
+    : q.kind === "dialog" ? [{ id: it.id, text: gap.line.en }, ...L.dialogOptions(gap, cat.talk.lines, Math.random).map((t, i) => ({ id: "line:" + i, text: t }))]
+    : q.kind === "reply" ? [it, ...L.replyOptions(it, cat.items, Math.random)]
     : [it, ...L.distractors(it, cat.items, Math.random)], Math.random), []);
   const showVi = q.kind === "w2m";
-  useEffect(() => { if (q.kind === "listen" || q.kind === "w2m") speak(it.text); }, []);
+  useEffect(() => { if (q.kind === "listen" || q.kind === "w2m") speak(it.text); else if (q.kind === "reply") speak(it.cue.en); }, []);
   const pick = (o) => { if (locked) return; setPicked(o.id); onAnswer(o.id === it.id); };
   useEffect(() => {
     const key = (e) => { const o = options[Number(e.key) - 1]; if (o && !locked && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); pick(o); } };
@@ -897,14 +966,17 @@ function MCQ({ q, it, cat, locked, answered, onKnow, onAnswer, onNoListen }) {
   });
   let prompt;
   // Câu cho từ: thêm câu ví dụ tiếng Anh (không bản dịch, để không lộ nghĩa).
-  if (q.kind === "w2m") prompt = html`<div className="stack" style=${{ gap: 12 }}><${WordHead} it=${it} />${it.deck === "words" && it.en && html`<p className="small">${it.en}</p>`}</div>`;
+  if (q.kind === "w2m") prompt = html`<div className="stack" style=${{ gap: 12 }}><${WordHead} it=${it} />${L.isWord(it) && it.en && html`<p className="small">${it.en}</p>`}</div>`;
+  else if (q.kind === "reply") prompt = html`<div className="row" style=${{ gap: 12, alignItems: "flex-start" }}>${canListen && html`<button className="speak" aria-label="Nghe lại" onClick=${() => speak(it.cue.en)}><${Icon} name="speaker" /></button>`}
+    <div><p className="sentence">"${it.cue.en}"</p><p className="muted small">${it.cue.vi}</p></div></div>`;
+  else if (q.kind === "dialog") prompt = html`<${DialogGap} gap=${gap} />`;
   else if (q.kind === "m2w") prompt = html`<${Meaning} it=${it} />`;
   else if (q.kind === "listen") prompt = html`<button className="speak big" aria-label="Nghe lại" onClick=${() => speak(it.text)}><${Icon} name="speaker" size=${40} /></button>`;
   else if (q.kind === "frame") prompt = html`<${FrameBlank} it=${it} ex=${q.ex || EX0} />`;
   else if (q.kind === "form") prompt = html`<${FormBlank} it=${it} />`;
   else prompt = html`<${Blank} it=${it} ex=${q.ex || EX0} />`;
   return html`<div className="stack" style=${{ gap: 18 }}>
-    <${Ask} q=${q} onKnow=${onKnow} label=${{ w2m: "Chọn nghĩa đúng", m2w: it.deck === "words" ? "Chọn từ đúng" : "Chọn cụm đúng", listen: "Nghe và chọn", blank: "Điền vào chỗ trống", frame: "Chọn khung cho câu", form: "Chọn dạng đúng của từ" }[q.kind]}>${prompt}</${Ask}>
+    <${Ask} q=${q} onKnow=${onKnow} label=${{ reply: "Người kia nói. Chọn câu đáp phù hợp nhất", dialog: "Chọn câu còn thiếu trong hội thoại", w2m: "Chọn nghĩa đúng", m2w: L.isWord(it) ? "Chọn từ đúng" : it.pos === "pattern" ? "Chọn câu đúng" : "Chọn cụm đúng", listen: "Nghe và chọn", blank: "Điền vào chỗ trống", frame: "Chọn khung cho câu", form: "Chọn dạng đúng của từ" }[q.kind]}>${prompt}</${Ask}>
     <div className="options">
       ${options.map((o, i) => {
         const right = o.id === it.id, cls = answered ? (right ? " ok" : o.id === picked ? " bad" : "") : "";
@@ -916,6 +988,12 @@ function MCQ({ q, it, cat, locked, answered, onKnow, onAnswer, onNoListen }) {
     </div>
     ${q.kind === "listen" && !locked && html`<button className="link" onClick=${onNoListen}>Không nghe được</button>`}
   </div>`;
+}
+// Đoạn hội thoại có một lượt để trống
+function DialogGap({ gap }) {
+  return html`<div className="stack" style=${{ gap: 8 }}><p className="eyebrow">${gap.title}</p>
+    <div className="dialog compact">${gap.lines.map((l, i) => html`<div key=${i} className=${"dline" + (i % 2 ? " right" : "")}><span className="who small">${l.who}</span>
+      <div className="bubble">${l.gap ? html`<span className="blank"> </span>` : html`<p>${l.en}</p>`}</div></div>`)}</div></div>`;
 }
 function Arrange({ q, it, locked, onKnow, onAnswer }) {
   const { units, pattern } = useMemo(() => L.arrangeUnits(it), []);
@@ -957,17 +1035,17 @@ function TypeQ({ q, it, cat, locked, onKnow, onAnswer }) {
     setCls(ok ? "ok" : "bad"); onAnswer(ok);
   };
   return html`<form className="stack" style=${{ gap: 18 }} onSubmit=${check}>
-    <${Ask} q=${q} onKnow=${onKnow} label=${gap ? "Gõ từ còn thiếu" : cz ? "Gõ cụm vào chỗ trống" : fz ? "Gõ dạng đúng của từ trong ngoặc" : it.deck === "words" ? "Gõ tiếng Anh" : L.isFrame(it) ? "Gõ cả khung, bỏ qua chỗ …" : "Gõ cả cụm"}>${gap ? html`<${Meaning} it=${it} /><p className="sentence gapline">${gap.before}<span className="blank"> </span>${gap.after}</p>` : cz ? html`<${Blank} it=${it} ex=${q.ex || EX0} />` : fz ? html`<${FormBlank} it=${it} />` : html`<${Meaning} it=${it} />`}</${Ask}>
+    <${Ask} q=${q} onKnow=${onKnow} label=${gap ? "Gõ từ còn thiếu" : cz ? "Gõ cụm vào chỗ trống" : fz ? "Gõ dạng đúng của từ trong ngoặc" : L.isWord(it) ? "Gõ tiếng Anh" : L.isFrame(it) ? "Gõ cả khung, bỏ qua chỗ …" : "Gõ cả cụm"}>${gap ? html`<${Meaning} it=${it} /><p className="sentence gapline">${gap.before}<span className="blank"> </span>${gap.after}</p>` : cz ? html`<${Blank} it=${it} ex=${q.ex || EX0} />` : fz ? html`<${FormBlank} it=${it} />` : html`<${Meaning} it=${it} />`}</${Ask}>
     <input className=${"field answer " + cls} value=${val} onInput=${(e) => { setVal(e.target.value); if (typo === 1) setTypo(2); if (bare === 1) setBare(2); }} readOnly=${locked} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck="false" aria-label="Câu trả lời" placeholder="Gõ ở đây…" autoFocus />
     <p className="hint">${(gap && gap.particle) || fz ? "" : "Bắt đầu bằng \"" + target[0] + "\" · "}${words > 1 ? words + " từ" : L.normalizeAnswer(target).length + " chữ cái"}</p>
     ${typo === 1 && !locked && html`<p className="notice info" role="status">Gần đúng rồi, có vẻ sai một chữ. Kiểm tra chính tả rồi gõ lại nhé, không bị trừ điểm.</p>`}
     ${bare === 1 && !locked && html`<p className="notice info" role="status">Đúng từ rồi, nhưng chưa chia cho hợp với câu (số nhiều, ngôi, thì…). Sửa lại nhé, không bị trừ điểm.</p>`}
-    ${other && !locked && html`<p className="notice info" role="status">"${other}" đúng nghĩa, nhưng đang hỏi ${it.deck === "words" ? "từ" : "cụm"} khác. Gõ lại nhé, không bị trừ điểm.</p>`}
+    ${other && !locked && html`<p className="notice info" role="status">"${other}" đúng nghĩa, nhưng đang hỏi ${L.isWord(it) ? "từ" : "cụm"} khác. Gõ lại nhé, không bị trừ điểm.</p>`}
     <button className="btn" type="submit" disabled=${!val.trim() || locked}>Kiểm tra</button>
   </form>`;
 }
 
-function Result({ result, streak, tstates, deck, band, plan, startSession, setTab }) {
+function Result({ result, streak, tstates, pk, band, plan, startSession, setTab }) {
   const acc = result.total ? Math.round(result.right / result.total * 100) : null;
   const stars = acc === null || acc >= 90 ? 3 : acc >= 70 ? 2 : 1;
   const cur = tstates.find((t) => t.status === "current");
@@ -983,8 +1061,8 @@ function Result({ result, streak, tstates, deck, band, plan, startSession, setTa
       ${result.moves.length === 0 ? html`<p className="muted">Chưa mục nào chuyển Stage trong buổi này.</p>`
         : result.moves.map((m, i) => html`<div key=${i} className="move"><span style=${{ color: "var(--mint-st)", display: "inline-grid" }}><${Icon} name="arrowUp" /></span><b className="grow">${m.text}</b><span className=${"chip " + stageColorOf(m.to)}>${m.to}</span></div>`)}
     </section>`}
-    ${cur && !result.free && html`<section className="frame"><div className="tint c-violet"><div><p className="small">Chủ đề đang học</p><h3>${topicLabel(cur.name)}</h3></div><${Dots} value=${cur.seen / cur.total} /><p className="small num">${cur.seen} / ${cur.total} ${unit(deck)} đã gặp</p></div></section>`}
-    ${plan.any && html`<p className="center muted num">${DECKS[deck]} · Band ${bandLabel(band)}: còn khoảng ${nf(plan.questions)} câu, ${nf(plan.sets)} set</p><button className="btn" onClick=${startSession}>Học set tiếp</button>`}
+    ${cur && !result.free && html`<section className="frame"><div className="tint c-violet"><div><p className="small">${pk === "talk" ? "Tình huống" : "Chủ đề"} đang học</p><h3>${topicLabel(cur.name)}</h3></div><${Dots} value=${cur.seen / cur.total} /><p className="small num">${cur.seen} / ${cur.total} ${unit(pk)} đã gặp</p></div></section>`}
+    ${plan.any && html`<p className="center muted num">${pathLabel(pk, band)}: còn khoảng ${nf(plan.questions)} câu, ${nf(plan.sets)} set</p><button className="btn" onClick=${startSession}>Học set tiếp</button>`}
     <button className="btn btn-secondary" onClick=${() => setTab("home", true)}>Về trang chủ</button>
   </div>`;
 }
@@ -995,7 +1073,7 @@ const deviceId = (() => {
   if (!d) { d = "d-" + Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, "0")).join(""); store.setPref("va-device", d); }
   return d;
 })();
-function Root({ cat }) {
+function Root({ cats }) {
   const [view, setView] = useState({ name: "start" });
   const ref = useRef(null); // tài khoản đang mở
   const show = (name, extra) => setView({ name, ...extra });
@@ -1029,7 +1107,7 @@ function Root({ cat }) {
   }, []);
 
   const forget = () => { const id = ref.current && ref.current.user.id; leave(); if (id) dropAccount(localStorageSafe, id); store.dropPref("va-user"); };
-  if (view.name === "app") return html`<${App} key=${view.acc.user.id} cat=${cat} account=${view.acc}
+  if (view.name === "app") return html`<${App} key=${view.acc.user.id} cats=${cats} account=${view.acc}
     onSignOut=${async () => { await call("POST", "signout"); forget(); toLogin(); }} onDeleted=${() => { forget(); toLogin("Đã xoá tài khoản."); }} />`;
   if (view.name === "import") return html`<${ImportPrompt} old=${view.old} username=${view.acc.user.username}
     onImport=${() => { view.acc.importState(view.old); store.setPref("va-legacy-done", true); view.acc.sync(); show("app", { acc: view.acc }); }}
@@ -1046,10 +1124,13 @@ const root = ReactDOM.createRoot(document.getElementById("root"));
 async function boot() {
   const get = async (u) => { const r = await fetch(u); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); };
   try {
-    const [w, p, f] = await Promise.all([get("data/vocab.json"), get("data/phrases.json"), get("data/families.json")]);
-    const items = L.normalizeItems(w, p);
-    const fams = L.attachFamilies(items, f);
-    root.render(html`<${Root} cat=${makeCatalog(L.groupFamilies(items), fams)} />`);
+    const [w, p, f, t, sits, spell] = await Promise.all(["vocab", "phrases", "families", "talk", "talk-situations", "us-spelling"].map((n) => get("data/" + n + ".json")));
+    const items = L.normalizeItems(w, p, t);
+    const fams = L.attachFamilies(items, f), all = L.groupFamilies(items), talk = L.buildTalk(all, t, sits);
+    SIT_NAMES = Object.fromEntries(sits.map((s) => [s.id, s.name]));
+    // Hai cách hiện cùng một kho: IELTS (Anh-Anh) và Giao tiếp (Anh-Mỹ). Tiến độ theo id nên dùng chung.
+    const cats = { ielts: makeCatalog(all.map((x) => L.viewItem(x, spell, false)), fams, talk, false), talk: makeCatalog(all.map((x) => L.viewItem(x, spell, true)), fams, talk, true) };
+    root.render(html`<${Root} cats=${cats} />`);
   } catch (e) {
     console.error(e);
     root.render(html`<div className="loading"><p>Không tải được dữ liệu. Kiểm tra mạng rồi thử lại.</p><br /><button className="btn" onClick=${boot}>Thử lại</button></div>`);

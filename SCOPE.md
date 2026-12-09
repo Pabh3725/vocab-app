@@ -103,6 +103,23 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 - Số từ ở từng Stage, số từ đã học xong, số ngày học liên tiếp.
 - Tiến độ từng band (%) và danh sách chủ đề kèm sao.
 
+## Giao tiếp (đang làm)
+
+- Lộ trình riêng ngang IELTS: tiếng Anh hằng ngày, 3 cấp A2 / B1 / B2, mỗi cấp chia tình huống mở khoá lần lượt (như chủ đề, không gộp / tách theo số mục). Khoảng 1.500 mục: từ, cụm từ, mẫu câu, hội thoại ngắn. Danh sách tình huống: `GIAO-TIEP.md`.
+- Chọn lộ trình ở màn Học (và màn chào): **IELTS** (rồi từ vựng / cụm từ, theo band) hoặc **Giao tiếp** (theo cấp). Số mục mới mỗi ngày, ôn tối đa đặt riêng cho Giao tiếp.
+- Dữ liệu: `data/talk.csv` (sửa ở đây, chạy `scripts/talk-json.py` để kiểm tra và ghi `talk.json`); tình huống và hội thoại ở `data/talk-situations.json`.
+  - Mục mới (id `t0001`…): từ, cụm (phrasal verb…) hoặc mẫu câu; có nghĩa, giải thích, cách dùng, 1–3 câu ví dụ, từ Anh-Anh tương ứng, sắc thái (thân mật / trung tính / lịch sự / trang trọng) kèm cách nói khác, và câu người kia nói (mẫu câu dùng để đáp).
+  - Dòng `ref`: mục có sẵn trong kho IELTS, giữ id nên **tiến độ chung**; chỉ thêm cách viết và IPA Mỹ. Mục đã học (hay đánh dấu xong) bên IELTS thì không giới thiệu lại nhưng vẫn tính là đã gặp. Mục riêng của Giao tiếp không có band IELTS.
+  - Thứ tự dòng trong mỗi tình huống là thứ tự giới thiệu. Tình huống chưa có mục thì chưa hiện.
+  - `loose`: câu đáp dùng được trong nhiều tình huống (Same here, No worries, câu chào tạm biệt…), không dùng làm đáp án sai của bài chọn câu đáp.
+- Tiếng Anh-Mỹ: Giao tiếp hiện cách viết, IPA và giọng đọc Mỹ (cả câu ví dụ, theo bảng `data/us-spelling.json`, tạo bằng `scripts/us-spelling.py`); IELTS giữ Anh-Anh. Gõ cách viết còn lại (colour / color) vẫn chấm đúng ở cả hai lộ trình. Thẻ giới thiệu ghi từ Anh-Anh khi khác (apartment — Anh-Anh: flat).
+- Ôn đến hạn ở lộ trình Giao tiếp: mọi mục thuộc Giao tiếp (cả mục dùng chung). Mục dùng chung cũng đến hạn ở lộ trình IELTS cùng loại, ôn ở đâu cũng được.
+- Mẫu câu học qua Stage 1–4 như cụm từ (khung có "..." như khung). Dạng câu thêm:
+  - **Chọn câu đáp phù hợp** (Stage 2, mẫu câu có câu người kia nói): nghe / đọc câu người kia nói, chọn câu đáp trong 4. Đáp án sai ưu tiên mẫu câu của tình huống khác cùng cấp; không lấy câu `loose`, và người kia không hỏi thì không lấy câu hỏi (hỏi tiếp chuyện cũng là cách đáp).
+  - **Điền vào hội thoại** (Stage 3, mục có lượt nói trong hội thoại): đoạn hội thoại để trống một lượt, chọn trong 4 lượt nói.
+- Hội thoại là bài đọc: nút "Hội thoại" ở tình huống đã mở (màn Học và Trang chủ), nghe từng lượt hoặc cả bài, bản dịch ẩn / hiện.
+- Làm theo thứ tự: khung app + cấp A2 (đã xong tình huống 1–6), rồi B1, B2.
+
 ## Ngoài phạm vi 1.0
 
 AI · mức kỹ lưỡng · ngữ pháp, đọc, viết, nói · app điện thoại · bảng xếp hạng.

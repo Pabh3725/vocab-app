@@ -2,6 +2,7 @@
 import * as F from "./fsrs.js";
 
 export const BANDS = ["4.0-5.0", "5.0-6.0", "6.0-6.5", "6.5-7.0", "7.0-7.5", "7.5-8.0", "8.0+"];
+export const LEVELS = ["A2", "B1", "B2"]; // cấp của lộ trình Giao tiếp
 // Bộ band cũ (trước 26/11/2026). Tên cũ đổi sang band mới nhận phần lớn số mục của nó; 3.0-3.5 không còn
 // (từ vựng đã xoá, cụm từ dồn vào 4.0-5.0) nên không coi là đã học band nào.
 const OLD_BANDS = ["3.0-3.5", "4.0-4.5", "5.0", "6.0-6.5", "7.0+", "7.5", "8.0+"];
@@ -24,21 +25,92 @@ export function addDays(key, n) {
 }
 
 // ---------- Dữ liệu ----------
-export function normalizeItems(words, phrases) {
+// Giao tiếp (talk): mục mới có deck "talk", band là cấp (A2…), chủ đề là tình huống; type theo kind (word / phrase / pattern).
+// Dòng kind "ref" trỏ tới mục có sẵn trong kho: chỉ thêm cách viết và IPA Mỹ (it.us).
+export function normalizeItems(words, phrases, talk = []) {
   const toItem = (x, deck) => ({
-    id: x.id, deck, text: deck === "words" ? x.word : x.phrase, ipa: x.ipa || "",
-    pos: deck === "words" ? x.part_of_speech : x.kind,
+    id: x.id, deck, type: deck === "words" || x.kind === "word" ? "word" : "phrase",
+    text: deck === "words" ? x.word : deck === "phrases" ? x.phrase : x.text, ipa: x.ipa || "",
+    pos: deck === "words" ? x.part_of_speech : deck === "phrases" ? x.kind : x.pos,
     vi: x.meaning_vi, en: x.example_en, exVi: x.example_vi, note: x.note || "",
     // Từ vựng: giải thích nghĩa (tiếng Việt, không chứa từ đang học) và cách dùng (mẫu câu, từ hay đi kèm).
     explain: x.explain_vi || "", usage: x.usage || "",
     // Câu ví dụ: câu 1 ở thẻ giới thiệu; câu 2, 3 (nếu có) dùng cho bài điền câu / chọn khung.
     exs: [[x.example_en, x.example_vi], [x.example2_en, x.example2_vi], [x.example3_en, x.example3_vi]].filter(([en]) => en).map(([en, vi]) => ({ en, vi: vi || "" })),
-    band: x.band, topic: x.topic,
+    band: deck === "talk" ? x.level : x.band, topic: deck === "talk" ? x.situation : x.topic,
+    // Giao tiếp: từ Anh-Anh tương ứng (UK flat), sắc thái, cách nói khác, câu người kia nói (để chọn câu đáp).
+    ...(deck === "talk" ? { uk: x.uk || "", register: x.register || "", others: x.others || "", cue: x.cue_en ? { en: x.cue_en, vi: x.cue_vi || "" } : null, loose: !!x.loose } : {}),
   });
-  return [
+  const items = [
     ...words.filter((x) => x.approved).map((x) => toItem(x, "words")),
     ...phrases.filter((x) => x.approved).map((x) => toItem(x, "phrases")),
+    ...talk.filter((x) => x.approved && x.kind !== "ref").map((x) => toItem(x, "talk")),
   ];
+  const byId = new Map(items.map((x) => [x.id, x]));
+  for (const r of talk) if (r.kind === "ref" && byId.has(r.id)) byId.get(r.id).us = { text: r.text || "", ipa: r.ipa || "" };
+  return items;
+}
+
+// ---------- Giao tiếp ----------
+// Lộ trình Giao tiếp: mỗi cấp gồm các tình huống theo thứ tự trong talk-situations; trong tình huống giữ thứ tự dòng của talk.csv.
+// Mục dùng chung với kho IELTS (ref) giữ nguyên id nên tiến độ chung. Một mục chỉ thuộc tình huống đầu tiên có nó.
+// Gắn it.talk = { level, sit, lines }: lines là các lượt nói trong hội thoại dùng mục đó (cho bài điền vào hội thoại).
+export function buildTalk(items, rows, situations) {
+  const byId = new Map(items.map((x) => [x.id, x])), bySit = new Map(situations.map((s) => [s.id, []]));
+  for (const r of rows) if (byId.has(r.id) && bySit.has(r.situation)) bySit.get(r.situation).push(r.id);
+  const levelOf = {}, topics = {}, lines = [];
+  for (const s of situations) {
+    const ids = bySit.get(s.id).filter((id) => !Object.hasOwn(levelOf, id));
+    if (!ids.length) continue; // tình huống chưa soạn
+    for (const id of ids) { levelOf[id] = s.level; byId.get(id).talk = { level: s.level, sit: s.id, lines: [] }; }
+    (topics[s.level] ||= []).push({ name: s.id, ids });
+  }
+  for (const s of situations) for (const d of s.dialogues || []) d.lines.forEach((l, i) => {
+    const x = { d, i, sit: s.id, level: s.level, en: l.en, item: l.item || null };
+    lines.push(x);
+    if (l.item && byId.has(l.item) && byId.get(l.item).talk) byId.get(l.item).talk.lines.push(x);
+  });
+  const levels = LEVELS.filter((l) => topics[l]).map((l) => ({ band: l, ids: topics[l].flatMap((t) => t.ids), total: topics[l].reduce((a, t) => a + t.ids.length, 0) }));
+  return { levels, topics, levelOf, lines, situations };
+}
+// Chính tả Mỹ: đổi từng từ theo bảng Anh → Mỹ (colour → color), giữ chữ hoa đầu từ.
+export function toUS(s, spell) {
+  return s && s.replace(/[A-Za-z]+/g, (w) => { const u = Object.hasOwn(spell, w.toLowerCase()) && spell[w.toLowerCase()]; return !u ? w : w[0] !== w[0].toLowerCase() ? u[0].toUpperCase() + u.slice(1) : u; });
+}
+// Cách hiện một mục theo lộ trình: Giao tiếp dùng cách viết và IPA Mỹ, IELTS giữ Anh-Anh.
+// spell: cách viết còn lại, cũng chấm đúng (gõ colour khi đang hỏi color). Câu ví dụ đổi theo, để bài điền câu vẫn tìm được từ.
+export function viewItem(it, spell, us) {
+  const t = (s) => toUS(s, spell);
+  if (!us) { const u = t(it.text); return u !== it.text ? { ...it, spell: u } : it; }
+  const text = (it.us && it.us.text) || t(it.text), uk = text !== it.text ? it.text : it.uk && t(it.uk) === text ? it.uk : ""; // neighbour / neighbor
+  return { ...it, text, ipa: (it.us && it.us.ipa) || it.ipa, en: t(it.en), exs: it.exs.map((e) => ({ en: t(e.en), vi: e.vi })), usage: t(it.usage), ...(uk ? { spell: uk } : {}) };
+}
+// Điền vào hội thoại: một lượt nói dùng mục này, kèm tối đa 3 lượt trước và 1 lượt sau. null nếu không có.
+export function dialogGap(it, rnd) {
+  const ls = it.talk ? it.talk.lines : [];
+  if (!ls.length) return null;
+  const x = ls[Math.floor(rnd() * ls.length)], from = Math.max(0, x.i - 3);
+  return { line: x, title: x.d.title, lines: x.d.lines.slice(from, x.i + 2).map((l, k) => ({ ...l, gap: from + k === x.i })) };
+}
+// Đáp án sai của bài điền vào hội thoại: lượt nói của mục khác, ưu tiên cùng tình huống rồi cùng cấp.
+export function dialogOptions(gap, lines, rnd, n = 3) {
+  const out = [], seen = new Set([normalizeAnswer(gap.line.en)]);
+  const ok = (x) => x.item && x.item !== gap.line.item;
+  for (const list of [lines.filter((x) => x.sit === gap.line.sit), lines.filter((x) => x.level === gap.line.level), lines]) {
+    for (const x of shuffle(list.filter(ok), rnd)) { if (out.length >= n) return out; const k = normalizeAnswer(x.en); if (!seen.has(k)) { seen.add(k); out.push(x.en); } }
+  }
+  return out;
+}
+// Chọn câu đáp: đáp án sai ưu tiên mẫu câu của tình huống khác cùng cấp (cùng tình huống dễ có câu cũng đáp được),
+// thiếu mới lấy cùng tình huống. Không lấy: câu đáp cho cùng câu người kia nói, khung có "...", câu đáp dùng được
+// trong nhiều tình huống (loose: Same here, No worries…), và câu hỏi khi người kia không hỏi (hỏi tiếp chuyện cũng là cách đáp).
+const isQuestion = (s) => /\?\s*$/.test(s);
+export function replyOptions(it, pool, rnd, n = 3) {
+  const cue = normalizeAnswer(it.cue.en), sit = it.talk && it.talk.sit, ask = isQuestion(it.cue.en);
+  const cands = pool.filter((c) => c.deck === "talk" && c.pos === it.pos && c.id !== it.id && c.talk && !isFrame(c) && !c.loose && (ask || !isQuestion(c.text)) && !(c.cue && normalizeAnswer(c.cue.en) === cue));
+  const out = [], texts = new Set([normalizeAnswer(it.text)]), other = cands.filter((c) => c.talk.sit !== sit);
+  for (const list of [other.filter((c) => c.band === it.band), other, cands]) for (const c of shuffle(list, rnd)) { if (out.length >= n) return out; const k = normalizeAnswer(c.text); if (!texts.has(k)) { texts.add(k); out.push(c); } }
+  return out;
 }
 
 // Họ từ: gắn vào từng mục (it.fam). Thành viên đầu là từ đầu họ; từ cơ bản không có trong kho (không id) chỉ để xem.
@@ -229,7 +301,7 @@ export function undoChange(state, e) {
 
 // ---------- Điểm Stage 2–3 ----------
 // Mỗi dạng câu cần KIND_POINTS điểm, lưu ở k = { dạng: điểm }; p là tổng (bản cũ đọc p).
-export const isWord = (it) => it.deck === "words";
+export const isWord = (it) => it.type === "word";
 // Điểm từng dạng; tiến độ cũ chỉ có p thì chia lần lượt cho các dạng, luôn chừa ít nhất 1 điểm.
 export function kindPoints(pr, kinds) {
   const out = Object.fromEntries(kinds.map((k) => [k, pr.k ? Math.min(KIND_POINTS, pr.k[k] || 0) : 0]));
@@ -395,7 +467,7 @@ function sameText(it, value, target) {
   const a = looseText(value), b = looseText(target);
   return a === b || (/\bone's\b/.test(b) && a.replace(/\b(my|your|his|her|our|their|its)\b/g, "one's") === b);
 }
-export const isCorrectTyped = (it, value) => sameText(it, value, it.text);
+export const isCorrectTyped = (it, value) => sameText(it, value, it.text) || (!!it.spell && sameText(it, value, it.spell));
 // Gõ từ còn thiếu: chỉ từ đó, hoặc gõ lại cả cụm.
 export const isCorrectGap = (it, value, gap) => normalizeAnswer(value) === normalizeAnswer(gap.answer) || sameText(it, value, it.text);
 // Gõ cụm vào câu ví dụ: đúng dạng trong câu (took a photo; put … away) hoặc dạng gốc của cụm.
@@ -418,7 +490,7 @@ export function nearMiss(value, targets, pool) {
 // Từ khác có cùng nghĩa tiếng Việt mà người học gõ đúng (vd. for example / for instance); null nếu không.
 export function sameMeaning(it, value, pool) {
   const v = normalizeAnswer(value), vi = it.vi.trim().toLowerCase();
-  return (v && pool.find((x) => x.id !== it.id && x.deck === it.deck && x.vi.trim().toLowerCase() === vi && normalizeAnswer(x.text) === v && v !== normalizeAnswer(it.text))) || null;
+  return (v && pool.find((x) => x.id !== it.id && x.type === it.type && x.vi.trim().toLowerCase() === vi && normalizeAnswer(x.text) === v && v !== normalizeAnswer(it.text))) || null;
 }
 // Xếp từ thành cụm hoặc khung: pattern = từng ô, "…" là chỗ có sẵn của khung, null là ô phải xếp; units = các từ.
 export function arrangeUnits(it) {
@@ -457,13 +529,14 @@ function pickDistractors(it, pool, rnd, n, had = []) {
   // Cụm từ: hai đáp án dễ nhầm cùng động từ / từ đầu hoặc cùng tiểu từ / từ cuối.
   if (!isWord(it)) {
     const ends = (x) => { const w = normalizeAnswer(x.text).split(" "); return [w[0], w[w.length - 1]]; }, [a, b] = ends(it);
-    const near = pool.filter((c) => { if (c.deck !== it.deck || c.pos !== it.pos || isFrame(c) !== isFrame(it)) return false; const [x, y] = ends(c); return x === a || y === b; });
+    const near = pool.filter((c) => { if (c.deck !== it.deck || c.type !== it.type || c.pos !== it.pos || isFrame(c) !== isFrame(it)) return false; const [x, y] = ends(c); return x === a || y === b; });
     const all = n; n = 2; take(near); n = all;
   }
-  const same = pool.filter((c) => c.deck === it.deck && c.band === it.band && (isWord(it) || isFrame(c) === isFrame(it)));
+  const same = pool.filter((c) => c.deck === it.deck && c.type === it.type && c.band === it.band && (isWord(it) || isFrame(c) === isFrame(it)));
   take(same.filter((c) => c.pos === it.pos));
   if (out.length < n) take(same);
-  if (out.length < n) take(pool.filter((c) => c.deck === it.deck));
+  if (out.length < n) take(pool.filter((c) => c.deck === it.deck && c.type === it.type));
+  if (out.length < n) take(pool.filter((c) => c.type === it.type));
   return out;
 }
 
@@ -504,7 +577,14 @@ export function pickExample(it, kind, rnd, avoid) {
 export const exampleAt = (it, ex) => exampleOf(it, ex ? ex.i : 0);
 
 // ---------- Dạng câu hỏi ----------
-export function stageKinds(it, stage, { canListen }) {
+// Giao tiếp thêm: Stage 2 chọn câu đáp (mẫu câu có câu người kia nói), Stage 3 điền vào hội thoại (mục có trong hội thoại).
+export function stageKinds(it, stage, opts) {
+  const kinds = baseKinds(it, stage, opts);
+  if (stage === 2 && it.cue) kinds.push("reply");
+  if (stage === 3 && it.talk && it.talk.lines.length) kinds.push("dialog");
+  return kinds;
+}
+function baseKinds(it, stage, { canListen }) {
   // Từ thuộc một họ bỏ câu nghe ở Stage 2: đã có thêm câu dạng đúng của từ, học cả họ một lượt đỡ nặng.
   if (stage === 2) return ["w2m", "m2w", ...(isWord(it) && !it.fam && canListen ? ["listen"] : [])];
   // Từ có họ: thêm dạng đúng của từ, trắc nghiệm ở Stage 3 (nếu đủ đáp án), tự gõ ở Stage 4.
@@ -568,8 +648,10 @@ function byRisk(progress, ids, today) {
   const r = (id) => { const f = fsrsOf(progress[id]); return F.retrievability(daysBetween(f.rv, today), f.s); };
   return ids.map((id) => [id, r(id)]).sort((a, b) => a[1] - b[1]).map((x) => x[0]);
 }
-export function dayPlan({ progress, topics, today, daily, newPerDay, reviewMax = reviewCapOf(newPerDay), byId, opts, deck, band }) {
-  const mine = (id) => byId[id] && (!deck || byId[id].deck === deck), ids = Object.keys(progress).filter((id) => mine(id) && (!band || byId[id].band === band));
+// Giao tiếp: inDeck (mục thuộc lộ trình, để ôn) và inBand (mục của cấp đang chọn) thay cho deck và band.
+export function dayPlan({ progress, topics, today, daily, newPerDay, reviewMax = reviewCapOf(newPerDay), byId, opts, deck, band, inDeck, inBand }) {
+  const mine = inDeck ? (id) => !!byId[id] && inDeck(id) : (id) => byId[id] && (!deck || byId[id].deck === deck);
+  const here = inBand || ((id) => !band || byId[id].band === band), ids = Object.keys(progress).filter((id) => mine(id) && here(id));
   const allDue = dueIds(progress, today).filter(mine), room = Math.max(0, reviewMax - reviewedToday(progress, today, mine));
   const due = allDue.length > room ? byRisk(progress, allDue, today).slice(0, room) : allDue, held = allDue.length - due.length;
   const cut = held > 0 ? "none" : allDue.length > reviewMax / 2 ? "half" : null;
@@ -594,7 +676,8 @@ export function otherPaths({ progress, byId, today, deck, bands }) {
     else if (p.s === 4 && p.due <= today && it.deck !== deck) at(it.deck, bands[it.deck]).due++;
   }
   delete m[deck + "|" + bands[deck]];
-  return Object.values(m).sort((a, b) => (a.deck === b.deck ? BANDS.indexOf(a.band) - BANDS.indexOf(b.band) : a.deck === deck ? -1 : 1));
+  const rank = (b) => [...BANDS, ...LEVELS].indexOf(b);
+  return Object.values(m).sort((a, b) => (a.deck === b.deck ? rank(a.band) - rank(b.band) : a.deck === deck ? -1 : 1));
 }
 
 // Trộn nhiều danh sách cho đều, giữ thứ tự trong từng danh sách.

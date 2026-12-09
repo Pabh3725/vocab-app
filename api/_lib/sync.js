@@ -7,7 +7,7 @@ import { mergeSettings, isPath } from "../../js/settings.js";
 export const LIMITS = { items: 3000, days: 2000, data: 600, settings: 4000 };
 const isInt = (n, max) => Number.isInteger(n) && n >= 0 && n <= max;
 const isObj = (x) => !!x && typeof x === "object" && !Array.isArray(x);
-const DAY = /^\d{4}-\d\d-\d\d$/, ITEM = /^[wp]\d{3,6}$/, DEVICE = /^[A-Za-z0-9-]{8,40}$/;
+const DAY = /^\d{4}-\d\d-\d\d$/, ITEM = /^[wpt]\d{3,6}$/, DEVICE = /^[A-Za-z0-9-]{8,40}$/;
 
 // ats: ô → thời điểm. Máy chạy bản cũ không gửi.
 const validAts = (x) => x === undefined || (isObj(x) && Object.keys(x).length <= 40 && Object.entries(x).every(([p, t]) => isPath(p) && isInt(t, 1e14)));
