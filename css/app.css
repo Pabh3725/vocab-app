@@ -208,6 +208,17 @@ details.card[open] summary::after { content: "−"; }
 .fam.on .tiny { color: inherit; }
 .fam.basic { border-style: dashed; color: var(--muted); font-weight: 400; }
 .formhint { white-space: nowrap; }
+/* Hội thoại Giao tiếp: lượt nói xen kẽ hai bên */
+.dialogtabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.dialogtabs .chip { border: 1px solid var(--line); background: none; color: inherit; min-height: 36px; }
+.dialog { display: grid; gap: 10px; max-height: 60vh; overflow-y: auto; padding: 2px; }
+.dialog.compact { max-height: none; overflow: visible; gap: 8px; }
+.dline { display: grid; gap: 2px; justify-items: start; max-width: 88%; }
+.dline.right { justify-self: end; justify-items: end; }
+.dline .who { color: var(--muted); padding: 0 12px; }
+.dline .bubble { display: flex; align-items: flex-start; gap: 4px; border: 1px solid var(--line); background: var(--surface); color: var(--text); border-radius: 18px; padding: 8px 14px; text-align: left; overflow-wrap: anywhere; }
+.dline .bubble .icon-btn { width: 32px; height: 32px; margin: -4px 0 -4px -8px; flex: none; }
+.dline .bubble .blank { min-width: 140px; margin: 10px 0; }
 
 /* ---------- Cài đặt ---------- */
 .stepper { display: flex; align-items: center; gap: 16px; justify-content: center; }

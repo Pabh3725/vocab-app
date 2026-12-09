@@ -128,7 +128,7 @@ test("cài đặt cũ \"đã học đến band\" đổi thành danh sách band",
   const u = await newUser(), mem = memory(); mem.setItem("vocab-app-v1:" + u.id, JSON.stringify({ progress: {}, days: {}, settings: { known: { words: "5.0", phrases: null }, welcomed: true } }));
   const st = machine(u, "device-aaaa", mem).st().settings;
   assert.deepEqual(st.known, { words: ["4.0-5.0", "5.0-6.0"], phrases: [] }); // tên band cũ đổi sang bộ mới, 3.0-3.5 không còn
-  assert.deepEqual(st.bands, { words: "4.0-5.0", phrases: "4.0-5.0" });
+  assert.deepEqual(st.bands, { words: "4.0-5.0", phrases: "4.0-5.0", talk: "A2" });
 });
 
 test("hai tab cùng đổi cài đặt: giữ cả hai, bản trả về là bản đã gộp", async () => {
@@ -160,15 +160,15 @@ test("cài đặt: đổi tiếp khi đang gửi không mất; bản lưu kiểu
 });
 test("dữ liệu cài đặt trên máy chủ từ trước (chưa có thời điểm từng ô) vẫn dùng được", async () => {
   const u = await newUser(); await pool.query("insert into learners (user_id, rev, settings, settings_at, settings_rev) values ($1, 3, $2, 100, 3)", [u.id, JSON.stringify({ deck: "words", newPerDay: 15, setSize: 30, welcomed: true, known: { words: "4.0-4.5", phrases: null }, bands: { words: "5.0", phrases: "5.0" } })]);
-  const a = machine(u, "device-aaaa"); await a.acc.sync(); assert.deepEqual([a.st().settings.newPerDay, a.st().settings.known.words, a.st().settings.bands], [15, ["4.0-5.0"], { words: "5.0-6.0", phrases: "5.0-6.0" }]);
+  const a = machine(u, "device-aaaa"); await a.acc.sync(); assert.deepEqual([a.st().settings.newPerDay, a.st().settings.known.words, a.st().settings.bands], [15, ["4.0-5.0"], { words: "5.0-6.0", phrases: "5.0-6.0", talk: "A2" }]);
   a.acc.save({ ...a.st(), settings: { ...a.st().settings, newPerDay: 20 } }); await a.acc.sync(); const b = machine(u, "device-bbbb"); await b.acc.sync(); assert.deepEqual(b.st().settings, a.st().settings); assert.equal(b.st().settings.setSize, 30);
 });
 
 test("số mục mới riêng từ vựng / cụm từ: bản cũ dùng chung thì chép sang cả hai; hai máy đổi hai ô giữ cả hai", async () => {
   const u = await newUser(); await pool.query("insert into learners (user_id, rev, settings, settings_at, settings_rev) values ($1, 3, $2, 100, 3)", [u.id, JSON.stringify({ deck: "words", newPerDay: 15, welcomed: true })]);
   const a = machine(u, "device-aaaa"), b = machine(u, "device-bbbb"), set = (m, d, n) => { const s = m.st(); m.acc.save({ ...s, settings: { ...s.settings, perDay: { ...s.settings.perDay, [d]: n } } }); };
-  await a.acc.sync(); await b.acc.sync(); assert.deepEqual(a.st().settings.perDay, { words: 15, phrases: 15 });
-  a.clock.t = b.clock.t = 2000; set(a, "words", 20); await a.acc.sync(); const c = machine(u, "device-cccc"); await c.acc.sync(); assert.deepEqual(c.st().settings.perDay, { words: 20, phrases: 15 });
-  set(b, "phrases", 0); await b.acc.sync(); await a.acc.sync(); await c.acc.sync(); for (const m of [a, b, c]) assert.deepEqual(m.st().settings.perDay, { words: 20, phrases: 0 });
-  await a.acc.reset(); assert.deepEqual(a.st().settings.perDay, { words: 10, phrases: 10 });
+  await a.acc.sync(); await b.acc.sync(); assert.deepEqual(a.st().settings.perDay, { words: 15, phrases: 15, talk: 15 });
+  a.clock.t = b.clock.t = 2000; set(a, "words", 20); await a.acc.sync(); const c = machine(u, "device-cccc"); await c.acc.sync(); assert.deepEqual(c.st().settings.perDay, { words: 20, phrases: 15, talk: 15 });
+  set(b, "phrases", 0); await b.acc.sync(); await a.acc.sync(); await c.acc.sync(); for (const m of [a, b, c]) assert.deepEqual(m.st().settings.perDay, { words: 20, phrases: 0, talk: 15 });
+  await a.acc.reset(); assert.deepEqual(a.st().settings.perDay, { words: 10, phrases: 10, talk: 10 });
 });

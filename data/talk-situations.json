@@ -1,0 +1,83 @@
+[
+  {
+    "id": "greetings",
+    "level": "A2",
+    "name": "Chào hỏi, giới thiệu",
+    "dialogues": [
+      {
+        "id": "d0001",
+        "title": "Làm quen ở bữa tiệc",
+        "lines": [
+          { "who": "Mia", "en": "Hi, I'm Mia.", "vi": "Chào bạn, mình là Mia." },
+          { "who": "Duc", "en": "Hi, Mia. I'm Duc. Nice to meet you.", "vi": "Chào Mia. Mình là Đức. Rất vui được gặp bạn.", "item": "t0001" },
+          { "who": "Mia", "en": "Nice to meet you too. Where are you from?", "vi": "Mình cũng rất vui được gặp bạn. Bạn đến từ đâu?", "item": "t0002" },
+          { "who": "Duc", "en": "I'm from Da Nang, but I live here now.", "vi": "Mình đến từ Đà Nẵng, nhưng giờ sống ở đây.", "item": "t0010" },
+          { "who": "Mia", "en": "Oh, cool. What do you do?", "vi": "Ồ, hay quá. Bạn làm nghề gì?", "item": "t0013" },
+          { "who": "Duc", "en": "I work as a nurse. How about you?", "vi": "Mình làm y tá. Còn bạn?", "item": "t0014" },
+          { "who": "Mia", "en": "I'm in college. I'm studying marketing.", "vi": "Mình đang học đại học, ngành marketing.", "item": "t0016" }
+        ]
+      },
+      {
+        "id": "d0002",
+        "title": "Gặp lại bạn cũ",
+        "lines": [
+          { "who": "Nam", "en": "Linh! Long time no see!", "vi": "Linh! Lâu lắm không gặp!", "item": "t0030" },
+          { "who": "Linh", "en": "Nam! How have you been?", "vi": "Nam! Dạo này bạn thế nào?", "item": "p1111" },
+          { "who": "Nam", "en": "Pretty good, thanks. Busy with work. What have you been up to?", "vi": "Khá ổn, cảm ơn. Bận việc thôi. Dạo này bạn làm gì?", "item": "p1113" },
+          { "who": "Linh", "en": "Not much. I just moved to a new apartment.", "vi": "Cũng không có gì nhiều. Mình mới chuyển sang căn hộ mới.", "item": "t0029" },
+          { "who": "Nam", "en": "Nice! We should catch up sometime.", "vi": "Hay đấy! Bữa nào mình hàn huyên nhé.", "item": "t0031" },
+          { "who": "Linh", "en": "Definitely. Let's keep in touch.", "vi": "Nhất định rồi. Giữ liên lạc nhé.", "item": "p0124" },
+          { "who": "Nam", "en": "Sure. Take care!", "vi": "Ừ. Bảo trọng nhé!", "item": "p0184" },
+          { "who": "Linh", "en": "You too. See you around.", "vi": "Bạn cũng vậy. Hẹn gặp lại nhé.", "item": "t0034" }
+        ]
+      },
+      {
+        "id": "d0003",
+        "title": "Giới thiệu đồng nghiệp mới",
+        "lines": [
+          { "who": "Anna", "en": "Kevin, Hoa! Have you two met?", "vi": "Kevin, Hoa! Hai người gặp nhau chưa?", "item": "t0023" },
+          { "who": "Kevin", "en": "No, I don't think so.", "vi": "Chưa, chắc là chưa." },
+          { "who": "Anna", "en": "Kevin, I'd like you to meet Hoa. She's my new coworker.", "vi": "Kevin, mình giới thiệu anh với Hoa. Cô ấy là đồng nghiệp mới của mình.", "item": "t0022" },
+          { "who": "Kevin", "en": "Hi, Hoa. Nice to meet you.", "vi": "Chào Hoa. Rất vui được gặp bạn." },
+          { "who": "Hoa", "en": "Nice to meet you too.", "vi": "Mình cũng rất vui được gặp anh.", "item": "t0002" },
+          { "who": "Kevin", "en": "So, where are you originally from?", "vi": "Vậy gốc bạn ở đâu?", "item": "t0011" },
+          { "who": "Hoa", "en": "I'm from Hue. Actually, I grew up near the Perfume River.", "vi": "Mình người Huế. Thật ra mình lớn lên gần sông Hương.", "item": "p0027" }
+        ]
+      },
+      {
+        "id": "d0004",
+        "title": "Chào hàng xóm mới",
+        "lines": [
+          { "who": "Lan", "en": "Morning! How's it going?", "vi": "Chào buổi sáng! Khoẻ không?", "item": "t0024" },
+          { "who": "Ben", "en": "Not bad, thanks. You?", "vi": "Cũng ổn, cảm ơn. Còn chị?", "item": "t0025" },
+          { "who": "Lan", "en": "Pretty good. Oh, are you my new neighbor?", "vi": "Khá ổn. À, cậu là hàng xóm mới của tôi à?", "item": "t0026" },
+          { "who": "Ben", "en": "Yes, I just moved in. I'm Ben.", "vi": "Vâng, em mới dọn đến. Em là Ben." },
+          { "who": "Lan", "en": "I'm Lan. Welcome to the building!", "vi": "Chị là Lan. Chào mừng đến toà nhà!" },
+          { "who": "Ben", "en": "Thanks! I moved to this city last month, so I'm new here.", "vi": "Cảm ơn chị! Em chuyển đến thành phố này tháng trước nên còn lạ lắm.", "item": "t0027" },
+          { "who": "Lan", "en": "Same here. I moved here in the spring.", "vi": "Chị cũng vậy. Chị chuyển đến hồi mùa xuân.", "item": "t0028" }
+        ]
+      },
+      {
+        "id": "d0005",
+        "title": "Chào tạm biệt",
+        "lines": [
+          { "who": "Shiv", "en": "Well, it was nice talking to you.", "vi": "Thôi, rất vui được nói chuyện với bạn.", "item": "t0032" },
+          { "who": "Tuan", "en": "You too. Sorry, what's your name again?", "vi": "Mình cũng vậy. Xin lỗi, bạn tên gì nhỉ?", "item": "t0005" },
+          { "who": "Shiv", "en": "It's Siobhan.", "vi": "Mình là Siobhan." },
+          { "who": "Tuan", "en": "How do you spell that?", "vi": "Đánh vần thế nào vậy?", "item": "t0006" },
+          { "who": "Shiv", "en": "S-I-O-B-H-A-N. Just call me Shiv.", "vi": "S-I-O-B-H-A-N. Cứ gọi mình là Shiv.", "item": "t0008" },
+          { "who": "Tuan", "en": "OK, Shiv. Talk to you later!", "vi": "Được, Shiv. Nói chuyện sau nhé!", "item": "t0033" },
+          { "who": "Shiv", "en": "Have a good one!", "vi": "Chúc một ngày tốt lành!", "item": "t0035" }
+        ]
+      }
+    ]
+  },
+  { "id": "small-talk", "level": "A2", "name": "Nói chuyện xã giao", "dialogues": [] },
+  { "id": "daily-life", "level": "A2", "name": "Một ngày của tôi, ở nhà", "dialogues": [] },
+  { "id": "plans", "level": "A2", "name": "Giờ giấc, hẹn gặp, lời mời", "dialogues": [] },
+  { "id": "eating-out", "level": "A2", "name": "Quán cà phê, nhà hàng", "dialogues": [] },
+  { "id": "shopping", "level": "A2", "name": "Mua sắm, trả tiền", "dialogues": [] },
+  { "id": "getting-around", "level": "A2", "name": "Hỏi đường, đi lại", "dialogues": [] },
+  { "id": "hotel", "level": "A2", "name": "Khách sạn, du lịch ngắn", "dialogues": [] },
+  { "id": "feeling-sick", "level": "A2", "name": "Không khoẻ, hiệu thuốc", "dialogues": [] }
+]

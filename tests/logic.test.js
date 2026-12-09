@@ -191,9 +191,9 @@ test("phrasal verb tách rời vẫn có câu điền", () => {
   const c = L.cloze(P("put away")); assert.deepEqual([c.answer.toLowerCase(), c.answer2], ["put", "away"]); assert.match(c.mid, /toys/);
 });
 test("chấm cụm từ: co rút, sb, one's; không chấp nhận sai từ", () => {
-  const ok = (text, v) => L.isCorrectTyped({ deck: "phrases", text }, v);
+  const ok = (text, v) => L.isCorrectTyped({ deck: "phrases", type: "phrase", text }, v);
   assert.ok(ok("I'm afraid so", "I am afraid so")); assert.ok(ok("I do not mind", "I don't mind")); assert.ok(ok("be out of one's depth", "be out of my depth")); assert.ok(ok("tell somebody off", "tell sb off")); assert.ok(ok("Let's go", "let us go"));
-  assert.ok(!ok("lose confidence", "lose confident")); assert.ok(!ok("get up", "get off")); assert.ok(!ok("in my view", "in your view")); assert.ok(!L.isCorrectTyped({ deck: "words", text: "sb" }, "somebody"));
+  assert.ok(!ok("lose confidence", "lose confident")); assert.ok(!ok("get up", "get off")); assert.ok(!ok("in my view", "in your view")); assert.ok(!L.isCorrectTyped({ deck: "words", type: "word", text: "sb" }, "somebody"));
 });
 test("đáp án nhiễu của cụm: 3 cái, khác nghĩa, có cụm dễ nhầm", () => {
   let near = 0, pv = 0;
