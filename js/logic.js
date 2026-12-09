@@ -57,17 +57,26 @@ export function attachFamilies(items, families) {
   return out.map((f, i) => [order.get(f.root || f.id), i, f]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((x) => x[2]);
 }
 
-// Học cả họ một lượt: mọi từ trong họ học ở band thấp nhất của họ, cùng chủ đề và đứng liền nhau
-// (bắt đầu ở chỗ từ đầu tiên của họ trong kho), nên mục mới lấy theo chủ đề sẽ ra cả họ. Mỗi từ vẫn là một mục.
+// Học theo họ: từ trong họ được kéo xuống học cùng từ dễ hơn, nhưng chỉ tối đa FAMILY_PULL bậc band
+// (unattractive 5.0–6.0 học cùng attract 4.0–5.0; opportunism 8.0+ chỉ xuống 7.5–8.0, không kéo về 4.0–5.0 cùng opportunity).
+// Các từ cùng họ học ở cùng một band thì cùng chủ đề và đứng liền nhau (bắt đầu ở chỗ từ đầu tiên của họ
+// trong kho), nên mục mới lấy theo chủ đề sẽ ra cả nhóm đó. Mỗi từ vẫn là một mục.
 // Band gốc của từ giữ ở ownBand. Gọi sau attachFamilies.
+export const FAMILY_PULL = 1;
 export function groupFamilies(items) {
-  const out = [], done = new Set(), byId = new Map(items.map((x) => [x.id, x]));
+  const out = [], done = new Set(), byId = new Map(items.map((x) => [x.id, x])), at = (b) => BANDS.indexOf(b);
   for (const it of items) {
     if (done.has(it.id)) continue;
     if (!it.fam) { out.push(it); continue; }
-    const its = it.fam.members.filter((m) => m.id).map((m) => byId.get(m.id));
-    const anchor = its.reduce((a, x) => (BANDS.indexOf(x.band) < BANDS.indexOf(a.band) ? x : a));
-    for (const x of its) { done.add(x.id); out.push(Object.assign(x, { ownBand: x.ownBand || x.band, band: anchor.band, topic: anchor.topic })); }
+    const its = it.fam.members.filter((m) => m.id).map((m) => byId.get(m.id)), own = (x) => x.ownBand || x.band;
+    const lo = Math.min(...its.map((x) => at(own(x)))), bandOf = (x) => BANDS[Math.max(lo, at(own(x)) - FAMILY_PULL)];
+    // Mỗi band một nhóm: chủ đề lấy theo từ vốn thuộc band đó (từ được kéo xuống theo chủ đề của nhóm).
+    const groups = new Map();
+    for (const x of its) { const b = bandOf(x); if (!groups.has(b)) groups.set(b, []); groups.get(b).push(x); }
+    for (const [b, xs] of groups) {
+      const home = xs.find((x) => own(x) === b) || xs[0], topic = home.topic;
+      for (const x of xs) { done.add(x.id); out.push(Object.assign(x, { ownBand: own(x), band: b, topic })); }
+    }
   }
   return out;
 }
