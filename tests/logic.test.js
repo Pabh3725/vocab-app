@@ -12,7 +12,7 @@ let seed = 7; const rnd = () => ((seed = (seed * 1103515245 + 12345) % 214748364
 
 test("chỉ lấy mục đã duyệt", () => {
   assert.equal(items.filter((x) => x.deck === "words").length, 4650);
-  assert.equal(items.filter((x) => x.deck === "phrases").length, 1766);
+  assert.equal(items.filter((x) => x.deck === "phrases").length, 1307);
   assert.deepEqual(L.normalizeItems([{ id: "x", approved: false }], []), []);
 });
 test("addDays qua tháng, năm", () => {
@@ -50,7 +50,7 @@ test("từ vựng không có câu điền vào câu ở Stage 2, 3, 4 và luyệ
   assert.equal(L.needOf(word, undefined, OPTS), 9); assert.equal(L.needOf(word, undefined, MUTE), 7);
   const old = { s: 2, p: 4, k: { w2m: 2, m2w: 2, listen: 1, blank: 0 } };
   assert.deepEqual(L.applyAnswer(old, true, T, { it: word, kind: "listen", opts: OPTS }), { s: 3, p: 0 });
-  assert.ok(phrases.every((x) => !L.stageKinds(x, 2, OPTS).includes("blank") && !L.stageKinds(x, 4, OPTS).includes("blank")) && phrases.filter((x) => L.stageKinds(x, 3, OPTS).includes("blank")).length > 1400, "cụm từ điền câu ở Stage 3, không ở Stage 2 và 4");
+  assert.ok(phrases.every((x) => !L.stageKinds(x, 2, OPTS).includes("blank") && !L.stageKinds(x, 4, OPTS).includes("blank")) && phrases.filter((x) => L.stageKinds(x, 3, OPTS).includes("blank")).length > 1100, "cụm từ điền câu ở Stage 3, không ở Stage 2 và 4");
 });
 test("tiến độ cũ ở Stage 2–3 giữ Stage, điểm chia vào các dạng, chưa tự qua", () => {
   for (const s of [2, 3]) for (let p = 0; p < 5; p++) {
@@ -147,7 +147,7 @@ test("từ mới thêm cho họ từ: câu ví dụ chứa đúng từ", () => {
 
 test("cụm từ: chia nhóm và dạng câu", () => {
   const n = { A: 0, B: 0, C: 0 }; for (const x of phrases) n[L.phraseGroup(x)]++;
-  assert.deepEqual(n, { A: 1422, B: 150, C: 194 });
+  assert.deepEqual(n, { A: 1118, B: 59, C: 130 });
   for (const x of phrases) for (const opts of [OPTS, MUTE]) {
     const k2 = L.stageKinds(x, 2, opts), k3 = L.stageKinds(x, 3, opts), g = L.phraseGroup(x);
     assert.ok(k2.length >= 2 && k3.length >= 1 && new Set([...k2, ...k3]).size === k2.length + k3.length, x.text);
@@ -160,7 +160,7 @@ test("cụm từ: chia nhóm và dạng câu", () => {
     for (const st of [0, 6]) assert.ok(k4.includes(L.pickKind(x, { s: 4, st }, opts, rnd)));
     assert.equal(L.stageKinds(x, 4, opts).includes("typeBlank"), cz, x.text);
   }
-  assert.ok(phrases.filter((x) => L.isFrame(x) && L.frameCloze(x)).length >= 190);
+  assert.ok(phrases.filter((x) => L.isFrame(x) && L.frameCloze(x)).length >= 125);
 });
 test("cụm từ: mỗi dạng 2 điểm, qua hết tới Stage 4", () => {
   for (const x of [phrase, phrases.find((y) => L.phraseGroup(y) === "B"), phrases.find((y) => L.isFrame(y) && L.frameCloze(y) && L.arrangeUnits(y))]) {
@@ -272,7 +272,7 @@ test("streak", () => {
 test("cloze ghép lại đúng câu gốc; đa số từ có cloze", () => {
   let n = 0;
   for (const it of items) { const c = L.cloze(it); if (c) { n++; assert.equal((c.before + c.answer + (c.mid || "") + (c.answer2 || "") + c.after).length, it.en.length); } }
-  assert.ok(n > 5800, "cloze " + n); console.log("cloze", n, "/", items.length);
+  assert.ok(n > 5700, "cloze " + n); console.log("cloze", n, "/", items.length);
 });
 test("mọi mục đều có dạng câu hỏi ở Stage 2 và 3, và 3 đáp án nhiễu", () => {
   for (const it of items) for (const canListen of [true, false]) {

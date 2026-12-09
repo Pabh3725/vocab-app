@@ -344,13 +344,15 @@ const DOTS = /\.\.\.|…/;
 const fixedWords = (it) => it.text.split(/\s+/).filter((t) => !DOTS.test(t));
 export const phraseGroup = (it) => (isFrame(it) ? "C" : fixedWords(it).length >= 5 ? "B" : "A");
 const bare = (t) => t.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
-const PARTICLES = new Set("up down in out on off over away back through around round about along across by for to with into after at of forward apart together ahead behind from against upon without under aside onto".split(" "));
+const PARTICLES = new Set("up down in out on off over away back through around round about along across by for to with into after at of forward apart together ahead behind from against upon without under aside onto towards".split(" "));
+// Giới từ đi kèm (interested in, lack of): che giới từ như tiểu từ của phrasal verb, vì đó là chỗ người học hay sai.
+const byParticle = (it) => it.pos === "phrasal verb" || it.pos === "dependent preposition";
 const SMALL = new Set("a an the of to in on at for with by from and or be is are am was were as it its it's my your one's i i'm you we they he she that this there there's do does not".split(" "));
 // Các vị trí có thể che trong cụm: tiểu từ của phrasal verb, hoặc từ mang nội dung.
 export function gapSpots(it) {
   const t = it.text.split(/\s+/), spots = t.map((w, i) => ({ i, w: bare(w).toLowerCase() })).filter((x) => x.w && !DOTS.test(t[x.i]));
   if (spots.length < 2) return isFrame(it) ? spots.map((x) => x.i) : [];
-  if (it.pos === "phrasal verb") { const p = spots.filter((x) => x.i > 0 && PARTICLES.has(x.w)); if (p.length) return p.slice(0, 2).map((x) => x.i); }
+  if (byParticle(it)) { const p = spots.filter((x) => x.i > 0 && PARTICLES.has(x.w)); if (p.length) return p.slice(0, 2).map((x) => x.i); }
   const key = spots.filter((x) => !SMALL.has(x.w) && x.w.length > 2);
   // Collocation: che từ đi kèm đứng trước (make / raise / heavy...), từ chính thì nghĩa tiếng Việt đã lộ.
   if (it.pos === "collocation" && key.length > 1) return [key[0].i];
@@ -360,7 +362,7 @@ export function pickGap(it, rnd) {
   const t = it.text.split(/\s+/), spots = gapSpots(it), i = spots[Math.floor(rnd() * spots.length)], answer = bare(t[i]), at = t[i].indexOf(answer);
   const before = [...t.slice(0, i), ""].join(" ") + t[i].slice(0, at), after = t[i].slice(at + answer.length) + ["", ...t.slice(i + 1)].join(" ");
   // Tiểu từ chỉ gợi ý số chữ cái: cho chữ đầu là gần như lộ đáp án.
-  return { before, answer, after, particle: it.pos === "phrasal verb" && PARTICLES.has(answer.toLowerCase()) };
+  return { before, answer, after, particle: byParticle(it) && PARTICLES.has(answer.toLowerCase()) };
 }
 // Khung trong câu ví dụ: [{ text, gap }]; null nếu ví dụ không chứa đúng khung.
 export const frameCloze = cached(findFrame);
