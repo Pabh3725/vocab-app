@@ -129,17 +129,26 @@ export function attachFamilies(items, families) {
   return out.map((f, i) => [order.get(f.root || f.id), i, f]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((x) => x[2]);
 }
 
-// Học cả họ một lượt: mọi từ trong họ học ở band thấp nhất của họ, cùng chủ đề và đứng liền nhau
-// (bắt đầu ở chỗ từ đầu tiên của họ trong kho), nên mục mới lấy theo chủ đề sẽ ra cả họ. Mỗi từ vẫn là một mục.
+// Học theo họ: từ trong họ được kéo xuống học cùng từ dễ hơn, nhưng chỉ tối đa FAMILY_PULL bậc band
+// (unattractive 5.0–6.0 học cùng attract 4.0–5.0; opportunism 8.0+ chỉ xuống 7.5–8.0, không kéo về 4.0–5.0 cùng opportunity).
+// Các từ cùng họ học ở cùng một band thì cùng chủ đề và đứng liền nhau (bắt đầu ở chỗ từ đầu tiên của họ
+// trong kho), nên mục mới lấy theo chủ đề sẽ ra cả nhóm đó. Mỗi từ vẫn là một mục.
 // Band gốc của từ giữ ở ownBand. Gọi sau attachFamilies.
+export const FAMILY_PULL = 1;
 export function groupFamilies(items) {
-  const out = [], done = new Set(), byId = new Map(items.map((x) => [x.id, x]));
+  const out = [], done = new Set(), byId = new Map(items.map((x) => [x.id, x])), at = (b) => BANDS.indexOf(b);
   for (const it of items) {
     if (done.has(it.id)) continue;
     if (!it.fam) { out.push(it); continue; }
-    const its = it.fam.members.filter((m) => m.id).map((m) => byId.get(m.id));
-    const anchor = its.reduce((a, x) => (BANDS.indexOf(x.band) < BANDS.indexOf(a.band) ? x : a));
-    for (const x of its) { done.add(x.id); out.push(Object.assign(x, { ownBand: x.ownBand || x.band, band: anchor.band, topic: anchor.topic })); }
+    const its = it.fam.members.filter((m) => m.id).map((m) => byId.get(m.id)), own = (x) => x.ownBand || x.band;
+    const lo = Math.min(...its.map((x) => at(own(x)))), bandOf = (x) => BANDS[Math.max(lo, at(own(x)) - FAMILY_PULL)];
+    // Mỗi band một nhóm: chủ đề lấy theo từ vốn thuộc band đó (từ được kéo xuống theo chủ đề của nhóm).
+    const groups = new Map();
+    for (const x of its) { const b = bandOf(x); if (!groups.has(b)) groups.set(b, []); groups.get(b).push(x); }
+    for (const [b, xs] of groups) {
+      const home = xs.find((x) => own(x) === b) || xs[0], topic = home.topic;
+      for (const x of xs) { done.add(x.id); out.push(Object.assign(x, { ownBand: own(x), band: b, topic })); }
+    }
   }
   return out;
 }
@@ -407,13 +416,15 @@ const DOTS = /\.\.\.|…/;
 const fixedWords = (it) => it.text.split(/\s+/).filter((t) => !DOTS.test(t));
 export const phraseGroup = (it) => (isFrame(it) ? "C" : fixedWords(it).length >= 5 ? "B" : "A");
 const bare = (t) => t.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
-const PARTICLES = new Set("up down in out on off over away back through around round about along across by for to with into after at of forward apart together ahead behind from against upon without under aside onto".split(" "));
+const PARTICLES = new Set("up down in out on off over away back through around round about along across by for to with into after at of forward apart together ahead behind from against upon without under aside onto towards".split(" "));
+// Giới từ đi kèm (interested in, lack of): che giới từ như tiểu từ của phrasal verb, vì đó là chỗ người học hay sai.
+const byParticle = (it) => it.pos === "phrasal verb" || it.pos === "dependent preposition";
 const SMALL = new Set("a an the of to in on at for with by from and or be is are am was were as it its it's my your one's i i'm you we they he she that this there there's do does not".split(" "));
 // Các vị trí có thể che trong cụm: tiểu từ của phrasal verb, hoặc từ mang nội dung.
 export function gapSpots(it) {
   const t = it.text.split(/\s+/), spots = t.map((w, i) => ({ i, w: bare(w).toLowerCase() })).filter((x) => x.w && !DOTS.test(t[x.i]));
   if (spots.length < 2) return isFrame(it) ? spots.map((x) => x.i) : [];
-  if (it.pos === "phrasal verb") { const p = spots.filter((x) => x.i > 0 && PARTICLES.has(x.w)); if (p.length) return p.slice(0, 2).map((x) => x.i); }
+  if (byParticle(it)) { const p = spots.filter((x) => x.i > 0 && PARTICLES.has(x.w)); if (p.length) return p.slice(0, 2).map((x) => x.i); }
   const key = spots.filter((x) => !SMALL.has(x.w) && x.w.length > 2);
   // Collocation: che từ đi kèm đứng trước (make / raise / heavy...), từ chính thì nghĩa tiếng Việt đã lộ.
   if (it.pos === "collocation" && key.length > 1) return [key[0].i];
@@ -423,7 +434,7 @@ export function pickGap(it, rnd) {
   const t = it.text.split(/\s+/), spots = gapSpots(it), i = spots[Math.floor(rnd() * spots.length)], answer = bare(t[i]), at = t[i].indexOf(answer);
   const before = [...t.slice(0, i), ""].join(" ") + t[i].slice(0, at), after = t[i].slice(at + answer.length) + ["", ...t.slice(i + 1)].join(" ");
   // Tiểu từ chỉ gợi ý số chữ cái: cho chữ đầu là gần như lộ đáp án.
-  return { before, answer, after, particle: it.pos === "phrasal verb" && PARTICLES.has(answer.toLowerCase()) };
+  return { before, answer, after, particle: byParticle(it) && PARTICLES.has(answer.toLowerCase()) };
 }
 // Khung trong câu ví dụ: [{ text, gap }]; null nếu ví dụ không chứa đúng khung.
 export const frameCloze = cached(findFrame);
