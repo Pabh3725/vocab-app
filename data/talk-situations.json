@@ -280,7 +280,77 @@
       }
     ]
   },
-  { "id": "eating-out", "level": "A2", "name": "Quán cà phê, nhà hàng", "dialogues": [] },
+  {
+    "id": "eating-out",
+    "level": "A2",
+    "name": "Quán cà phê, nhà hàng",
+    "dialogues": [
+      {
+        "id": "d0021",
+        "title": "Vào nhà hàng",
+        "lines": [
+          { "who": "Host", "en": "Hi! How many?", "vi": "Chào anh chị! Mấy người ạ?" },
+          { "who": "Tom", "en": "Table for two, please.", "vi": "Cho một bàn hai người.", "item": "t0129" },
+          { "who": "Host", "en": "Do you have a reservation?", "vi": "Anh chị có đặt bàn trước không ạ?", "item": "t0130" },
+          { "who": "Tom", "en": "Yes, I made a reservation under Tom Lee.", "vi": "Có, tôi đặt bàn tên Tom Lee.", "item": "w989" },
+          { "who": "Host", "en": "Great. Right this way. Here's the menu.", "vi": "Vâng. Mời anh chị đi lối này. Thực đơn đây ạ.", "item": "t0131" },
+          { "who": "Tom", "en": "Thanks. Could I have some water, please?", "vi": "Cảm ơn. Cho tôi xin ít nước được không?", "item": "t0136" }
+        ]
+      },
+      {
+        "id": "d0022",
+        "title": "Gọi món",
+        "lines": [
+          { "who": "Server", "en": "Are you ready to order?", "vi": "Chị gọi món chưa ạ?", "item": "t0133" },
+          { "who": "Linh", "en": "Almost. What do you recommend?", "vi": "Gần xong rồi. Anh gợi ý món gì?", "item": "t0134" },
+          { "who": "Server", "en": "The chicken curry is really popular.", "vi": "Cà ri gà được gọi nhiều lắm ạ." },
+          { "who": "Linh", "en": "Is it spicy?", "vi": "Có cay không anh?", "item": "t0141" },
+          { "who": "Server", "en": "Just a little. Is there anything you can't eat?", "vi": "Hơi cay thôi ạ. Có món gì chị không ăn được không?" },
+          { "who": "Linh", "en": "I'm allergic to peanuts.", "vi": "Tôi bị dị ứng đậu phộng.", "item": "t0142" },
+          { "who": "Server", "en": "No problem. There are no peanuts in it.", "vi": "Không sao ạ. Món này không có đậu phộng." },
+          { "who": "Linh", "en": "OK, I'll have the curry, then.", "vi": "Vậy tôi lấy cà ri nhé.", "item": "t0137" },
+          { "who": "Server", "en": "Sure. Anything else?", "vi": "Vâng. Còn gì nữa không ạ?", "item": "t0143" },
+          { "who": "Linh", "en": "That's all, thanks.", "vi": "Vậy thôi, cảm ơn.", "item": "t0144" }
+        ]
+      },
+      {
+        "id": "d0023",
+        "title": "Ở quán cà phê",
+        "lines": [
+          { "who": "Barista", "en": "Hi, what can I get you?", "vi": "Chào anh, anh dùng gì ạ?" },
+          { "who": "Kevin", "en": "Can I get a large iced latte?", "vi": "Cho tôi một ly latte đá cỡ lớn.", "item": "t0135" },
+          { "who": "Barista", "en": "Sure. For here or to go?", "vi": "Vâng. Dùng ở đây hay mang đi ạ?", "item": "t0145" },
+          { "who": "Kevin", "en": "To go, please.", "vi": "Mang đi.", "item": "t0147" },
+          { "who": "Barista", "en": "That's five fifty.", "vi": "Của anh năm đô năm mươi." },
+          { "who": "Kevin", "en": "Here you go. Oh, could I have a napkin too?", "vi": "Đây ạ. À, cho tôi xin thêm tờ khăn giấy.", "item": "t0150" }
+        ]
+      },
+      {
+        "id": "d0024",
+        "title": "Trong bữa ăn",
+        "lines": [
+          { "who": "Server", "en": "Is everything OK here?", "vi": "Mọi thứ ổn cả chứ ạ?", "item": "t0151" },
+          { "who": "Mai", "en": "Everything's great, thanks.", "vi": "Mọi thứ đều tuyệt, cảm ơn.", "item": "t0152" },
+          { "who": "Jake", "en": "Actually, can I get a refill?", "vi": "À, cho tôi rót thêm nước được không?", "item": "t0149" },
+          { "who": "Server", "en": "Of course.", "vi": "Dạ được ạ." },
+          { "who": "Mai", "en": "Wow, the portions here are huge.", "vi": "Ôi, ở đây phần ăn to thật.", "item": "w976" },
+          { "who": "Jake", "en": "I know. Excuse me, can I get a box for this?", "vi": "Đúng thế. Anh ơi, cho tôi xin hộp đựng phần này mang về.", "item": "t0154" }
+        ]
+      },
+      {
+        "id": "d0025",
+        "title": "Tính tiền",
+        "lines": [
+          { "who": "Nam", "en": "Excuse me, could we get the check, please?", "vi": "Anh ơi, cho chúng tôi xin hoá đơn được không?", "item": "t0155" },
+          { "who": "Server", "en": "Sure, here you go.", "vi": "Vâng, của anh chị đây ạ." },
+          { "who": "Ana", "en": "Let's split the check.", "vi": "Mình chia tiền nhé.", "item": "t0157" },
+          { "who": "Nam", "en": "No, no. It's on me.", "vi": "Thôi, thôi. Để mình trả.", "item": "t0158" },
+          { "who": "Ana", "en": "Are you sure? Thanks! I'll leave the tip, then.", "vi": "Thật à? Cảm ơn nhé! Vậy mình để tiền boa.", "item": "w988" },
+          { "who": "Nam", "en": "Deal.", "vi": "Chốt." }
+        ]
+      }
+    ]
+  },
   { "id": "shopping", "level": "A2", "name": "Mua sắm, trả tiền", "dialogues": [] },
   { "id": "getting-around", "level": "A2", "name": "Hỏi đường, đi lại", "dialogues": [] },
   { "id": "hotel", "level": "A2", "name": "Khách sạn, du lịch ngắn", "dialogues": [] },
