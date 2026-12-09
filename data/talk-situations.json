@@ -143,7 +143,75 @@
       }
     ]
   },
-  { "id": "daily-life", "level": "A2", "name": "Một ngày của tôi, ở nhà", "dialogues": [] },
+  {
+    "id": "daily-life",
+    "level": "A2",
+    "name": "Một ngày của tôi, ở nhà",
+    "dialogues": [
+      {
+        "id": "d0011",
+        "title": "Buổi sáng vội vàng",
+        "lines": [
+          { "who": "Mom", "en": "Wake up! It's already seven thirty!", "vi": "Dậy đi! Bảy rưỡi rồi đấy!", "item": "t0066" },
+          { "who": "Bao", "en": "What? I didn't hear my alarm!", "vi": "Hả? Con không nghe thấy chuông báo thức!", "item": "t0067" },
+          { "who": "Mom", "en": "You stayed up late again, didn't you?", "vi": "Con lại thức khuya đúng không?", "item": "p0067" },
+          { "who": "Bao", "en": "Just a little. Ugh, I'm going to be late.", "vi": "Có một chút thôi. Trời ơi, con sắp muộn rồi." },
+          { "who": "Mom", "en": "Hurry up and get dressed. I'll drive you.", "vi": "Nhanh mặc đồ đi. Mẹ chở con đi.", "item": "t0069" },
+          { "who": "Bao", "en": "Thanks, Mom! I'll brush my teeth really fast.", "vi": "Cảm ơn mẹ! Con đánh răng thật nhanh đây.", "item": "t0071" }
+        ]
+      },
+      {
+        "id": "d0012",
+        "title": "Chia việc nhà",
+        "lines": [
+          { "who": "Jen", "en": "Whose turn is it to do the dishes?", "vi": "Đến lượt ai rửa bát nhỉ?", "item": "t0083" },
+          { "who": "Duy", "en": "It's your turn. I did them yesterday.", "vi": "Đến lượt bạn đấy. Hôm qua mình rửa rồi.", "item": "t0084" },
+          { "who": "Jen", "en": "OK, fine. But can you take out the trash?", "vi": "Thôi được. Nhưng bạn đổ rác nhé?", "item": "t0078" },
+          { "who": "Duy", "en": "Sure. And the living room is really messy.", "vi": "Được. Mà phòng khách bừa quá.", "item": "t0082" },
+          { "who": "Jen", "en": "Let's clean up after dinner, then.", "vi": "Vậy ăn tối xong mình dọn nhé.", "item": "t0080" },
+          { "who": "Duy", "en": "Deal.", "vi": "Chốt." }
+        ]
+      },
+      {
+        "id": "d0013",
+        "title": "Về nhà buổi tối",
+        "lines": [
+          { "who": "Ken", "en": "I'm home!", "vi": "Anh về rồi đây!", "item": "t0093" },
+          { "who": "Lan", "en": "Hi! How was work? You look tired.", "vi": "Chào anh! Đi làm thế nào? Trông anh mệt quá." },
+          { "who": "Ken", "en": "Yeah, I'm beat. My commute took an hour today.", "vi": "Ừ, mệt rã rời. Hôm nay đi đường mất cả tiếng.", "item": "t0094" },
+          { "who": "Lan", "en": "Oh no. Do you want to take a nap before dinner?", "vi": "Ôi. Anh có muốn chợp mắt trước bữa tối không?", "item": "t0095" },
+          { "who": "Ken", "en": "No, I'm OK. What's for dinner?", "vi": "Thôi, anh ổn. Tối nay ăn gì thế?", "item": "t0096" },
+          { "who": "Lan", "en": "Leftovers. They're in the fridge.", "vi": "Đồ ăn thừa. Để trong tủ lạnh ấy.", "item": "w996" },
+          { "who": "Ken", "en": "Great. I'll heat them up.", "vi": "Được đấy. Để anh hâm nóng.", "item": "t0097" }
+        ]
+      },
+      {
+        "id": "d0014",
+        "title": "Nhắn tin khi đến muộn",
+        "lines": [
+          { "who": "Hana", "en": "Where are you? We're all waiting.", "vi": "Bạn đâu rồi? Mọi người đang đợi đấy." },
+          { "who": "Minh", "en": "Sorry, I'm running late. I overslept.", "vi": "Xin lỗi, mình bị trễ. Mình ngủ quên.", "item": "t0073" },
+          { "who": "Hana", "en": "No worries. Are you close?", "vi": "Không sao. Gần đến chưa?" },
+          { "who": "Minh", "en": "I'm on my way. Ten more minutes!", "vi": "Mình đang trên đường. Mười phút nữa thôi!", "item": "t0074" },
+          { "who": "Hana", "en": "OK. Can you pick up some ice on the way?", "vi": "Được. Tiện đường bạn mua ít đá nhé?", "item": "p0007" },
+          { "who": "Minh", "en": "Sure, no problem.", "vi": "Ừ, không vấn đề gì." }
+        ]
+      },
+      {
+        "id": "d0015",
+        "title": "Giúp một tay",
+        "lines": [
+          { "who": "Mai", "en": "Could you give me a hand?", "vi": "Anh giúp em một tay được không?", "item": "p1120" },
+          { "who": "Sam", "en": "Sure, what do you need?", "vi": "Được chứ, em cần gì?", "item": "t0085" },
+          { "who": "Mai", "en": "Can you turn off the stove? I'm in the bathroom.", "vi": "Anh tắt bếp giúp em được không? Em đang trong nhà tắm.", "item": "t0092" },
+          { "who": "Sam", "en": "Done. Anything else?", "vi": "Xong rồi. Còn gì nữa không?" },
+          { "who": "Mai", "en": "Yes, please put the groceries in the fridge.", "vi": "Có, anh cất đồ đi chợ vào tủ lạnh giúp em.", "item": "t0098" },
+          { "who": "Sam", "en": "OK. Oh, the faucet in the kitchen is leaking again.", "vi": "Ừ. À, vòi nước trong bếp lại rỉ nước rồi.", "item": "t0091" },
+          { "who": "Mai", "en": "I know. I'll call someone tomorrow.", "vi": "Em biết. Mai em gọi thợ." }
+        ]
+      }
+    ]
+  },
   { "id": "plans", "level": "A2", "name": "Giờ giấc, hẹn gặp, lời mời", "dialogues": [] },
   { "id": "eating-out", "level": "A2", "name": "Quán cà phê, nhà hàng", "dialogues": [] },
   { "id": "shopping", "level": "A2", "name": "Mua sắm, trả tiền", "dialogues": [] },
