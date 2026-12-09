@@ -115,7 +115,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
   - **Chọn câu đáp phù hợp** (Stage 2, mẫu câu có câu người kia nói): nghe / đọc câu người kia nói, chọn câu đáp trong 4. Đáp án sai ưu tiên mẫu câu của tình huống khác cùng cấp; không lấy câu `loose`, và người kia không hỏi thì không lấy câu hỏi (hỏi tiếp chuyện cũng là cách đáp).
   - **Điền vào hội thoại** (Stage 3, mục có lượt nói trong hội thoại): đoạn hội thoại để trống một lượt, chọn trong 4 lượt nói.
 - Hội thoại là bài đọc: nút "Hội thoại" ở tình huống đã mở (màn Học và Trang chủ), nghe từng lượt hoặc cả bài, bản dịch ẩn / hiện.
-- Làm theo thứ tự: khung app + cấp A2 (đã xong tình huống 1–3), rồi B1, B2.
+- Làm theo thứ tự: khung app + cấp A2 (đã xong tình huống 1–4), rồi B1, B2.
 
 ## Ngoài phạm vi 1.0
 
