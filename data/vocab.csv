@@ -51,17 +51,17 @@ w081,encourage,/ɪnˈkʌrɪdʒ/,verb,khuyến khích,Teachers should encourage s
 w082,achieve,/əˈtʃiːv/,verb,đạt được,She worked hard to achieve her goal.,Cô ấy làm việc chăm chỉ để đạt được mục tiêu.,Làm được điều mình nhắm tới sau khi cố gắng.,achieve a goal / success / a target / an aim,4.0-5.0,4.0,5.0,work,true
 w083,opportunity,/ˌɒpəˈtjuːnəti/,noun,cơ hội,Big cities offer more job opportunities.,Các thành phố lớn có nhiều cơ hội việc làm hơn.,Hoàn cảnh thuận lợi để làm được một việc.,an opportunity to do sth / for sth; job opportunities; take / miss the opportunity,4.0-5.0,4.0,5.0,work,true
 w084,unemployment,/ˌʌnɪmˈplɔɪmənt/,noun,tình trạng thất nghiệp,Unemployment among young people is rising.,Tỷ lệ thất nghiệp ở người trẻ đang tăng.,Tình trạng nhiều người muốn đi làm mà không có việc.,high / rising unemployment; the unemployment rate; youth unemployment,5.0-6.0,5.0,6.0,economy,true
-w085,economy,/ɪˈkɒnəmi/,noun,nền kinh tế,Tourism is important for the local economy.,Du lịch quan trọng đối với nền kinh tế địa phương.,,,5.0-6.0,5.0,6.0,economy,true
+w085,economy,/ɪˈkɒnəmi/,noun,nền kinh tế,Tourism is important for the local economy.,Du lịch quan trọng đối với nền kinh tế địa phương.,"Hệ thống sản xuất, mua bán, tiền bạc của một nước.",the global economy; a strong / growing economy,5.0-6.0,5.0,6.0,economy,true
 w086,afford,/əˈfɔːd/,verb,có đủ khả năng chi trả,Many young couples cannot afford a house in the city.,Nhiều cặp vợ chồng trẻ không đủ tiền mua nhà ở thành phố.,Có đủ tiền hoặc thời gian để làm gì.,can / can't afford sth / to do sth,4.0-5.0,4.0,5.0,economy,true
 w087,facility,/fəˈsɪləti/,noun,"cơ sở vật chất, tiện ích",The school has excellent sports facilities.,Trường có cơ sở vật chất thể thao rất tốt.,"Nơi, phòng ốc, thiết bị phục vụ một mục đích (thường số nhiều).",sports facilities; modern facilities,5.0-6.0,5.0,6.0,education,true
-w088,urban,/ˈɜːbən/,adjective,"(thuộc) đô thị, thành thị",Urban areas often have better hospitals.,Khu vực thành thị thường có bệnh viện tốt hơn.,,,5.0-6.0,5.0,6.0,city,true
-w089,rural,/ˈrʊərəl/,adjective,(thuộc) nông thôn,Many people move from rural areas to big cities.,Nhiều người chuyển từ nông thôn lên các thành phố lớn.,,,5.0-6.0,5.0,6.0,city,true
+w088,urban,/ˈɜːbən/,adjective,"(thuộc) đô thị, thành thị",Urban areas often have better hospitals.,Khu vực thành thị thường có bệnh viện tốt hơn.,Thuộc thành phố.,urban areas / life / planning,5.0-6.0,5.0,6.0,city,true
+w089,rural,/ˈrʊərəl/,adjective,(thuộc) nông thôn,Many people move from rural areas to big cities.,Nhiều người chuyển từ nông thôn lên các thành phố lớn.,Thuộc nông thôn.,rural areas / life,5.0-6.0,5.0,6.0,city,true
 w090,lifestyle,/ˈlaɪfstaɪl/,noun,lối sống,A busy lifestyle can be bad for your health.,Lối sống bận rộn có thể có hại cho sức khỏe.,"Cách sống, thói quen sinh hoạt của một người.",a healthy / busy lifestyle; lifestyle changes,4.0-5.0,4.0,5.0,health,true
-w091,obesity,/əʊˈbiːsəti/,noun,bệnh béo phì,Fast food is one cause of obesity in children.,Đồ ăn nhanh là một nguyên nhân gây béo phì ở trẻ em.,,,5.0-6.0,5.0,6.0,health,true
+w091,obesity,/əʊˈbiːsəti/,noun,bệnh béo phì,Fast food is one cause of obesity in children.,Đồ ăn nhanh là một nguyên nhân gây béo phì ở trẻ em.,"Tình trạng quá béo, có hại cho sức khỏe.",childhood obesity; rising obesity rates,5.0-6.0,5.0,6.0,health,true
 w092,technology,/tekˈnɒlədʒi/,noun,công nghệ,Technology has changed the way we learn.,Công nghệ đã thay đổi cách chúng ta học.,"Ứng dụng khoa học để làm ra máy móc, thiết bị.",modern / information technology; advances in technology,4.0-5.0,4.0,5.0,technology,true
 w093,rely on,/rɪˈlaɪ ɒn/,phrasal verb,"dựa vào, phụ thuộc vào",Many students rely on their phones to find information.,Nhiều học sinh dựa vào điện thoại để tìm thông tin.,"Tin tưởng và cần đến ai, cái gì để làm việc gì.",rely on sb/sth for sth; rely on sb to do sth,5.0-6.0,5.0,6.0,technology,true
 w094,access,/ˈækses/,noun,"sự tiếp cận, quyền sử dụng",Everyone should have access to clean water.,Mọi người đều nên được tiếp cận nước sạch.,"Khả năng hoặc quyền được dùng, vào, gặp.",access to education / the internet; have access to sth; (động từ) access sth,5.0-6.0,5.0,6.0,society,true
-w095,essential,/ɪˈsenʃl/,adjective,"thiết yếu, rất cần thiết",Sleep is essential for good health.,Giấc ngủ là điều thiết yếu cho sức khỏe tốt.,,,5.0-6.0,5.0,6.0,health,true
+w095,essential,/ɪˈsenʃl/,adjective,"thiết yếu, rất cần thiết",Sleep is essential for good health.,Giấc ngủ là điều thiết yếu cho sức khỏe tốt.,Hết sức cần thiết.,essential for/to sth; it's essential that…,5.0-6.0,5.0,6.0,health,true
 w096,attitude,/ˈætɪtjuːd/,noun,thái độ,A positive attitude helps you learn faster.,Thái độ tích cực giúp bạn học nhanh hơn.,Cách nghĩ hoặc cảm nhận về điều gì.,a positive attitude to/towards sth,5.0-6.0,5.0,6.0,society,true
 w097,behaviour,/bɪˈheɪvjə(r)/,noun,"hành vi, cách cư xử",Parents should praise good behaviour.,Cha mẹ nên khen ngợi cách cư xử tốt.,Cách một người cư xử.,good / bad behaviour; antisocial behaviour (không đếm được),5.0-6.0,5.0,6.0,family,true
 w098,generation,/ˌdʒenəˈreɪʃn/,noun,thế hệ,The younger generation spends more time online.,Thế hệ trẻ dành nhiều thời gian trên mạng hơn.,Những người sinh ra trong cùng một khoảng thời gian; hoặc việc tạo ra.,the younger generation; power generation,5.0-6.0,5.0,6.0,society,true
@@ -223,32 +223,32 @@ w904,cure,/kjʊə(r)/,noun,"cách chữa, thuốc chữa; (động từ) chữa 
 w905,prevent,/prɪˈvent/,verb,"ngăn ngừa, ngăn chặn",Washing your hands helps prevent disease.,Rửa tay giúp phòng bệnh.,Ngăn không cho điều gì xảy ra.,prevent sth; prevent sb from doing sth,4.0-5.0,4.0,5.0,health,true
 w906,injury,/ˈɪndʒəri/,noun,"vết thương, chấn thương",He could not play because of a knee injury.,Anh ấy không thể thi đấu vì chấn thương đầu gối.,Tổn thương trên cơ thể do tai nạn.,a serious injury; suffer an injury,4.0-5.0,4.0,5.0,health,true
 w907,injure,/ˈɪndʒə(r)/,verb,làm bị thương,Two people were injured in the accident.,Hai người bị thương trong vụ tai nạn.,Làm người hay chính mình bị thương.,injure your leg; be badly / seriously injured,4.0-5.0,4.0,5.0,health,true
-w908,surgery,/ˈsɜːdʒəri/,noun,ca phẫu thuật,My grandfather needs heart surgery.,Ông tôi cần phẫu thuật tim.,,,5.0-6.0,5.0,6.0,health,true
+w908,surgery,/ˈsɜːdʒəri/,noun,ca phẫu thuật,My grandfather needs heart surgery.,Ông tôi cần phẫu thuật tim.,Việc mổ để chữa bệnh.,have surgery; undergo surgery; (Anh: phòng khám) a doctor's surgery,5.0-6.0,5.0,6.0,health,true
 w909,ambulance,/ˈæmbjələns/,noun,xe cứu thương,Call an ambulance! Someone is hurt.,Gọi xe cứu thương đi! Có người bị thương.,"Xe chở người ốm, người bị thương đến bệnh viện.",call an ambulance,4.0-5.0,4.0,5.0,health,true
 w910,emergency,/iˈmɜːdʒənsi/,noun,tình huống khẩn cấp,"In an emergency, call 115 in Vietnam.","Trong trường hợp khẩn cấp, gọi 115 ở Việt Nam.","Tình huống nguy hiểm, bất ngờ cần xử lý ngay.",in an emergency; an emergency exit; emergency services,4.0-5.0,4.0,5.0,health,true
 w911,clinic,/ˈklɪnɪk/,noun,phòng khám,There is a small clinic in our neighbourhood.,Có một phòng khám nhỏ trong khu phố của chúng tôi.,Nơi khám chữa bệnh nhỏ hoặc chuyên một bệnh.,a dental clinic; go to the clinic,4.0-5.0,4.0,5.0,health,true
-w912,prescription,/prɪˈskrɪpʃn/,noun,đơn thuốc,You need a prescription to buy this medicine.,Bạn cần đơn thuốc để mua loại thuốc này.,,,5.0-6.0,5.0,6.0,health,true
+w912,prescription,/prɪˈskrɪpʃn/,noun,đơn thuốc,You need a prescription to buy this medicine.,Bạn cần đơn thuốc để mua loại thuốc này.,Tờ giấy bác sĩ ghi thuốc cần dùng.,on prescription; a prescription for sth,5.0-6.0,5.0,6.0,health,true
 w913,pill,/pɪl/,noun,viên thuốc,Take one pill after each meal.,Uống một viên sau mỗi bữa ăn.,Viên thuốc nhỏ để uống.,take a pill; sleeping pills,4.0-5.0,4.0,5.0,health,true
 w914,vitamin,/ˈvɪtəmɪn/,noun,vitamin,Fruit and vegetables are full of vitamins.,Trái cây và rau chứa nhiều vitamin.,"Chất cần thiết với lượng nhỏ có trong thức ăn, giúp cơ thể khỏe.",vitamin C; take vitamins; rich in vitamins,4.0-5.0,4.0,5.0,health,true
 w915,allergy,/ˈælədʒi/,noun,dị ứng,I have an allergy to seafood.,Tôi bị dị ứng hải sản.,"Phản ứng xấu của cơ thể với một thứ như phấn hoa, hải sản.",have an allergy to sth; food allergies,5.0-6.0,5.0,6.0,health,true
 w916,flu,/fluː/,noun,bệnh cúm,Many students caught the flu last month.,Nhiều học sinh bị cúm tháng trước.,"Bệnh lây gây sốt, đau người, sổ mũi.",have / catch (the) flu; a flu vaccine,4.0-5.0,4.0,5.0,health,true
 w917,virus,/ˈvaɪrəs/,noun,vi-rút,The virus spreads quickly in crowded places.,Vi-rút lây lan nhanh ở nơi đông người.,Mầm bệnh cực nhỏ gây bệnh; hoặc chương trình phá hoại máy tính.,catch a virus; a computer virus,4.0-5.0,4.0,5.0,health,true
-w918,infection,/ɪnˈfekʃn/,noun,"sự nhiễm trùng, lây nhiễm",Clean the cut to avoid infection.,Làm sạch vết cắt để tránh nhiễm trùng.,,,5.0-6.0,5.0,6.0,health,true
-w919,vaccine,/ˈvæksiːn/,noun,vắc-xin,Children get free vaccines at local health centres.,Trẻ em được tiêm vắc-xin miễn phí ở trạm y tế phường.,,,5.0-6.0,5.0,6.0,health,true
+w918,infection,/ɪnˈfekʃn/,noun,"sự nhiễm trùng, lây nhiễm",Clean the cut to avoid infection.,Làm sạch vết cắt để tránh nhiễm trùng.,"Bệnh do vi khuẩn, vi-rút gây ra; hoặc việc bị lây bệnh.",an ear / throat infection; risk of infection,5.0-6.0,5.0,6.0,health,true
+w919,vaccine,/ˈvæksiːn/,noun,vắc-xin,Children get free vaccines at local health centres.,Trẻ em được tiêm vắc-xin miễn phí ở trạm y tế phường.,Chất tiêm vào người để phòng một bệnh.,a vaccine against/for flu,5.0-6.0,5.0,6.0,health,true
 w920,recover,/rɪˈkʌvə(r)/,verb,"hồi phục, bình phục",She recovered quickly after the operation.,Cô ấy hồi phục nhanh sau ca mổ.,Khỏe lại sau khi ốm; hoặc lấy lại thứ đã mất.,recover from an illness; recover stolen goods,4.0-5.0,4.0,5.0,health,true
 w921,healthcare,/ˈhelθkeə(r)/,noun,"chăm sóc sức khỏe, y tế",Everyone should have access to good healthcare.,Mọi người đều nên được tiếp cận dịch vụ y tế tốt.,Dịch vụ khám chữa bệnh và chăm sóc người bệnh.,access to healthcare; free healthcare; the healthcare system,5.0-6.0,5.0,6.0,health,true
 w922,mental health,/ˌmentl ˈhelθ/,noun,sức khỏe tinh thần,Exercise is good for your mental health.,Tập thể dục tốt cho sức khỏe tinh thần.,"Tình trạng tâm lý, cảm xúc của một người.",good mental health; mental health problems,4.0-5.0,4.0,5.0,health,true
 w923,physical,/ˈfɪzɪkl/,adjective,"(thuộc) thể chất, cơ thể",Children need at least one hour of physical activity a day.,Trẻ em cần ít nhất một giờ vận động mỗi ngày.,Liên quan đến cơ thể; hoặc thuộc vật chất.,physical exercise / health / activity,4.0-5.0,4.0,5.0,health,true
 w924,overweight,/ˌəʊvəˈweɪt/,adjective,thừa cân,More children are overweight than in the past.,Ngày càng có nhiều trẻ thừa cân hơn trước.,Nặng hơn mức nên có.,be overweight; overweight children,4.0-5.0,4.0,5.0,health,true
 w925,calorie,/ˈkæləri/,noun,ca-lo,A bowl of pho has about 400 calories.,Một bát phở có khoảng 400 ca-lo.,Đơn vị đo năng lượng mà thức ăn cung cấp.,burn calories; low in calories; count calories,4.0-5.0,4.0,5.0,health,true
-w926,nutrition,/njuˈtrɪʃn/,noun,dinh dưỡng,Good nutrition is important for growing children.,Dinh dưỡng tốt rất quan trọng với trẻ đang lớn.,,,5.0-6.0,5.0,6.0,health,true
+w926,nutrition,/njuˈtrɪʃn/,noun,dinh dưỡng,Good nutrition is important for growing children.,Dinh dưỡng tốt rất quan trọng với trẻ đang lớn.,Việc cung cấp chất cho cơ thể qua ăn uống.,good nutrition; nutrition labels,5.0-6.0,5.0,6.0,health,true
 w927,protein,/ˈprəʊtiːn/,noun,"chất đạm, protein",Eggs and fish are good sources of protein.,Trứng và cá là nguồn đạm tốt.,"Chất dinh dưỡng có trong thịt, cá, trứng, đậu giúp xây dựng cơ thể.",high in protein; a good source of protein,5.0-6.0,5.0,6.0,health,true
 w928,balanced,/ˈbælənst/,adjective,"cân bằng, cân đối","Try to eat a balanced meal with rice, meat and vegetables.","Cố gắng ăn bữa cân đối gồm cơm, thịt và rau.","Có các phần đều nhau, hợp lý.",a balanced diet; a balanced view,4.0-5.0,4.0,5.0,health,true
 w929,junk food,/ˈdʒʌŋk fuːd/,noun,đồ ăn vặt không tốt cho sức khỏe,Too much junk food can make you ill.,Ăn quá nhiều đồ ăn vặt có hại có thể khiến bạn ốm.,"Đồ ăn nhanh, nhiều đường, mỡ, ít dinh dưỡng.",eat junk food; cut down on junk food,4.0-5.0,4.0,5.0,health,true
 w931,habit,/ˈhæbɪt/,noun,thói quen,Reading before bed is a good habit.,Đọc sách trước khi ngủ là một thói quen tốt.,Việc làm thường xuyên đến mức tự nhiên.,a good / bad habit; be in the habit of doing sth; break a habit,4.0-5.0,4.0,5.0,health,true
 w932,smoking,/ˈsməʊkɪŋ/,noun,việc hút thuốc,Smoking is not allowed in this building.,Không được hút thuốc trong tòa nhà này.,Việc hút thuốc lá.,give up / quit smoking; No smoking,4.0-5.0,4.0,5.0,health,true
 w933,alcohol,/ˈælkəhɒl/,noun,"rượu bia, cồn",Never drive after drinking alcohol.,Đừng bao giờ lái xe sau khi uống rượu bia.,"Đồ uống có cồn như rượu, bia.",drink alcohol; alcohol-free,4.0-5.0,4.0,5.0,health,true
-w934,addicted,/əˈdɪktɪd/,adjective,nghiện,Some teenagers are addicted to online games.,Một số thanh thiếu niên nghiện trò chơi trực tuyến.,,,5.0-6.0,5.0,6.0,health,true
+w934,addicted,/əˈdɪktɪd/,adjective,nghiện,Some teenagers are addicted to online games.,Một số thanh thiếu niên nghiện trò chơi trực tuyến.,Không thể ngừng làm hay dùng một thứ gì.,addicted to sth / doing sth,5.0-6.0,5.0,6.0,health,true
 w935,work out,/ˌwɜːk ˈaʊt/,phrasal verb,tập thể dục; tìm ra (cách giải),I work out at the gym three times a week.,Tôi tập ở phòng gym ba lần mỗi tuần.,Tập luyện thể thao; hoặc tìm ra cách giải.,work out at the gym; work out a problem / how to…,4.0-5.0,4.0,5.0,health,true
 w936,keep fit,/ˌkiːp ˈfɪt/,phrase,"giữ sức khỏe, giữ dáng",My mother does yoga to keep fit.,Mẹ tôi tập yoga để giữ sức khỏe.,Giữ cho cơ thể khỏe bằng tập luyện.,swim to keep fit,4.0-5.0,4.0,5.0,health,true
 w937,relaxation,/ˌriːlækˈseɪʃn/,noun,sự thư giãn,Music is a great form of relaxation.,Âm nhạc là một hình thức thư giãn tuyệt vời.,Việc nghỉ ngơi cho thư thái.,for relaxation; relaxation techniques,4.0-5.0,4.0,5.0,health,true
@@ -256,7 +256,7 @@ w938,anxiety,/æŋˈzaɪəti/,noun,sự lo âu,Exams cause a lot of anxiety for 
 w939,depression,/dɪˈpreʃn/,noun,bệnh trầm cảm; sự suy thoái,Depression is a serious illness that needs treatment.,Trầm cảm là một bệnh nghiêm trọng cần được điều trị.,,,5.0-6.0,5.0,6.0,health,true
 w940,pressure,/ˈpreʃə(r)/,noun,áp lực,Students face a lot of pressure from their parents.,Học sinh chịu nhiều áp lực từ cha mẹ.,Sức ép buộc ai phải làm gì; hoặc lực đè lên.,under pressure; peer pressure; put pressure on sb,4.0-5.0,4.0,5.0,health,true
 w941,check-up,/ˈtʃek ʌp/,noun,cuộc khám sức khỏe tổng quát,You should have a check-up once a year.,Bạn nên khám sức khỏe tổng quát mỗi năm một lần.,Lần khám sức khỏe định kỳ.,have a check-up; a regular check-up,4.0-5.0,4.0,5.0,health,true
-w942,life expectancy,/ˈlaɪf ɪkˌspektənsi/,noun,tuổi thọ trung bình,Life expectancy in Vietnam is about 74 years.,Tuổi thọ trung bình ở Việt Nam khoảng 74 năm.,,,5.0-6.0,5.0,6.0,health,true
+w942,life expectancy,/ˈlaɪf ɪkˌspektənsi/,noun,tuổi thọ trung bình,Life expectancy in Vietnam is about 74 years.,Tuổi thọ trung bình ở Việt Nam khoảng 74 năm.,Số năm trung bình một người có thể sống.,increase life expectancy,5.0-6.0,5.0,6.0,health,true
 w943,disabled,/dɪsˈeɪbld/,adjective,khuyết tật,Public buildings should be easy for disabled people to enter.,Các tòa nhà công cộng nên thuận tiện cho người khuyết tật ra vào.,Bị hạn chế về cơ thể hay trí tuệ.,disabled people; (lịch sự hơn: people with disabilities),5.0-6.0,5.0,6.0,health,true
 w944,elderly,/ˈeldəli/,adjective,"cao tuổi, già",Elderly people often live with their children in Vietnam.,"Ở Việt Nam, người cao tuổi thường sống với con cái.",Đã già (cách nói lịch sự).,elderly people; the elderly,4.0-5.0,4.0,5.0,health,true
 w946,pharmacist,/ˈfɑːməsɪst/,noun,dược sĩ,Ask the pharmacist how to take this medicine.,Hỏi dược sĩ cách uống thuốc này.,Người bán và hướng dẫn dùng thuốc ở hiệu thuốc.,ask a pharmacist,4.0-5.0,4.0,5.0,health,true
@@ -300,7 +300,7 @@ w987,soft drink,/ˌsɒft ˈdrɪŋk/,noun,nước ngọt (không cồn),Soft drin
 w988,tip,/tɪp/,noun,tiền boa; mẹo,Giving a tip is not common in Vietnam.,Cho tiền boa không phổ biến ở Việt Nam.,Tiền thêm cho người phục vụ; hoặc lời mẹo nhỏ.,leave a tip; useful tips for/on sth,4.0-5.0,4.0,5.0,food,true
 w989,reservation,/ˌrezəˈveɪʃn/,noun,sự đặt chỗ trước,I made a reservation for six people at 7 p.m.,Tôi đã đặt bàn cho sáu người lúc 7 giờ tối.,Việc đặt chỗ trước.,make a reservation; have a reservation for two,4.0-5.0,4.0,5.0,food,true
 w990,beverage,/ˈbevərɪdʒ/,noun,đồ uống,The price includes food and beverages.,Giá đã bao gồm đồ ăn và đồ uống.,,,5.0-6.0,5.0,6.0,food,true
-w991,nutritious,/njuˈtrɪʃəs/,adjective,bổ dưỡng,Soy milk is cheap and nutritious.,Sữa đậu nành rẻ và bổ dưỡng.,,,5.0-6.0,5.0,6.0,food,true
+w991,nutritious,/njuˈtrɪʃəs/,adjective,bổ dưỡng,Soy milk is cheap and nutritious.,Sữa đậu nành rẻ và bổ dưỡng.,Có nhiều chất tốt cho cơ thể.,nutritious food / meals,5.0-6.0,5.0,6.0,food,true
 w992,peel,/piːl/,verb,"gọt vỏ, bóc vỏ",Peel the potatoes before you cook them.,Gọt vỏ khoai tây trước khi nấu.,Gọt bỏ lớp vỏ ngoài.,peel an orange / potato,4.0-5.0,4.0,5.0,food,true
 w993,pour,/pɔː(r)/,verb,"rót, đổ",Pour the hot water into the cup.,Rót nước nóng vào cốc.,Rót chất lỏng; hoặc mưa rất to.,pour water into a glass; It's pouring (with rain),4.0-5.0,4.0,5.0,food,true
 w994,stir,/stɜː(r)/,verb,khuấy,Stir the soup so it doesn't burn.,Khuấy nồi canh để không bị cháy.,Khuấy chất lỏng bằng thìa.,stir the soup / coffee,4.0-5.0,4.0,5.0,food,true
@@ -321,7 +321,7 @@ w1008,block of flats,/ˌblɒk əv ˈflæts/,noun,tòa chung cư,We live on the t
 w1009,landlord,/ˈlændlɔːd/,noun,chủ nhà (cho thuê),Our landlord raised the rent this year.,Chủ nhà đã tăng tiền thuê năm nay.,Người cho thuê nhà.,pay rent to the landlord,5.0-6.0,5.0,6.0,city,true
 w1010,tenant,/ˈtenənt/,noun,người thuê nhà,The tenants pay rent at the start of each month.,Người thuê nhà trả tiền thuê vào đầu mỗi tháng.,"Người thuê nhà, thuê phòng.",the tenants of the building,5.0-6.0,5.0,6.0,city,true
 w1011,accommodation,/əˌkɒməˈdeɪʃn/,noun,chỗ ở,Finding cheap accommodation near the university is hard.,Tìm chỗ ở rẻ gần trường đại học rất khó.,"Chỗ ở như phòng khách sạn, nhà thuê (Anh: không đếm được).",find accommodation; cheap accommodation,4.0-5.0,4.0,5.0,travel,true
-w1012,property,/ˈprɒpəti/,noun,"tài sản, bất động sản",Property prices have gone up a lot.,Giá bất động sản đã tăng rất nhiều.,,,5.0-6.0,5.0,6.0,economy,true
+w1012,property,/ˈprɒpəti/,noun,"tài sản, bất động sản",Property prices have gone up a lot.,Giá bất động sản đã tăng rất nhiều.,"Tài sản; hoặc nhà, đất.",private property; property prices; intellectual property,5.0-6.0,5.0,6.0,economy,true
 w1014,peaceful,/ˈpiːsfl/,adjective,yên bình,Life in the countryside is peaceful.,Cuộc sống ở nông thôn yên bình.,"Yên tĩnh, êm đềm; hoặc không dùng bạo lực.",a peaceful village; a peaceful protest,4.0-5.0,4.0,5.0,city,true
 w1015,lively,/ˈlaɪvli/,adjective,"sôi động, nhộn nhịp",The old quarter is very lively at night.,Phố cổ rất sôi động vào ban đêm.,"Đông vui, nhiều hoạt động; hoặc nhanh nhẹn.",a lively city / atmosphere; a lively child,4.0-5.0,4.0,5.0,city,true
 w1016,green space,/ˌɡriːn ˈspeɪs/,noun,không gian xanh,Cities need more green spaces for children to play.,Các thành phố cần thêm không gian xanh cho trẻ em vui chơi.,"Khu đất có cây cỏ, công viên trong thành phố.",more green spaces in cities,4.0-5.0,4.0,5.0,city,true
@@ -331,7 +331,7 @@ w1019,shelter,/ˈʃeltə(r)/,noun,nơi trú ẩn,People found shelter in the sch
 w1020,construction,/kənˈstrʌkʃn/,noun,sự xây dựng,The construction of the metro took many years.,Việc xây dựng tuyến metro mất nhiều năm.,Việc xây dựng; hoặc ngành xây dựng.,under construction; the construction industry,4.0-5.0,4.0,5.0,city,true
 w1021,street vendor,/ˈstriːt vendə(r)/,noun,người bán hàng rong,Street vendors sell fruit on bicycles.,Những người bán hàng rong bán trái cây trên xe đạp.,Người bày bán hàng ngoài đường phố.,street vendors selling food,4.0-5.0,4.0,5.0,city,true
 w1022,commuter,/kəˈmjuːtə(r)/,noun,người đi làm xa hằng ngày,Thousands of commuters use this bridge every morning.,Hàng nghìn người đi làm qua cây cầu này mỗi sáng.,Người ngày nào cũng đi một quãng xa giữa nhà và chỗ làm.,daily commuters; commuter trains,5.0-6.0,5.0,6.0,transport,true
-w1023,cost of living,/ˌkɒst əv ˈlɪvɪŋ/,noun,chi phí sinh hoạt,The cost of living in Hanoi is rising.,Chi phí sinh hoạt ở Hà Nội đang tăng.,,,5.0-6.0,5.0,6.0,economy,true
+w1023,cost of living,/ˌkɒst əv ˈlɪvɪŋ/,noun,chi phí sinh hoạt,The cost of living in Hanoi is rising.,Chi phí sinh hoạt ở Hà Nội đang tăng.,Số tiền cần để chi tiêu cho những thứ thiết yếu.,the rising cost of living,5.0-6.0,5.0,6.0,economy,true
 w1024,crowd,/kraʊd/,noun,đám đông,A large crowd watched the fireworks.,Một đám đông lớn xem bắn pháo hoa.,Nhiều người tụ tập ở một nơi.,a large crowd; crowds of tourists; (động từ) crowd around sb,4.0-5.0,4.0,5.0,city,true
 w1025,spacious,/ˈspeɪʃəs/,adjective,rộng rãi,The new flat is bright and spacious.,Căn hộ mới sáng sủa và rộng rãi.,"Rộng, nhiều chỗ.",a spacious room / flat,5.0-6.0,5.0,6.0,home,true
 w1026,district,/ˈdɪstrɪkt/,noun,"quận, huyện, khu",I live in District 3 of Ho Chi Minh City.,"Tôi sống ở Quận 3, TP. Hồ Chí Minh.",Một khu vực trong thành phố hay trong nước.,District 1; a business district,4.0-5.0,4.0,5.0,city,true
@@ -780,7 +780,7 @@ w1499,statistic,/stəˈtɪstɪk/,noun,số liệu thống kê,Statistics show th
 w1500,moreover,/mɔːrˈəʊvə(r)/,adverb,hơn nữa,"Cycling is cheap. Moreover, it is good for the environment.","Đạp xe rẻ. Hơn nữa, nó còn tốt cho môi trường.",,,5.0-6.0,5.0,6.0,linking,true
 w1501,whereas,/ˌweərˈæz/,conjunction,"trong khi (đó), còn","My brother loves sport, whereas I prefer reading.","Anh tôi mê thể thao, còn tôi thích đọc sách hơn.",,,5.0-6.0,5.0,6.0,linking,true
 w1502,ageing,/ˈeɪdʒɪŋ/,adjective,đang già đi,Vietnam has an ageing population.,Việt Nam có dân số đang già hóa.,Đang già đi.,an ageing population; (tiếng Mỹ: aging),5.0-6.0,5.0,6.0,society,true
-w1503,renovate,/ˈrenəveɪt/,verb,"cải tạo, tu sửa",They renovated the old house into a café.,Họ cải tạo ngôi nhà cũ thành quán cà phê.,,,5.0-6.0,5.0,6.0,city,true
+w1503,renovate,/ˈrenəveɪt/,verb,"cải tạo, tu sửa",They renovated the old house into a café.,Họ cải tạo ngôi nhà cũ thành quán cà phê.,Sửa lại nhà cũ cho đẹp và tốt hơn.,renovate a house / building,5.0-6.0,5.0,6.0,city,true
 w1504,demolish,/dɪˈmɒlɪʃ/,verb,phá dỡ,The old market was demolished to build a shopping centre.,Khu chợ cũ bị phá dỡ để xây trung tâm thương mại.,,,6.5-7.0,6.5,7.0,city,true
 w1505,cramped,/kræmpt/,adjective,"chật chội, tù túng",Five people live in this cramped flat.,Năm người sống trong căn hộ chật chội này.,,,6.0-6.5,6.0,6.5,city,true
 w1506,inequality,/ˌɪnɪˈkwɒləti/,noun,sự bất bình đẳng,Income inequality is growing in many countries.,Bất bình đẳng thu nhập đang gia tăng ở nhiều nước.,"Sự chênh lệch không công bằng về tiền bạc, cơ hội, quyền.",income inequality; social inequality,6.0-6.5,6.0,6.5,society,true
@@ -800,13 +800,13 @@ w1519,violent,/ˈvaɪələnt/,adjective,bạo lực,Violent films are not suitab
 w1520,offender,/əˈfendə(r)/,noun,"người phạm tội, người vi phạm","Young offenders need education, not just punishment.",Người phạm tội trẻ tuổi cần được giáo dục chứ không chỉ bị trừng phạt.,,,6.0-6.5,6.0,6.5,society,true
 w1521,commit,/kəˈmɪt/,verb,phạm (tội); cam kết,Poverty can lead people to commit crimes.,Nghèo đói có thể khiến con người phạm tội.,,,6.0-6.5,6.0,6.5,society,true
 w1522,welfare,/ˈwelfeə(r)/,noun,phúc lợi,The government spends a lot on social welfare.,Chính phủ chi nhiều cho phúc lợi xã hội.,,,6.0-6.5,6.0,6.5,society,true
-w1523,tax,/tæks/,noun,thuế,People with higher incomes pay more tax.,Người có thu nhập cao hơn đóng nhiều thuế hơn.,,,5.0-6.0,5.0,6.0,economy,true
+w1523,tax,/tæks/,noun,thuế,People with higher incomes pay more tax.,Người có thu nhập cao hơn đóng nhiều thuế hơn.,Tiền phải nộp cho nhà nước.,pay tax; raise / cut taxes; tax on sth,5.0-6.0,5.0,6.0,economy,true
 w1524,taxpayer,/ˈtækspeɪə(r)/,noun,người đóng thuế,Public hospitals are paid for by taxpayers.,Bệnh viện công được chi trả bằng tiền thuế của người dân.,,,6.0-6.5,6.0,6.5,economy,true
-w1525,budget,/ˈbʌdʒɪt/,noun,ngân sách,We are travelling on a small budget.,Chúng tôi đi du lịch với ngân sách hạn hẹp.,,,5.0-6.0,5.0,6.0,economy,true
-w1526,fund,/fʌnd/,noun,quỹ; (động từ) tài trợ,The school raised funds to build a new library.,Trường đã gây quỹ để xây thư viện mới.,,,5.0-6.0,5.0,6.0,economy,true
-w1527,funding,/ˈfʌndɪŋ/,noun,"nguồn vốn, kinh phí",Rural schools need more funding.,Các trường nông thôn cần thêm kinh phí.,,,5.0-6.0,5.0,6.0,economy,true
-w1528,invest,/ɪnˈvest/,verb,đầu tư,The government should invest more in education.,Chính phủ nên đầu tư nhiều hơn vào giáo dục.,,,5.0-6.0,5.0,6.0,economy,true
-w1529,investment,/ɪnˈvestmənt/,noun,"sự đầu tư, khoản đầu tư",Learning English is a good investment for your future.,Học tiếng Anh là một khoản đầu tư tốt cho tương lai.,,,5.0-6.0,5.0,6.0,economy,true
+w1525,budget,/ˈbʌdʒɪt/,noun,ngân sách,We are travelling on a small budget.,Chúng tôi đi du lịch với ngân sách hạn hẹp.,Số tiền định chi cho một việc trong một thời gian.,on a tight budget; a budget for sth; within budget,5.0-6.0,5.0,6.0,economy,true
+w1526,fund,/fʌnd/,noun,quỹ; (động từ) tài trợ,The school raised funds to build a new library.,Trường đã gây quỹ để xây thư viện mới.,Khoản tiền dành riêng cho một mục đích; (động từ) cấp tiền.,raise funds; a fund for sth; be funded by…,5.0-6.0,5.0,6.0,economy,true
+w1527,funding,/ˈfʌndɪŋ/,noun,"nguồn vốn, kinh phí",Rural schools need more funding.,Các trường nông thôn cần thêm kinh phí.,Tiền được cấp cho một mục đích.,government funding for education,5.0-6.0,5.0,6.0,economy,true
+w1528,invest,/ɪnˈvest/,verb,đầu tư,The government should invest more in education.,Chính phủ nên đầu tư nhiều hơn vào giáo dục.,"Bỏ tiền, thời gian vào việc gì để có lợi sau này.",invest in sth; invest money / time,5.0-6.0,5.0,6.0,economy,true
+w1529,investment,/ɪnˈvestmənt/,noun,"sự đầu tư, khoản đầu tư",Learning English is a good investment for your future.,Học tiếng Anh là một khoản đầu tư tốt cho tương lai.,Việc bỏ tiền để có lợi; hoặc khoản tiền đó.,foreign investment; a good investment,5.0-6.0,5.0,6.0,economy,true
 w1530,authority,/ɔːˈθɒrəti/,noun,chính quyền (số nhiều); quyền lực,Local authorities closed the beach after the storm.,Chính quyền địa phương đóng cửa bãi biển sau cơn bão.,,,6.0-6.5,6.0,6.5,society,true
 w1531,policy,/ˈpɒləsi/,noun,chính sách,The new policy helps young farmers.,Chính sách mới giúp đỡ nông dân trẻ.,Kế hoạch hành động chính thức của chính phủ hay công ty.,government policy; a policy on sth,5.0-6.0,5.0,6.0,society,true
 w1532,regulation,/ˌreɡjuˈleɪʃn/,noun,quy định,There are strict regulations on food safety.,Có những quy định nghiêm ngặt về an toàn thực phẩm.,,,6.0-6.5,6.0,6.5,society,true
@@ -821,9 +821,9 @@ w1540,stereotype,/ˈsteriətaɪp/,noun,"khuôn mẫu, định kiến rập khuô
 w1541,minority,/maɪˈnɒrəti/,noun,thiểu số,Only a minority of students walk to school.,Chỉ một số ít học sinh đi bộ đến trường.,Nhóm nhỏ hơn trong một tổng thể; hoặc nhóm người thiểu số.,a minority of people; ethnic minorities; in the minority,5.0-6.0,5.0,6.0,society,true
 w1542,majority,/məˈdʒɒrəti/,noun,đa số,The majority of people agreed with the plan.,Đa số mọi người đồng ý với kế hoạch.,Phần lớn trong một nhóm.,the majority of people/students; a majority (động từ số nhiều khi nói về người),4.0-5.0,4.0,5.0,society,true
 w1543,retirement,/rɪˈtaɪəmənt/,noun,sự nghỉ hưu,My grandfather enjoys gardening in his retirement.,Ông tôi thích làm vườn khi nghỉ hưu.,Việc thôi làm khi về già; quãng đời sau đó.,early retirement; retirement age; save for retirement,4.0-5.0,4.0,5.0,work,true
-w1544,urbanisation,/ˌɜːbənaɪˈzeɪʃn/,noun,đô thị hóa,Rapid urbanisation causes housing problems.,Đô thị hóa nhanh gây ra vấn đề về nhà ở.,,,6.0-6.5,6.0,6.5,city,true
+w1544,urbanisation,/ˌɜːbənaɪˈzeɪʃn/,noun,đô thị hóa,Rapid urbanisation causes housing problems.,Đô thị hóa nhanh gây ra vấn đề về nhà ở.,Quá trình nông thôn trở thành thành phố.,rapid urbanisation,6.0-6.5,6.0,6.5,city,true
 w1545,overpopulation,/ˌəʊvəˌpɒpjuˈleɪʃn/,noun,sự quá tải dân số,Overpopulation puts pressure on schools and hospitals.,Quá tải dân số gây áp lực lên trường học và bệnh viện.,Tình trạng có quá nhiều người sống ở một nơi.,problems caused by overpopulation,6.0-6.5,6.0,6.5,society,true
-w1546,standard of living,/ˌstændəd əv ˈlɪvɪŋ/,noun,mức sống,The standard of living in Vietnam has improved a lot.,Mức sống ở Việt Nam đã cải thiện rất nhiều.,,,5.0-6.0,5.0,6.0,economy,true
+w1546,standard of living,/ˌstændəd əv ˈlɪvɪŋ/,noun,mức sống,The standard of living in Vietnam has improved a lot.,Mức sống ở Việt Nam đã cải thiện rất nhiều.,"Mức độ đầy đủ về tiền bạc, vật chất của người dân.",a high standard of living,5.0-6.0,5.0,6.0,economy,true
 w1547,quality of life,/ˌkwɒləti əv ˈlaɪf/,noun,chất lượng cuộc sống,Green spaces improve the quality of life in cities.,Không gian xanh nâng cao chất lượng cuộc sống đô thị.,"Mức độ sống thoải mái, hạnh phúc.",improve the quality of life,5.0-6.0,5.0,6.0,society,true
 w1548,contribute,/kənˈtrɪbjuːt/,verb,đóng góp,Everyone can contribute to protecting the environment.,Ai cũng có thể góp phần bảo vệ môi trường.,"Góp phần; hoặc đóng góp tiền, ý kiến.",contribute to sth; contribute money / ideas,5.0-6.0,5.0,6.0,society,true
 w1549,contribution,/ˌkɒntrɪˈbjuːʃn/,noun,sự đóng góp,Teachers make a huge contribution to society.,Giáo viên có đóng góp to lớn cho xã hội.,Phần góp vào.,make a contribution to sth,5.0-6.0,5.0,6.0,society,true
@@ -879,16 +879,16 @@ w1598,entrepreneur,/ˌɒntrəprəˈnɜː(r)/,noun,"doanh nhân, người khởi 
 w1599,start-up,/ˈstɑːt ʌp/,noun,công ty khởi nghiệp,He left his job to work for a start-up.,Anh ấy nghỉ việc để làm cho một công ty khởi nghiệp.,,,5.0-6.0,5.0,6.0,work,true
 w1600,corporation,/ˌkɔːpəˈreɪʃn/,noun,"tập đoàn, công ty lớn",Large corporations have offices in many countries.,Các tập đoàn lớn có văn phòng ở nhiều quốc gia.,,,5.0-6.0,5.0,6.0,work,true
 w1601,multinational,/ˌmʌltiˈnæʃnəl/,adjective,đa quốc gia,Many multinational companies have factories in Vietnam.,Nhiều công ty đa quốc gia có nhà máy ở Việt Nam.,,,6.0-6.5,6.0,6.5,economy,true
-w1602,economic,/ˌiːkəˈnɒmɪk/,adjective,(thuộc) kinh tế,Vietnam has had strong economic growth.,Việt Nam đã có tăng trưởng kinh tế mạnh.,,,5.0-6.0,5.0,6.0,economy,true
-w1603,financial,/faɪˈnænʃl/,adjective,(thuộc) tài chính,Many students have financial problems.,Nhiều sinh viên gặp khó khăn tài chính.,,,5.0-6.0,5.0,6.0,economy,true
-w1604,finance,/ˈfaɪnæns/,noun,tài chính,She works in finance at a big bank.,Cô ấy làm trong ngành tài chính ở một ngân hàng lớn.,,,5.0-6.0,5.0,6.0,economy,true
+w1602,economic,/ˌiːkəˈnɒmɪk/,adjective,(thuộc) kinh tế,Vietnam has had strong economic growth.,Việt Nam đã có tăng trưởng kinh tế mạnh.,"Liên quan đến hoạt động sản xuất, mua bán, tiền bạc của một nước.",economic growth / crisis / development,5.0-6.0,5.0,6.0,economy,true
+w1603,financial,/faɪˈnænʃl/,adjective,(thuộc) tài chính,Many students have financial problems.,Nhiều sinh viên gặp khó khăn tài chính.,Liên quan đến tiền bạc.,financial problems / support / crisis,5.0-6.0,5.0,6.0,economy,true
+w1604,finance,/ˈfaɪnæns/,noun,tài chính,She works in finance at a big bank.,Cô ấy làm trong ngành tài chính ở một ngân hàng lớn.,Việc quản lý tiền bạc; hoặc tiền cần cho một việc.,personal finance; (động từ) finance a project,5.0-6.0,5.0,6.0,economy,true
 w1605,loan,/ləʊn/,noun,khoản vay,He took out a loan to buy a car.,Anh ấy vay tiền để mua ô tô.,Khoản tiền vay phải trả lại.,take out / get a loan; pay back a loan,4.0-5.0,4.0,5.0,economy,true
 w1606,debt,/det/,noun,khoản nợ,It took them ten years to pay off their debt.,Họ mất mười năm để trả hết nợ.,Khoản tiền còn nợ.,in debt; pay off a debt; get into debt,4.0-5.0,4.0,5.0,economy,true
-w1607,inflation,/ɪnˈfleɪʃn/,noun,lạm phát,Inflation makes food more expensive.,Lạm phát làm thực phẩm đắt hơn.,,,5.0-6.0,5.0,6.0,economy,true
+w1607,inflation,/ɪnˈfleɪʃn/,noun,lạm phát,Inflation makes food more expensive.,Lạm phát làm thực phẩm đắt hơn.,Việc giá cả tăng chung theo thời gian.,high inflation; the inflation rate,5.0-6.0,5.0,6.0,economy,true
 w1608,recession,/rɪˈseʃn/,noun,suy thoái kinh tế,Many people lost their jobs during the recession.,Nhiều người mất việc trong thời kỳ suy thoái.,,,6.0-6.5,6.0,6.5,economy,true
 w1609,consumer,/kənˈsjuːmə(r)/,noun,người tiêu dùng,Consumers are buying more products online.,Người tiêu dùng đang mua nhiều hàng hóa trực tuyến hơn.,"Người mua và sử dụng hàng hóa, dịch vụ.",consumer goods; protect consumers,4.0-5.0,4.0,5.0,economy,true
 w1610,consumption,/kənˈsʌmpʃn/,noun,sự tiêu thụ,Energy consumption rises in the summer.,Mức tiêu thụ năng lượng tăng vào mùa hè.,"Lượng dùng, ăn uống hoặc tiêu thụ.",energy / alcohol consumption; reduce consumption,5.0-6.0,5.0,6.0,economy,true
-w1611,demand,/dɪˈmɑːnd/,noun,nhu cầu; (động từ) đòi hỏi,There is a high demand for English teachers.,Nhu cầu giáo viên tiếng Anh rất cao.,,,5.0-6.0,5.0,6.0,economy,true
+w1611,demand,/dɪˈmɑːnd/,noun,nhu cầu; (động từ) đòi hỏi,There is a high demand for English teachers.,Nhu cầu giáo viên tiếng Anh rất cao.,Nhu cầu mua; hoặc yêu cầu mạnh mẽ.,demand for sth; supply and demand; (động từ) demand sth,5.0-6.0,5.0,6.0,economy,true
 w1612,export,/ɪkˈspɔːt/,verb,xuất khẩu; (danh từ /ˈekspɔːt/) hàng xuất khẩu,Vietnam exports rice and coffee to many countries.,Việt Nam xuất khẩu gạo và cà phê sang nhiều nước.,Bán hàng ra nước ngoài.,"export rice to Japan; (danh từ, nhấn âm đầu) exports",4.0-5.0,4.0,5.0,economy,true
 w1613,import,/ɪmˈpɔːt/,verb,nhập khẩu; (danh từ /ˈɪmpɔːt/) hàng nhập khẩu,We import many cars from Japan and Korea.,Chúng ta nhập khẩu nhiều ô tô từ Nhật Bản và Hàn Quốc.,Mua hàng từ nước ngoài về.,"import goods from China; (danh từ, nhấn âm đầu) imports",4.0-5.0,4.0,5.0,economy,true
 w1614,revenue,/ˈrevənjuː/,noun,doanh thu,Tourism brings in a lot of revenue.,Du lịch mang lại nhiều doanh thu.,,,6.0-6.5,6.0,6.5,economy,true
@@ -928,33 +928,33 @@ w1647,significant,/sɪɡˈnɪfɪkənt/,adjective,"đáng kể, quan trọng",The
 w1648,relevant,/ˈreləvənt/,adjective,"liên quan, thích đáng",Only include relevant information in your essay.,Chỉ đưa thông tin liên quan vào bài luận.,Có liên quan và hữu ích cho vấn đề đang bàn.,relevant to sth; relevant experience,5.0-6.0,5.0,6.0,academic,true
 w1649,obvious,/ˈɒbviəs/,adjective,"rõ ràng, hiển nhiên",It was obvious that she was tired.,Rõ ràng là cô ấy đã mệt.,"Dễ thấy, dễ hiểu.",it's obvious that…; an obvious reason,5.0-6.0,5.0,6.0,academic,true
 w1650,potential,/pəˈtenʃl/,noun,tiềm năng; (tính từ) tiềm ẩn,Vietnam has great potential for tourism.,Việt Nam có tiềm năng du lịch lớn.,"Khả năng phát triển, thành công trong tương lai; (tính từ) có thể xảy ra.",have potential; potential customers / risks; reach your full potential,5.0-6.0,5.0,6.0,academic,true
-w1651,wellbeing,/ˌwelˈbiːɪŋ/,noun,sự khỏe mạnh và hạnh phúc,Exercise improves both physical and mental wellbeing.,Tập thể dục cải thiện cả sức khỏe thể chất lẫn tinh thần.,,,5.0-6.0,5.0,6.0,health,true
+w1651,wellbeing,/ˌwelˈbiːɪŋ/,noun,sự khỏe mạnh và hạnh phúc,Exercise improves both physical and mental wellbeing.,Tập thể dục cải thiện cả sức khỏe thể chất lẫn tinh thần.,Trạng thái khỏe mạnh và vui vẻ.,physical and mental wellbeing,5.0-6.0,5.0,6.0,health,true
 w1652,sedentary,/ˈsedntri/,adjective,"ít vận động, ngồi nhiều",Office workers often have a sedentary lifestyle.,Nhân viên văn phòng thường có lối sống ít vận động.,,,6.0-6.5,6.0,6.5,health,true
-w1653,physical activity,/ˌfɪzɪkl ækˈtɪvəti/,noun,"hoạt động thể chất, vận động",Adults need 150 minutes of physical activity a week.,Người lớn cần 150 phút vận động mỗi tuần.,,,5.0-6.0,5.0,6.0,health,true
-w1654,mental illness,/ˌmentl ˈɪlnəs/,noun,bệnh tâm thần,People with mental illness need understanding and support.,Người mắc bệnh tâm thần cần được thấu hiểu và hỗ trợ.,,,5.0-6.0,5.0,6.0,health,true
+w1653,physical activity,/ˌfɪzɪkl ækˈtɪvəti/,noun,"hoạt động thể chất, vận động",Adults need 150 minutes of physical activity a week.,Người lớn cần 150 phút vận động mỗi tuần.,Việc vận động cơ thể.,do regular physical activity,5.0-6.0,5.0,6.0,health,true
+w1654,mental illness,/ˌmentl ˈɪlnəs/,noun,bệnh tâm thần,People with mental illness need understanding and support.,Người mắc bệnh tâm thần cần được thấu hiểu và hỗ trợ.,"Bệnh ảnh hưởng đến suy nghĩ, cảm xúc, hành vi.",suffer from mental illness,5.0-6.0,5.0,6.0,health,true
 w1655,chronic,/ˈkrɒnɪk/,adjective,"mãn tính, kéo dài",Smoking can cause chronic diseases.,Hút thuốc có thể gây ra các bệnh mãn tính.,,,6.0-6.5,6.0,6.5,health,true
 w1656,epidemic,/ˌepɪˈdemɪk/,noun,dịch bệnh (trong một vùng),There is an epidemic of dengue fever in the south.,Đang có dịch sốt xuất huyết ở miền Nam.,,,6.0-6.5,6.0,6.5,health,true
 w1657,pandemic,/pænˈdemɪk/,noun,đại dịch,The pandemic changed the way we work.,Đại dịch đã thay đổi cách chúng ta làm việc.,Dịch bệnh lan rộng khắp nhiều nước.,the COVID-19 pandemic; during the pandemic,5.0-6.0,5.0,6.0,health,true
 w1658,outbreak,/ˈaʊtbreɪk/,noun,"sự bùng phát (dịch, chiến tranh)",Schools closed after an outbreak of flu.,Các trường đóng cửa sau khi dịch cúm bùng phát.,Sự bùng lên đột ngột của dịch bệnh hoặc chiến tranh.,an outbreak of disease / war,5.0-6.0,5.0,6.0,health,true
-w1659,obese,/əʊˈbiːs/,adjective,béo phì,Obese children are more likely to have health problems.,Trẻ béo phì dễ gặp vấn đề sức khỏe hơn.,,,5.0-6.0,5.0,6.0,health,true
+w1659,obese,/əʊˈbiːs/,adjective,béo phì,Obese children are more likely to have health problems.,Trẻ béo phì dễ gặp vấn đề sức khỏe hơn.,Quá béo đến mức có hại cho sức khỏe.,obese children / adults,5.0-6.0,5.0,6.0,health,true
 w1660,diabetes,/ˌdaɪəˈbiːtiːz/,noun,bệnh tiểu đường,Too much sugar increases the risk of diabetes.,Ăn quá nhiều đường làm tăng nguy cơ tiểu đường.,Bệnh lượng đường trong máu quá cao.,have diabetes; type 2 diabetes,5.0-6.0,5.0,6.0,health,true
 w1661,cancer,/ˈkænsə(r)/,noun,bệnh ung thư,Smoking is the main cause of lung cancer.,Hút thuốc là nguyên nhân chính gây ung thư phổi.,Bệnh hiểm nghèo do tế bào phát triển bất thường.,lung / breast cancer; die of cancer,4.0-5.0,4.0,5.0,health,true
 w1662,heart attack,/ˈhɑːt ətæk/,noun,"cơn đau tim, nhồi máu cơ tim",Stress can increase the risk of a heart attack.,Căng thẳng có thể làm tăng nguy cơ đau tim.,"Cơn bệnh tim đột ngột, rất nguy hiểm.",have / suffer a heart attack,4.0-5.0,4.0,5.0,health,true
 w1663,blood pressure,/ˈblʌd preʃə(r)/,noun,huyết áp,Too much salt can raise your blood pressure.,Ăn quá mặn có thể làm tăng huyết áp.,Áp lực của máu trong mạch.,high / low blood pressure; check sb's blood pressure,4.0-5.0,4.0,5.0,health,true
-w1664,immune system,/ɪˈmjuːn sɪstəm/,noun,hệ miễn dịch,Sleep helps your immune system fight infection.,Giấc ngủ giúp hệ miễn dịch chống lại nhiễm trùng.,,,5.0-6.0,5.0,6.0,health,true
-w1665,side effect,/ˈsaɪd ɪfekt/,noun,tác dụng phụ,This medicine may have side effects such as headaches.,Thuốc này có thể có tác dụng phụ như đau đầu.,,,5.0-6.0,5.0,6.0,health,true
+w1664,immune system,/ɪˈmjuːn sɪstəm/,noun,hệ miễn dịch,Sleep helps your immune system fight infection.,Giấc ngủ giúp hệ miễn dịch chống lại nhiễm trùng.,Hệ thống trong cơ thể chống lại bệnh tật.,a strong / weak immune system,5.0-6.0,5.0,6.0,health,true
+w1665,side effect,/ˈsaɪd ɪfekt/,noun,tác dụng phụ,This medicine may have side effects such as headaches.,Thuốc này có thể có tác dụng phụ như đau đầu.,Tác động không mong muốn của thuốc hay việc gì.,serious side effects,5.0-6.0,5.0,6.0,health,true
 w1666,medication,/ˌmedɪˈkeɪʃn/,noun,"thuốc, sự dùng thuốc",My grandmother takes medication for her blood pressure.,Bà tôi uống thuốc huyết áp.,Thuốc được kê để chữa bệnh.,be on medication for sth; take medication,4.0-5.0,4.0,5.0,health,true
-w1667,therapy,/ˈθerəpi/,noun,"liệu pháp, sự trị liệu",Music therapy can help reduce anxiety.,Liệu pháp âm nhạc có thể giúp giảm lo âu.,,,5.0-6.0,5.0,6.0,health,true
-w1668,diagnose,/ˈdaɪəɡnəʊz/,verb,chẩn đoán,The doctor diagnosed him with flu.,Bác sĩ chẩn đoán anh ấy bị cúm.,,,5.0-6.0,5.0,6.0,health,true
-w1669,diagnosis,/ˌdaɪəɡˈnəʊsɪs/,noun,sự chẩn đoán,Early diagnosis can save lives.,Chẩn đoán sớm có thể cứu sống nhiều người.,,,6.0-6.5,6.0,6.5,health,true
+w1667,therapy,/ˈθerəpi/,noun,"liệu pháp, sự trị liệu",Music therapy can help reduce anxiety.,Liệu pháp âm nhạc có thể giúp giảm lo âu.,Việc chữa bệnh hoặc trị liệu tâm lý.,physical therapy; go to therapy,5.0-6.0,5.0,6.0,health,true
+w1668,diagnose,/ˈdaɪəɡnəʊz/,verb,chẩn đoán,The doctor diagnosed him with flu.,Bác sĩ chẩn đoán anh ấy bị cúm.,Xác định bệnh gì sau khi khám.,be diagnosed with cancer,5.0-6.0,5.0,6.0,health,true
+w1669,diagnosis,/ˌdaɪəɡˈnəʊsɪs/,noun,sự chẩn đoán,Early diagnosis can save lives.,Chẩn đoán sớm có thể cứu sống nhiều người.,Kết luận bác sĩ đưa ra về bệnh.,make a diagnosis; early diagnosis (số nhiều: diagnoses),6.0-6.5,6.0,6.5,health,true
 w1670,sanitation,/ˌsænɪˈteɪʃn/,noun,"vệ sinh môi trường, hệ thống vệ sinh",Poor sanitation spreads disease.,Vệ sinh kém làm lây lan bệnh tật.,,,7.0-7.5,7.0,7.5,health,true
-w1671,public health,/ˌpʌblɪk ˈhelθ/,noun,"sức khỏe cộng đồng, y tế công cộng",Air pollution is a serious public health issue.,Ô nhiễm không khí là vấn đề y tế công cộng nghiêm trọng.,,,5.0-6.0,5.0,6.0,health,true
-w1672,health insurance,/ˈhelθ ɪnʃʊərəns/,noun,bảo hiểm y tế,Health insurance pays for most of the hospital bill.,Bảo hiểm y tế chi trả phần lớn viện phí.,,,5.0-6.0,5.0,6.0,health,true
+w1671,public health,/ˌpʌblɪk ˈhelθ/,noun,"sức khỏe cộng đồng, y tế công cộng",Air pollution is a serious public health issue.,Ô nhiễm không khí là vấn đề y tế công cộng nghiêm trọng.,Sức khỏe của toàn bộ người dân và việc bảo vệ nó.,a public health crisis,5.0-6.0,5.0,6.0,health,true
+w1672,health insurance,/ˈhelθ ɪnʃʊərəns/,noun,bảo hiểm y tế,Health insurance pays for most of the hospital bill.,Bảo hiểm y tế chi trả phần lớn viện phí.,Bảo hiểm trả chi phí khám chữa bệnh.,have health insurance,5.0-6.0,5.0,6.0,health,true
 w1673,fatal,/ˈfeɪtl/,adjective,"gây tử vong, chết người",Speeding causes many fatal accidents.,Chạy quá tốc độ gây ra nhiều vụ tai nạn chết người.,,,6.0-6.5,6.0,6.5,health,true
-w1674,addiction,/əˈdɪkʃn/,noun,sự nghiện,Phone addiction is common among teenagers.,Nghiện điện thoại phổ biến ở thanh thiếu niên.,,,5.0-6.0,5.0,6.0,health,true
+w1674,addiction,/əˈdɪkʃn/,noun,sự nghiện,Phone addiction is common among teenagers.,Nghiện điện thoại phổ biến ở thanh thiếu niên.,Tình trạng không thể ngừng làm hay dùng một thứ gì.,an addiction to sth; internet addiction,5.0-6.0,5.0,6.0,health,true
 w1675,intake,/ˈɪnteɪk/,noun,lượng hấp thụ (ăn uống),Try to reduce your sugar intake.,Cố gắng giảm lượng đường nạp vào.,,,6.5-7.0,6.5,7.0,health,true
 w1676,fitness,/ˈfɪtnəs/,noun,"sự khỏe mạnh, thể lực",Swimming is great for overall fitness.,Bơi lội rất tốt cho thể lực toàn diện.,"Tình trạng cơ thể khỏe, dẻo dai.",physical fitness; a fitness centre,4.0-5.0,4.0,5.0,health,true
-w1677,burnout,/ˈbɜːnaʊt/,noun,sự kiệt sức (do làm việc quá nhiều),Long working hours can lead to burnout.,Làm việc quá nhiều giờ có thể dẫn đến kiệt sức.,,,5.0-6.0,5.0,6.0,health,true
+w1677,burnout,/ˈbɜːnaʊt/,noun,sự kiệt sức (do làm việc quá nhiều),Long working hours can lead to burnout.,Làm việc quá nhiều giờ có thể dẫn đến kiệt sức.,Tình trạng kiệt sức vì làm việc quá nhiều.,suffer from burnout,5.0-6.0,5.0,6.0,health,true
 w1678,algorithm,/ˈælɡərɪðəm/,noun,thuật toán,Social media algorithms decide what we see.,Thuật toán của mạng xã hội quyết định những gì chúng ta thấy.,,,5.0-6.0,5.0,6.0,technology,true
 w1679,cybercrime,/ˈsaɪbəkraɪm/,noun,tội phạm mạng,Cybercrime costs businesses billions of dollars.,Tội phạm mạng gây thiệt hại hàng tỷ đô la cho doanh nghiệp.,,,5.0-6.0,5.0,6.0,technology,true
 w1680,breakthrough,/ˈbreɪkθruː/,noun,bước đột phá,Scientists made a breakthrough in cancer treatment.,Các nhà khoa học đã có bước đột phá trong điều trị ung thư.,,,6.0-6.5,6.0,6.5,technology,true
@@ -1033,16 +1033,16 @@ w1752,city dweller,/ˈsɪti ˌdwelə(r)/,noun,cư dân thành thị,City dweller
 w1753,high-rise,/ˈhaɪ raɪz/,adjective,cao tầng,More families now live in high-rise buildings.,Ngày càng nhiều gia đình sống trong các tòa nhà cao tầng.,Có rất nhiều tầng (nhà cao tầng).,high-rise buildings / flats,4.0-5.0,4.0,5.0,city,true
 w1754,residential,/ˌrezɪˈdenʃl/,adjective,(thuộc) khu dân cư,Factories should not be built in residential areas.,Không nên xây nhà máy trong khu dân cư.,"Có nhiều nhà ở, dành cho người dân sống.",a residential area / street,5.0-6.0,5.0,6.0,city,true
 w1755,industrial,/ɪnˈdʌstriəl/,adjective,(thuộc) công nghiệp,Binh Duong has many industrial parks.,Bình Dương có nhiều khu công nghiệp.,"Liên quan đến các nhà máy, sản xuất.",industrial areas / waste; the Industrial Revolution,5.0-6.0,5.0,6.0,city,true
-w1756,zone,/zəʊn/,noun,"khu vực, vùng",This part of the city is a no-car zone.,Khu vực này của thành phố cấm ô tô.,,,5.0-6.0,5.0,6.0,city,true
+w1756,zone,/zəʊn/,noun,"khu vực, vùng",This part of the city is a no-car zone.,Khu vực này của thành phố cấm ô tô.,Khu vực có đặc điểm hoặc quy định riêng.,a pedestrian zone; a time zone; a war zone,5.0-6.0,5.0,6.0,city,true
 w1757,amenities,/əˈmiːnətiz/,noun,tiện ích (công cộng),"The apartment is close to shops, schools and other amenities.","Căn hộ gần cửa hàng, trường học và các tiện ích khác.",,,6.0-6.5,6.0,6.5,city,true
 w1758,slum,/slʌm/,noun,khu ổ chuột,Many poor families live in slums near the river.,Nhiều gia đình nghèo sống trong khu ổ chuột gần sông.,,,6.5-7.0,6.5,7.0,city,true
-w1759,real estate,/ˈrɪəl ɪˌsteɪt/,noun,bất động sản,Many people invest their money in real estate.,Nhiều người đầu tư tiền vào bất động sản.,,,5.0-6.0,5.0,6.0,economy,true
+w1759,real estate,/ˈrɪəl ɪˌsteɪt/,noun,bất động sản,Many people invest their money in real estate.,Nhiều người đầu tư tiền vào bất động sản.,"Nhà cửa, đất đai (nhất là khi mua bán).",the real estate market; a real estate agent,5.0-6.0,5.0,6.0,economy,true
 w1760,mortgage,/ˈmɔːɡɪdʒ/,noun,khoản vay thế chấp (mua nhà),They took out a mortgage to buy their first home.,Họ vay thế chấp để mua căn nhà đầu tiên.,,,6.0-6.5,6.0,6.5,economy,true
 w1761,relocate,/ˌriːləʊˈkeɪt/,verb,"di dời, chuyển đến nơi khác",The company relocated its office to Da Nang.,Công ty đã chuyển văn phòng đến Đà Nẵng.,Chuyển đến nơi khác để ở hoặc làm việc.,relocate to another city; relocate a company,6.0-6.5,6.0,6.5,city,true
-w1762,settle,/ˈsetl/,verb,định cư; giải quyết,"After years abroad, they settled in Hanoi.","Sau nhiều năm ở nước ngoài, họ đã định cư ở Hà Nội.",,,5.0-6.0,5.0,6.0,city,true
+w1762,settle,/ˈsetl/,verb,định cư; giải quyết,"After years abroad, they settled in Hanoi.","Sau nhiều năm ở nước ngoài, họ đã định cư ở Hà Nội.",Đến sống ở một nơi lâu dài; hoặc giải quyết xong.,settle in a city; settle a dispute; settle down,5.0-6.0,5.0,6.0,city,true
 w1763,inhabitant,/ɪnˈhæbɪtənt/,noun,cư dân,"The island has about 2,000 inhabitants.",Hòn đảo có khoảng 2.000 cư dân.,,,6.5-7.0,6.5,7.0,city,true
-w1764,agriculture,/ˈæɡrɪkʌltʃə(r)/,noun,nông nghiệp,Agriculture is still important in Vietnam.,Nông nghiệp vẫn quan trọng ở Việt Nam.,,,5.0-6.0,5.0,6.0,economy,true
-w1765,agricultural,/ˌæɡrɪˈkʌltʃərəl/,adjective,(thuộc) nông nghiệp,Rice is the main agricultural product of the delta.,Lúa gạo là nông sản chính của vùng đồng bằng.,,,5.0-6.0,5.0,6.0,economy,true
+w1764,agriculture,/ˈæɡrɪkʌltʃə(r)/,noun,nông nghiệp,Agriculture is still important in Vietnam.,Nông nghiệp vẫn quan trọng ở Việt Nam.,Việc trồng trọt và chăn nuôi.,modern agriculture; work in agriculture,5.0-6.0,5.0,6.0,economy,true
+w1765,agricultural,/ˌæɡrɪˈkʌltʃərəl/,adjective,(thuộc) nông nghiệp,Rice is the main agricultural product of the delta.,Lúa gạo là nông sản chính của vùng đồng bằng.,"Liên quan đến trồng trọt, chăn nuôi.",agricultural land / products,5.0-6.0,5.0,6.0,economy,true
 w1766,crop,/krɒp/,noun,cây trồng; vụ mùa,Coffee is an important crop in the Central Highlands.,Cà phê là cây trồng quan trọng ở Tây Nguyên.,Cây trồng để thu hoạch; hoặc sản lượng một vụ.,grow crops; a good crop of rice,5.0-6.0,5.0,6.0,economy,true
 w1767,harvest,/ˈhɑːvɪst/,noun,vụ thu hoạch; (động từ) thu hoạch,Farmers are busy during the rice harvest.,Nông dân bận rộn vào mùa gặt.,Việc thu hoạch mùa màng; hoặc sản lượng thu được.,the rice harvest; (động từ) harvest crops,5.0-6.0,5.0,6.0,economy,true
 w1768,livestock,/ˈlaɪvstɒk/,noun,"gia súc, vật nuôi",Floods killed many livestock in the area.,Lũ lụt đã làm chết nhiều gia súc trong vùng.,,,6.5-7.0,6.5,7.0,economy,true
@@ -1108,8 +1108,8 @@ w1827,increasingly,/ɪnˈkriːsɪŋli/,adverb,ngày càng,Online shopping is bec
 w1828,gradually,/ˈɡrædʒuəli/,adverb,dần dần,The number of students gradually increased.,Số lượng học sinh tăng dần.,Từ từ theo thời gian.,gradually improve / increase,5.0-6.0,5.0,6.0,academic,true
 w1829,dramatically,/drəˈmætɪkli/,adverb,"đột ngột, mạnh mẽ",Sales of electric cars rose dramatically last year.,Doanh số ô tô điện tăng vọt vào năm ngoái.,Ở mức lớn và đột ngột.,increase / fall dramatically,5.0-6.0,5.0,6.0,academic,true
 w1830,rapidly,/ˈræpɪdli/,adverb,nhanh chóng,The city is growing rapidly.,Thành phố đang phát triển nhanh chóng.,Rất nhanh.,grow / increase rapidly,5.0-6.0,5.0,6.0,academic,true
-w1831,steadily,/ˈstedəli/,adverb,"đều đặn, vững chắc",Prices rose steadily between 2010 and 2020.,Giá cả tăng đều từ năm 2010 đến 2020.,,,5.0-6.0,5.0,6.0,academic,true
-w1832,slightly,/ˈslaɪtli/,adverb,"nhẹ, một chút",The temperature fell slightly in the afternoon.,Nhiệt độ giảm nhẹ vào buổi chiều.,,,5.0-6.0,5.0,6.0,academic,true
+w1831,steadily,/ˈstedəli/,adverb,"đều đặn, vững chắc",Prices rose steadily between 2010 and 2020.,Giá cả tăng đều từ năm 2010 đến 2020.,Một cách đều đặn.,rise / grow steadily,5.0-6.0,5.0,6.0,academic,true
+w1832,slightly,/ˈslaɪtli/,adverb,"nhẹ, một chút",The temperature fell slightly in the afternoon.,Nhiệt độ giảm nhẹ vào buổi chiều.,Một chút.,slightly higher / better,5.0-6.0,5.0,6.0,academic,true
 w1833,approximately,/əˈprɒksɪmətli/,adverb,"xấp xỉ, khoảng",Approximately 60% of the students walk to school.,Khoảng 60% học sinh đi bộ đến trường.,"Khoảng, xấp xỉ.",approximately 50%; approximately 3 hours,5.0-6.0,5.0,6.0,academic,true
 w1834,decline,/dɪˈklaɪn/,verb,suy giảm; từ chối; (danh từ) sự suy giảm,The number of smokers has declined.,Số người hút thuốc đã giảm.,Giảm dần; hoặc lịch sự từ chối.,decline by 10%; decline an offer; (danh từ) a decline in sth,5.0-6.0,5.0,6.0,academic,true
 w1835,decrease,/dɪˈkriːs/,verb,giảm; (danh từ /ˈdiːkriːs/) sự sụt giảm,The birth rate decreased over the last decade.,Tỉ lệ sinh đã giảm trong thập kỷ qua.,Giảm xuống về số lượng hay mức độ.,"decrease by 10%; decrease from A to B; (danh từ, nhấn âm đầu) a decrease in sth",4.0-5.0,4.0,5.0,academic,true
@@ -1517,7 +1517,7 @@ w2236,CEO,/ˌsiː iː ˈəʊ/,noun,tổng giám đốc điều hành,The CEO ann
 w2237,board,/bɔːd/,noun,hội đồng quản trị,The board approved the plan to open new stores.,Hội đồng quản trị phê duyệt kế hoạch mở cửa hàng mới.,Nhóm người điều hành một công ty hay tổ chức; hoặc tấm bảng.,the board of directors; on the board; a notice board,4.0-5.0,4.0,5.0,work,true
 w2238,shareholder,/ˈʃeəhəʊldə(r)/,noun,cổ đông,Shareholders were unhappy with the falling profits.,Các cổ đông không hài lòng vì lợi nhuận giảm.,,,6.0-6.5,6.0,6.5,work,true
 w2239,stakeholder,/ˈsteɪkhəʊldə(r)/,noun,bên liên quan,All stakeholders should be consulted before the change.,Mọi bên liên quan cần được tham khảo ý kiến trước khi thay đổi.,,,7.0-7.5,7.0,7.5,work,true
-w2240,investor,/ɪnˈvestə(r)/,noun,nhà đầu tư,Foreign investors are attracted to Vietnam.,Các nhà đầu tư nước ngoài bị thu hút đến Việt Nam.,,,5.0-6.0,5.0,6.0,work,true
+w2240,investor,/ɪnˈvestə(r)/,noun,nhà đầu tư,Foreign investors are attracted to Vietnam.,Các nhà đầu tư nước ngoài bị thu hút đến Việt Nam.,Người bỏ tiền vào để kiếm lời.,foreign investors,5.0-6.0,5.0,6.0,work,true
 w2241,merger,/ˈmɜːdʒə(r)/,noun,sự sáp nhập,The merger created the largest bank in the country.,Vụ sáp nhập tạo ra ngân hàng lớn nhất cả nước.,,,6.5-7.0,6.5,7.0,work,true
 w2242,acquisition,/ˌækwɪˈzɪʃn/,noun,sự mua lại (công ty); sự tiếp thu,The acquisition of the startup cost $50 million.,Việc mua lại công ty khởi nghiệp tốn 50 triệu đô la.,,,6.5-7.0,6.5,7.0,work,true
 w2243,subsidiary,/səbˈsɪdiəri/,noun,công ty con,The firm has subsidiaries in five countries.,Công ty có các công ty con ở năm quốc gia.,,,7.0-7.5,7.0,7.5,work,true
@@ -1579,17 +1579,17 @@ w2298,boom,/buːm/,noun,"sự bùng nổ, thời kỳ phát triển mạnh",Ther
 w2299,dividend,/ˈdɪvɪdend/,noun,cổ tức,Shareholders received a dividend of 10%.,Cổ đông nhận cổ tức 10%.,,,7.0-7.5,7.0,7.5,work,true
 w2300,invoice,/ˈɪnvɔɪs/,noun,hóa đơn,Please send the invoice by Friday.,Vui lòng gửi hóa đơn trước thứ Sáu.,,,6.5-7.0,6.5,7.0,work,true
 w2301,wellness,/ˈwelnəs/,noun,sức khỏe toàn diện,The company runs a wellness programme for staff.,Công ty có chương trình chăm sóc sức khỏe cho nhân viên.,,,6.0-6.5,6.0,6.5,health,true
-w2302,nutrient,/ˈnjuːtriənt/,noun,chất dinh dưỡng,Vegetables are full of important nutrients.,Rau củ chứa nhiều chất dinh dưỡng quan trọng.,,,5.0-6.0,5.0,6.0,health,true
+w2302,nutrient,/ˈnjuːtriənt/,noun,chất dinh dưỡng,Vegetables are full of important nutrients.,Rau củ chứa nhiều chất dinh dưỡng quan trọng.,Chất cần cho cơ thể phát triển khỏe mạnh.,essential nutrients,5.0-6.0,5.0,6.0,health,true
 w2303,deficiency,/dɪˈfɪʃnsi/,noun,sự thiếu hụt,Iron deficiency can make you feel tired.,Thiếu sắt có thể khiến bạn mệt mỏi.,,,7.0-7.5,7.0,7.5,health,true
 w2304,malnutrition,/ˌmælnjuˈtrɪʃn/,noun,suy dinh dưỡng,Malnutrition is still a problem in poor areas.,Suy dinh dưỡng vẫn là vấn đề ở các vùng nghèo.,,,7.0-7.5,7.0,7.5,health,true
 w2305,metabolism,/məˈtæbəlɪzəm/,noun,sự trao đổi chất,Exercise can speed up your metabolism.,Tập thể dục có thể tăng tốc độ trao đổi chất.,,,7.0-7.5,7.0,7.5,health,true
 w2306,cholesterol,/kəˈlestərɒl/,noun,cholesterol,Fried food can raise your cholesterol.,Đồ chiên có thể làm tăng cholesterol.,,,6.0-6.5,6.0,6.5,health,true
-w2307,carbohydrate,/ˌkɑːbəʊˈhaɪdreɪt/,noun,"chất bột đường, carbohydrate",Rice and bread are rich in carbohydrates.,Cơm và bánh mì giàu chất bột đường.,,,5.0-6.0,5.0,6.0,health,true
-w2308,fibre,/ˈfaɪbə(r)/,noun,chất xơ; sợi,Fruit and beans contain a lot of fibre.,Trái cây và đậu chứa nhiều chất xơ.,,,5.0-6.0,5.0,6.0,health,true
+w2307,carbohydrate,/ˌkɑːbəʊˈhaɪdreɪt/,noun,"chất bột đường, carbohydrate",Rice and bread are rich in carbohydrates.,Cơm và bánh mì giàu chất bột đường.,"Chất bột, đường trong thức ăn như cơm, bánh mì.",low-carbohydrate diet (viết tắt: carbs),5.0-6.0,5.0,6.0,health,true
+w2308,fibre,/ˈfaɪbə(r)/,noun,chất xơ; sợi,Fruit and beans contain a lot of fibre.,Trái cây và đậu chứa nhiều chất xơ.,"Chất trong rau, quả giúp tiêu hóa; hoặc sợi.",high in fibre; (tiếng Mỹ: fiber),5.0-6.0,5.0,6.0,health,true
 w2309,saturated fat,/ˌsætʃəreɪtɪd ˈfæt/,noun,chất béo bão hòa,Butter is high in saturated fat.,Bơ chứa nhiều chất béo bão hòa.,,,6.0-6.5,6.0,6.5,health,true
-w2310,hydration,/haɪˈdreɪʃn/,noun,sự cung cấp đủ nước,Good hydration is important when you exercise.,Uống đủ nước rất quan trọng khi tập thể dục.,,,6.0-6.5,6.0,6.5,health,true
-w2311,dehydration,/ˌdiːhaɪˈdreɪʃn/,noun,sự mất nước,Dehydration can cause headaches.,Mất nước có thể gây đau đầu.,,,5.0-6.0,5.0,6.0,health,true
-w2312,dehydrated,/ˌdiːhaɪˈdreɪtɪd/,adjective,bị mất nước,Drink water so you don't get dehydrated.,Hãy uống nước để không bị mất nước.,,,6.0-6.5,6.0,6.5,health,true
+w2310,hydration,/haɪˈdreɪʃn/,noun,sự cung cấp đủ nước,Good hydration is important when you exercise.,Uống đủ nước rất quan trọng khi tập thể dục.,Việc cung cấp đủ nước cho cơ thể.,stay hydrated (cách nói thường dùng hơn),6.0-6.5,6.0,6.5,health,true
+w2311,dehydration,/ˌdiːhaɪˈdreɪʃn/,noun,sự mất nước,Dehydration can cause headaches.,Mất nước có thể gây đau đầu.,Tình trạng cơ thể thiếu nước.,suffer from dehydration,5.0-6.0,5.0,6.0,health,true
+w2312,dehydrated,/ˌdiːhaɪˈdreɪtɪd/,adjective,bị mất nước,Drink water so you don't get dehydrated.,Hãy uống nước để không bị mất nước.,Bị thiếu nước trong cơ thể.,become dehydrated,6.0-6.5,6.0,6.5,health,true
 w2313,fatigue,/fəˈtiːɡ/,noun,sự mệt mỏi,Long working hours lead to fatigue.,Làm việc nhiều giờ dẫn đến mệt mỏi.,,,6.0-6.5,6.0,6.5,health,true
 w2314,insomnia,/ɪnˈsɒmniə/,noun,chứng mất ngủ,Stress is a common cause of insomnia.,Căng thẳng là nguyên nhân phổ biến gây mất ngủ.,,,6.0-6.5,6.0,6.5,health,true
 w2315,sleep deprivation,/ˈsliːp deprɪˌveɪʃn/,noun,tình trạng thiếu ngủ,Sleep deprivation affects memory and mood.,Thiếu ngủ ảnh hưởng đến trí nhớ và tâm trạng.,,,6.0-6.5,6.0,6.5,health,true
@@ -1600,18 +1600,18 @@ w2319,stamina,/ˈstæmɪnə/,noun,"sức chịu đựng, thể lực",Footballer
 w2320,flexibility,/ˌfleksəˈbɪləti/,noun,sự dẻo dai; tính linh hoạt,Yoga improves flexibility.,Yoga giúp cải thiện sự dẻo dai.,Khả năng thay đổi cho hợp với tình hình; hoặc độ dẻo.,the flexibility to work from home; job flexibility,6.0-6.5,6.0,6.5,health,true
 w2321,muscle,/ˈmʌsl/,noun,cơ bắp,Lifting weights builds muscle.,Nâng tạ giúp phát triển cơ bắp.,Phần thịt trong cơ thể giúp cử động.,build muscle; pull a muscle,4.0-5.0,4.0,5.0,health,true
 w2322,sprain,/spreɪn/,verb,làm bong gân,She sprained her ankle playing badminton.,Cô ấy bị bong gân mắt cá khi chơi cầu lông.,,,6.0-6.5,6.0,6.5,health,true
-w2323,fracture,/ˈfræktʃə(r)/,noun,sự gãy xương,The X-ray showed a small fracture in his arm.,Phim X-quang cho thấy một vết gãy nhỏ ở tay anh ấy.,,,5.0-6.0,5.0,6.0,health,true
-w2324,bruise,/bruːz/,noun,vết bầm tím,He had a bruise on his knee after the fall.,Anh ấy bị bầm đầu gối sau cú ngã.,,,5.0-6.0,5.0,6.0,health,true
+w2323,fracture,/ˈfræktʃə(r)/,noun,sự gãy xương,The X-ray showed a small fracture in his arm.,Phim X-quang cho thấy một vết gãy nhỏ ở tay anh ấy.,Chỗ xương bị gãy hay nứt.,a hip / bone fracture,5.0-6.0,5.0,6.0,health,true
+w2324,bruise,/bruːz/,noun,vết bầm tím,He had a bruise on his knee after the fall.,Anh ấy bị bầm đầu gối sau cú ngã.,Vết thâm trên da sau khi va đập.,get a bruise; (động từ) bruise easily,5.0-6.0,5.0,6.0,health,true
 w2325,wound,/wuːnd/,noun,vết thương,The nurse cleaned the wound carefully.,Y tá cẩn thận làm sạch vết thương.,"Vết thương, nhất là do dao hay súng.",a deep wound; clean a wound,4.0-5.0,4.0,5.0,health,true
 w2326,bleed,/bliːd/,verb,chảy máu,His nose started to bleed.,Mũi anh ấy bắt đầu chảy máu.,Mất máu từ vết thương.,bleed heavily; my nose is bleeding,4.0-5.0,4.0,5.0,health,true
-w2327,contagious,/kənˈteɪdʒəs/,adjective,dễ lây,Flu is very contagious.,Cúm rất dễ lây.,,,5.0-6.0,5.0,6.0,health,true
-w2328,infectious,/ɪnˈfekʃəs/,adjective,truyền nhiễm,Measles is an infectious disease.,Sởi là một bệnh truyền nhiễm.,,,6.0-6.5,6.0,6.5,health,true
+w2327,contagious,/kənˈteɪdʒəs/,adjective,dễ lây,Flu is very contagious.,Cúm rất dễ lây.,Có thể lây qua tiếp xúc.,highly contagious; contagious laughter,5.0-6.0,5.0,6.0,health,true
+w2328,infectious,/ɪnˈfekʃəs/,adjective,truyền nhiễm,Measles is an infectious disease.,Sởi là một bệnh truyền nhiễm.,Có thể lây từ người này sang người khác.,infectious diseases; infectious laughter,6.0-6.5,6.0,6.5,health,true
 w2329,transmit,/trænzˈmɪt/,verb,"truyền, lây truyền",Mosquitoes transmit dengue fever.,Muỗi truyền bệnh sốt xuất huyết.,,,6.0-6.5,6.0,6.5,health,true
 w2330,transmission,/trænzˈmɪʃn/,noun,sự lây truyền; sự truyền tải,Masks reduce the transmission of the virus.,Khẩu trang giảm sự lây truyền virus.,,,6.0-6.5,6.0,6.5,health,true
-w2331,vaccinate,/ˈvæksɪneɪt/,verb,tiêm phòng,All children should be vaccinated against measles.,Mọi trẻ em nên được tiêm phòng sởi.,,,6.0-6.5,6.0,6.5,health,true
-w2332,vaccination,/ˌvæksɪˈneɪʃn/,noun,sự tiêm chủng,Vaccination has saved millions of lives.,Tiêm chủng đã cứu hàng triệu sinh mạng.,,,5.0-6.0,5.0,6.0,health,true
+w2331,vaccinate,/ˈvæksɪneɪt/,verb,tiêm phòng,All children should be vaccinated against measles.,Mọi trẻ em nên được tiêm phòng sởi.,Tiêm phòng cho ai.,vaccinate children against measles,6.0-6.5,6.0,6.5,health,true
+w2332,vaccination,/ˌvæksɪˈneɪʃn/,noun,sự tiêm chủng,Vaccination has saved millions of lives.,Tiêm chủng đã cứu hàng triệu sinh mạng.,Việc tiêm phòng.,vaccination programmes,5.0-6.0,5.0,6.0,health,true
 w2333,immunity,/ɪˈmjuːnəti/,noun,khả năng miễn dịch,Good food and sleep strengthen your immunity.,Ăn uống tốt và ngủ đủ giúp tăng miễn dịch.,,,6.0-6.5,6.0,6.5,health,true
-w2334,antibiotic,/ˌæntibaɪˈɒtɪk/,noun,thuốc kháng sinh,Antibiotics do not work against viruses.,Kháng sinh không có tác dụng với virus.,,,5.0-6.0,5.0,6.0,health,true
+w2334,antibiotic,/ˌæntibaɪˈɒtɪk/,noun,thuốc kháng sinh,Antibiotics do not work against viruses.,Kháng sinh không có tác dụng với virus.,Thuốc tiêu diệt vi khuẩn.,take antibiotics; antibiotic resistance,5.0-6.0,5.0,6.0,health,true
 w2335,dosage,/ˈdəʊsɪdʒ/,noun,liều lượng,Do not take more than the recommended dosage.,Đừng uống quá liều lượng khuyến nghị.,,,7.0-7.5,7.0,7.5,health,true
 w2336,overdose,/ˈəʊvədəʊs/,noun,sự dùng quá liều,He was taken to hospital after an overdose.,Anh ta được đưa vào viện sau khi dùng quá liều.,,,6.0-6.5,6.0,6.5,health,true
 w2337,painkiller,/ˈpeɪnkɪlə(r)/,noun,thuốc giảm đau,She took a painkiller for her headache.,Cô ấy uống thuốc giảm đau vì đau đầu.,Thuốc làm giảm cơn đau.,take a painkiller,4.0-5.0,4.0,5.0,health,true
@@ -1620,17 +1620,17 @@ w2339,herbal,/ˈhɜːbl/,adjective,(làm từ) thảo dược,My grandmother pre
 w2340,alternative medicine,/ɔːlˌtɜːnətɪv ˈmedsn/,noun,y học thay thế,Some patients try alternative medicine.,Một số bệnh nhân thử y học thay thế.,,,6.0-6.5,6.0,6.5,health,true
 w2341,acupuncture,/ˈækjupʌŋktʃə(r)/,noun,châm cứu,Acupuncture helped reduce her back pain.,Châm cứu giúp giảm đau lưng cho cô ấy.,,,6.0-6.5,6.0,6.5,health,true
 w2342,physiotherapy,/ˌfɪziəʊˈθerəpi/,noun,vật lý trị liệu,He needed physiotherapy after the accident.,Anh ấy cần vật lý trị liệu sau tai nạn.,,,6.5-7.0,6.5,7.0,health,true
-w2343,therapist,/ˈθerəpɪst/,noun,nhà trị liệu,She talks to a therapist once a week.,Cô ấy gặp nhà trị liệu mỗi tuần một lần.,,,5.0-6.0,5.0,6.0,health,true
-w2344,surgeon,/ˈsɜːdʒən/,noun,bác sĩ phẫu thuật,The surgeon operated on his heart.,Bác sĩ phẫu thuật đã mổ tim cho anh ấy.,,,5.0-6.0,5.0,6.0,health,true
-w2345,specialist,/ˈspeʃəlɪst/,noun,chuyên gia; bác sĩ chuyên khoa,The doctor sent me to a skin specialist.,Bác sĩ chuyển tôi đến bác sĩ chuyên khoa da.,,,5.0-6.0,5.0,6.0,health,true
-w2346,GP,/ˌdʒiː ˈpiː/,noun,bác sĩ đa khoa,See your GP if the cough lasts more than a week.,Hãy gặp bác sĩ đa khoa nếu ho quá một tuần.,,,5.0-6.0,5.0,6.0,health,true
+w2343,therapist,/ˈθerəpɪst/,noun,nhà trị liệu,She talks to a therapist once a week.,Cô ấy gặp nhà trị liệu mỗi tuần một lần.,"Người chữa trị, nhất là tâm lý.",see a therapist,5.0-6.0,5.0,6.0,health,true
+w2344,surgeon,/ˈsɜːdʒən/,noun,bác sĩ phẫu thuật,The surgeon operated on his heart.,Bác sĩ phẫu thuật đã mổ tim cho anh ấy.,Bác sĩ chuyên mổ.,a heart surgeon,5.0-6.0,5.0,6.0,health,true
+w2345,specialist,/ˈspeʃəlɪst/,noun,chuyên gia; bác sĩ chuyên khoa,The doctor sent me to a skin specialist.,Bác sĩ chuyển tôi đến bác sĩ chuyên khoa da.,Người rất giỏi một lĩnh vực; hoặc bác sĩ chuyên một bệnh.,a heart specialist; see a specialist,5.0-6.0,5.0,6.0,health,true
+w2346,GP,/ˌdʒiː ˈpiː/,noun,bác sĩ đa khoa,See your GP if the cough lasts more than a week.,Hãy gặp bác sĩ đa khoa nếu ho quá một tuần.,Bác sĩ khám bệnh chung ở cộng đồng (Anh).,see your GP; (đầy đủ: general practitioner),5.0-6.0,5.0,6.0,health,true
 w2347,consultation,/ˌkɒnslˈteɪʃn/,noun,"buổi khám, tư vấn","A consultation with the doctor costs 300,000 dong.",Một lần khám bác sĩ tốn 300.000 đồng.,,,6.0-6.5,6.0,6.5,health,true
 w2348,acute,/əˈkjuːt/,adjective,cấp tính; nghiêm trọng,He was admitted with acute stomach pain.,Anh ấy nhập viện vì đau bụng cấp.,,,7.0-7.5,7.0,7.5,health,true
 w2349,terminal,/ˈtɜːmɪnl/,adjective,(bệnh) giai đoạn cuối,She was diagnosed with terminal cancer.,Cô ấy được chẩn đoán ung thư giai đoạn cuối.,,,6.5-7.0,6.5,7.0,health,true
 w2350,disorder,/dɪsˈɔːdə(r)/,noun,rối loạn,Anxiety disorders are common among young people.,Rối loạn lo âu phổ biến ở người trẻ.,,,6.0-6.5,6.0,6.5,health,true
 w2351,syndrome,/ˈsɪndrəʊm/,noun,hội chứng,Down syndrome affects learning and growth.,Hội chứng Down ảnh hưởng đến học tập và phát triển.,,,7.0-7.5,7.0,7.5,health,true
-w2352,asthma,/ˈæsmə/,noun,bệnh hen suyễn,Air pollution makes asthma worse.,Ô nhiễm không khí làm bệnh hen nặng hơn.,,,5.0-6.0,5.0,6.0,health,true
-w2353,stroke,/strəʊk/,noun,đột quỵ,High blood pressure increases the risk of stroke.,Huyết áp cao làm tăng nguy cơ đột quỵ.,,,5.0-6.0,5.0,6.0,health,true
+w2352,asthma,/ˈæsmə/,noun,bệnh hen suyễn,Air pollution makes asthma worse.,Ô nhiễm không khí làm bệnh hen nặng hơn.,Bệnh gây khó thở.,suffer from asthma; an asthma attack,5.0-6.0,5.0,6.0,health,true
+w2353,stroke,/strəʊk/,noun,đột quỵ,High blood pressure increases the risk of stroke.,Huyết áp cao làm tăng nguy cơ đột quỵ.,"Bệnh do máu không lên được não, gây liệt.",have a stroke,5.0-6.0,5.0,6.0,health,true
 w2354,dementia,/dɪˈmenʃə/,noun,chứng sa sút trí tuệ,Dementia is more common in older people.,Sa sút trí tuệ phổ biến hơn ở người cao tuổi.,,,6.0-6.5,6.0,6.5,health,true
 w2355,disability,/ˌdɪsəˈbɪləti/,noun,khuyết tật,Buildings should be accessible to people with disabilities.,Tòa nhà nên có lối đi cho người khuyết tật.,"Tình trạng cơ thể hay trí tuệ bị hạn chế, khó làm việc thường ngày.",people with disabilities; a learning disability,5.0-6.0,5.0,6.0,health,true
 w2356,impairment,/ɪmˈpeəmənt/,noun,sự suy giảm (chức năng),He has a hearing impairment.,Anh ấy bị suy giảm thính lực.,,,7.0-7.5,7.0,7.5,health,true
@@ -1640,43 +1640,43 @@ w2359,life-threatening,/ˈlaɪf θretnɪŋ/,adjective,đe dọa tính mạng,Som
 w2360,mortality,/mɔːˈtæləti/,noun,tỉ lệ tử vong,Infant mortality has fallen sharply.,Tỉ lệ tử vong ở trẻ sơ sinh đã giảm mạnh.,,,6.5-7.0,6.5,7.0,health,true
 w2361,life span,/ˈlaɪf spæn/,noun,tuổi thọ,The average life span has increased.,Tuổi thọ trung bình đã tăng lên.,,,6.0-6.5,6.0,6.5,health,true
 w2362,longevity,/lɒnˈdʒevəti/,noun,"sự sống lâu, tuổi thọ",Diet plays a role in longevity.,Chế độ ăn đóng vai trò trong việc sống lâu.,,,7.0-7.5,7.0,7.5,health,true
-w2363,nursing home,/ˈnɜːsɪŋ həʊm/,noun,viện dưỡng lão,Her grandfather lives in a nursing home.,Ông của cô ấy sống ở viện dưỡng lão.,,,5.0-6.0,5.0,6.0,health,true
-w2364,caregiver,/ˈkeəɡɪvə(r)/,noun,người chăm sóc,She is the main caregiver for her sick mother.,Cô ấy là người chăm sóc chính cho mẹ bị ốm.,,,5.0-6.0,5.0,6.0,health,true
-w2365,quarantine,/ˈkwɒrəntiːn/,noun,sự cách ly,Travellers had to stay in quarantine for 14 days.,Du khách phải cách ly 14 ngày.,,,5.0-6.0,5.0,6.0,health,true
+w2363,nursing home,/ˈnɜːsɪŋ həʊm/,noun,viện dưỡng lão,Her grandfather lives in a nursing home.,Ông của cô ấy sống ở viện dưỡng lão.,Nơi chăm sóc người già hoặc người bệnh lâu ngày.,live in a nursing home,5.0-6.0,5.0,6.0,health,true
+w2364,caregiver,/ˈkeəɡɪvə(r)/,noun,người chăm sóc,She is the main caregiver for her sick mother.,Cô ấy là người chăm sóc chính cho mẹ bị ốm.,"Người chăm sóc người già, người ốm.",a family caregiver; (Anh còn gọi: carer),5.0-6.0,5.0,6.0,health,true
+w2365,quarantine,/ˈkwɒrəntiːn/,noun,sự cách ly,Travellers had to stay in quarantine for 14 days.,Du khách phải cách ly 14 ngày.,"Việc giữ riêng người, vật có thể mang bệnh.",in quarantine; (động từ) be quarantined,5.0-6.0,5.0,6.0,health,true
 w2366,hospitalise,/ˈhɒspɪtəlaɪz/,verb,đưa vào bệnh viện,He was hospitalised with pneumonia.,Anh ấy phải nhập viện vì viêm phổi.,,,6.0-6.5,6.0,6.5,health,true
 w2367,admit,/ədˈmɪt/,verb,cho nhập viện; thừa nhận,She was admitted to hospital last night.,Cô ấy được nhập viện tối qua.,"Thừa nhận điều không hay; hoặc cho vào (trường, bệnh viện).",admit (to) doing sth; be admitted to hospital / university,6.0-6.5,6.0,6.5,health,true
 w2368,discharge,/dɪsˈtʃɑːdʒ/,verb,cho xuất viện; thải ra,He was discharged from hospital after three days.,Anh ấy được xuất viện sau ba ngày.,,,7.0-7.5,7.0,7.5,health,true
-w2369,paramedic,/ˌpærəˈmedɪk/,noun,nhân viên cấp cứu,Paramedics arrived within ten minutes.,Nhân viên cấp cứu đến trong vòng mười phút.,,,5.0-6.0,5.0,6.0,health,true
+w2369,paramedic,/ˌpærəˈmedɪk/,noun,nhân viên cấp cứu,Paramedics arrived within ten minutes.,Nhân viên cấp cứu đến trong vòng mười phút.,Người làm cấp cứu trên xe cứu thương.,paramedics arrived at the scene,5.0-6.0,5.0,6.0,health,true
 w2370,first aid,/ˌfɜːst ˈeɪd/,noun,sơ cứu,Every teacher should learn first aid.,Mọi giáo viên nên học sơ cứu.,Sơ cứu ban đầu trước khi có bác sĩ.,give first aid; a first aid kit,4.0-5.0,4.0,5.0,health,true
 w2371,stress-related,/ˈstres rɪˌleɪtɪd/,adjective,liên quan đến căng thẳng,Stress-related illness is rising among office workers.,Bệnh liên quan đến căng thẳng đang tăng ở dân văn phòng.,,,6.0-6.5,6.0,6.5,health,true
 w2372,self-care,/ˌself ˈkeə(r)/,noun,việc tự chăm sóc bản thân,Self-care includes rest and healthy eating.,Tự chăm sóc bản thân bao gồm nghỉ ngơi và ăn uống lành mạnh.,,,6.0-6.5,6.0,6.5,health,true
-w2373,mindfulness,/ˈmaɪndflnəs/,noun,chánh niệm,Mindfulness can help reduce anxiety.,Chánh niệm có thể giúp giảm lo âu.,,,5.0-6.0,5.0,6.0,health,true
-w2374,meditation,/ˌmedɪˈteɪʃn/,noun,thiền,Ten minutes of meditation helps me relax.,Mười phút thiền giúp tôi thư giãn.,,,5.0-6.0,5.0,6.0,health,true
-w2375,addictive,/əˈdɪktɪv/,adjective,gây nghiện,Social media can be highly addictive.,Mạng xã hội có thể rất gây nghiện.,,,6.0-6.5,6.0,6.5,health,true
+w2373,mindfulness,/ˈmaɪndflnəs/,noun,chánh niệm,Mindfulness can help reduce anxiety.,Chánh niệm có thể giúp giảm lo âu.,Việc tập trung chú ý vào hiện tại để tâm trí bình yên.,practise mindfulness,5.0-6.0,5.0,6.0,health,true
+w2374,meditation,/ˌmedɪˈteɪʃn/,noun,thiền,Ten minutes of meditation helps me relax.,Mười phút thiền giúp tôi thư giãn.,Việc ngồi tĩnh lặng để thư giãn tâm trí.,practise meditation,5.0-6.0,5.0,6.0,health,true
+w2375,addictive,/əˈdɪktɪv/,adjective,gây nghiện,Social media can be highly addictive.,Mạng xã hội có thể rất gây nghiện.,Dễ gây ra tình trạng không dứt ra được.,highly addictive games / drugs,6.0-6.5,6.0,6.5,health,true
 w2376,substance abuse,/ˈsʌbstəns əˌbjuːs/,noun,lạm dụng chất kích thích,The centre treats young people with substance abuse problems.,Trung tâm điều trị người trẻ lạm dụng chất kích thích.,,,6.0-6.5,6.0,6.5,health,true
 w2377,binge drinking,/ˌbɪndʒ ˈdrɪŋkɪŋ/,noun,uống rượu bia quá độ,Binge drinking is common at student parties.,Uống quá độ thường gặp ở các bữa tiệc sinh viên.,,,6.0-6.5,6.0,6.5,health,true
 w2378,sugary,/ˈʃʊɡəri/,adjective,nhiều đường,Sugary drinks are bad for children's teeth.,Đồ uống nhiều đường có hại cho răng trẻ em.,Có nhiều đường.,sugary drinks / snacks,4.0-5.0,4.0,5.0,health,true
 w2379,additive,/ˈædətɪv/,noun,chất phụ gia,This juice contains no artificial additives.,Nước ép này không chứa phụ gia nhân tạo.,,,6.0-6.5,6.0,6.5,health,true
 w2380,preservative,/prɪˈzɜːvətɪv/,noun,chất bảo quản,Processed meat often contains preservatives.,Thịt chế biến thường chứa chất bảo quản.,,,6.5-7.0,6.5,7.0,health,true
 w2381,genetically modified,/dʒəˌnetɪkli ˈmɒdɪfaɪd/,adjective,biến đổi gen,Some people refuse to eat genetically modified food.,Một số người không ăn thực phẩm biến đổi gen.,,,6.0-6.5,6.0,6.5,health,true
-w2382,eating disorder,/ˈiːtɪŋ dɪsˌɔːdə(r)/,noun,rối loạn ăn uống,Eating disorders often begin in the teenage years.,Rối loạn ăn uống thường bắt đầu ở tuổi thiếu niên.,,,5.0-6.0,5.0,6.0,health,true
+w2382,eating disorder,/ˈiːtɪŋ dɪsˌɔːdə(r)/,noun,rối loạn ăn uống,Eating disorders often begin in the teenage years.,Rối loạn ăn uống thường bắt đầu ở tuổi thiếu niên.,Bệnh liên quan đến thói quen ăn uống bất thường.,suffer from an eating disorder,5.0-6.0,5.0,6.0,health,true
 w2383,craving,/ˈkreɪvɪŋ/,noun,sự thèm muốn mãnh liệt,I have a craving for something sweet.,Tôi đang thèm đồ ngọt.,,,6.5-7.0,6.5,7.0,health,true
 w2384,well-balanced,/ˌwel ˈbælənst/,adjective,"cân bằng, hợp lý",A well-balanced diet includes fruit and vegetables.,Chế độ ăn cân bằng bao gồm trái cây và rau củ.,,,6.0-6.5,6.0,6.5,health,true
 w2385,healthy lifestyle,/ˌhelθi ˈlaɪfstaɪl/,noun,lối sống lành mạnh,A healthy lifestyle reduces the risk of disease.,Lối sống lành mạnh giảm nguy cơ mắc bệnh.,"Cách sống tốt cho cơ thể: ăn hợp lý, tập luyện, ngủ đủ.",lead / have a healthy lifestyle,4.0-5.0,4.0,5.0,health,true
 w2386,health care system,/ˈhelθ keə ˌsɪstəm/,noun,hệ thống y tế,The health care system is under pressure.,Hệ thống y tế đang chịu áp lực.,,,6.0-6.5,6.0,6.5,health,true
 w2387,preventive,/prɪˈventɪv/,adjective,phòng ngừa,Preventive medicine is cheaper than treatment.,Y học dự phòng rẻ hơn điều trị.,Nhằm ngăn ngừa từ trước.,preventive measures / medicine,6.0-6.5,6.0,6.5,health,true
-w2388,medical check-up,/ˌmedɪkl ˈtʃek ʌp/,noun,khám sức khỏe định kỳ,You should have a medical check-up every year.,Bạn nên khám sức khỏe mỗi năm.,,,5.0-6.0,5.0,6.0,health,true
+w2388,medical check-up,/ˌmedɪkl ˈtʃek ʌp/,noun,khám sức khỏe định kỳ,You should have a medical check-up every year.,Bạn nên khám sức khỏe mỗi năm.,Lần khám sức khỏe tổng quát.,have a medical check-up every year,5.0-6.0,5.0,6.0,health,true
 w2389,recuperate,/rɪˈkuːpəreɪt/,verb,"hồi phục, bình phục",He went to the countryside to recuperate.,Anh ấy về quê để hồi phục sức khỏe.,,,8.0+,8.0,9.0,health,true
 w2390,inflammation,/ˌɪnfləˈmeɪʃn/,noun,sự viêm,Ice can reduce inflammation.,Đá lạnh có thể giảm viêm.,,,7.0-7.5,7.0,7.5,health,true
-w2391,heart disease,/ˈhɑːt dɪˌziːz/,noun,bệnh tim,Smoking is a major cause of heart disease.,Hút thuốc là nguyên nhân chính gây bệnh tim.,,,5.0-6.0,5.0,6.0,health,true
-w2392,lung cancer,/ˈlʌŋ kænsə(r)/,noun,ung thư phổi,Most cases of lung cancer are linked to smoking.,Phần lớn ca ung thư phổi liên quan đến hút thuốc.,,,5.0-6.0,5.0,6.0,health,true
+w2391,heart disease,/ˈhɑːt dɪˌziːz/,noun,bệnh tim,Smoking is a major cause of heart disease.,Hút thuốc là nguyên nhân chính gây bệnh tim.,Bệnh liên quan đến tim.,the risk of heart disease,5.0-6.0,5.0,6.0,health,true
+w2392,lung cancer,/ˈlʌŋ kænsə(r)/,noun,ung thư phổi,Most cases of lung cancer are linked to smoking.,Phần lớn ca ung thư phổi liên quan đến hút thuốc.,Bệnh hiểm nghèo ở phổi.,smoking causes lung cancer,5.0-6.0,5.0,6.0,health,true
 w2393,mental strain,/ˌmentl ˈstreɪn/,noun,áp lực tinh thần,Exams put students under great mental strain.,Kỳ thi gây áp lực tinh thần lớn cho học sinh.,,,6.0-6.5,6.0,6.5,health,true
 w2394,lifestyle disease,/ˈlaɪfstaɪl dɪˌziːz/,noun,bệnh do lối sống,Diabetes is often called a lifestyle disease.,Tiểu đường thường được gọi là bệnh do lối sống.,,,6.0-6.5,6.0,6.5,health,true
 w2395,cardiovascular,/ˌkɑːdiəʊˈvæskjələ(r)/,adjective,(thuộc) tim mạch,Swimming is good for cardiovascular health.,Bơi lội tốt cho sức khỏe tim mạch.,,,7.0-7.5,7.0,7.5,health,true
 w2396,outpatient,/ˈaʊtpeɪʃnt/,noun,bệnh nhân ngoại trú,The clinic treats about 200 outpatients a day.,Phòng khám điều trị khoảng 200 bệnh nhân ngoại trú mỗi ngày.,,,6.5-7.0,6.5,7.0,health,true
 w2397,allergic,/əˈlɜːdʒɪk/,adjective,bị dị ứng,I am allergic to seafood.,Tôi bị dị ứng hải sản.,Có phản ứng xấu của cơ thể với một thứ.,be allergic to peanuts / cats; an allergic reaction,5.0-6.0,5.0,6.0,health,true
 w2398,jogger,/ˈdʒɒɡə(r)/,noun,người chạy bộ,The park is full of joggers in the early morning.,Công viên đầy người chạy bộ vào sáng sớm.,Người chạy chậm đều để rèn sức khỏe.,early-morning joggers in the park,4.0-5.0,4.0,5.0,health,true
-w2399,nutritionist,/njuˈtrɪʃənɪst/,noun,chuyên gia dinh dưỡng,A nutritionist helped me plan my meals.,Một chuyên gia dinh dưỡng giúp tôi lên thực đơn.,,,5.0-6.0,5.0,6.0,health,true
+w2399,nutritionist,/njuˈtrɪʃənɪst/,noun,chuyên gia dinh dưỡng,A nutritionist helped me plan my meals.,Một chuyên gia dinh dưỡng giúp tôi lên thực đơn.,Người chuyên tư vấn về ăn uống lành mạnh.,consult a nutritionist,5.0-6.0,5.0,6.0,health,true
 w2400,dietitian,/ˌdaɪəˈtɪʃn/,noun,chuyên gia dinh dưỡng (lâm sàng),The hospital dietitian prepares special meals for patients.,Chuyên gia dinh dưỡng của bệnh viện chuẩn bị bữa ăn riêng cho bệnh nhân.,,,6.0-6.5,6.0,6.5,health,true
 w2401,innovative,/ˈɪnəveɪtɪv/,adjective,"đổi mới, sáng tạo",The company is known for its innovative products.,Công ty nổi tiếng với những sản phẩm sáng tạo.,,,6.0-6.5,6.0,6.5,technology,true
 w2402,state-of-the-art,/ˌsteɪt əv ði ˈɑːt/,adjective,"tân tiến nhất, hiện đại nhất",The hospital has state-of-the-art equipment.,Bệnh viện có trang thiết bị hiện đại nhất.,,,6.0-6.5,6.0,6.5,technology,true
@@ -1856,7 +1856,7 @@ w2575,NGO,/ˌen dʒiː ˈəʊ/,noun,tổ chức phi chính phủ,Several NGOs ar
 w2576,philanthropy,/fɪˈlænθrəpi/,noun,"lòng bác ái, hoạt động từ thiện",He is known for his philanthropy in education.,Ông nổi tiếng với hoạt động từ thiện trong giáo dục.,,,7.0-7.5,7.0,7.5,society,true
 w2577,philanthropist,/fɪˈlænθrəpɪst/,noun,nhà từ thiện,A wealthy philanthropist paid for the new hospital.,Một nhà từ thiện giàu có đã chi trả cho bệnh viện mới.,,,6.5-7.0,6.5,7.0,society,true
 w2578,donation,/dəʊˈneɪʃn/,noun,"sự quyên góp, khoản đóng góp",The school received a large donation of books.,Trường nhận được một lượng lớn sách quyên góp.,Tiền hay đồ cho đi để giúp đỡ.,make a donation to sth; accept donations,5.0-6.0,5.0,6.0,society,true
-w2579,fundraising,/ˈfʌndreɪzɪŋ/,noun,việc gây quỹ,Students organised a fundraising event for the orphanage.,Sinh viên tổ chức sự kiện gây quỹ cho trại trẻ mồ côi.,,,5.0-6.0,5.0,6.0,society,true
+w2579,fundraising,/ˈfʌndreɪzɪŋ/,noun,việc gây quỹ,Students organised a fundraising event for the orphanage.,Sinh viên tổ chức sự kiện gây quỹ cho trại trẻ mồ côi.,"Việc kêu gọi tiền cho một mục đích, thường là từ thiện.",a fundraising event,5.0-6.0,5.0,6.0,society,true
 w2580,humanitarian,/hjuːˌmænɪˈteəriən/,adjective,nhân đạo,The UN sent humanitarian aid to the region.,Liên Hợp Quốc gửi viện trợ nhân đạo đến khu vực.,,,6.5-7.0,6.5,7.0,society,true
 w2581,cohesion,/kəʊˈhiːʒn/,noun,sự gắn kết,Festivals help build social cohesion.,Lễ hội giúp xây dựng sự gắn kết xã hội.,,,7.0-7.5,7.0,7.5,society,true
 w2582,integration,/ˌɪntɪˈɡreɪʃn/,noun,sự hòa nhập,Language classes help the integration of immigrants.,Các lớp ngôn ngữ giúp người nhập cư hòa nhập.,,,6.0-6.5,6.0,6.5,society,true
@@ -1895,7 +1895,7 @@ w2614,noise pollution,/ˈnɔɪz pəˌluːʃn/,noun,ô nhiễm tiếng ồn,Noise
 w2615,light pollution,/ˈlaɪt pəˌluːʃn/,noun,ô nhiễm ánh sáng,Light pollution hides the stars in big cities.,Ô nhiễm ánh sáng che khuất các vì sao ở thành phố lớn.,,,6.0-6.5,6.0,6.5,urban,true
 w2616,restoration,/ˌrestəˈreɪʃn/,noun,"sự trùng tu, phục hồi",The restoration of the temple took five years.,Việc trùng tu ngôi đền mất năm năm.,,,6.0-6.5,6.0,6.5,urban,true
 w2617,restore,/rɪˈstɔː(r)/,verb,"khôi phục, trùng tu",Experts are restoring the old palace.,Các chuyên gia đang trùng tu cung điện cũ.,,,6.0-6.5,6.0,6.5,urban,true
-w2618,renovation,/ˌrenəˈveɪʃn/,noun,"sự cải tạo, sửa sang",The hotel is closed for renovation.,Khách sạn đóng cửa để cải tạo.,,,6.0-6.5,6.0,6.5,urban,true
+w2618,renovation,/ˌrenəˈveɪʃn/,noun,"sự cải tạo, sửa sang",The hotel is closed for renovation.,Khách sạn đóng cửa để cải tạo.,Việc sửa lại nhà cửa cho mới.,under renovation,6.0-6.5,6.0,6.5,urban,true
 w2619,architectural,/ˌɑːkɪˈtektʃərəl/,adjective,(thuộc) kiến trúc,Hoi An is famous for its architectural beauty.,Hội An nổi tiếng với vẻ đẹp kiến trúc.,Thuộc về việc thiết kế và phong cách công trình.,architectural design / style / heritage,6.0-6.5,6.0,6.5,urban,true
 w2620,dwelling,/ˈdwelɪŋ/,noun,"nơi ở, nhà ở",Most dwellings in the village are made of wood.,Phần lớn nhà ở trong làng làm bằng gỗ.,,,6.5-7.0,6.5,7.0,urban,true
 w2621,overcrowding,/ˌəʊvəˈkraʊdɪŋ/,noun,tình trạng quá đông đúc,Overcrowding is a problem in city schools.,Quá tải là vấn đề ở các trường trong thành phố.,Tình trạng có quá nhiều người trong một chỗ.,prison overcrowding,6.0-6.5,6.0,6.5,urban,true
@@ -2098,7 +2098,7 @@ w2817,diverse,/daɪˈvɜːs/,adjective,đa dạng,The city has a diverse populat
 w2818,dominant,/ˈdɒmɪnənt/,adjective,"chiếm ưu thế, chủ đạo",English is the dominant language on the internet.,Tiếng Anh là ngôn ngữ chiếm ưu thế trên Internet.,,,6.0-6.5,6.0,6.5,academic,true
 w2819,dramatic,/drəˈmætɪk/,adjective,"đột ngột, mạnh mẽ; kịch tính",There was a dramatic increase in prices.,Giá cả tăng vọt.,Thay đổi lớn và đột ngột; hoặc thuộc về kịch.,a dramatic rise / fall / change,5.0-6.0,5.0,6.0,academic,true
 w2820,dynamic,/daɪˈnæmɪk/,adjective,năng động,Ho Chi Minh City is a dynamic city.,TP. Hồ Chí Minh là một thành phố năng động.,,,6.0-6.5,6.0,6.5,academic,true
-w2821,economical,/ˌiːkəˈnɒmɪkl/,adjective,tiết kiệm,Motorbikes are more economical than cars.,Xe máy tiết kiệm hơn ô tô.,,,6.0-6.5,6.0,6.5,academic,true
+w2821,economical,/ˌiːkəˈnɒmɪkl/,adjective,tiết kiệm,Motorbikes are more economical than cars.,Xe máy tiết kiệm hơn ô tô.,"Tiết kiệm, ít tốn tiền hay nhiên liệu.",an economical car; be economical with sth (khác economic),6.0-6.5,6.0,6.5,academic,true
 w2822,elaborate,/ɪˈlæbərət/,adjective,"công phu, tỉ mỉ",They prepared an elaborate meal for the wedding.,Họ chuẩn bị một bữa ăn công phu cho đám cưới.,,,6.5-7.0,6.5,7.0,academic,true
 w2823,eligible,/ˈelɪdʒəbl/,adjective,đủ điều kiện,Students with high grades are eligible for a scholarship.,Sinh viên điểm cao đủ điều kiện nhận học bổng.,,,6.0-6.5,6.0,6.5,academic,true
 w2824,emerging,/iˈmɜːdʒɪŋ/,adjective,"mới nổi, đang phát triển",Vietnam is an emerging market.,Việt Nam là một thị trường mới nổi.,,,6.0-6.5,6.0,6.5,academic,true
@@ -2162,7 +2162,7 @@ w2881,valid,/ˈvælɪd/,adjective,"có giá trị, hợp lệ; có căn cứ",Yo
 w2882,viable,/ˈvaɪəbl/,adjective,"khả thi, có thể tồn tại",Solar power is now a viable alternative to coal.,Điện mặt trời nay là lựa chọn khả thi thay than đá.,,,6.0-6.5,6.0,6.5,academic,true
 w2883,considerably,/kənˈsɪdərəbli/,adverb,đáng kể,Prices have risen considerably this year.,Giá cả đã tăng đáng kể trong năm nay.,"Ở mức lớn, đáng chú ý.",considerably cheaper / higher,6.0-6.5,6.0,6.5,academic,true
 w2884,conversely,/ˈkɒnvɜːsli/,adverb,ngược lại,"Some people love cities; conversely, others prefer villages.","Một số người thích thành phố; ngược lại, số khác thích làng quê.",,,6.5-7.0,6.5,7.0,academic,true
-w2885,essentially,/ɪˈsenʃəli/,adverb,"về cơ bản, về bản chất",The two plans are essentially the same.,Hai kế hoạch về cơ bản là giống nhau.,,,6.0-6.5,6.0,6.5,academic,true
+w2885,essentially,/ɪˈsenʃəli/,adverb,"về cơ bản, về bản chất",The two plans are essentially the same.,Hai kế hoạch về cơ bản là giống nhau.,"Về cơ bản, xét cho cùng.",essentially the same,6.0-6.5,6.0,6.5,academic,true
 w2886,evidently,/ˈevɪdəntli/,adverb,rõ ràng là,He was evidently tired after the trip.,Rõ ràng anh ấy mệt sau chuyến đi.,,,7.0-7.5,7.0,7.5,academic,true
 w2887,hence,/hens/,adverb,"do đó, vì vậy","The roads are flooded, hence the delay.","Đường bị ngập, do đó mới trễ.",,,6.5-7.0,6.5,7.0,academic,true
 w2888,inevitably,/ɪnˈevɪtəbli/,adverb,không thể tránh khỏi,"As cities grow, traffic inevitably increases.","Khi thành phố phát triển, giao thông tất yếu tăng lên.",,,6.0-6.5,6.0,6.5,academic,true
@@ -2486,18 +2486,18 @@ w3205,bailout,/ˈbeɪlaʊt/,noun,gói cứu trợ (tài chính),The bank needed 
 w3206,fiscal,/ˈfɪskl/,adjective,"(thuộc) tài khóa, ngân sách",The new fiscal year starts in January.,Năm tài khóa mới bắt đầu vào tháng Một.,,,7.5-8.0,7.5,8.0,economy,true
 w3207,monetary,/ˈmʌnɪtri/,adjective,(thuộc) tiền tệ,The prize has no monetary value.,Giải thưởng không có giá trị bằng tiền.,,,7.0-7.5,7.0,7.5,economy,true
 w3208,monetary policy,/ˈmʌnɪtri ˌpɒləsi/,noun,chính sách tiền tệ,The central bank tightened monetary policy.,Ngân hàng trung ương thắt chặt chính sách tiền tệ.,,,6.5-7.0,6.5,7.0,economy,true
-w3209,central bank,/ˌsentrəl ˈbæŋk/,noun,ngân hàng trung ương,The central bank cut interest rates.,Ngân hàng trung ương giảm lãi suất.,,,5.0-6.0,5.0,6.0,economy,true
-w3210,national debt,/ˌnæʃnəl ˈdet/,noun,nợ quốc gia,The national debt has grown rapidly.,Nợ quốc gia đã tăng nhanh.,,,5.0-6.0,5.0,6.0,economy,true
+w3209,central bank,/ˌsentrəl ˈbæŋk/,noun,ngân hàng trung ương,The central bank cut interest rates.,Ngân hàng trung ương giảm lãi suất.,Ngân hàng quốc gia quản lý tiền tệ và lãi suất.,the central bank raised interest rates,5.0-6.0,5.0,6.0,economy,true
+w3210,national debt,/ˌnæʃnəl ˈdet/,noun,nợ quốc gia,The national debt has grown rapidly.,Nợ quốc gia đã tăng nhanh.,Tổng số tiền mà chính phủ đang nợ.,reduce the national debt,5.0-6.0,5.0,6.0,economy,true
 w3211,deficit,/ˈdefɪsɪt/,noun,thâm hụt,The government is trying to reduce the budget deficit.,Chính phủ đang cố giảm thâm hụt ngân sách.,,,6.0-6.5,6.0,6.5,economy,true
 w3212,surplus,/ˈsɜːpləs/,noun,thặng dư,Vietnam had a trade surplus last year.,Việt Nam xuất siêu vào năm ngoái.,,,6.5-7.0,6.5,7.0,economy,true
 w3213,trade deficit,/ˈtreɪd ˌdefɪsɪt/,noun,"thâm hụt thương mại, nhập siêu","Imports rose, creating a trade deficit.","Nhập khẩu tăng, gây ra thâm hụt thương mại.",,,6.5-7.0,6.5,7.0,economy,true
 w3214,protectionism,/prəˈtekʃənɪzəm/,noun,chủ nghĩa bảo hộ mậu dịch,Protectionism can lead to trade wars.,Chủ nghĩa bảo hộ có thể dẫn đến chiến tranh thương mại.,"Chính sách đánh thuế, hạn chế hàng ngoại để che chở hàng trong nước.",trade protectionism; a rise in protectionism,7.0-7.5,7.0,7.5,economy,true
-w3215,free trade,/ˌfriː ˈtreɪd/,noun,thương mại tự do,Free trade agreements have boosted exports.,Các hiệp định thương mại tự do đã thúc đẩy xuất khẩu.,,,5.0-6.0,5.0,6.0,economy,true
+w3215,free trade,/ˌfriː ˈtreɪd/,noun,thương mại tự do,Free trade agreements have boosted exports.,Các hiệp định thương mại tự do đã thúc đẩy xuất khẩu.,Mua bán giữa các nước không có thuế hay hạn chế.,a free trade agreement,5.0-6.0,5.0,6.0,economy,true
 w3216,conglomerate,/kənˈɡlɒmərət/,noun,tập đoàn đa ngành,Vingroup is a large Vietnamese conglomerate.,Vingroup là một tập đoàn đa ngành lớn của Việt Nam.,,,8.0+,8.0,9.0,economy,true
 w3217,venture capital,/ˌventʃə ˈkæpɪtl/,noun,vốn đầu tư mạo hiểm,The start-up raised $2 million in venture capital.,Công ty khởi nghiệp gọi được 2 triệu đô vốn đầu tư mạo hiểm.,,,6.5-7.0,6.5,7.0,economy,true
 w3218,venture capitalist,/ˌventʃə ˈkæpɪtəlɪst/,noun,nhà đầu tư mạo hiểm,Venture capitalists look for fast-growing companies.,Nhà đầu tư mạo hiểm tìm các công ty tăng trưởng nhanh.,,,6.5-7.0,6.5,7.0,economy,true
 w3219,angel investor,/ˈeɪndʒl ɪnˌvestə(r)/,noun,nhà đầu tư thiên thần,An angel investor funded her first shop.,Một nhà đầu tư thiên thần tài trợ cửa hàng đầu tiên của cô ấy.,,,6.5-7.0,6.5,7.0,economy,true
-w3220,crowdfunding,/ˈkraʊdfʌndɪŋ/,noun,gọi vốn cộng đồng,The film was made through crowdfunding.,Bộ phim được làm nhờ gọi vốn cộng đồng.,,,5.0-6.0,5.0,6.0,economy,true
+w3220,crowdfunding,/ˈkraʊdfʌndɪŋ/,noun,gọi vốn cộng đồng,The film was made through crowdfunding.,Bộ phim được làm nhờ gọi vốn cộng đồng.,Việc huy động tiền từ nhiều người qua mạng.,raise money through crowdfunding,5.0-6.0,5.0,6.0,economy,true
 w3221,valuation,/ˌvæljuˈeɪʃn/,noun,sự định giá,The company has a valuation of $1 billion.,Công ty được định giá 1 tỷ đô la.,Việc định ra giá trị tài sản bằng tiền.,a property valuation,6.5-7.0,6.5,7.0,economy,true
 w3222,IPO,/ˌaɪ piː ˈəʊ/,noun,phát hành cổ phiếu lần đầu ra công chúng,The firm plans an IPO next year.,Công ty dự định IPO vào năm sau.,,,6.5-7.0,6.5,7.0,economy,true
 w3223,equity,/ˈekwəti/,noun,vốn chủ sở hữu; sự công bằng,The founders keep 60% of the equity.,Các nhà sáng lập giữ 60% vốn chủ sở hữu.,,,7.0-7.5,7.0,7.5,economy,true
@@ -2541,12 +2541,12 @@ w3260,wealth gap,/ˈwelθ ɡæp/,noun,khoảng cách giàu nghèo,The wealth gap
 w3261,redistribution,/ˌriːdɪstrɪˈbjuːʃn/,noun,sự tái phân phối,Taxes allow the redistribution of wealth.,Thuế cho phép tái phân phối của cải.,,,6.5-7.0,6.5,7.0,economy,true
 w3262,progressive tax,/prəˌɡresɪv ˈtæks/,noun,thuế lũy tiến,"Under a progressive tax, the rich pay a higher rate.","Với thuế lũy tiến, người giàu chịu thuế suất cao hơn.",,,6.5-7.0,6.5,7.0,economy,true
 w3263,welfare state,/ˌwelfeə ˈsteɪt/,noun,nhà nước phúc lợi,Sweden is often called a welfare state.,Thụy Điển thường được gọi là nhà nước phúc lợi.,,,6.5-7.0,6.5,7.0,economy,true
-w3264,gig economy,/ˈɡɪɡ ɪˌkɒnəmi/,noun,"nền kinh tế việc làm tự do, ngắn hạn",Delivery drivers are part of the gig economy.,Tài xế giao hàng thuộc nền kinh tế việc làm tự do.,,,5.0-6.0,5.0,6.0,economy,true
+w3264,gig economy,/ˈɡɪɡ ɪˌkɒnəmi/,noun,"nền kinh tế việc làm tự do, ngắn hạn",Delivery drivers are part of the gig economy.,Tài xế giao hàng thuộc nền kinh tế việc làm tự do.,"Thị trường lao động gồm các việc làm tự do, ngắn hạn.",work in the gig economy,5.0-6.0,5.0,6.0,economy,true
 w3265,zero-hours contract,/ˌzɪərəʊ ˈaʊəz ˌkɒntrækt/,noun,hợp đồng không đảm bảo giờ làm,Zero-hours contracts offer little job security.,Hợp đồng không đảm bảo giờ làm ít tính ổn định.,,,6.5-7.0,6.5,7.0,economy,true
 w3266,telecommute,/ˈtelɪkəmjuːt/,verb,làm việc từ xa,She telecommutes three days a week.,Cô ấy làm việc từ xa ba ngày mỗi tuần.,,,6.0-6.5,6.0,6.5,economy,true
 w3267,headcount,/ˈhedkaʊnt/,noun,tổng số nhân sự,The firm plans to cut its headcount by 10%.,Công ty dự định cắt 10% nhân sự.,,,6.5-7.0,6.5,7.0,economy,true
 w3268,turnover rate,/ˈtɜːnəʊvə reɪt/,noun,tỉ lệ nghỉ việc,High turnover rates are costly for companies.,Tỉ lệ nghỉ việc cao gây tốn kém cho công ty.,,,6.5-7.0,6.5,7.0,economy,true
-w3269,brain drain,/ˈbreɪn dreɪn/,noun,chảy máu chất xám,Brain drain is a problem for developing countries.,Chảy máu chất xám là vấn đề của các nước đang phát triển.,,,5.0-6.0,5.0,6.0,economy,true
+w3269,brain drain,/ˈbreɪn dreɪn/,noun,chảy máu chất xám,Brain drain is a problem for developing countries.,Chảy máu chất xám là vấn đề của các nước đang phát triển.,Việc người giỏi rời bỏ đất nước ra nước ngoài làm việc.,prevent brain drain,5.0-6.0,5.0,6.0,economy,true
 w3270,human capital,/ˌhjuːmən ˈkæpɪtl/,noun,"vốn con người, nguồn nhân lực",Investing in education builds human capital.,Đầu tư vào giáo dục xây dựng vốn con người.,,,6.5-7.0,6.5,7.0,economy,true
 w3271,skilled labour,/ˌskɪld ˈleɪbə(r)/,noun,lao động có tay nghề,There is a shortage of skilled labour.,Đang thiếu lao động có tay nghề.,,,6.5-7.0,6.5,7.0,economy,true
 w3272,blue-collar,/ˌbluː ˈkɒlə(r)/,adjective,(thuộc) lao động chân tay,Automation threatens many blue-collar jobs.,Tự động hóa đe dọa nhiều việc làm chân tay.,,,6.0-6.5,6.0,6.5,economy,true
@@ -2559,13 +2559,13 @@ w3278,market saturation,/ˈmɑːkɪt sætʃəˌreɪʃn/,noun,sự bão hòa th�
 w3279,saturated,/ˈsætʃəreɪtɪd/,adjective,bão hòa; sũng nước,The coffee shop market is saturated.,Thị trường quán cà phê đã bão hòa.,,,7.0-7.5,7.0,7.5,economy,true
 w3280,consumer confidence,/kənˌsjuːmə ˈkɒnfɪdəns/,noun,niềm tin người tiêu dùng,Consumer confidence fell during the crisis.,Niềm tin người tiêu dùng giảm trong khủng hoảng.,,,6.5-7.0,6.5,7.0,economy,true
 w3281,purchasing behaviour,/ˈpɜːtʃəsɪŋ bɪˌheɪvjə(r)/,noun,hành vi mua sắm,Social media influences purchasing behaviour.,Mạng xã hội ảnh hưởng đến hành vi mua sắm.,,,6.5-7.0,6.5,7.0,economy,true
-w3282,impulse buying,/ˈɪmpʌls ˌbaɪɪŋ/,noun,mua sắm bốc đồng,Flash sales encourage impulse buying.,Giảm giá chớp nhoáng khuyến khích mua sắm bốc đồng.,,,5.0-6.0,5.0,6.0,economy,true
+w3282,impulse buying,/ˈɪmpʌls ˌbaɪɪŋ/,noun,mua sắm bốc đồng,Flash sales encourage impulse buying.,Giảm giá chớp nhoáng khuyến khích mua sắm bốc đồng.,Việc mua đồ ngay khi thích mà không suy nghĩ.,avoid impulse buying,5.0-6.0,5.0,6.0,economy,true
 w3283,branding,/ˈbrændɪŋ/,noun,xây dựng thương hiệu,Good branding helps a small business stand out.,Xây dựng thương hiệu tốt giúp doanh nghiệp nhỏ nổi bật.,Việc tạo hình ảnh và tên tuổi cho sản phẩm.,branding strategy,5.0-6.0,5.0,6.0,economy,true
 w3284,rebrand,/ˌriːˈbrænd/,verb,tái định vị thương hiệu,The company rebranded to attract younger customers.,Công ty tái định vị thương hiệu để thu hút khách trẻ.,"Đổi tên, hình ảnh của sản phẩm hay công ty.",rebrand a company / product,6.5-7.0,6.5,7.0,economy,true
 w3285,counterfeit,/ˈkaʊntəfɪt/,adjective,"giả, giả mạo",Police seized thousands of counterfeit bags.,Cảnh sát thu giữ hàng nghìn túi xách giả.,,,6.5-7.0,6.5,7.0,economy,true
 w3286,intellectual property,/ˌɪntəˌlektʃuəl ˈprɒpəti/,noun,sở hữu trí tuệ,Companies must protect their intellectual property.,Các công ty phải bảo vệ sở hữu trí tuệ.,,,6.5-7.0,6.5,7.0,economy,true
-w3287,copyright,/ˈkɒpiraɪt/,noun,bản quyền,Copying the book breaks copyright law.,Sao chép cuốn sách vi phạm luật bản quyền.,,,5.0-6.0,5.0,6.0,economy,true
-w3288,trademark,/ˈtreɪdmɑːk/,noun,nhãn hiệu đăng ký,The logo is a registered trademark.,Logo là nhãn hiệu đã đăng ký.,,,5.0-6.0,5.0,6.0,economy,true
+w3287,copyright,/ˈkɒpiraɪt/,noun,bản quyền,Copying the book breaks copyright law.,Sao chép cuốn sách vi phạm luật bản quyền.,Quyền pháp lý được sở hữu một tác phẩm.,copyright law; breach of copyright,5.0-6.0,5.0,6.0,economy,true
+w3288,trademark,/ˈtreɪdmɑːk/,noun,nhãn hiệu đăng ký,The logo is a registered trademark.,Logo là nhãn hiệu đã đăng ký.,Tên hay biểu tượng của một công ty được bảo hộ.,a registered trademark,5.0-6.0,5.0,6.0,economy,true
 w3289,royalty,/ˈrɔɪəlti/,noun,tiền bản quyền; hoàng gia,The author receives royalties on every book sold.,Tác giả nhận tiền bản quyền trên mỗi cuốn sách bán ra.,,,7.0-7.5,7.0,7.5,economy,true
 w3290,monopolise,/məˈnɒpəlaɪz/,verb,độc chiếm,One company monopolises the local market.,Một công ty độc chiếm thị trường địa phương.,,,7.0-7.5,7.0,7.5,economy,true
 w3291,cartel,/kɑːˈtel/,noun,tập đoàn cấu kết (thao túng giá),The cartel kept oil prices high.,Các công ty cấu kết giữ giá dầu ở mức cao.,,,8.0+,8.0,9.0,economy,true
@@ -2600,7 +2600,7 @@ w3319,clinical trial,/ˌklɪnɪkl ˈtraɪəl/,noun,thử nghiệm lâm sàng,The
 w3320,efficacy,/ˈefɪkəsi/,noun,"hiệu quả (thuốc, phương pháp)",The efficacy of the drug is about 90%.,Hiệu quả của thuốc khoảng 90%.,,,7.5-8.0,7.5,8.0,health,true
 w3321,palliative care,/ˌpæliətɪv ˈkeə(r)/,noun,chăm sóc giảm nhẹ,"Palliative care focuses on comfort, not cure.","Chăm sóc giảm nhẹ tập trung vào sự dễ chịu, không phải chữa khỏi.",,,7.0-7.5,7.0,7.5,health,true
 w3322,intensive care,/ɪnˌtensɪv ˈkeə(r)/,noun,hồi sức tích cực,He spent a week in intensive care.,Anh ấy nằm một tuần ở khoa hồi sức tích cực.,,,6.0-6.5,6.0,6.5,health,true
-w3323,sedentary lifestyle,/ˌsedntri ˈlaɪfstaɪl/,noun,lối sống ít vận động,A sedentary lifestyle raises the risk of heart disease.,Lối sống ít vận động làm tăng nguy cơ bệnh tim.,,,5.0-6.0,5.0,6.0,health,true
+w3323,sedentary lifestyle,/ˌsedntri ˈlaɪfstaɪl/,noun,lối sống ít vận động,A sedentary lifestyle raises the risk of heart disease.,Lối sống ít vận động làm tăng nguy cơ bệnh tim.,"Cách sống ít vận động, ngồi nhiều.",lead a sedentary lifestyle,5.0-6.0,5.0,6.0,health,true
 w3324,body mass index,/ˌbɒdi ˈmæs ˌɪndeks/,noun,chỉ số khối cơ thể (BMI),A body mass index over 30 indicates obesity.,Chỉ số BMI trên 30 cho thấy béo phì.,,,6.0-6.5,6.0,6.5,health,true
 w3325,cardiovascular disease,/ˌkɑːdiəʊˌvæskjələ dɪˈziːz/,noun,bệnh tim mạch,Cardiovascular disease is a leading cause of death.,Bệnh tim mạch là nguyên nhân tử vong hàng đầu.,,,6.5-7.0,6.5,7.0,health,true
 w3326,hypertension,/ˌhaɪpəˈtenʃn/,noun,bệnh cao huyết áp,Too much salt can cause hypertension.,Ăn quá nhiều muối có thể gây cao huyết áp.,,,7.0-7.5,7.0,7.5,health,true
@@ -2614,13 +2614,13 @@ w3333,radiotherapy,/ˌreɪdiəʊˈθerəpi/,noun,xạ trị,Radiotherapy uses ra
 w3334,transplant,/ˈtrænsplɑːnt/,noun,sự cấy ghép,He is waiting for a kidney transplant.,Anh ấy đang chờ ghép thận.,,,6.0-6.5,6.0,6.5,health,true
 w3335,organ donor,/ˈɔːɡən ˌdəʊnə(r)/,noun,người hiến tạng,She registered as an organ donor.,Cô ấy đăng ký hiến tạng.,,,6.0-6.5,6.0,6.5,health,true
 w3336,anaesthetic,/ˌænəsˈθetɪk/,noun,"thuốc gây mê, gây tê",The operation was done under local anaesthetic.,Ca mổ được thực hiện với gây tê tại chỗ.,,,7.0-7.5,7.0,7.5,health,true
-w3337,surgical,/ˈsɜːdʒɪkl/,adjective,(thuộc) phẫu thuật,Staff must wear surgical masks.,Nhân viên phải đeo khẩu trang y tế.,,,6.0-6.5,6.0,6.5,health,true
+w3337,surgical,/ˈsɜːdʒɪkl/,adjective,(thuộc) phẫu thuật,Staff must wear surgical masks.,Nhân viên phải đeo khẩu trang y tế.,Liên quan đến việc mổ.,surgical treatment; a surgical mask,6.0-6.5,6.0,6.5,health,true
 w3338,invasive,/ɪnˈveɪsɪv/,adjective,xâm lấn; (thủ thuật) can thiệp vào cơ thể,Laser surgery is less invasive than traditional surgery.,Phẫu thuật laser ít xâm lấn hơn mổ truyền thống.,,,6.5-7.0,6.5,7.0,health,true
 w3339,non-invasive,/ˌnɒn ɪnˈveɪsɪv/,adjective,không xâm lấn,Ultrasound is a non-invasive test.,Siêu âm là xét nghiệm không xâm lấn.,,,6.5-7.0,6.5,7.0,health,true
 w3340,rehabilitation centre,/ˌriːəbɪlɪˈteɪʃn ˌsentə(r)/,noun,trung tâm phục hồi chức năng; trung tâm cai nghiện,He spent three months in a rehabilitation centre.,Anh ấy ở trung tâm phục hồi ba tháng.,,,6.5-7.0,6.5,7.0,health,true
 w3341,psychological,/ˌsaɪkəˈlɒdʒɪkl/,adjective,(thuộc) tâm lý,Bullying can cause long-term psychological damage.,Bắt nạt có thể gây tổn thương tâm lý lâu dài.,,,6.0-6.5,6.0,6.5,health,true
 w3342,psychiatric,/ˌsaɪkiˈætrɪk/,adjective,(thuộc) tâm thần,She was treated at a psychiatric hospital.,Cô ấy được điều trị tại bệnh viện tâm thần.,,,6.5-7.0,6.5,7.0,health,true
-w3343,psychiatrist,/saɪˈkaɪətrɪst/,noun,bác sĩ tâm thần,The psychiatrist prescribed medication for depression.,Bác sĩ tâm thần kê thuốc điều trị trầm cảm.,,,5.0-6.0,5.0,6.0,health,true
+w3343,psychiatrist,/saɪˈkaɪətrɪst/,noun,bác sĩ tâm thần,The psychiatrist prescribed medication for depression.,Bác sĩ tâm thần kê thuốc điều trị trầm cảm.,Bác sĩ chuyên chữa bệnh tâm thần.,see a psychiatrist,5.0-6.0,5.0,6.0,health,true
 w3344,psychologist,/saɪˈkɒlədʒɪst/,noun,nhà tâm lý học,The school psychologist helps stressed students.,Chuyên viên tâm lý của trường hỗ trợ học sinh bị căng thẳng.,,,5.0-6.0,5.0,6.0,health,true
 w3345,phobia,/ˈfəʊbiə/,noun,nỗi ám ảnh sợ hãi,She has a phobia of spiders.,Cô ấy sợ nhện đến ám ảnh.,,,6.0-6.5,6.0,6.5,health,true
 w3346,trauma,/ˈtrɔːmə/,noun,chấn thương (tâm lý hoặc thể chất),War survivors often live with trauma.,Người sống sót sau chiến tranh thường mang sang chấn tâm lý.,,,6.0-6.5,6.0,6.5,health,true
@@ -2631,7 +2631,7 @@ w3350,holistic medicine,/həʊˌlɪstɪk ˈmedsn/,noun,y học toàn diện,Holi
 w3351,therapeutic,/ˌθerəˈpjuːtɪk/,adjective,"có tác dụng chữa bệnh, trị liệu",Gardening can be very therapeutic.,Làm vườn có thể rất có tác dụng trị liệu.,,,6.5-7.0,6.5,7.0,health,true
 w3352,counselling,/ˈkaʊnsəlɪŋ/,noun,tư vấn tâm lý,The university offers free counselling.,Trường đại học cung cấp tư vấn tâm lý miễn phí.,,,6.0-6.5,6.0,6.5,health,true
 w3353,counsellor,/ˈkaʊnsələ(r)/,noun,chuyên viên tư vấn,She talked to a counsellor about her anxiety.,Cô ấy nói chuyện với chuyên viên tư vấn về nỗi lo âu.,,,6.0-6.5,6.0,6.5,health,true
-w3354,addict,/ˈædɪkt/,noun,người nghiện,The centre helps drug addicts recover.,Trung tâm giúp người nghiện ma túy hồi phục.,,,6.0-6.5,6.0,6.5,health,true
+w3354,addict,/ˈædɪkt/,noun,người nghiện,The centre helps drug addicts recover.,Trung tâm giúp người nghiện ma túy hồi phục.,Người không thể ngừng dùng một thứ gì.,a drug addict; a TV / social media addict,6.0-6.5,6.0,6.5,health,true
 w3355,withdrawal symptoms,/wɪðˈdrɔːəl ˌsɪmptəmz/,noun,triệu chứng cai nghiện,Quitting coffee can cause withdrawal symptoms.,Bỏ cà phê có thể gây triệu chứng cai.,,,6.5-7.0,6.5,7.0,health,true
 w3356,relapse,/rɪˈlæps/,noun,sự tái phát,Support from family reduces the risk of relapse.,Sự hỗ trợ của gia đình giảm nguy cơ tái phát.,,,7.0-7.5,7.0,7.5,health,true
 w3357,sobriety,/səˈbraɪəti/,noun,sự tỉnh táo (không rượu bia),He has maintained his sobriety for five years.,Anh ấy đã bỏ rượu được năm năm.,,,8.0+,8.0,9.0,health,true
@@ -2646,7 +2646,7 @@ w3365,vitamin deficiency,/ˈvɪtəmɪn dɪˌfɪʃnsi/,noun,sự thiếu vitamin,
 w3366,anaemia,/əˈniːmiə/,noun,bệnh thiếu máu,Lack of iron can cause anaemia.,Thiếu sắt có thể gây thiếu máu.,,,7.5-8.0,7.5,8.0,health,true
 w3367,hygienic,/haɪˈdʒiːnɪk/,adjective,hợp vệ sinh,Street food stalls must be hygienic.,Quán ăn đường phố phải đảm bảo vệ sinh.,,,6.0-6.5,6.0,6.5,health,true
 w3368,unhygienic,/ˌʌnhaɪˈdʒiːnɪk/,adjective,mất vệ sinh,The kitchen was closed for unhygienic conditions.,Nhà bếp bị đóng cửa vì mất vệ sinh.,,,6.5-7.0,6.5,7.0,health,true
-w3369,infect,/ɪnˈfekt/,verb,lây nhiễm,The virus infected thousands of people.,Virus đã lây nhiễm cho hàng nghìn người.,,,6.0-6.5,6.0,6.5,health,true
+w3369,infect,/ɪnˈfekt/,verb,lây nhiễm,The virus infected thousands of people.,Virus đã lây nhiễm cho hàng nghìn người.,"Làm lây bệnh sang người, vật khác.",be infected with a virus,6.0-6.5,6.0,6.5,health,true
 w3370,contagion,/kənˈteɪdʒən/,noun,"sự lây lan (bệnh, khủng hoảng)",Isolation helps stop the contagion.,Cách ly giúp ngăn sự lây lan.,,,7.5-8.0,7.5,8.0,health,true
 w3371,ailment,/ˈeɪlmənt/,noun,"bệnh nhẹ, chứng bệnh",Herbal tea is used for minor ailments.,Trà thảo dược được dùng cho các bệnh vặt.,,,7.5-8.0,7.5,8.0,health,true
 w3372,malady,/ˈmælədi/,noun,bệnh tật; tệ nạn (văn trang trọng),Loneliness is a modern malady.,Cô đơn là một căn bệnh của thời hiện đại.,,,7.5-8.0,7.5,8.0,health,true
@@ -2676,7 +2676,7 @@ w3395,cognitive decline,/ˌkɒɡnətɪv dɪˈklaɪn/,noun,suy giảm nhận th�
 w3396,sleep disorder,/ˈsliːp dɪsˌɔːdə(r)/,noun,rối loạn giấc ngủ,Shift workers often develop sleep disorders.,Người làm ca thường bị rối loạn giấc ngủ.,,,6.5-7.0,6.5,7.0,health,true
 w3397,medical breakthrough,/ˌmedɪkl ˈbreɪkθruː/,noun,đột phá y học,The new vaccine is a major medical breakthrough.,Vắc-xin mới là một đột phá y học lớn.,,,6.5-7.0,6.5,7.0,health,true
 w3398,mental wellbeing,/ˌmentl ˈwelˌbiːɪŋ/,noun,sức khỏe tinh thần tốt,Time in nature improves mental wellbeing.,Thời gian hòa mình vào thiên nhiên cải thiện sức khỏe tinh thần.,,,6.5-7.0,6.5,7.0,health,true
-w3399,medical insurance,/ˌmedɪkl ɪnˈʃʊərəns/,noun,bảo hiểm y tế,Medical insurance covers most hospital costs.,Bảo hiểm y tế chi trả phần lớn viện phí.,,,5.0-6.0,5.0,6.0,health,true
+w3399,medical insurance,/ˌmedɪkl ɪnˈʃʊərəns/,noun,bảo hiểm y tế,Medical insurance covers most hospital costs.,Bảo hiểm y tế chi trả phần lớn viện phí.,Bảo hiểm trả chi phí khám chữa bệnh.,buy medical insurance,5.0-6.0,5.0,6.0,health,true
 w3400,infant mortality,/ˌɪnfənt mɔːˈtæləti/,noun,tỉ lệ tử vong trẻ sơ sinh,Infant mortality has fallen thanks to better healthcare.,Tỉ lệ tử vong trẻ sơ sinh giảm nhờ y tế tốt hơn.,,,6.5-7.0,6.5,7.0,health,true
 w3401,algorithmic,/ˌælɡəˈrɪðmɪk/,adjective,(thuộc) thuật toán,Algorithmic recommendations shape what we watch.,Đề xuất theo thuật toán định hình những gì chúng ta xem.,,,6.5-7.0,6.5,7.0,technology,true
 w3402,big data,/ˌbɪɡ ˈdeɪtə/,noun,dữ liệu lớn,Companies use big data to predict customer behaviour.,Các công ty dùng dữ liệu lớn để dự đoán hành vi khách hàng.,,,5.0-6.0,5.0,6.0,technology,true
@@ -3343,7 +3343,7 @@ w4064,combine,/kəmˈbaɪn/,verb,kết hợp,A viable strategy would combine reg
 w4065,design,/dɪˈzaɪn/,verb,thiết kế,The analysis discusses a privacy-preserving design.,Phân tích bàn về một thiết kế bảo vệ quyền riêng tư.,"Vẽ, lên kế hoạch cho hình dáng và cách hoạt động của một thứ.",design a building / product; be designed for/to do sth,4.0-5.0,4.0,5.0,science,true
 w4066,optimise,/ˈɒptɪmaɪz/,verb,tối ưu hóa,Digital services should optimise computational resources.,Các dịch vụ số nên tối ưu tài nguyên tính toán.,,,6.0-6.5,6.0,6.5,science,true
 w4067,record,/rɪˈkɔːd/,verb,ghi lại,We need to keep a record of the project.,Chúng ta cần lưu hồ sơ về dự án.,"Lưu lại bằng chữ viết, âm thanh hay hình ảnh.",record data / a video / a song; (danh từ nhấn âm đầu) a record,4.0-5.0,4.0,5.0,science,true
-w4068,transfer,/trænsˈfɜː(r)/,verb,chuyển khoản hoặc chuyển giao,The report highlights the transfer of learning.,Báo cáo nêu bật sự vận dụng kiến thức đã học sang bối cảnh khác.,,,5.0-6.0,5.0,6.0,economy,true
+w4068,transfer,/trænsˈfɜː(r)/,verb,chuyển khoản hoặc chuyển giao,The report highlights the transfer of learning.,Báo cáo nêu bật sự vận dụng kiến thức đã học sang bối cảnh khác.,Chuyển từ nơi này sang nơi khác hoặc cho người khác.,transfer money to sb; transfer to a new school,5.0-6.0,5.0,6.0,economy,true
 w4069,adopt,/əˈdɒpt/,verb,áp dụng hoặc nhận nuôi,We should adopt a flexible schedule.,Chúng ta nên áp dụng lịch trình linh hoạt.,,,6.0-6.5,6.0,6.5,environment,true
 w4070,defend,/dɪˈfend/,verb,bảo vệ,It would be difficult to defend the policy without transparent criteria.,Sẽ khó bảo vệ chính sách nếu thiếu tiêu chí minh bạch.,,,6.0-6.5,6.0,6.5,environment,true
 w4071,handle,/ˈhændl/,verb,xử lý,We should handle sensitive information.,Chúng ta nên xử lý thông tin nhạy cảm.,"Xử lý, giải quyết một việc; hoặc cầm, sờ bằng tay.",handle a problem / situation / complaint; handle with care,4.0-5.0,4.0,5.0,environment,true
@@ -3379,7 +3379,7 @@ w4100,measurable,/ˈmeʒərəbl/,adjective,có thể đo lường,We should deli
 w4101,technical,/ˈteknɪkl/,adjective,thuộc kỹ thuật,Developers aim to minimise technical downtime.,Những người phát triển công nghệ hướng tới việc giảm thiểu thời gian gián đoạn kỹ thuật.,,,5.0-6.0,5.0,6.0,science,true
 w4102,minimum,/ˈmɪnɪməm/,adjective,tối thiểu,"At a minimum, the course requires ten hours of practice.","Tối thiểu, khóa học yêu cầu mười giờ thực hành.",Mức thấp nhất có thể hoặc được phép.,the minimum age / wage; a minimum of…,4.0-5.0,4.0,5.0,economy,true
 w4103,regional,/ˈriːdʒənl/,adjective,thuộc khu vực,Transport policies should coordinate regional planning.,Chính sách giao thông nên phối hợp quy hoạch vùng.,,,6.0-6.5,6.0,6.5,economy,true
-w4104,seasonal,/ˈsiːzənl/,adjective,theo mùa,The indicator appears to display seasonal variation.,Chỉ số dường như thể hiện biến thiên theo mùa.,,,5.0-6.0,5.0,6.0,economy,true
+w4104,seasonal,/ˈsiːzənl/,adjective,theo mùa,The indicator appears to display seasonal variation.,Chỉ số dường như thể hiện biến thiên theo mùa.,Chỉ có hoặc thay đổi theo mùa.,seasonal work / fruit / changes,5.0-6.0,5.0,6.0,economy,true
 w4105,strategic,/strəˈtiːdʒɪk/,adjective,mang tính chiến lược,Decision-makers should reassess a strategic priority.,Những người ra quyết định nên đánh giá lại một ưu tiên chiến lược.,,,6.0-6.5,6.0,6.5,economy,true
 w4106,voluntary,/ˈvɒləntri/,adjective,tự nguyện,"Independent oversight, as distinct from voluntary self-regulation, involves external scrutiny.","Giám sát độc lập, khác với tự điều chỉnh tự nguyện, có kiểm tra từ bên ngoài.","Làm vì mình muốn, không bị bắt buộc và không lấy tiền.",voluntary work; on a voluntary basis,6.0-6.5,6.0,6.5,economy,true
 w4107,contaminated,/kənˈtæmɪneɪtɪd/,adjective,bị nhiễm bẩn,Communities need to reclaim contaminated land.,Các cộng đồng cần phục hồi đất ô nhiễm.,,,6.0-6.5,6.0,6.5,environment,true
@@ -3516,7 +3516,7 @@ w4241,simulate,/ˈsɪmjuleɪt/,verb,mô phỏng,The software simulates traffic c
 w4242,store,/stɔː(r)/,verb,lưu trữ,The database stores information securely.,Cơ sở dữ liệu lưu trữ thông tin một cách an toàn.,Cất giữ lại để dùng sau.,store data / food; (danh từ) a store (cửa hàng),4.0-5.0,4.0,5.0,science,true
 w4243,troubleshoot,/ˈtrʌblʃuːt/,verb,khắc phục sự cố,The engineer helped troubleshoot the connection problem.,Kỹ sư đã giúp xử lý sự cố kết nối.,,,6.5-7.0,6.5,7.0,science,true
 w4244,deposit,/dɪˈpɒzɪt/,verb,gửi tiền,She deposited her savings in the bank.,Cô ấy gửi tiền tiết kiệm vào ngân hàng.,,,6.0-6.5,6.0,6.5,economy,true
-w4245,forecast,/ˈfɔːkɑːst/,verb,dự báo,Analysts forecast steady growth next year.,Các nhà phân tích dự báo tăng trưởng ổn định vào năm sau.,,,5.0-6.0,5.0,6.0,economy,true
+w4245,forecast,/ˈfɔːkɑːst/,verb,dự báo,Analysts forecast steady growth next year.,Các nhà phân tích dự báo tăng trưởng ổn định vào năm sau.,"Đoán trước điều sẽ xảy ra, nhất là thời tiết, kinh tế.",forecast growth; (danh từ) a weather forecast,5.0-6.0,5.0,6.0,economy,true
 w4246,owe,/əʊ/,verb,nợ,He still owes the bank a small amount.,Anh ấy vẫn còn nợ ngân hàng một khoản nhỏ.,Còn nợ tiền ai; hoặc mang ơn ai.,owe sb money; owe sth to sb,4.0-5.0,4.0,5.0,economy,true
 w4247,refund,/rɪˈfʌnd/,verb,hoàn tiền,The store refunded the full purchase price.,Cửa hàng đã hoàn lại toàn bộ tiền mua hàng.,Trả lại tiền cho khách.,refund the money; (danh từ) get a refund,4.0-5.0,4.0,5.0,economy,true
 w4248,repay,/rɪˈpeɪ/,verb,trả nợ,Borrowers must repay the loan on time.,Người vay phải trả nợ đúng hạn.,Trả lại tiền đã vay; hoặc đền đáp.,repay a loan / debt; repay sb's kindness,5.0-6.0,5.0,6.0,economy,true
@@ -3526,7 +3526,7 @@ w4251,release,/rɪˈliːs/,verb,thải ra,The factory released untreated water i
 w4252,renew,/rɪˈnjuː/,verb,gia hạn hoặc làm mới,You must renew your licence every year.,Bạn phải gia hạn giấy phép mỗi năm.,"Gia hạn thêm thời gian dùng; hoặc bắt đầu lại, làm mới.",renew a passport / visa / contract; renew efforts,4.0-5.0,4.0,5.0,environment,true
 w4253,reuse,/ˌriːˈjuːz/,verb,tái sử dụng,Many containers can be reused several times.,Nhiều loại hộp đựng có thể tái sử dụng nhiều lần.,Dùng lại thứ gì thay vì bỏ đi.,reuse plastic bags / bottles,4.0-5.0,4.0,5.0,environment,true
 w4254,tolerate,/ˈtɒləreɪt/,verb,chịu đựng hoặc khoan dung,Most plants cannot tolerate extreme temperatures.,Hầu hết cây trồng không chịu được nhiệt độ khắc nghiệt.,,,6.0-6.5,6.0,6.5,environment,true
-w4255,urbanise,/ˈɜːbənaɪz/,verb,đô thị hóa,The region began to urbanise rapidly.,Khu vực này bắt đầu đô thị hóa nhanh chóng.,,,6.0-6.5,6.0,6.5,environment,true
+w4255,urbanise,/ˈɜːbənaɪz/,verb,đô thị hóa,The region began to urbanise rapidly.,Khu vực này bắt đầu đô thị hóa nhanh chóng.,Biến vùng nông thôn thành thành phố.,rapidly urbanising regions,6.0-6.5,6.0,6.5,environment,true
 w4256,violate,/ˈvaɪəleɪt/,verb,vi phạm,The company violated environmental regulations.,Công ty đã vi phạm các quy định về môi trường.,,,6.5-7.0,6.5,7.0,environment,true
 w4257,conclude,/kənˈkluːd/,verb,kết luận,The researchers conclude that exercise improves wellbeing.,Các nhà nghiên cứu kết luận rằng tập thể dục cải thiện sức khỏe.,,,6.0-6.5,6.0,6.5,academic,true
 w4258,observe,/əbˈzɜːv/,verb,quan sát,Scientists observed changes in the water level.,Các nhà khoa học đã quan sát thấy mực nước thay đổi.,,,6.0-6.5,6.0,6.5,academic,true
@@ -3556,7 +3556,7 @@ w4281,portable,/ˈpɔːtəbl/,adjective,dễ mang theo,The device is light and p
 w4282,visible,/ˈvɪzəbl/,adjective,có thể nhìn thấy,The damage was visible from the road.,Có thể nhìn thấy thiệt hại từ ngoài đường.,Nhìn thấy được.,clearly visible; visible from space,4.0-5.0,4.0,5.0,science,true
 w4283,annual,/ˈænjuəl/,adjective,hằng năm,The company publishes an annual report.,Công ty công bố báo cáo thường niên.,Xảy ra mỗi năm một lần; hoặc tính cho một năm.,an annual festival; annual income,4.0-5.0,4.0,5.0,economy,true
 w4284,corporate,/ˈkɔːpərət/,adjective,thuộc doanh nghiệp,Corporate responsibility is increasingly important.,Trách nhiệm doanh nghiệp ngày càng quan trọng.,,,6.0-6.5,6.0,6.5,economy,true
-w4285,costly,/ˈkɒstli/,adjective,tốn kém,Replacing old equipment can be costly.,Thay thiết bị cũ có thể rất tốn kém.,,,5.0-6.0,5.0,6.0,economy,true
+w4285,costly,/ˈkɒstli/,adjective,tốn kém,Replacing old equipment can be costly.,Thay thiết bị cũ có thể rất tốn kém.,Tốn nhiều tiền; hoặc gây thiệt hại lớn.,a costly mistake; costly repairs,5.0-6.0,5.0,6.0,economy,true
 w4286,employed,/ɪmˈplɔɪd/,adjective,có việc làm,Most graduates were employed within six months.,Hầu hết sinh viên tốt nghiệp đã có việc làm trong vòng sáu tháng.,Đang có việc làm và nhận lương.,be employed as a nurse; be employed by/in…; self-employed,4.0-5.0,4.0,5.0,economy,true
 w4287,managerial,/ˌmænəˈdʒɪəriəl/,adjective,thuộc quản lý,The role requires strong managerial skills.,Vị trí này đòi hỏi kỹ năng quản lý tốt.,,,6.5-7.0,6.5,7.0,economy,true
 w4288,maximum,/ˈmæksɪməm/,adjective,tối đa,The maximum speed is clearly displayed.,Tốc độ tối đa được hiển thị rõ ràng.,Mức cao nhất có thể hoặc được phép.,the maximum speed; a maximum of 20 people,4.0-5.0,4.0,5.0,economy,true
@@ -3588,7 +3588,7 @@ w4313,practically,/ˈpræktɪkli/,adverb,trên thực tế,The solution is pract
 w4314,presumably,/prɪˈzjuːməbli/,adverb,có lẽ,"Presumably, the results will be published soon.",Có lẽ kết quả sẽ sớm được công bố.,,,7.0-7.5,7.0,7.5,opinion,true
 w4315,theoretically,/ˌθɪəˈretɪkli/,adverb,về mặt lý thuyết,"Theoretically, the device could work without batteries.","Về lý thuyết, thiết bị có thể hoạt động mà không cần pin.",,,6.5-7.0,6.5,7.0,opinion,true
 w4316,barely,/ˈbeəli/,adverb,hầu như không,The team barely finished before the deadline.,Nhóm chỉ vừa kịp hoàn thành trước hạn chót.,,,6.0-6.5,6.0,6.5,abstract,true
-w4317,constantly,/ˈkɒnstəntli/,adverb,liên tục,Technology is constantly changing.,Công nghệ liên tục thay đổi.,,,5.0-6.0,5.0,6.0,abstract,true
+w4317,constantly,/ˈkɒnstəntli/,adverb,liên tục,Technology is constantly changing.,Công nghệ liên tục thay đổi.,"Liên tục, lúc nào cũng.",constantly changing,5.0-6.0,5.0,6.0,abstract,true
 w4318,excessively,/ɪkˈsesɪvli/,adverb,quá mức,The building uses electricity excessively.,Tòa nhà sử dụng điện quá mức.,,,6.0-6.5,6.0,6.5,abstract,true
 w4319,extremely,/ɪkˈstriːmli/,adverb,cực kỳ,The instructions were extremely clear.,Hướng dẫn cực kỳ rõ ràng.,"Rất, cực kỳ.",extremely important / difficult,4.0-5.0,4.0,5.0,abstract,true
 w4320,frequently,/ˈfriːkwəntli/,adverb,thường xuyên,Public transport is frequently delayed during rush hour.,Giao thông công cộng thường xuyên bị trễ vào giờ cao điểm.,Thường xuyên.,frequently asked questions,4.0-5.0,4.0,5.0,abstract,true
@@ -3677,7 +3677,7 @@ w4402,reassure,/ˌriːəˈʃʊə(r)/,verb,trấn an,The teacher reassured studen
 w4403,resent,/rɪˈzent/,verb,oán giận,Some employees resent being excluded from decisions.,Một số nhân viên bất mãn vì bị loại khỏi việc ra quyết định.,,,7.0-7.5,7.0,7.5,emotion,true
 w4404,sympathise,/ˈsɪmpəθaɪz/,verb,thông cảm,"In the discussion, she said: “I can sympathise with that position without endorsing it.”","Trong cuộc thảo luận, cô ấy nói: “Tôi có thể thông cảm với quan điểm ấy mà không tán thành.”",,,6.5-7.0,6.5,7.0,emotion,true
 w4405,hone,/həʊn/,verb,rèn giũa kỹ năng,Regular practice helps learners hone their speaking skills.,Luyện tập thường xuyên giúp người học rèn giũa kỹ năng nói.,,,7.5-8.0,7.5,8.0,education,true
-w4406,specialise,/ˈspeʃəlaɪz/,verb,chuyên môn hóa,The company specialises in medical equipment.,Công ty chuyên về thiết bị y tế.,,,6.0-6.5,6.0,6.5,education,true
+w4406,specialise,/ˈspeʃəlaɪz/,verb,chuyên môn hóa,The company specialises in medical equipment.,Công ty chuyên về thiết bị y tế.,Chỉ tập trung làm hoặc học một lĩnh vực.,specialise in sth,6.0-6.5,6.0,6.5,education,true
 w4407,depreciate,/dɪˈpriːʃieɪt/,verb,mất giá,Vehicles usually depreciate over time.,Xe cộ thường mất giá theo thời gian.,,,7.5-8.0,7.5,8.0,economy,true
 w4408,diversify,/daɪˈvɜːsɪfaɪ/,verb,đa dạng hóa,Environmental initiatives aim to diversify energy sources.,Các sáng kiến môi trường nhằm đa dạng hóa nguồn năng lượng.,,,6.5-7.0,6.5,7.0,economy,true
 w4409,reimburse,/ˌriːɪmˈbɜːs/,verb,hoàn tiền,The employer will reimburse reasonable travel expenses.,Người sử dụng lao động sẽ hoàn trả chi phí đi lại hợp lý.,,,7.0-7.5,7.0,7.5,economy,true
@@ -3773,7 +3773,7 @@ w4498,municipality,/mjuːˌnɪsɪˈpæləti/,noun,chính quyền đô thị,The 
 w4499,planning,/ˈplænɪŋ/,noun,quy hoạch,Poor planning has caused serious traffic problems.,Quy hoạch kém đã gây ra những vấn đề giao thông nghiêm trọng.,,,5.0-6.0,5.0,6.0,urban,true
 w4500,redevelopment,/ˌriːdɪˈveləpmənt/,noun,sự tái phát triển,The redevelopment of the old port created new jobs.,Việc tái phát triển khu cảng cũ đã tạo ra việc làm mới.,Việc xây dựng lại một khu vực cũ thành khu mới.,urban redevelopment; the redevelopment of the city centre,6.5-7.0,6.5,7.0,urban,true
 w4501,renewal,/rɪˈnjuːəl/,noun,sự đổi mới,Urban renewal has transformed the city centre.,Công cuộc đổi mới đô thị đã thay đổi trung tâm thành phố.,"Việc gia hạn; hoặc việc làm mới, khôi phục.",passport renewal; urban renewal,6.0-6.5,6.0,6.5,urban,true
-w4502,settlement,/ˈsetlmənt/,noun,khu định cư,The first settlement was built near the river.,Khu định cư đầu tiên được xây gần con sông.,,,6.0-6.5,6.0,6.5,urban,true
+w4502,settlement,/ˈsetlmənt/,noun,khu định cư,The first settlement was built near the river.,Khu định cư đầu tiên được xây gần con sông.,Nơi một nhóm người đến định cư; hoặc thỏa thuận chấm dứt tranh chấp.,an ancient settlement; reach a settlement,6.0-6.5,6.0,6.5,urban,true
 w4503,transit,/ˈtrænzɪt/,noun,việc vận chuyển hoặc trung chuyển,Some goods were damaged in transit.,Một số hàng hóa bị hư hỏng trong quá trình vận chuyển.,,,6.0-6.5,6.0,6.5,urban,true
 w4504,zoning,/ˈzəʊnɪŋ/,noun,phân vùng quy hoạch,Zoning laws prevent factories from being built near schools.,Luật phân vùng quy hoạch ngăn việc xây nhà máy gần trường học.,,,6.5-7.0,6.5,7.0,urban,true
 w4505,confront,/kənˈfrʌnt/,verb,đối mặt trực tiếp,We must confront the problem instead of ignoring it.,Chúng ta phải đối mặt trực tiếp với vấn đề thay vì phớt lờ nó.,,,6.0-6.5,6.0,6.5,emotion,true
@@ -4461,7 +4461,7 @@ w5186,reduction,/rɪˈdʌkʃn/,noun,"sự giảm, sự cắt giảm",The city ha
 w5187,introduction,/ˌɪntrəˈdʌkʃn/,noun,sự giới thiệu; phần mở đầu,Keep the introduction of your essay short and clear.,Hãy viết phần mở bài ngắn gọn và rõ ràng.,Việc giới thiệu; hoặc phần mở đầu.,the introduction of sth; an introduction to…; essay introduction,4.0-5.0,4.0,5.0,education,true
 w5188,respectful,/rɪˈspektfl/,adjective,"lễ phép, biết tôn trọng",Children should be respectful to older people.,Trẻ em nên lễ phép với người lớn tuổi.,Thể hiện sự tôn trọng.,respectful to/towards sb,5.0-6.0,5.0,6.0,personality,true
 w5189,unexpected,/ˌʌnɪkˈspektɪd/,adjective,"bất ngờ, không lường trước",We had to pay an unexpected bill for the car repair.,Chúng tôi phải trả một hoá đơn sửa xe ngoài dự tính.,Không ngờ tới.,an unexpected visit / result,4.0-5.0,4.0,5.0,general,true
-w5190,vision,/ˈvɪʒn/,noun,thị lực; tầm nhìn,Reading in the dark can be bad for your vision.,Đọc sách trong bóng tối có thể hại mắt.,,,5.0-6.0,5.0,6.0,health,true
+w5190,vision,/ˈvɪʒn/,noun,thị lực; tầm nhìn,Reading in the dark can be bad for your vision.,Đọc sách trong bóng tối có thể hại mắt.,Khả năng nhìn; hoặc tầm nhìn về tương lai.,poor vision; a vision for the future,5.0-6.0,5.0,6.0,health,true
 w5191,structure,/ˈstrʌktʃə(r)/,noun,cấu trúc,A good essay needs a clear structure.,Một bài luận tốt cần cấu trúc rõ ràng.,Cách sắp xếp các phần thành một tổng thể.,the structure of an essay; social structure,5.0-6.0,5.0,6.0,academic,true
 w5192,destruction,/dɪˈstrʌkʃn/,noun,"sự phá huỷ, sự tàn phá",The storm caused great destruction along the coast.,Cơn bão gây tàn phá nặng nề dọc bờ biển.,Sự phá hủy hoàn toàn.,the destruction of the rainforest; cause destruction,5.0-6.0,5.0,6.0,environment,true
 w5193,destructive,/dɪˈstrʌktɪv/,adjective,"có sức tàn phá, có hại",Some tourists have a destructive effect on coral reefs.,Một số du khách gây tác hại cho các rạn san hô.,"Gây phá hủy, tổn hại lớn.",destructive behaviour; destructive storms,6.0-6.5,6.0,6.5,environment,true
@@ -4535,7 +4535,7 @@ w5260,exhausting,/ɪɡˈzɔːstɪŋ/,adjective,"rất mệt, làm kiệt sức",
 w5261,relief,/rɪˈliːf/,noun,sự nhẹ nhõm; sự cứu trợ,It was a relief to hear that everyone was safe.,Thật nhẹ nhõm khi nghe tin mọi người đều an toàn.,Cảm giác nhẹ nhõm; hoặc sự giúp đỡ người gặp nạn.,a sense of relief; to my relief; disaster relief,5.0-6.0,5.0,6.0,emotion,true
 w5262,generosity,/ˌdʒenəˈrɒsəti/,noun,sự hào phóng,Thank you for your generosity during the flood.,Cảm ơn tấm lòng hào phóng của bạn trong trận lũ.,"Tính sẵn lòng cho, giúp người khác.",thank sb for their generosity,6.0-6.5,6.0,6.5,personality,true
 w5263,political,/pəˈlɪtɪkl/,adjective,thuộc về chính trị,My family never talks about political issues at dinner.,Gia đình tôi không bao giờ bàn chuyện chính trị trong bữa tối.,"Liên quan đến chính quyền, đảng phái, quyền lực.",a political party; political issues,5.0-6.0,5.0,6.0,government,true
-w5264,economist,/ɪˈkɒnəmɪst/,noun,nhà kinh tế học,Economists expect prices to rise next year.,Các nhà kinh tế dự đoán giá cả sẽ tăng vào năm sau.,,,5.0-6.0,5.0,6.0,economy,true
+w5264,economist,/ɪˈkɒnəmɪst/,noun,nhà kinh tế học,Economists expect prices to rise next year.,Các nhà kinh tế dự đoán giá cả sẽ tăng vào năm sau.,"Người chuyên nghiên cứu về sản xuất, tiền bạc, thị trường.",economists predict that…,5.0-6.0,5.0,6.0,economy,true
 w5265,religious,/rɪˈlɪdʒəs/,adjective,thuộc về tôn giáo; sùng đạo,Tet has both family and religious meaning.,Tết vừa mang ý nghĩa gia đình vừa mang ý nghĩa tâm linh.,Liên quan đến niềm tin thần linh; hoặc rất mộ đạo.,religious beliefs / festivals; a religious person,4.0-5.0,4.0,5.0,culture,true
 w5266,unsafe,/ʌnˈseɪf/,adjective,không an toàn,The old bridge is unsafe for heavy trucks.,Cây cầu cũ không an toàn cho xe tải nặng.,Có thể gây nguy hiểm.,unsafe for children; feel unsafe,4.0-5.0,4.0,5.0,transport,true
 w5267,theft,/θeft/,noun,"vụ trộm, sự trộm cắp",Bike theft is common near the university.,Trộm xe đạp rất phổ biến gần trường đại học.,Hành vi lấy trộm đồ của người khác.,car / identity theft; report a theft,5.0-6.0,5.0,6.0,society,true
@@ -4579,7 +4579,7 @@ w5304,capability,/ˌkeɪpəˈbɪləti/,noun,"khả năng, năng lực",The new p
 w5305,incapable,/ɪnˈkeɪpəbl/,adjective,không có khả năng,Some old people are incapable of using online banking.,Một số người già không thể dùng ngân hàng trực tuyến.,,,6.0-6.5,6.0,6.5,technology,true
 w5306,complexity,/kəmˈpleksəti/,noun,sự phức tạp,The complexity of the tax system confuses many people.,Sự phức tạp của hệ thống thuế làm nhiều người bối rối.,"Mức độ rắc rối, nhiều phần.",the complexity of the problem,6.0-6.5,6.0,6.5,economy,true
 w5307,concerned,/kənˈsɜːnd/,adjective,"lo lắng, quan ngại",Parents are concerned about how much time children spend online.,Cha mẹ lo lắng về thời gian con cái dành cho mạng.,Lo lắng; hoặc có liên quan.,concerned about sth; as far as I'm concerned,5.0-6.0,5.0,6.0,family,true
-w5308,constant,/ˈkɒnstənt/,adjective,"liên tục, không ngừng",The constant noise from the road keeps me awake.,Tiếng ồn liên tục từ ngoài đường khiến tôi không ngủ được.,,,5.0-6.0,5.0,6.0,city,true
+w5308,constant,/ˈkɒnstənt/,adjective,"liên tục, không ngừng",The constant noise from the road keeps me awake.,Tiếng ồn liên tục từ ngoài đường khiến tôi không ngủ được.,Diễn ra liên tục; hoặc không thay đổi.,constant noise / pressure; at a constant speed,5.0-6.0,5.0,6.0,city,true
 w5309,continuous,/kənˈtɪnjuəs/,adjective,"liên tục, không gián đoạn",Learning a language needs continuous practice.,Học ngoại ngữ cần luyện tập liên tục.,"Không ngừng, không bị gián đoạn.",continuous rain / improvement; continuous assessment,5.0-6.0,5.0,6.0,education,true
 w5310,contributor,/kənˈtrɪbjətə(r)/,noun,người đóng góp; tác nhân,Cars are a major contributor to air pollution.,Ô tô là tác nhân lớn gây ô nhiễm không khí.,Người góp phần; hoặc yếu tố góp phần gây ra.,a major contributor to pollution,6.0-6.5,6.0,6.5,environment,true
 w5311,convinced,/kənˈvɪnst/,adjective,tin chắc,I am convinced that reading every day improves your English.,Tôi tin chắc rằng đọc mỗi ngày giúp tiếng Anh tiến bộ.,,,5.0-6.0,5.0,6.0,opinion,true
@@ -4588,7 +4588,7 @@ w5313,inefficient,/ˌɪnɪˈfɪʃnt/,adjective,kém hiệu quả,Old buildings a
 w5314,elimination,/ɪˌlɪmɪˈneɪʃn/,noun,sự loại bỏ,The elimination of plastic bags will take time.,Việc loại bỏ túi ni lông sẽ cần thời gian.,Việc loại bỏ hoàn toàn.,the elimination of plastic waste,6.0-6.5,6.0,6.5,environment,true
 w5315,encouragement,/ɪnˈkʌrɪdʒmənt/,noun,"sự động viên, khích lệ",A little encouragement from a teacher can mean a lot.,Một chút động viên từ thầy cô có thể rất có ý nghĩa.,"Lời nói, hành động giúp ai tự tin cố gắng.",give sb encouragement; words of encouragement,5.0-6.0,5.0,6.0,education,true
 w5316,unfair,/ˌʌnˈfeə(r)/,adjective,không công bằng,It is unfair that women earn less for the same job.,Thật bất công khi phụ nữ được trả ít hơn cho cùng một công việc.,"Không đối xử ngang nhau, không đúng lẽ.",unfair to sb; it's unfair that…; unfair treatment,4.0-5.0,4.0,5.0,society,true
-w5317,financially,/faɪˈnænʃəli/,adverb,về mặt tài chính,Many students are not financially independent.,Nhiều sinh viên chưa tự chủ về tài chính.,,,5.0-6.0,5.0,6.0,economy,true
+w5317,financially,/faɪˈnænʃəli/,adverb,về mặt tài chính,Many students are not financially independent.,Nhiều sinh viên chưa tự chủ về tài chính.,Về mặt tiền bạc.,financially independent / stable,5.0-6.0,5.0,6.0,economy,true
 w5318,frustrating,/frʌˈstreɪtɪŋ/,adjective,"gây bực bội, nản lòng",It is frustrating when the internet stops working.,Thật bực mình khi mạng bị mất.,,,5.0-6.0,5.0,6.0,emotion,true
 w5319,frustration,/frʌˈstreɪʃn/,noun,"sự bực bội, thất vọng",Long queues are a common source of frustration.,Xếp hàng dài là nguồn gây bực bội phổ biến.,,,5.0-6.0,5.0,6.0,emotion,true
 w5320,historian,/hɪˈstɔːriən/,noun,nhà sử học,Historians still argue about the causes of the war.,Các nhà sử học vẫn tranh luận về nguyên nhân của cuộc chiến.,Người nghiên cứu lịch sử.,a famous historian,5.0-6.0,5.0,6.0,culture,true
@@ -4617,9 +4617,9 @@ w5342,separate,/ˈseprət/,adjective,"riêng, tách biệt",The children sleep i
 w5343,severely,/sɪˈvɪəli/,adverb,"nghiêm trọng, nặng nề",The town was severely damaged by the flood.,Thị trấn bị lũ tàn phá nặng nề.,Ở mức rất nặng.,severely damaged / injured,5.0-6.0,5.0,6.0,environment,true
 w5344,significantly,/sɪɡˈnɪfɪkəntli/,adverb,đáng kể,House prices have risen significantly in the last five years.,Giá nhà đã tăng đáng kể trong năm năm qua.,"Ở mức lớn, đáng kể.",rise / fall significantly,5.0-6.0,5.0,6.0,economy,true
 w5345,insignificant,/ˌɪnsɪɡˈnɪfɪkənt/,adjective,không đáng kể,The difference in price is insignificant.,Chênh lệch giá là không đáng kể.,"Quá nhỏ, không đáng quan tâm.",an insignificant amount,6.0-6.5,6.0,6.5,abstract,true
-w5346,slight,/slaɪt/,adjective,"nhẹ, không đáng kể",There has been a slight increase in the number of tourists.,Số khách du lịch tăng nhẹ.,,,5.0-6.0,5.0,6.0,economy,true
+w5346,slight,/slaɪt/,adjective,"nhẹ, không đáng kể",There has been a slight increase in the number of tourists.,Số khách du lịch tăng nhẹ.,"Nhỏ, không đáng kể.",a slight increase / change,5.0-6.0,5.0,6.0,economy,true
 w5347,statistical,/stəˈtɪstɪkl/,adjective,thuộc về thống kê,The report is based on statistical data from 2020.,Báo cáo dựa trên số liệu thống kê năm 2020.,,,6.0-6.5,6.0,6.5,academic,true
-w5348,steady,/ˈstedi/,adjective,"đều đặn, ổn định",There has been a steady rise in online shopping.,Mua sắm trực tuyến tăng đều đặn.,,,5.0-6.0,5.0,6.0,economy,true
+w5348,steady,/ˈstedi/,adjective,"đều đặn, ổn định",There has been a steady rise in online shopping.,Mua sắm trực tuyến tăng đều đặn.,"Đều đặn, ổn định, không đột ngột.",a steady increase / job / income,5.0-6.0,5.0,6.0,economy,true
 w5349,suffering,/ˈsʌfərɪŋ/,noun,"nỗi đau, sự khổ sở",War causes great suffering to ordinary people.,Chiến tranh gây đau khổ lớn cho người dân thường.,,,6.0-6.5,6.0,6.5,society,true
 w5350,summary,/ˈsʌməri/,noun,bản tóm tắt,Write a short summary of the article.,Hãy viết một bản tóm tắt ngắn của bài báo.,Đoạn ngắn nêu lại những ý chính.,write a summary of sth; in summary,4.0-5.0,4.0,5.0,academic,true
 w5351,suspicious,/səˈspɪʃəs/,adjective,đáng ngờ; nghi ngờ,Do not open emails from suspicious addresses.,Đừng mở email từ những địa chỉ đáng ngờ.,Có vẻ đáng ngờ; hoặc nghi ngờ người khác.,suspicious behaviour; be suspicious of sb,5.0-6.0,5.0,6.0,technology,true
