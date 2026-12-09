@@ -351,7 +351,77 @@
       }
     ]
   },
-  { "id": "shopping", "level": "A2", "name": "Mua sắm, trả tiền", "dialogues": [] },
+  {
+    "id": "shopping",
+    "level": "A2",
+    "name": "Mua sắm, trả tiền",
+    "dialogues": [
+      {
+        "id": "d0026",
+        "title": "Xem đồ ở cửa hàng",
+        "lines": [
+          { "who": "Clerk", "en": "Hi! Can I help you find something?", "vi": "Chào chị! Chị cần tìm gì không ạ?", "item": "t0161" },
+          { "who": "Vy", "en": "I'm just looking, thanks.", "vi": "Tôi chỉ xem thôi, cảm ơn.", "item": "t0162" },
+          { "who": "Clerk", "en": "OK. Everything on this rack is on sale.", "vi": "Vâng. Mọi thứ trên giá này đang giảm giá ạ.", "item": "p0392" },
+          { "who": "Vy", "en": "Oh, nice. How much is this jacket?", "vi": "Ồ, hay quá. Cái áo khoác này bao nhiêu tiền?", "item": "t0163" },
+          { "who": "Clerk", "en": "It was sixty dollars. Now it's thirty.", "vi": "Trước sáu mươi đô. Giờ còn ba mươi ạ." },
+          { "who": "Vy", "en": "That's a good deal.", "vi": "Giá đó hời đấy.", "item": "t0166" }
+        ]
+      },
+      {
+        "id": "d0027",
+        "title": "Thử đồ",
+        "lines": [
+          { "who": "Minh", "en": "Do you have this in a medium?", "vi": "Cái này có cỡ M không chị?", "item": "t0168" },
+          { "who": "Clerk", "en": "Let me check. Yes, here you go.", "vi": "Để tôi xem. Có đây ạ." },
+          { "who": "Minh", "en": "Can I try it on?", "vi": "Tôi mặc thử được không?", "item": "t0169" },
+          { "who": "Clerk", "en": "Sure. The fitting room is over there.", "vi": "Được ạ. Phòng thử đồ ở đằng kia.", "item": "t0171" },
+          { "who": "Clerk", "en": "How does it fit?", "vi": "Mặc có vừa không anh?" },
+          { "who": "Minh", "en": "It's a little too tight.", "vi": "Hơi chật quá.", "item": "t0174" },
+          { "who": "Clerk", "en": "Do you want to try a large?", "vi": "Anh có muốn thử cỡ L không?" },
+          { "who": "Minh", "en": "Yes, please. Oh, this one is perfect. I'll take it.", "vi": "Có ạ. Ồ, cái này vừa khít. Tôi lấy cái này.", "item": "t0175" }
+        ]
+      },
+      {
+        "id": "d0028",
+        "title": "Thanh toán ở quầy",
+        "lines": [
+          { "who": "Cashier", "en": "Hi. Did you find everything OK?", "vi": "Chào chị. Chị tìm được đủ đồ chứ ạ?" },
+          { "who": "Sara", "en": "Yes, thanks. Do you take credit cards?", "vi": "Rồi, cảm ơn. Ở đây có nhận thẻ tín dụng không?", "item": "t0185" },
+          { "who": "Cashier", "en": "Of course. Cash or card?", "vi": "Có ạ. Tiền mặt hay thẻ ạ?", "item": "t0181" },
+          { "who": "Sara", "en": "Card, please.", "vi": "Thẻ ạ.", "item": "t0182" },
+          { "who": "Cashier", "en": "Would you like a bag?", "vi": "Chị có cần túi không ạ?", "item": "t0187" },
+          { "who": "Sara", "en": "No, I'm good, thanks.", "vi": "Không cần đâu, cảm ơn.", "item": "t0188" },
+          { "who": "Cashier", "en": "Here's your receipt. Have a nice day!", "vi": "Hoá đơn của chị đây. Chúc chị một ngày tốt lành!", "item": "t0189" }
+        ]
+      },
+      {
+        "id": "d0029",
+        "title": "Trả lại hàng",
+        "lines": [
+          { "who": "Jon", "en": "Hi. I'd like to return this.", "vi": "Chào chị. Tôi muốn trả lại món này.", "item": "t0190" },
+          { "who": "Clerk", "en": "Sure. Do you have the receipt?", "vi": "Vâng. Anh có hoá đơn không ạ?", "item": "t0191" },
+          { "who": "Jon", "en": "Yes, here it is. It doesn't fit.", "vi": "Có, đây ạ. Nó không vừa.", "item": "t0173" },
+          { "who": "Clerk", "en": "Would you like a refund or an exchange?", "vi": "Anh muốn hoàn tiền hay đổi món khác ạ?", "item": "w4247" },
+          { "who": "Jon", "en": "A refund, please.", "vi": "Hoàn tiền giúp tôi." },
+          { "who": "Clerk", "en": "No problem. The money will go back on your card.", "vi": "Không vấn đề gì. Tiền sẽ được trả lại vào thẻ của anh." }
+        ]
+      },
+      {
+        "id": "d0030",
+        "title": "Mặc cả ở chợ",
+        "lines": [
+          { "who": "Lan", "en": "Excuse me, how much is this bag?", "vi": "Anh ơi, cái túi này bao nhiêu?" },
+          { "who": "Seller", "en": "Forty dollars.", "vi": "Bốn mươi đô." },
+          { "who": "Lan", "en": "Forty? That's a rip-off!", "vi": "Bốn mươi á? Cắt cổ quá!", "item": "t0165" },
+          { "who": "Seller", "en": "But it's really good quality.", "vi": "Nhưng hàng chất lượng tốt lắm.", "item": "w1359" },
+          { "who": "Lan", "en": "Can you give me a discount?", "vi": "Anh bớt cho tôi được không?", "item": "t0167" },
+          { "who": "Seller", "en": "OK, thirty. That's a bargain!", "vi": "Thôi được, ba mươi. Hời lắm rồi đấy!", "item": "t0164" },
+          { "who": "Lan", "en": "Great, I'll take it.", "vi": "Được, tôi lấy." }
+        ]
+      }
+    ]
+  },
   { "id": "getting-around", "level": "A2", "name": "Hỏi đường, đi lại", "dialogues": [] },
   { "id": "hotel", "level": "A2", "name": "Khách sạn, du lịch ngắn", "dialogues": [] },
   { "id": "feeling-sick", "level": "A2", "name": "Không khoẻ, hiệu thuốc", "dialogues": [] }
