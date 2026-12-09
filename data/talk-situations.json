@@ -72,7 +72,77 @@
       }
     ]
   },
-  { "id": "small-talk", "level": "A2", "name": "Nói chuyện xã giao", "dialogues": [] },
+  {
+    "id": "small-talk",
+    "level": "A2",
+    "name": "Nói chuyện xã giao",
+    "dialogues": [
+      {
+        "id": "d0006",
+        "title": "Chuyện thời tiết ở chỗ làm",
+        "lines": [
+          { "who": "Tom", "en": "Nice day, isn't it?", "vi": "Hôm nay trời đẹp nhỉ?", "item": "t0036" },
+          { "who": "Vy", "en": "Yeah, finally! It was so chilly last week.", "vi": "Ừ, cuối cùng cũng đẹp! Tuần trước trời se lạnh quá.", "item": "t0038" },
+          { "who": "Tom", "en": "I know. And yesterday was so humid.", "vi": "Đúng thế. Còn hôm qua thì nồm ẩm kinh khủng.", "item": "w2084" },
+          { "who": "Vy", "en": "What's the weather like this weekend?", "vi": "Cuối tuần này thời tiết thế nào nhỉ?", "item": "t0037" },
+          { "who": "Tom", "en": "It's supposed to rain on Saturday.", "vi": "Nghe nói thứ Bảy trời mưa.", "item": "t0041" },
+          { "who": "Vy", "en": "Oh no. I guess I'll stay in, then.", "vi": "Ôi không. Chắc mình ở nhà vậy.", "item": "p0269" }
+        ]
+      },
+      {
+        "id": "d0007",
+        "title": "Cuối tuần thế nào?",
+        "lines": [
+          { "who": "Jake", "en": "Hey, Linh! How was your weekend?", "vi": "Chào Linh! Cuối tuần thế nào?", "item": "t0042" },
+          { "who": "Linh", "en": "It was pretty relaxing. I slept in and watched a new show.", "vi": "Cũng khá thư thả. Mình ngủ nướng rồi xem một bộ phim mới.", "item": "t0043" },
+          { "who": "Jake", "en": "Nice. Is it good?", "vi": "Hay đấy. Phim có hay không?" },
+          { "who": "Linh", "en": "It's kind of sad, but it's awesome.", "vi": "Hơi buồn, nhưng đỉnh lắm.", "item": "t0055" },
+          { "who": "Jake", "en": "Cool. Hey, we're going bowling on Friday.", "vi": "Hay đó. À, tối thứ Sáu tụi mình đi chơi bowling." },
+          { "who": "Linh", "en": "Sounds fun! Can I come?", "vi": "Nghe vui đấy! Mình đi cùng được không?", "item": "t0050" },
+          { "who": "Jake", "en": "Of course!", "vi": "Tất nhiên rồi!" }
+        ]
+      },
+      {
+        "id": "d0008",
+        "title": "Hỏi về sở thích",
+        "lines": [
+          { "who": "Mai", "en": "So, what do you do for fun?", "vi": "Vậy bạn thích làm gì để giải trí?", "item": "t0048" },
+          { "who": "Chris", "en": "I'm really into rock climbing.", "vi": "Mình rất mê leo núi trong nhà.", "item": "t0049" },
+          { "who": "Mai", "en": "Wow! How often do you go?", "vi": "Ồ! Bạn đi thường xuyên không?" },
+          { "who": "Chris", "en": "Twice a week. It's a great way to work out.", "vi": "Một tuần hai lần. Cách tập thể dục rất tốt.", "item": "w935" },
+          { "who": "Mai", "en": "Good for you! I don't really have a hobby.", "vi": "Giỏi quá! Mình thì chẳng có sở thích gì đặc biệt.", "item": "t0052" },
+          { "who": "Chris", "en": "What do you usually do on the weekend?", "vi": "Thế cuối tuần bạn thường làm gì?" },
+          { "who": "Mai", "en": "I usually just hang out with my friends.", "vi": "Mình thường chỉ đi chơi với bạn bè thôi.", "item": "p0033" }
+        ]
+      },
+      {
+        "id": "d0009",
+        "title": "Xin lỗi và cảm ơn",
+        "lines": [
+          { "who": "Huy", "en": "Sorry I'm late. The traffic was terrible.", "vi": "Xin lỗi mình đến muộn. Kẹt xe kinh khủng." },
+          { "who": "Emma", "en": "Don't worry about it. We just started.", "vi": "Không sao đâu. Tụi mình vừa mới bắt đầu.", "item": "t0060" },
+          { "who": "Huy", "en": "Oh, and thanks so much for your notes yesterday.", "vi": "À, cảm ơn nhiều vì hôm qua cho mình mượn vở.", "item": "t0056" },
+          { "who": "Emma", "en": "No worries.", "vi": "Không có gì.", "item": "t0057" },
+          { "who": "Huy", "en": "Oops! I spilled your water. Sorry about that.", "vi": "Ối! Mình làm đổ nước của bạn rồi. Xin lỗi nhé.", "item": "t0058" },
+          { "who": "Emma", "en": "It's fine. It's just water.", "vi": "Không sao. Chỉ là nước thôi mà." },
+          { "who": "Sam", "en": "Excuse me, I think that's my seat.", "vi": "Xin lỗi, hình như đó là chỗ của mình." },
+          { "who": "Huy", "en": "Oh, my bad!", "vi": "Ồ, lỗi tại mình!", "item": "t0059" }
+        ]
+      },
+      {
+        "id": "d0010",
+        "title": "Lời khen",
+        "lines": [
+          { "who": "Anna", "en": "Hey, did you get a haircut?", "vi": "Ê, bạn mới cắt tóc à?", "item": "t0063" },
+          { "who": "Trang", "en": "Yeah, on Sunday.", "vi": "Ừ, hôm Chủ nhật." },
+          { "who": "Anna", "en": "You look great! And I love your bag.", "vi": "Trông bạn tuyệt quá! Mà mình thích cái túi của bạn ghê.", "item": "t0064" },
+          { "who": "Trang", "en": "That's so nice of you. Thanks!", "vi": "Bạn tốt quá. Cảm ơn nhé!", "item": "t0065" },
+          { "who": "Anna", "en": "By the way, are you coming to Mai's party on Friday?", "vi": "Nhân tiện, thứ Sáu bạn có đến tiệc của Mai không?", "item": "p0175" },
+          { "who": "Trang", "en": "Of course! See you there.", "vi": "Tất nhiên! Gặp bạn ở đó nhé." }
+        ]
+      }
+    ]
+  },
   { "id": "daily-life", "level": "A2", "name": "Một ngày của tôi, ở nhà", "dialogues": [] },
   { "id": "plans", "level": "A2", "name": "Giờ giấc, hẹn gặp, lời mời", "dialogues": [] },
   { "id": "eating-out", "level": "A2", "name": "Quán cà phê, nhà hàng", "dialogues": [] },

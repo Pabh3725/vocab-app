@@ -39,7 +39,7 @@ export function normalizeItems(words, phrases, talk = []) {
     exs: [[x.example_en, x.example_vi], [x.example2_en, x.example2_vi], [x.example3_en, x.example3_vi]].filter(([en]) => en).map(([en, vi]) => ({ en, vi: vi || "" })),
     band: deck === "talk" ? x.level : x.band, topic: deck === "talk" ? x.situation : x.topic,
     // Giao tiếp: từ Anh-Anh tương ứng (UK flat), sắc thái, cách nói khác, câu người kia nói (để chọn câu đáp).
-    ...(deck === "talk" ? { uk: x.uk || "", register: x.register || "", others: x.others || "", cue: x.cue_en ? { en: x.cue_en, vi: x.cue_vi || "" } : null } : {}),
+    ...(deck === "talk" ? { uk: x.uk || "", register: x.register || "", others: x.others || "", cue: x.cue_en ? { en: x.cue_en, vi: x.cue_vi || "" } : null, loose: !!x.loose } : {}),
   });
   const items = [
     ...words.filter((x) => x.approved).map((x) => toItem(x, "words")),
@@ -102,10 +102,12 @@ export function dialogOptions(gap, lines, rnd, n = 3) {
   return out;
 }
 // Chọn câu đáp: đáp án sai ưu tiên mẫu câu của tình huống khác cùng cấp (cùng tình huống dễ có câu cũng đáp được),
-// thiếu mới lấy cùng tình huống; không lấy câu đáp cho cùng câu người kia nói, hay khung có "...".
+// thiếu mới lấy cùng tình huống. Không lấy: câu đáp cho cùng câu người kia nói, khung có "...", câu đáp dùng được
+// trong nhiều tình huống (loose: Same here, No worries…), và câu hỏi khi người kia không hỏi (hỏi tiếp chuyện cũng là cách đáp).
+const isQuestion = (s) => /\?\s*$/.test(s);
 export function replyOptions(it, pool, rnd, n = 3) {
-  const cue = normalizeAnswer(it.cue.en), sit = it.talk && it.talk.sit;
-  const cands = pool.filter((c) => c.deck === "talk" && c.pos === it.pos && c.id !== it.id && c.talk && !isFrame(c) && !(c.cue && normalizeAnswer(c.cue.en) === cue));
+  const cue = normalizeAnswer(it.cue.en), sit = it.talk && it.talk.sit, ask = isQuestion(it.cue.en);
+  const cands = pool.filter((c) => c.deck === "talk" && c.pos === it.pos && c.id !== it.id && c.talk && !isFrame(c) && !c.loose && (ask || !isQuestion(c.text)) && !(c.cue && normalizeAnswer(c.cue.en) === cue));
   const out = [], texts = new Set([normalizeAnswer(it.text)]), other = cands.filter((c) => c.talk.sit !== sit);
   for (const list of [other.filter((c) => c.band === it.band), other, cands]) for (const c of shuffle(list, rnd)) { if (out.length >= n) return out; const k = normalizeAnswer(c.text); if (!texts.has(k)) { texts.add(k); out.push(c); } }
   return out;

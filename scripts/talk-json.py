@@ -1,6 +1,7 @@
 # Giao tiếp: đọc data/talk.csv, kiểm tra rồi ghi data/talk.json (thêm cột level lấy theo tình huống).
 #   - kind: word / phrase / pattern (mục mới, id t0001…) hoặc ref (mục có sẵn trong kho IELTS, id w… / p…;
 #     chỉ điền text khi cách viết Mỹ khác, và ipa là IPA Mỹ).
+#   - loose = true: câu đáp dùng được trong nhiều tình huống (Same here, No worries…), không dùng làm đáp án sai của bài chọn câu đáp.
 #   - Thứ tự dòng trong mỗi tình huống là thứ tự giới thiệu khi học.
 #   - Tình huống và hội thoại ở data/talk-situations.json; lượt nói có "item" là mục mà lượt đó dùng (bài điền vào hội thoại).
 # Chạy: python3 scripts/talk-json.py
@@ -34,6 +35,7 @@ for r in rows:
     for a, b in (("example2_en", "example2_vi"), ("example3_en", "example3_vi"), ("cue_en", "cue_vi")):
         if bool(r[a]) != bool(r[b]): err(r, "thiếu một nửa của " + a)
     if r["cue_en"] and r["kind"] != "pattern": err(r, "chỉ mẫu câu mới có câu người kia nói (cue)")
+    if r["loose"] not in ("", "true") or (r["loose"] and r["kind"] != "pattern"): err(r, "loose chỉ để trống hoặc true, và chỉ cho mẫu câu")
 ids = {r["id"] for r in rows}
 for s in sits:
     for d in s["dialogues"]:
@@ -46,6 +48,7 @@ out = []
 for r in rows:
     x = {k: v for k, v in r.items() if k != "approved"}
     x["level"] = level[r["situation"]]
+    x["loose"] = r.get("loose") == "true"
     x["approved"] = r["approved"] == "true"
     out.append(x)
 with open("data/talk.json", "w", encoding="utf-8") as f:

@@ -51,6 +51,8 @@ test("dạng câu: mẫu câu có câu người kia nói thêm chọn câu đáp
   for (const x of mine.filter((x) => x.cue)) {
     const o = L.replyOptions(x, items, rnd);
     assert.equal(o.length, 3, x.text); assert.ok(o.every((c) => c.deck === "talk" && !L.isFrame(c) && c.id !== x.id), x.text);
+    assert.ok(o.every((c) => !c.loose), "câu đáp dùng được nhiều nơi không làm đáp án sai: " + x.text);
+    if (!x.cue.en.endsWith("?")) assert.ok(o.every((c) => !c.text.endsWith("?")), "người kia không hỏi thì đáp án sai không là câu hỏi: " + x.text);
   }
 });
 
