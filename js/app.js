@@ -780,8 +780,10 @@ function Session({ cat, initial, getProgress, setItem, chooseLevel, logDay, setT
     if (q.stage !== 4) return L.knownToday(today());
     return feedback || q.retry || q.type === "free" ? pr : L.applyAnswer(pr, true, today(), { it: q.it, kind: q.kind, opts: listenOpts() });
   };
+  // Mục mới chọn "coi như đã xong" không tính vào số mục mới hôm nay (không cần học), để hôm nay vẫn đủ mục thật sự mới;
+  // chọn ôn ở Stage 4 thì vẫn tính vì còn lịch ôn.
   const pickLevel = (n, name) => {
-    chooseLevel(q.id, n, name, { n: isNew() ? 1 : 0, a: feedback ? 0 : 1 }, n === 4 ? knowNext() : null);
+    chooseLevel(q.id, n, name, { n: isNew() && n !== L.LEARNED ? 1 : 0, a: feedback ? 0 : 1 }, n === 4 ? knowNext() : null);
     if (n !== q.stage) R.moves.push({ text: q.it.text, to: STAGE_NAMES[n] });
     const rest = cur.list.filter((t) => t.id !== q.id);
     // Vừa vào Stage 4: ôn luôn trong set này, sau vài câu.
