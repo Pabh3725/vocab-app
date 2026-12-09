@@ -20,7 +20,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 ## Từ vựng
 
 - Tự chọn từ và tự soạn nội dung. Hiện có **4.650 từ** và **1.307 cụm từ** (lọc ngày 26/11/2026, rà lại 09/12/2026).
-- Mỗi từ có: từ, IPA giọng Anh-Anh (mọi từ vựng đã có, điền bằng `scripts/add-ipa.py`; cụm từ bổ sung sau còn để trống), từ loại, nghĩa tiếng Việt, 1 câu ví dụ (Anh + Việt), band. Cụm từ thêm câu ví dụ 2 và 3 (Anh + Việt) cho bài điền câu và chọn khung; đang viết theo từng band (xong band 4.0–5.0 và 5.0–6.0).
+- Mỗi từ có: từ, IPA giọng Anh-Anh (mọi từ vựng đã có, điền bằng `scripts/add-ipa.py`; cụm từ bổ sung sau còn để trống), từ loại, nghĩa tiếng Việt, 1 câu ví dụ (Anh + Việt), band. Cụm từ thêm câu ví dụ 2 và 3 (Anh + Việt) cho bài điền câu và chọn khung; đang viết theo từng band (xong band 4.0–5.0, 5.0–6.0 và 6.0–6.5).
 - Chia theo 7 band, dùng chung cho từ vựng và cụm từ (xếp lại 26/11/2026): 4.0–5.0 / 5.0–6.0 / 6.0–6.5 / 6.5–7.0 / 7.0–7.5 / 7.5–8.0 / 8.0+.
   - Rà lại band của từ vựng 09/12/2026 theo tiêu chí dưới đây (đổi bằng `scripts/set-band.py`), số từ giảm dần theo độ khó; ẩn 15 thuật ngữ lập trình hiếm gặp trong IELTS (downsample, tokenise…, `approved = false`).
   - Tiêu chí: 4.0–5.0 đời thường (A2–B1); 5.0–6.0 chủ đề IELTS phổ biến (B1–B2); 6.0–6.5 trừu tượng thông dụng (B2); 6.5–7.0 học thuật, nối ý trang trọng (B2–C1); 7.0–7.5 học thuật ít gặp (C1); 7.5–8.0 tần suất thấp, nhiều sắc thái (C1–C2); 8.0+ hiếm, chuyên sâu (C2).
