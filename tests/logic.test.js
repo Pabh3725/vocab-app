@@ -11,7 +11,7 @@ const T = "2026-11-25";
 let seed = 7; const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
 
 test("chỉ lấy mục đã duyệt", () => {
-  assert.equal(items.filter((x) => x.deck === "words").length, 4665);
+  assert.equal(items.filter((x) => x.deck === "words").length, 4650);
   assert.equal(items.filter((x) => x.deck === "phrases").length, 1766);
   assert.deepEqual(L.normalizeItems([{ id: "x", approved: false }], []), []);
 });
@@ -106,17 +106,22 @@ test("họ từ: Stage 3 thêm dạng đúng của từ (trắc nghiệm nếu �
   assert.deepEqual(L.stageKinds(it, 2, OPTS), ["w2m", "m2w"], "từ thuộc một họ bỏ câu nghe ở Stage 2");
   assert.deepEqual(L.stageKinds(F("salary"), 2, OPTS), ["w2m", "m2w", "listen"], "từ không có họ vẫn có câu nghe");
 });
-test("học cả họ một lượt: cùng band thấp nhất của họ, cùng chủ đề, đứng liền nhau; mỗi từ một mục", () => {
+test("học theo họ: kéo xuống tối đa 1 bậc band; cùng band thì cùng chủ đề, đứng liền nhau; mỗi từ một mục", () => {
   const g = L.groupFamilies(fItems.slice());
   assert.equal(g.length, fItems.length);
   for (const f of fams) {
     const its = f.members.filter((m) => m.id).map((m) => F(m.text));
     if (!its.length) continue;
-    const lo = Math.min(...its.map((x) => L.BANDS.indexOf(x.ownBand)));
-    assert.ok(its.every((x) => x.band === L.BANDS[lo] && x.topic === its[0].topic), f.members[0].text);
-    const at = its.map((x) => g.indexOf(x)).sort((a, b) => a - b);
-    assert.equal(at[at.length - 1] - at[0], at.length - 1, "liền nhau: " + f.members[0].text);
+    const at = (b) => L.BANDS.indexOf(b), lo = Math.min(...its.map((x) => at(x.ownBand)));
+    for (const x of its) assert.equal(at(x.band), Math.max(lo, at(x.ownBand) - L.FAMILY_PULL), x.text);
+    for (const b of new Set(its.map((x) => x.band))) {
+      const xs = its.filter((x) => x.band === b), pos = xs.map((x) => g.indexOf(x)).sort((p, q) => p - q);
+      assert.ok(xs.every((x) => x.topic === xs[0].topic), "cùng chủ đề: " + f.members[0].text);
+      assert.equal(pos[pos.length - 1] - pos[0], pos.length - 1, "liền nhau: " + f.members[0].text);
+    }
   }
+  assert.equal(F("opportunism").ownBand, "8.0+"); assert.equal(F("opportunism").band, "7.5-8.0", "từ khó chỉ xuống 1 bậc");
+  assert.equal(F("productivity").band, "5.0-6.0", "productivity 6.0–6.5 không về 4.0–5.0 cùng produce");
   assert.equal(F("unattractive").ownBand, "5.0-6.0"); assert.equal(F("unattractive").band, "4.0-5.0");
   assert.equal(F("salary").ownBand, undefined, "từ không có họ giữ band");
   // Mục mới lấy theo chủ đề ra cả họ; giới hạn mỗi ngày tính từng từ, phần còn lại của họ ra đầu tiên hôm sau.
