@@ -894,10 +894,10 @@ function Intro({ it, cat, shown, onShow, onNext, onKnow }) {
       <div className="panels">
       <button className=${"reveal" + (shown ? "" : " hidden")} data-next="1" onClick=${onShow} aria-expanded=${shown}>
         <div className="content stack" aria-hidden=${!shown}>
-          <div><p className="eyebrow">Nghĩa</p><p style=${{ fontSize: 24, fontWeight: 600 }}>${it.vi}</p>${it.explain && html`<p className="small" style=${{ marginTop: 4 }}>${it.explain}</p>`}</div>
+          <div><p className="eyebrow">Nghĩa</p><p className="meaning">${it.vi}</p>${it.explain && html`<p className="small" style=${{ marginTop: 4 }}>${it.explain}</p>`}</div>
           ${it.usage && html`<div><p className="eyebrow">Cách dùng</p><p className="small">${it.usage}</p></div>`}
           <${TalkNotes} it=${it} cat=${cat} />
-          <div><p className="eyebrow">Ví dụ</p><p style=${{ fontSize: 17, fontWeight: 500 }}>${it.en}</p><p className="muted small">${it.exVi}</p></div>
+          <div><p className="eyebrow">Ví dụ</p><p className="example-en">${it.en}</p><p className="muted small">${it.exVi}</p></div>
           <${Family} it=${it} cat=${cat} />
         </div>
         ${!shown && html`<span className="cover"><span className="row" style=${{ gap: 6 }}><${Icon} name="eye" size=${18} /> Chạm để xem nghĩa và ví dụ</span></span>`}
