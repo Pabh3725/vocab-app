@@ -3,6 +3,14 @@ import * as F from "./fsrs.js";
 
 export const BANDS = ["4.0-5.0", "5.0-6.0", "6.0-6.5", "6.5-7.0", "7.0-7.5", "7.5-8.0", "8.0+"];
 export const LEVELS = ["A2", "B1", "B2"]; // cấp của lộ trình Giao tiếp
+export const CEFR = ["A1", "A2", "B1", "B2", "C1-C2"]; // cấp của cụm từ (từ 16/12/2026); C1 và C2 gộp một cấp
+// Thang cấp của từng loại: từ vựng theo band IELTS, cụm từ theo CEFR, Giao tiếp theo cấp riêng.
+export const scaleOf = (deck) => (deck === "phrases" ? CEFR : deck === "talk" ? LEVELS : BANDS);
+// Band cũ của cụm từ → cấp CEFR (cài đặt, đánh dấu đã học từ trước khi đổi thang).
+const BAND_CEFR = { "3.0-3.5": "A1", "4.0-4.5": "A2", "4.0-5.0": "A2", "5.0": "B1", "5.0-6.0": "B1", "6.0-6.5": "B2", "6.5-7.0": "C1-C2", "7.0+": "C1-C2", "7.0-7.5": "C1-C2", "7.5": "C1-C2", "7.5-8.0": "C1-C2", "8.0+": "C1-C2", C1: "C1-C2", C2: "C1-C2" };
+export const toCefr = (b) => (CEFR.includes(b) ? b : BAND_CEFR[b] || null);
+// Nhóm cụm từ trong mỗi cấp, theo thứ tự học (chủ đề là nhóm, chia phần nhỏ rồi xen kẽ).
+export const PHRASE_GROUPS = ["phrasal verbs", "collocations", "prepositional phrases", "word patterns", "fixed phrases", "idioms", "frames"];
 // Bộ band cũ (trước 26/11/2026). Tên cũ đổi sang band mới nhận phần lớn số mục của nó; 3.0-3.5 không còn
 // (từ vựng đã xoá, cụm từ dồn vào 4.0-5.0) nên không coi là đã học band nào.
 const OLD_BANDS = ["3.0-3.5", "4.0-4.5", "5.0", "6.0-6.5", "7.0+", "7.5", "8.0+"];
@@ -154,15 +162,29 @@ export function groupFamilies(items) {
 }
 
 // Chủ đề dưới 15 mục gộp vào "mixed"; trên 60 mục tách thành phần 1, 2, 3…
-export function buildTopics(items) {
+// order: thứ tự nhóm cố định; có order thì mỗi nhóm chia phần nhỏ (size) rồi xen kẽ: nhóm 1 phần 1, nhóm 2 phần 1, ..., nhóm 1 phần 2...
+export function buildTopics(items, { order = null, size = 60 } = {}) {
   const groups = new Map();
+  for (const name of order || []) groups.set(name, []);
   for (const it of items) {
     if (!groups.has(it.topic)) groups.set(it.topic, []);
     groups.get(it.topic).push(it.id);
   }
+  for (const [name, ids] of groups) if (!ids.length) groups.delete(name);
   const topics = [], mixed = [];
+  if (order) {
+    const parts = [];
+    for (const [name, ids] of groups) {
+      if (ids.length < 15) { mixed.push(...ids); continue; }
+      const n = Math.ceil(ids.length / size);
+      parts.push(Array.from({ length: n }, (_, i) => ({ name: n > 1 ? name + " " + (i + 1) : name, ids: ids.slice(Math.floor(ids.length * i / n), Math.floor(ids.length * (i + 1) / n)) })));
+    }
+    if (mixed.length) parts.push([{ name: "mixed", ids: mixed }]);
+    for (let i = 0; parts.some((p) => p[i]); i++) for (const p of parts) if (p[i]) topics.push(p[i]);
+    return topics;
+  }
   const push = (name, ids) => {
-    const parts = Math.ceil(ids.length / 60);
+    const parts = Math.ceil(ids.length / size);
     for (let i = 0; i < parts; i++) {
       const from = Math.floor(ids.length * i / parts), to = Math.floor(ids.length * (i + 1) / parts);
       topics.push({ name: parts > 1 ? name + " " + (i + 1) : name, ids: ids.slice(from, to) });
@@ -228,8 +250,17 @@ export function setLevel(level, today) {
   if (level === LEARNED) return markLearned();
   return { s: level, p: 0 };
 }
-// Các band đã đánh dấu học xong, theo thứ tự. Bản cũ chỉ lưu một mốc "đã học đến band".
-export function knownBands(known) {
+// Các band (cấp) đã đánh dấu học xong, theo thứ tự. Bản cũ chỉ lưu một mốc "đã học đến band".
+// Cụm từ: band cũ đổi sang cấp CEFR; đã học A2 từ thời còn band thì coi như cả A1 (A1 tách từ band đầu).
+export function knownBands(known, deck = "words") {
+  if (deck === "talk") return Array.isArray(known) ? LEVELS.filter((b) => known.includes(b)) : [];
+  if (deck === "phrases") {
+    const list = Array.isArray(known) ? known : [], cefr = list.map((b) => (CEFR.includes(b) || /^[ABC][12]$/.test(b) ? toCefr(b) : null)).filter(Boolean);
+    if (cefr.length === list.length && Array.isArray(known)) return CEFR.filter((b) => cefr.includes(b));
+    const out = new Set([...cefr, ...knownBands(known).map(toCefr)]);
+    if (out.has("A2")) out.add("A1");
+    return CEFR.filter((b) => out.has(b));
+  }
   if (!Array.isArray(known)) {
     const from = BANDS.includes(known) ? BANDS : OLD_BANDS, i = from.indexOf(known);
     known = i < 0 ? [] : from.slice(0, i + 1);
@@ -269,7 +300,7 @@ export function spreadReview(progress, ids, today) {
 // bands: mọi band của loại nội dung [{ band, ids }]; targets: tên các band được chọn.
 export function markBands(state, { deck, bands, targets, action, today }) {
   const ids = bands.filter((b) => targets.includes(b.band)).flatMap((b) => b.ids), { settings } = state;
-  const old = knownBands(settings.known[deck]), known = BANDS.filter((b) => (action === "done" && targets.includes(b)) || (old.includes(b) && !targets.includes(b)));
+  const old = knownBands(settings.known[deck], deck), known = scaleOf(deck).filter((b) => (action === "done" && targets.includes(b)) || (old.includes(b) && !targets.includes(b)));
   let progress = state.progress, spread = null;
   if (action === "done") progress = clearOverrides(progress, ids);
   else if (action === "review") { spread = spreadReview(progress, ids, today); progress = spread.progress; }
@@ -676,8 +707,7 @@ export function otherPaths({ progress, byId, today, deck, bands }) {
     else if (p.s === 4 && p.due <= today && it.deck !== deck) at(it.deck, bands[it.deck]).due++;
   }
   delete m[deck + "|" + bands[deck]];
-  const rank = (b) => [...BANDS, ...LEVELS].indexOf(b);
-  return Object.values(m).sort((a, b) => (a.deck === b.deck ? rank(a.band) - rank(b.band) : a.deck === deck ? -1 : 1));
+  return Object.values(m).sort((a, b) => (a.deck === b.deck ? scaleOf(a.deck).indexOf(a.band) - scaleOf(b.deck).indexOf(b.band) : a.deck === deck ? -1 : 1));
 }
 
 // Trộn nhiều danh sách cho đều, giữ thứ tự trong từng danh sách.

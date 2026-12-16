@@ -11,13 +11,13 @@ f009,port,"mang, chở",export,ex- (ra) + port: mang ra nước ngoài
 f010,port,"mang, chở",portable,port + -able (được): mang theo được
 f011,port,"mang, chở",report; reporter,re- (trở lại) + port: mang tin về
 f012,port,"mang, chở",support; supporter; supportive,sup- (bên dưới) + port: đỡ từ bên dưới
-f013,"duc, duct",dẫn,produce; producer; product; production; productive; productivity; reproduce; reproducible; reproducibility,"pro- (ra phía trước) + duc: dẫn ra, làm ra"
+f013,"duc, duct",dẫn,produce; producer; product; production; productive; productivity; reproduce; reproducible; reproducibility; unproductive[adjective],"pro- (ra phía trước) + duc: dẫn ra, làm ra"
 f014,"duc, duct",dẫn,reduce; reduction,re- (lùi lại) + duc: kéo lùi xuống
-f015,"duc, duct",dẫn,introduce; introduction,intro- (vào trong) + duc: dẫn vào
+f015,"duc, duct",dẫn,introduce; introduction; introductory[adjective],intro- (vào trong) + duc: dẫn vào
 f016,"duc, duct",dẫn,educate; educated; education; educational; educator,e- (ra) + duc: dẫn dắt cho lớn khôn
 f017,spect,nhìn,respect; respectful,re- (lại) + spect: nhìn lại với sự coi trọng
 f018,spect,nhìn,spectator; spectacular,người đứng nhìn; cảnh đáng nhìn
-f019,spect,nhìn,expect; expectation; unexpected; unexpectedly,ex- (ra) + spect: nhìn ra phía trước mà chờ
+f019,spect,nhìn,expect; expectation; unexpected; unexpectedly; expectancy[noun],ex- (ra) + spect: nhìn ra phía trước mà chờ
 f020,spect,nhìn,prospect; prospective,pro- (phía trước) + spect: điều nhìn thấy phía trước
 f021,"vis, vid","nhìn, thấy",visible; invisible; visibility,vis + -ible (được): thấy được
 f022,"vis, vid","nhìn, thấy",vision; visualise,"khả năng nhìn, tầm nhìn"
@@ -29,18 +29,18 @@ f027,struct,"xây, dựng",instruct; instruction; instructor,in- (vào) + struct
 f028,struct,"xây, dựng",structure; structural; restructure; restructuring,cách một thứ được dựng lên
 f029,struct,"xây, dựng",destroy; destruction; destructive,de- (ngược lại) + struct: phá thứ đã dựng
 f030,press,"ép, nén",press; pressure; repress; repressive,"ép, đè"
-f031,press,"ép, nén",express; expression,ex- (ra) + press: ép ý nghĩ ra ngoài
+f031,press,"ép, nén",express; expression; expressive[adjective],ex- (ra) + press: ép ý nghĩ ra ngoài
 f032,press,"ép, nén",impress; impressive; impression,im- (vào) + press: in sâu vào trí nhớ
 f033,press,"ép, nén",depressed; depression,de- (xuống) + press: đè xuống
 f034,form,hình dạng,form[noun]; formal; formally; informal,"hình dạng, khuôn mẫu"
-f035,form,hình dạng,inform; information[noun]; informative; misinformation; disinformation,in- (vào) + form: đưa vào đầu một hình dung; mis- (sai)
+f035,form,hình dạng,inform; information[noun]; informative; misinformation; disinformation; uninformative[adjective]; uninformed[adjective],in- (vào) + form: đưa vào đầu một hình dung; mis- (sai)
 f036,form,hình dạng,perform; performance; performer; underperform,per- (trọn vẹn) + form: làm trọn
 f037,form,hình dạng,transform,trans- (qua) + form: đổi sang hình dạng khác
 f038,vent,đến,invent; invention; inventor,in- (vào) + vent: tìm đến điều mới
 f039,vent,đến,prevent; prevention; preventive; preventable,pre- (trước) + vent: đến trước để chặn
 f040,vent,đến,event[noun]; eventually,e- (ra) + vent: điều xảy đến
 f041,vent,đến,adventure; adventurous,ad- (tới) + vent: điều sắp đến
-f042,"cept, ceive","lấy, nhận",accept; acceptable; unacceptable,ac- (tới) + cept: nhận lấy
+f042,"cept, ceive","lấy, nhận",accept; acceptable; unacceptable; acceptance[noun],ac- (tới) + cept: nhận lấy
 f043,"cept, ceive","lấy, nhận",receive[verb]; reception; receptionist; receptive,re- (lại) + ceive: nhận về
 f044,"cept, ceive","lấy, nhận",except; exception; exceptional,ex- (ra) + cept: lấy ra ngoài
 f045,"cept, ceive","lấy, nhận",concept,con- (cùng) + cept: điều nắm được trong đầu
@@ -61,9 +61,9 @@ f059,fer,mang,differ; different[adjective]; difference,dif- (tách ra) + fer: ma
 f060,fer,mang,offer,of- (tới) + fer: mang tới cho
 f061,tain,giữ,contain; container,con- (cùng) + tain: giữ ở bên trong
 f062,tain,giữ,maintain; maintenance,main (tay) + tain: giữ trong tay
-f063,tain,giữ,entertain; entertainment; entertaining,enter- (giữa) + tain: giữ cho người khác vui
+f063,tain,giữ,entertain; entertainment; entertaining; entertainer[noun],enter- (giữa) + tain: giữ cho người khác vui
 f064,tain,giữ,obtain,"ob- (tới) + tain: giữ được, có được"
-f065,graph,"viết, vẽ",photograph[noun]; photographer[noun]; photography,photo (ánh sáng) + graph: vẽ bằng ánh sáng
+f065,graph,"viết, vẽ",photograph[noun]; photographer[noun]; photography; photographic[adjective],photo (ánh sáng) + graph: vẽ bằng ánh sáng
 f066,graph,"viết, vẽ",biography,bio (đời sống) + graph: viết về cuộc đời
 f067,bio,sự sống,biology; biologist; biological,bio + -logy (môn học): môn học về sự sống
 f068,bio,sự sống,biodiversity,bio + diversity (đa dạng): sự đa dạng của sự sống
@@ -78,11 +78,11 @@ f076,"mot, mov",chuyển động,promote; promotion,pro- (về phía trước) +
 f077,"mot, mov",chuyển động,motor[noun]; motorist,thứ làm chuyển động
 f078,"mot, mov",chuyển động,move[verb]; movement,di chuyển
 f079,"mot, mov",chuyển động,remove,re- (đi xa) + mov: dời đi
-f080,nat,sinh ra,nature[noun]; natural; naturally,điều có sẵn từ khi sinh ra
+f080,nat,sinh ra,nature[noun]; natural; naturally; unnatural[adjective],điều có sẵn từ khi sinh ra
 f081,nat,sinh ra,nation; national; nationality; international; internationally; nationalise,nơi một dân tộc sinh ra; inter- (giữa): giữa các nước
 f082,nat,sinh ra,native,sinh ra ở đó
-f083,equ,bằng nhau,equal; equality; inequality; equally,in- (không): không bằng nhau
-f084,"vers, vert","quay, xoay",advertise; advertisement; advertising,ad- (về phía) + vert: làm người khác quay sang chú ý
+f083,equ,bằng nhau,equal; equality; inequality; equally; unequal[adjective],in- (không): không bằng nhau
+f084,"vers, vert","quay, xoay",advertise; advertisement; advertising; advertiser[noun],ad- (về phía) + vert: làm người khác quay sang chú ý
 f085,"vers, vert","quay, xoay",conversation,con- (cùng) + vers: cùng quay qua quay lại nói chuyện
 f086,"vers, vert","quay, xoay",diverse; diversity; diversify; diversification,di- (nhiều phía) + vers: quay nhiều hướng
 f087,ject,ném,project[noun],pro- (về phía trước) + ject: ném ra phía trước
@@ -90,7 +90,7 @@ f088,ject,ném,reject,re- (trở lại) + ject: ném trả lại
 f089,"scrib, script",viết,describe; description[noun],de- (xuống) + scrib: viết lại hình ảnh
 f090,"scrib, script",viết,subscribe; subscriber; subscription,sub- (bên dưới) + scrib: ký tên bên dưới
 f091,"scrib, script",viết,prescription,pre- (trước) + script: viết sẵn cách dùng thuốc
-f092,serv,"giữ, phục vụ",serve[verb]; service; server,phục vụ
+f092,serv,"giữ, phục vụ",serve[verb]; service; server; servant[noun],phục vụ
 f093,serv,"giữ, phục vụ",reserve; reservation,re- (lại) + serv: giữ lại trước
 f094,serv,"giữ, phục vụ",preserve; preservation; preservative,pre- (trước) + serv: giữ gìn từ trước
 f095,serv,"giữ, phục vụ",conserve; conservation; conservationist,con- (cùng) + serv: cùng giữ gìn
@@ -98,18 +98,18 @@ f096,sign,"dấu, ký hiệu",sign[noun]; signal; signature; signify,dấu hiệ
 f097,sign,"dấu, ký hiệu",design; designer,de- (ra) + sign: vạch ra hình dạng
 f098,sign,"dấu, ký hiệu",assign; assignment,as- (cho) + sign: đánh dấu giao cho ai
 f099,"pend, pens","treo, cân",depend[verb]; depend on; dependent; independent; independence; independently; dependency; interdependence,"de- (xuống) + pend: treo vào, dựa vào; in- (không): không dựa vào ai"
-f100,"pend, pens","treo, cân",expense; expensive[adjective]; expenditure,ex- (ra) + pens: cân ra tiền để trả
-f101,val,giá trị,value; valuable; invaluable; valuation; overvalued; undervalued; devalue,giá trị; invaluable: quý đến mức không định giá được
+f100,"pend, pens","treo, cân",expense; expensive[adjective]; expenditure; inexpensive[adjective],ex- (ra) + pens: cân ra tiền để trả
+f101,val,giá trị,value; valuable; invaluable; valuation; overvalued; undervalued; devalue; valueless[adjective],giá trị; invaluable: quý đến mức không định giá được
 f102,val,giá trị,evaluate; evaluation,e- (ra) + val: định ra giá trị
 f103,aud,nghe,audience; audio[adjective],người nghe
-f104,"spond, spons","hứa, đáp lại",respond; response; responsible; responsibility; respondent,re- (lại) + spond: đáp lại lời hứa
+f104,"spond, spons","hứa, đáp lại",respond; response; responsible; responsibility; respondent; irresponsibility[noun]; irresponsible[adjective],re- (lại) + spond: đáp lại lời hứa
 f105,"spond, spons","hứa, đáp lại",sponsor; sponsorship,người hứa đứng ra chi tiền
-f106,lect,"chọn, gom",collect[verb]; collection; collectively; collectivism,col- (cùng) + lect: gom lại
+f106,lect,"chọn, gom",collect[verb]; collection; collectively; collectivism; collector[noun],col- (cùng) + lect: gom lại
 f107,lect,"chọn, gom",select; selection; selective; selectively,se- (tách ra) + lect: chọn riêng ra
 f108,lect,"chọn, gom",elect; election,e- (ra) + lect: chọn ra
-f109,tend,"kéo căng, hướng tới",attend; attendance; attention; attentive,at- (tới) + tend: hướng tới
+f109,tend,"kéo căng, hướng tới",attend; attendance; attention; attentive; attendant[noun],at- (tới) + tend: hướng tới
 f110,tend,"kéo căng, hướng tới",extend; extensive; extensively,ex- (ra) + tend: kéo dài ra
-f111,tend,"kéo căng, hướng tới",intend; intention,in- (vào) + tend: hướng ý định vào
+f111,tend,"kéo căng, hướng tới",intend; intention; intentional[adjective],in- (vào) + tend: hướng ý định vào
 f112,clud,đóng,include; including; inclusion; inclusive,in- (vào) + clud: khép vào trong
 f113,clud,đóng,exclude; excluding; exclusion; exclusionary,ex- (ra) + clud: đóng cửa để ở ngoài
 f114,clud,đóng,conclude; conclusion; conclusive; conclusively; inconclusive,con- (hẳn) + clud: khép lại
@@ -120,50 +120,50 @@ f118,"fac, fect",làm,infect; infection; infectious,in- (vào) + fect: làm nhi�
 f119,manu,tay,manual; manually,làm bằng tay
 f120,manu,tay,manufacture; manufacturer; manufacturing,"manu + fact (làm): làm bằng tay, sau thành sản xuất"
 f121,cred,tin,incredible,in- (không) + cred + -ible (được): không tin được
-f122,,,care[noun]; careful; carefully; careless,
+f122,,,care[noun]; careful; carefully; careless; caring[adjective],
 f123,,,health[noun]; healthy[adjective]; unhealthy; healthcare,
-f124,,,happy[adjective]; happiness; unhappy[adjective],
-f125,,,danger; dangerous[adjective]; endangered,
+f124,,,happy[adjective]; happiness; unhappy[adjective]; unhappily[adverb]; unhappiness[noun],
+f125,,,danger; dangerous[adjective]; endangered; endanger[verb],
 f126,,,pollute; pollution; polluted; pollutant,
-f127,,,employ; employer; employee; employment; unemployment; employed; unemployed; underemployment,
+f127,,,employ; employer; employee; employment; unemployment; employed; unemployed; underemployment; unemployable[adjective],
 f128,,,homesick; homesickness,
 f129,,,stress; stressful; stressed,
 f130,,,skill; skilled; unskilled; reskill; upskill,
 f131,,,wealth; wealthy,
-f132,,,harm; harmful; harmless,
-f133,,,fortunate; fortunately; unfortunately,
+f132,,,harm; harmful; harmless; unharmed[adjective],
+f133,,,fortunate; fortunately; unfortunately; misfortune[noun]; unfortunate[adjective],
 f134,,,compete; competition; competitor; competitive,
 f135,,,create; creative; creation; creativity; creator,
-f136,,,argue; argument,
+f136,,,argue; argument; argumentative[adjective],
 f137,,,achieve; achievement,
 f138,,,manage; manager[noun]; management,
-f139,,,improve; improvement,
-f140,,,develop; development; developing; developed; redevelopment,
+f139,,,improve; improvement; improved[adjective],
+f140,,,develop; development; developing; developed; redevelopment; developer[noun]; undeveloped[adjective],
 f141,,,confident; confidence,
 f142,,,memory; memorise; memorable; memorisation; memorial,
 f143,,,celebrate[verb]; celebration,
-f144,,,communicate; communication,
+f144,,,communicate; communication; communicative[adjective]; communicator[noun],
 f145,,,compare; comparison; comparable; comparatively,
 f146,,,complain; complaint,
-f147,,,decide[verb]; decision; decisive; decisively,
+f147,,,decide[verb]; decision; decisive; decisively; indecisive[adjective]; undecided[adjective],
 f148,,,discover; discovery,
 f149,,,explain[verb]; explanation,
 f150,,,injure; injury; injured,
 f151,,,protect; protection; protectionism,
 f152,,,punish; punishment,
 f153,,,recommend; recommendation; commendable,
-f154,,,suggest; suggestion,
+f154,,,suggest; suggestion; suggestive[adjective],
 f155,,,treat; treatment; untreated,
 f156,,,tradition; traditional; traditionally,
 f157,,,typical; typically,
 f158,,,rare; rarely,
-f159,,,similar; similarly; similarity,
-f160,,,likely; unlikely,
+f159,,,similar; similarly; similarity; dissimilar[adjective],
+f160,,,likely; unlikely; likelihood[noun],
 f161,,,friend[noun]; friendship; friendly[adjective]; unfriendly,
 f162,,,lonely; loneliness,
-f163,,,peace; peaceful,
-f164,,,honest; honesty; dishonest,
-f165,,,jealous; jealousy,
+f163,,,peace; peaceful; peacefully[adverb],
+f164,,,honest; honesty; dishonest; dishonesty[noun],
+f165,,,jealous; jealousy; jealously[adverb],
 f166,,,lazy; laziness,
 f167,,,proud; pride,
 f168,,,anger; angry[adjective],
@@ -179,26 +179,26 @@ f177,,,annoyed; annoying,
 f178,,,confused; confusing; confusion,
 f179,,,exhausted; exhausting,
 f180,,,relieved; relief,
-f181,,,anxious; anxiety,
+f181,,,anxious; anxiety; anxiously[adverb],
 f182,,,curious; curiosity,
 f183,,,ambitious; ambition,
 f184,,,generous; generosity,
 f185,,,politics; politician; political; politicise,
-f186,eco,"nhà, môi trường sống",economy; economic; economical; economist,"eco + nomy (quản lý): quản lý việc nhà, rồi việc nước"
-f187,,,science[noun]; scientist[noun]; scientific,
+f186,eco,"nhà, môi trường sống",economy; economic; economical; economist; economics[noun]; uneconomical[adjective],"eco + nomy (quản lý): quản lý việc nhà, rồi việc nước"
+f187,,,science[noun]; scientist[noun]; scientific; unscientific[adjective],
 f188,techn,"kỹ thuật, tay nghề",technology; technological,techn + -logy (môn học)
 f189,,,medicine; medical; medication,
 f190,,,environment; environmental; environmentalist,
-f191,,,culture; cultural,
+f191,,,culture; cultural; cultured[adjective],
 f192,,,religion; religious,
 f193,,,safe[adjective]; safety; unsafe,
-f194,,,secure; security,
+f194,,,secure; security; insecure[adjective]; insecurity[noun],
 f195,,,private; privacy; privately; privatise; privatisation,
 f196,,,poor[adjective]; poverty,
 f197,,,crime; criminal,
 f198,,,steal; thief; theft,
 f199,,,rob; robbery; robber,
-f200,,,prison; prisoner; imprisonment,
+f200,,,prison; prisoner; imprisonment; imprison[verb],
 f201,,,volunteer; voluntary; voluntarily; volunteerism,
 f202,,,donate; donation; donor,
 f203,,,vote; voter,
@@ -209,37 +209,37 @@ f207,,,arrive[verb]; arrival,
 f208,,,luxury; luxurious,
 f209,,,explore; exploration; explorer,
 f210,act,"làm, hành động",active; inactive; activity[noun]; activist,act + -ive: hay hoạt động; in- (không)
-f211,,,connect; connection,
+f211,,,connect; connection; disconnect[verb],
 f212,,,consume; consumer; consumption; consumerism; overconsumption,
-f213,,,grow; growth,
-f214,,,strong[adjective]; strength; strengthen,
+f213,,,grow; growth; grower[noun]; grown-up[noun],
+f214,,,strong[adjective]; strength; strengthen; strongly[adverb],
 f215,,,long[adjective]; length,
 f216,,,high[adjective]; height; highly,
 f217,,,weigh; weight; overweight,
 f218,,,lose[verb]; loss,
-f219,,,fail[verb]; failure,
+f219,,,fail[verb]; failure; failing[noun],
 f220,,,choose[verb]; choice,
-f221,,,believe; belief,
+f221,,,believe; belief; believable[adjective]; unbelievable[adjective]; disbelief[noun],
 f222,,,behave; behaviour; behavioural,
-f223,,,know[verb]; knowledge,
-f224,,,marry[verb]; marriage,
+f223,,,know[verb]; knowledge; knowledgeable[adjective],
+f224,,,marry[verb]; marriage; unmarried[adjective],
 f225,,,please[verb]; pleased; pleasure,
 f226,,,free[adjective]; freedom,
 f227,,,child[noun]; childhood,
-f228,,,neighbour[noun]; neighbourhood,
+f228,,,neighbour[noun]; neighbourhood; neighbouring[adjective],
 f229,,,lead; leader[noun]; leadership,
 f230,,,agree[verb]; disagree; agreement,
 f231,,,appear[verb]; disappear; appearance,
 f232,,,advantage; disadvantage; disadvantaged,
 f233,,,organise; organisation,
 f234,,,renew; renewable; renewal,
-f235,,,use[verb]; useful[adjective]; useless; user; reuse; reusable,
-f236,,,retire; retirement; retiree,
+f235,,,use[verb]; useful[adjective]; useless; user; reuse; reusable; unusable[adjective]; usage[noun],
+f236,,,retire; retirement; retiree; retired[adjective],
 f237,,,rely on; reliable; unreliable; reliability,
-f238,,,reason; reasonable; reasonably,
+f238,,,reason; reasonable; reasonably; reasoning[noun]; unreasonable[adjective],
 f239,,,afford; affordable,
-f240,,,comfortable[adjective]; uncomfortable,
-f241,,,possible[adjective]; possibility,
+f240,,,comfortable[adjective]; uncomfortable; discomfort[noun],
+f241,,,possible[adjective]; possibility; impossibility[noun]; impossible[adjective],
 f242,,,necessary; unnecessary; necessarily,
 f243,,,humid; humidity,
 f244,,,flexible; flexibility,
@@ -248,21 +248,21 @@ f246,,,intelligent; intelligence,
 f247,,,talent; talented,
 f248,,,experience; experienced; inexperienced,
 f249,grad,bước,graduate; graduation,bước lên một bậc học
-f250,,,apply; application; applicant,
-f251,,,pay[verb]; payment; repay,
+f250,,,apply; application; applicant; applicable[adjective]; inapplicable[adjective],
+f251,,,pay[verb]; payment; repay; payable[adjective],
 f252,,,save[verb]; saving; savings,
 f253,,,profit; profitable; profitability,
 f254,,,ill[adjective]; illness,
-f255,,,pain[noun]; painful; painkiller,
-f256,,,fit[adjective]; fitness,
+f255,,,pain[noun]; painful; painkiller; painless[adjective],
+f256,,,fit[adjective]; fitness; unfit[adjective],
 f257,,,allergy; allergic,
 f258,,,clear; clearly; clarify,
 f259,,,general; generally; generalise; generalisation; generalisable,
 f260,,,major; majority,
-f261,,,person[noun]; personal; personality; personalised; personalise,
+f261,,,person[noun]; personal; personality; personalised; personalise; impersonal[adjective],
 f262,,,society; social; sociable; socialise; dissociate; dissociation,
 f263,,,public; publicly; publicity,
-f264,,,profession; professional; professionally; professionalism,
+f264,,,profession; professional; professionally; professionalism; unprofessional[adjective],
 f265,,,trend; trending,
 f266,migr,di chuyển chỗ ở,migrate; migration; migrant; migratory,chuyển chỗ ở
 f267,,,electric; electricity; electronic,
@@ -271,10 +271,10 @@ f269,act,"làm, hành động",react; reaction; overreact; reactionary,re- (đá
 f270,spir,thở,inspire; inspiration; inspiring,in- (vào) + spir: thổi ý tưởng vào
 f271,nov,mới,innovation; innovate; innovative; innovator,in- (vào) + nov: đưa cái mới vào
 f272,nov,mới,renovate; renovation,re- (lại) + nov: làm mới lại
-f273,volv,"cuộn, xoay",involve; involvement; involved,in- (vào) + volv: cuộn vào
+f273,volv,"cuộn, xoay",involve; involvement; involved; uninvolved[adjective],in- (vào) + volv: cuộn vào
 f274,volv,"cuộn, xoay",revolution; revolutionary,re- (lại) + volv: xoay chuyển hẳn
 f275,quir,"hỏi, tìm",require; requirement,re- (lại) + quir: đòi hỏi
-f276,cogn,biết,recognise; recognition,re- (lại) + cogn: nhận ra điều đã biết
+f276,cogn,biết,recognise; recognition; unrecognisable[adjective],re- (lại) + cogn: nhận ra điều đã biết
 f277,spect,nhìn,perspective,per- (xuyên qua) + spect: góc nhìn
 f278,graph,"viết, vẽ",autobiography,auto (tự) + bio (đời sống) + graph: tự viết về đời mình
 f279,scope,nhìn,telescope,tele (xa) + scope: nhìn xa
@@ -315,7 +315,7 @@ f313,,,balance; balanced; imbalance,
 f314,,,bankrupt; bankruptcy,
 f315,,,boost; booster,
 f316,,,brand; branding; rebrand,
-f317,,,broad; broadly; broaden,
+f317,,,broad; broadly; broaden; breadth[noun],
 f318,,,broadcast; broadcaster,
 f319,,,burglar; burglary,
 f320,,,calculate; calculation; calculator[noun],
@@ -331,14 +331,14 @@ f329,,,consequence; consequently; consequential,
 f330,,,constant; constantly,
 f331,,,continue; continuous; continuously,
 f332,,,contribute; contribution; contributor,
-f333,,,convince; convincing; convinced,
+f333,,,convince; convincing; convinced; unconvincing[adjective],
 f334,,,cooperate; cooperation; cooperative,
 f335,,,critic; critical; critically; criticise; criticism,
 f336,,,custom; customary,
 f337,,,determine; determined; determination; determinism; deterministic,
 f338,,,diabetes; diabetic,
 f339,,,diagnose; diagnosis; misdiagnosis; diagnostics,
-f340,,,able[adjective]; ability; disability; disabled; enable,
+f340,,,able[adjective]; ability; disability; disabled; enable; inability[noun]; unable[adjective],
 f341,,,discipline; disciplinary,
 f342,,,efficient; efficiency; efficiently; inefficient,
 f343,,,eliminate; elimination,
@@ -350,7 +350,7 @@ f348,,,essential; essentially,
 f349,,,examine; examination; examiner,
 f350,,,expand; expansion,
 f351,,,extinct; extinction,
-f352,,,extreme; extremely,
+f352,,,extreme; extremely; extremist[noun]; extremity[noun],
 f353,,,fair[adjective]; fairly; unfair,
 f354,,,finance; financial; financially,
 f355,,,freelance; freelancer,
@@ -358,7 +358,7 @@ f356,,,frustrate; frustrated; frustrating; frustration,
 f357,,,fund; funding; fundraising,
 f358,,,gather; gathering,
 f359,,,generate; generation; regenerate; regeneration,
-f360,,,global; globalisation; globalised,
+f360,,,global; globalisation; globalised; globally[adverb],
 f361,,,hacker; hacking,
 f362,,,herb; herbal,
 f363,,,history[noun]; historic; historical; historian,
@@ -366,11 +366,11 @@ f364,,,homeless; homelessness,
 f365,,,identify; identity; identification,
 f366,,,immediate; immediately,
 f367,,,increase; increasingly,
-f368,,,industry; industrial,
+f368,,,industry; industrial; industrious[adjective],
 f369,flat,"thổi, phồng",inflation; inflationary,in- (vào) + flat: thổi phồng giá cả
 f370,,,instant; instantly,
 f371,,,invest; investment; investor; reinvest; reinvestment; disinvestment; divest,
-f372,,,investigate; investigation,
+f372,,,investigate; investigation; investigative[adjective]; investigator[noun],
 f373,,,isolate; isolated; isolation,
 f374,,,justice; injustice,
 f375,,,limit; limited; limitation; unlimited,
@@ -383,7 +383,7 @@ f381,,,minor; minority,
 f382,,,negotiate; negotiation,
 f383,,,obvious; obviously,
 f384,,,occupy; occupation,
-f385,,,official; officially,
+f385,,,official; officially; unofficial[adjective],
 f386,,,operate; operation; operator,
 f387,,,crowd; overcrowded; overcrowding,
 f388,,,parent[noun]; parenting; parental,
@@ -397,13 +397,13 @@ f395,,,persuade; persuasive,
 f396,,,physics; physicist,
 f397,,,plan[verb]; planning,
 f398,,,poaching; poacher,
-f399,,,practical; practically,
+f399,,,practical; practically; impractical[adjective],
 f400,,,previous; previously,
 f401,,,priority; prior; prioritise,
 f402,,,programme; programming; programmable,
 f403,,,qualify; qualified; qualification; unqualified; overqualified,
 f404,,,rapid; rapidly,
-f405,,,real[adjective]; realistic; unrealistic; reality; realism,
+f405,,,real[adjective]; realistic; unrealistic; reality; realism; unreal[adjective],
 f406,,,recover; recovery,
 f407,,,recruit; recruitment,
 f408,,,reflect; reflection,
@@ -438,12 +438,12 @@ f436,,,sustainable; sustain; sustainability; unsustainable,
 f437,,,tax; taxation,
 f438,,,temporary; temporarily,
 f439,,,theory; theoretical; theorise; theoretically,
-f440,,,thought[noun]; thoughtful,
+f440,,,thought[noun]; thoughtful; thoughtless[adjective],
 f441,,,threat; threaten,
-f442,,,certain; uncertain; certainly[adverb]; uncertainty,
+f442,,,certain; uncertain; certainly[adverb]; uncertainty; certainty[noun],
 f443,,,urgent; urgency,
 f444,,,vaccine; vaccination; vaccinate,
-f445,,,vary; various; variety; variation; variable; variance; invariable,
+f445,,,vary; various; variety; variation; variable; variance; invariable; varying[adjective],
 f446,,,violence; violent; violation; violate,
 f447,,,virtual; virtually,
 f448,,,wide[adjective]; widely; widespread,
@@ -463,8 +463,8 @@ f461,"mit, miss","gửi, cho đi",dismiss; dismissal,"dis- (đi xa) + miss: cho 
 f462,cred,tin,credible; credibility,cred + -ible (được): tin được
 f463,tend,"kéo căng, hướng tới",tend[verb]; tendency,có xu hướng
 f464,spir,thở,spirit[noun]; spiritual; spirituality,"hơi thở, tinh thần"
-f465,serv,"giữ, phục vụ",observe; observation,ob- (hướng tới) + serv: chú ý giữ trong tầm mắt
-f466,solv,"cởi, tháo",solve; solution,"cởi nút, giải"
+f465,serv,"giữ, phục vụ",observe; observation; observer[noun],ob- (hướng tới) + serv: chú ý giữ trong tầm mắt
+f466,solv,"cởi, tháo",solve; solution; unsolvable[adjective],"cởi nút, giải"
 f467,solv,"cởi, tháo",resolve,re- (hẳn) + solv: tháo gỡ dứt điểm
 f468,liter,chữ,literature; literary,tác phẩm bằng chữ
 f469,liter,chữ,literacy; illiteracy; illiterate,biết chữ; il- (không): mù chữ
@@ -476,7 +476,7 @@ f474,,,adolescent; adolescence,
 f475,,,allocate; allocation; reallocation,
 f476,,,apparent; apparently,
 f477,,,appoint; appointment,
-f478,,,appreciate; appreciation,
+f478,,,appreciate; appreciation; appreciative[adjective],
 f479,,,appropriate; appropriately; inappropriate,
 f480,,,approximate; approximately; approximation,
 f481,,,architect; architecture; architectural,
@@ -515,9 +515,9 @@ f513,,,dramatic; dramatically,
 f514,,,durable; durability,
 f515,,,emerge; emerging; emergence; emergent,
 f516,,,empathy; empathise; empathetic,
-f517,,,emphasis; emphasise,
+f517,,,emphasis; emphasise; emphatic[adjective],
 f518,,,enforce; enforcement,
-f519,,,equip; equipment,
+f519,,,equip; equipment; equipped[adjective],
 f520,,,estimate; overestimate; underestimate,
 f521,,,ethics; ethical; unethical,
 f522,,,ethnic; ethnicity,
@@ -556,7 +556,7 @@ f554,,,institution; institute; institutional; institutionalise; restitution,
 f555,,,sufficient; sufficiently; insufficient,
 f556,,,integrate; integrated; integration,
 f557,,,intellect; intellectual; intellectualism,
-f558,,,intense; intensive; intensity,
+f558,,,intense; intensive; intensity; intensely[adverb]; intensify[verb],
 f559,,,interpret; interpretation; interpreter; interpretable; interpretability,
 f560,,,intervene; intervention,
 f561,,,journalist; journalism; journalistic,
@@ -573,12 +573,12 @@ f571,,,narrative; narrator,
 f572,,,obese; obesity,
 f573,,,objective; objectively; objectivity,
 f574,,,offend; offender; offensive; reoffend,
-f575,,,oppose; opposition,
+f575,,,oppose; opposition; opponent[noun]; opposite[adjective],
 f576,,,optimistic; optimism,
 f577,,,pessimistic; pessimism,
 f578,,,optimise; optimisation; optimised,
 f579,,,option; optional,
-f580,,,original; originality,
+f580,,,original; originality; originate[verb]; unoriginal[adjective],
 f581,,,outsource; outsourcing,
 f582,,,overwhelmed; overwhelming; overwhelmingly,
 f583,,,persistent; persist,
@@ -614,7 +614,7 @@ f612,,,superstition; superstitious,
 f613,,,sympathy; sympathetic; sympathise,
 f614,,,tolerate; tolerance; tolerant; intolerant,
 f615,,,transparent; transparency; transparently,
-f616,,,thorough; thoroughly,
+f616,,,thorough; thoroughly; thoroughness[noun],
 f617,,,ultimate; ultimately,
 f618,,,valid; validity; invalid; validate; invalidate,
 f619,,,vandal; vandalism,
@@ -624,7 +624,7 @@ f622,cogn,biết,cognition; cognitive,"sự nhận biết, tư duy"
 f623,,,debate; debatable,
 f624,,,degrade; degradation,
 f625,,,diet; dietary,
-f626,,,prove; disprove,
+f626,,,prove; disprove; proof[noun]; unproven[adjective],
 f627,plic,"gập, gấp",imply; implication; implicit; implicitly,"im- (vào) + plic: gập vào bên trong, ngụ ý"
 f628,fer,mang,infer; inference,in- (vào) + fer: mang vào kết luận
 f629,,,initiative; initiate,
@@ -643,7 +643,7 @@ f641,,,profound; profoundly,
 f642,,,shape; reshape,
 f643,,,resilience; resilient,
 f644,tain,giữ,retain; retention,re- (lại) + tain: giữ lại
-f645,,,train[verb]; training; retrain,
+f645,,,train[verb]; training; retrain; trainer[noun],
 f646,,,scale; scalable; scalability,
 f647,,,speculate; speculative; speculator; speculation,
 f648,,,stagnant; stagnate; stagnation,
@@ -723,7 +723,7 @@ f721,,,climate; climatic,
 f722,,,complement; complementary,
 f723,,,comply; compliance,
 f724,,,condition; conditional,
-f725,,,convict; conviction,
+f725,,,convict; conviction; convicted[adjective],
 f726,,,demography; demographic,
 f727,,,deplete; depletion,
 f728,,,deploy; deployment,
@@ -891,3 +891,26 @@ f889,,,precipitation; precipitate; precipitously,
 f890,,,appraisal; reappraise,
 f891,,,strata[noun]; stratification,
 f892,,,editorial; editorialisation,
+f893,,,academic; academically[adverb],
+f894,,,admire; admiration[noun],
+f895,,,advise; adviser[noun],
+f896,,,allow; allowance[noun]; disallow[verb],
+f897,,,arrange; arrangement[noun]; rearrange[verb],
+f898,,,athlete; athletic[adjective]; athletics[noun],
+f899,,,bake; baker[noun]; bakery[noun],
+f900,,,boil; boiler[noun]; boiling[adjective],
+f901,,,brave; bravery[noun],
+f902,,,certificate; certified[adjective],
+f903,,,deliver; delivery[noun],
+f904,,,discuss; discussion[noun],
+f905,,,obey; disobedience[noun]; disobey[verb]; obedient[adjective],
+f906,,,distant; distance[noun]; distantly[adverb],
+f907,,,divide; division[noun],
+f908,,,energy; energetic[adjective],
+f909,,,law; lawyer[noun]; unlawful[adjective],
+f910,,,murder; murderer[noun],
+f911,,,realise; realisation[noun],
+f912,,,refuse; refusal[noun],
+f913,,,simple; simplicity[noun]; simplify[verb],
+f914,,,translate; translation[noun]; translator[noun],
+f915,,,willing; unwilling[adjective]; unwillingness[noun],
