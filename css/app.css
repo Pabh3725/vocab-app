@@ -242,15 +242,15 @@ details.card[open] summary::after { content: "−"; }
 .knowbtn { display: inline-flex; align-items: center; gap: 6px; flex: none; min-height: 44px; padding: 0 14px; margin: -8px -8px -8px 0; border: 0; border-radius: 22px; background: var(--pill); color: inherit; font-size: 14px; font-weight: 600; }
 .cardtop .pill { white-space: normal; }
 @media (max-width: 360px) { .knowbtn { padding: 0 12px; } .knowbtn svg { display: none; } }
-.ask .tint { padding: 12px 14px; gap: 8px; }
-.headword { font-size: clamp(23px, 6.2vw, 33px); font-weight: 600; line-height: 1.1; letter-spacing: -.03em; overflow-wrap: anywhere; min-width: 0; }
-.headword.mid { font-size: clamp(20px, 5.2vw, 29px); line-height: 1.15; }
-.headword.long { font-size: clamp(17px, 4.6vw, 24px); line-height: 1.2; letter-spacing: -.02em; }
-.prompt-vi { font-size: 19px; font-weight: 600; line-height: 1.25; }
-.sentence { font-size: 15px; font-weight: 500; line-height: 1.45; text-wrap: pretty; }
-.meaning { font-size: 17px; font-weight: 600; line-height: 1.3; }
-.example-en { font-size: 14px; font-weight: 500; line-height: 1.4; }
-.reveal .eyebrow, .reveal .small { font-size: 13px; }
+.ask .tint { padding: 11px 13px; gap: 7px; }
+.headword { font-size: clamp(21px, 5.6vw, 30px); font-weight: 600; line-height: 1.1; letter-spacing: -.03em; overflow-wrap: anywhere; min-width: 0; }
+.headword.mid { font-size: clamp(19px, 4.8vw, 26px); line-height: 1.15; }
+.headword.long { font-size: clamp(16px, 4.2vw, 22px); line-height: 1.2; letter-spacing: -.02em; }
+.prompt-vi { font-size: 18px; font-weight: 600; line-height: 1.25; }
+.sentence { font-size: 14px; font-weight: 500; line-height: 1.45; text-wrap: pretty; }
+.meaning { font-size: 16px; font-weight: 600; line-height: 1.3; }
+.example-en { font-size: 13px; font-weight: 500; line-height: 1.4; }
+.reveal .eyebrow, .reveal .small { font-size: 12px; }
 .blank { display: inline-block; min-width: 90px; border-bottom: 2px solid currentColor; margin: 0 4px; }
 .speak { width: 48px; height: 48px; border: 0; border-radius: 50%; background: var(--pill); color: inherit; display: grid; place-items: center; flex: none; padding: 0; }
 .speak.big { width: 96px; height: 96px; margin: 8px auto; }
@@ -261,7 +261,7 @@ details.card[open] summary::after { content: "−"; }
 .reveal.hidden .content { filter: blur(7px); user-select: none; }
 .reveal .cover { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 500; }
 .options { display: flex; flex-direction: column; gap: 10px; }
-.opt { display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 7px 13px; text-align: left; border: 1px solid var(--line); border-radius: 15px; background: var(--surface); color: var(--text); font-size: 14px; transition: background .2s, border-color .2s; }
+.opt { display: flex; align-items: center; gap: 11px; min-height: 44px; padding: 6px 12px; text-align: left; border: 1px solid var(--line); border-radius: 15px; background: var(--surface); color: var(--text); font-size: 13px; transition: background .2s, border-color .2s; }
 .opt:disabled { cursor: default; }
 .opt .key { width: 30px; height: 30px; flex: none; border-radius: 10px; border: 1px solid var(--line); display: grid; place-items: center; font-size: 14px; color: var(--muted); }
 .opt .mark { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; flex: none; }
@@ -321,6 +321,41 @@ details.card[open] summary::after { content: "−"; }
   .btn:hover:not(:disabled) { opacity: .86; }
   .opt:hover:not(:disabled), .tile:hover:not(:disabled), .icon-btn:hover:not(:disabled), .bandpick button:not(.on):hover, .btn-secondary:hover:not(:disabled) { border-color: var(--field-line); }
   .chip.lvl:hover, .level:hover, .group:hover { border-color: var(--cs); }
+}
+/* Điện thoại: thu nhỏ đồng loạt khung, thẻ, nút, viền — không riêng cỡ chữ */
+@media (max-width: 599px) {
+  .screen { padding: 14px 13px calc(94px + env(safe-area-inset-bottom, 0px)); gap: 15px; }
+  .solo .screen { padding-bottom: 30px; }
+  h1 { font-size: 23px; }
+  h2 { font-size: 16px; }
+  h3 { font-size: 18px; }
+  .big { font-size: 29px; }
+  .card { border-radius: 18px; padding: 14px; }
+  .frame { border-radius: 19px; padding: 5px; }
+  .tint { border-radius: 15px; padding: 13px; gap: 10px; }
+  .foot { min-height: 50px; padding: 8px 10px 5px; }
+  .btn { min-height: 44px; padding: 0 20px; font-size: 15px; gap: 7px; }
+  .btn.mini { min-height: 40px; padding: 0 15px; font-size: 14px; }
+  .icon-btn { width: 40px; height: 40px; }
+  .seg button { min-height: 40px; }
+  .field { min-height: 44px; }
+  .field.answer { min-height: 52px; font-size: 20px; }
+  .speak { width: 44px; height: 44px; }
+  .speak.big { width: 78px; height: 78px; }
+  .pill { padding: 3px 10px; font-size: 12px; }
+  .tag { padding: 2px 9px; font-size: 12px; }
+  .chip { padding: 3px 10px; font-size: 12px; }
+  .count { padding: 3px 12px; font-size: 13px; }
+  .tabbar { padding: 6px 8px calc(6px + env(safe-area-inset-bottom, 0px)); }
+  .tab { min-height: 46px; }
+  .bandpick button { min-height: 50px; }
+  .reveal { padding: 11px 13px; }
+  .opt { border-radius: 14px; }
+  .today .big { font-size: 24px; }
+  .stages b { font-size: 19px; }
+  .stepper b, .stepper input { font-size: 34px; }
+  .stepper input { height: 52px; width: 92px; }
+  .stepper .icon-btn { width: 46px; height: 46px; font-size: 22px; }
 }
 @media (max-width: 420px) { .seg button { font-size: 14px; gap: 5px; } .day { width: 30px; height: 30px; } }
 @media (max-width: 599px) { .pair .tint { padding: 12px; } .pair .tint svg { display: none; } .pair .pill { padding: 3px 10px; } }
