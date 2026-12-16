@@ -3,11 +3,11 @@ import * as F from "./fsrs.js";
 
 export const BANDS = ["4.0-5.0", "5.0-6.0", "6.0-6.5", "6.5-7.0", "7.0-7.5", "7.5-8.0", "8.0+"];
 export const LEVELS = ["A2", "B1", "B2"]; // cấp của lộ trình Giao tiếp
-export const CEFR = ["A1", "A2", "B1", "B2", "C1", "C2"]; // cấp của cụm từ (từ 16/12/2026)
+export const CEFR = ["A1", "A2", "B1", "B2", "C1-C2"]; // cấp của cụm từ (từ 16/12/2026); C1 và C2 gộp một cấp
 // Thang cấp của từng loại: từ vựng theo band IELTS, cụm từ theo CEFR, Giao tiếp theo cấp riêng.
 export const scaleOf = (deck) => (deck === "phrases" ? CEFR : deck === "talk" ? LEVELS : BANDS);
 // Band cũ của cụm từ → cấp CEFR (cài đặt, đánh dấu đã học từ trước khi đổi thang).
-const BAND_CEFR = { "3.0-3.5": "A1", "4.0-4.5": "A2", "4.0-5.0": "A2", "5.0": "B1", "5.0-6.0": "B1", "6.0-6.5": "B2", "6.5-7.0": "C1", "7.0+": "C1", "7.0-7.5": "C2", "7.5": "C2", "7.5-8.0": "C2", "8.0+": "C2" };
+const BAND_CEFR = { "3.0-3.5": "A1", "4.0-4.5": "A2", "4.0-5.0": "A2", "5.0": "B1", "5.0-6.0": "B1", "6.0-6.5": "B2", "6.5-7.0": "C1-C2", "7.0+": "C1-C2", "7.0-7.5": "C1-C2", "7.5": "C1-C2", "7.5-8.0": "C1-C2", "8.0+": "C1-C2", C1: "C1-C2", C2: "C1-C2" };
 export const toCefr = (b) => (CEFR.includes(b) ? b : BAND_CEFR[b] || null);
 // Nhóm cụm từ trong mỗi cấp, theo thứ tự học (chủ đề là nhóm, chia phần nhỏ rồi xen kẽ).
 export const PHRASE_GROUPS = ["phrasal verbs", "collocations", "prepositional phrases", "word patterns", "fixed phrases", "idioms", "frames"];
@@ -255,7 +255,7 @@ export function setLevel(level, today) {
 export function knownBands(known, deck = "words") {
   if (deck === "talk") return Array.isArray(known) ? LEVELS.filter((b) => known.includes(b)) : [];
   if (deck === "phrases") {
-    const list = Array.isArray(known) ? known : [], cefr = list.filter((b) => CEFR.includes(b));
+    const list = Array.isArray(known) ? known : [], cefr = list.map((b) => (CEFR.includes(b) || /^[ABC][12]$/.test(b) ? toCefr(b) : null)).filter(Boolean);
     if (cefr.length === list.length && Array.isArray(known)) return CEFR.filter((b) => cefr.includes(b));
     const out = new Set([...cefr, ...knownBands(known).map(toCefr)]);
     if (out.has("A2")) out.add("A1");

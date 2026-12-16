@@ -66,7 +66,7 @@ const PATHS = { ...DECKS, talk: "Giao tiếp" }; // pk: khoá lộ trình (words
 const unit = (deck) => (deck === "words" ? "từ" : deck === "talk" ? "mục" : "cụm");
 // Tên cấp theo thang của từng loại: Band 4.0–5.0 (từ vựng), Cấp A2 (cụm từ), Giao tiếp A2.
 const scaleWord = (deck) => (deck === "words" ? "band" : "cấp");
-const levelName = (deck, b) => (deck === "words" ? "Band " + bandLabel(b) : deck === "talk" ? "Giao tiếp " + b : "Cấp " + b);
+const levelName = (deck, b) => (deck === "words" ? "Band " + bandLabel(b) : deck === "talk" ? "Giao tiếp " + b : "Cấp " + bandLabel(b));
 const pathLabel = (pk, band) => (pk === "talk" ? "Giao tiếp · " + band : DECKS[pk] + " · " + levelName(pk, band));
 const REGISTER_COLORS = { "thân mật": "c-peach", "trung tính": "c-slate", "lịch sự": "c-blue", "trang trọng": "c-violet" };
 let SIT_NAMES = {}; // tên tình huống của Giao tiếp, nạp lúc khởi động
@@ -632,7 +632,7 @@ function Words({ cat, progress, chooseLevel, startFree }) {
     </div>
     <div className="filters">
       <select className="field" value=${f.band} onChange=${(e) => setF({ band: e.target.value })} aria-label="Lọc theo band">
-        <option value="all">Mọi band, cấp</option>${L.BANDS.map((b) => html`<option key=${b} value=${b}>Band ${bandLabel(b)}</option>`)}${L.CEFR.map((b) => html`<option key=${b} value=${b}>Cụm từ ${b}</option>`)}${cat.talk.levels.map((l) => html`<option key=${l.band} value=${"talk:" + l.band}>Giao tiếp ${l.band}</option>`)}
+        <option value="all">Mọi band, cấp</option>${L.BANDS.map((b) => html`<option key=${b} value=${b}>Band ${bandLabel(b)}</option>`)}${L.CEFR.map((b) => html`<option key=${b} value=${b}>Cụm từ ${bandLabel(b)}</option>`)}${cat.talk.levels.map((l) => html`<option key=${l.band} value=${"talk:" + l.band}>Giao tiếp ${l.band}</option>`)}
       </select>
       <select className="field" value=${f.deck} onChange=${(e) => setF({ deck: e.target.value })} aria-label="Lọc theo loại">
         <option value="all">Mọi loại</option>${Object.entries(DECKS).map(([k, t]) => html`<option key=${k} value=${k}>${t}</option>`)}<option value="talk">Mục riêng của Giao tiếp</option>
