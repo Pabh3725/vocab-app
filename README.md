@@ -13,7 +13,7 @@ Web app giúp người Việt học từ vựng và cụm từ tiếng Anh theo 
   4. Ôn dài hạn: FSRS 90%, cách tối đa 180 ngày.
 - Mỗi band chia theo chủ đề, mở khoá lần lượt, có sao và mốc thành tựu.
 - Kho từ để tra, lọc, đánh dấu mức đã biết và luyện riêng.
-- Tài khoản username + mật khẩu (đăng ký cần mã mời). Tiến độ đồng bộ giữa các máy, mất mạng vẫn học tiếp.
+- Tài khoản username + mật khẩu (ai cũng tự đăng ký được). Tiến độ đồng bộ giữa các máy, mất mạng vẫn học tiếp.
 
 Đặc tả đầy đủ: [SCOPE.md](SCOPE.md).
 
@@ -30,7 +30,7 @@ npm install
 npm run dev
 ```
 
-Mở <http://localhost:3000>, đăng ký bằng mã mời `thu-nghiem`. Dữ liệu thử nằm trong thư mục `.pglite`.
+Mở <http://localhost:3000>, tự đăng ký một tài khoản. Dữ liệu thử nằm trong thư mục `.pglite`.
 
 Chạy test:
 

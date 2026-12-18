@@ -6,7 +6,7 @@ Web app giúp người Việt học từ vựng tiếng Anh theo IELTS: học t�
 
 ## Người dùng
 
-- Phải đăng nhập; mỗi tài khoản có tiến độ, lịch ôn, chuỗi ngày và cài đặt riêng. Đăng ký cần **mã mời**.
+- Phải đăng nhập; mỗi tài khoản có tiến độ, lịch ôn, chuỗi ngày và cài đặt riêng. Ai cũng tự đăng ký được, không cần mã mời.
 
 ## Tài khoản và đồng bộ
 

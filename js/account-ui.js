@@ -6,7 +6,7 @@ const html = htm.bind(React.createElement);
 const nf = (n) => n.toLocaleString("vi");
 
 const ERRORS = {
-  wrong: "Sai tên đăng nhập hoặc mật khẩu.", bad_invite: "Mã mời không đúng.", username_taken: "Tên đăng nhập này đã có người dùng.",
+  wrong: "Sai tên đăng nhập hoặc mật khẩu.", username_taken: "Tên đăng nhập này đã có người dùng.",
   bad_username: "Tên đăng nhập dài 3–20 ký tự, chỉ gồm chữ thường không dấu, số và dấu gạch dưới.", bad_password: "Mật khẩu cần ít nhất 8 ký tự.",
   too_many: "Bạn thử quá nhiều lần. Đợi một lúc rồi thử lại.", signed_out: "Phiên đăng nhập đã hết hạn. Đăng nhập lại rồi thử tiếp.",
 };
@@ -24,7 +24,7 @@ function Password(props) {
 
 export function Login({ note, username = "", onUser }) {
   const [mode, setMode] = useState("in");
-  const [f, setF] = useState({ username, password: "", invite: "" });
+  const [f, setF] = useState({ username, password: "" });
   const [busy, setBusy] = useState(false), [error, setError] = useState("");
   const up = mode === "up", set = (k) => (e) => setF({ ...f, [k]: e.target.value });
   const submit = async (e) => {
@@ -33,7 +33,7 @@ export function Login({ note, username = "", onUser }) {
     if (up && f.password.length < 8) return setError(ERRORS.bad_password);
     setBusy(true); setError("");
     try {
-      const r = await call("POST", up ? "signup" : "signin", { username: f.username, password: f.password, ...(up ? { invite: f.invite } : {}) });
+      const r = await call("POST", up ? "signup" : "signin", { username: f.username, password: f.password });
       if (r.status === 200) return onUser(r.body.user);
       setError(errorText(r));
     } catch (err) { setError(NET); }
@@ -49,7 +49,6 @@ export function Login({ note, username = "", onUser }) {
     <form className="card stack" onSubmit=${submit}>
       <${Field} label="Tên đăng nhập" name="username" autoComplete="username" autoCapitalize="off" autoCorrect="off" spellCheck="false" maxLength="20" required value=${f.username} onInput=${set("username")} hint=${up ? "3–20 ký tự: chữ thường không dấu, số, gạch dưới" : null} />
       <${Password} label="Mật khẩu" name="password" autoComplete=${up ? "new-password" : "current-password"} required maxLength="128" value=${f.password} onInput=${set("password")} hint=${up ? "Ít nhất 8 ký tự. Không có email nên nhớ kỹ mật khẩu." : null} />
-      ${up && html`<${Field} label="Mã mời" name="invite" autoComplete="off" autoCapitalize="off" required value=${f.invite} onInput=${set("invite")} hint="Hỏi người quản lý app" />`}
       ${error && html`<p className="notice" role="alert">${error}</p>`}
       <button className="btn" type="submit" disabled=${busy}>${busy ? "Đang gửi…" : up ? "Tạo tài khoản" : "Đăng nhập"}</button>
       ${!up && html`<p className="muted small">Quên mật khẩu? Nhờ người quản lý app đặt lại.</p>`}

@@ -14,14 +14,13 @@ cd ~/Projects/vocab-app
 2. Region **Singapore**, gói **Free**. Nối vào project, chọn cả **Production** và **Preview**.
 3. Vercel tự thêm biến `DATABASE_URL`. Bảng dữ liệu tự tạo ở lần dùng đầu tiên.
 
-## 2. Thêm hai biến môi trường
+## 2. Thêm biến môi trường
 
 Project **vocab-app** → **Settings** → **Environment Variables**, chọn cả **Production** và **Preview**:
 
 | Tên | Giá trị |
 | --- | --- |
 | `BETTER_AUTH_SECRET` | Chuỗi ngẫu nhiên từ 32 ký tự. Đổi chuỗi này là mọi người phải đăng nhập lại |
-| `INVITE_CODE` | Mã mời bạn tự đặt, từ 6 ký tự. Nhiều mã thì cách nhau bằng dấu phẩy. Bỏ trống là đóng đăng ký |
 
 Tạo chuỗi ngẫu nhiên:
 
@@ -54,4 +53,4 @@ npm install
 npm run dev
 ```
 
-Mở <http://localhost:3000>, mã mời `thu-nghiem`. Dữ liệu thử nằm trong thư mục `.pglite`.
+Mở <http://localhost:3000>, tự đăng ký một tài khoản. Dữ liệu thử nằm trong thư mục `.pglite`.

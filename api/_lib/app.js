@@ -1,5 +1,4 @@
 // Bộ định tuyến API. Không phụ thuộc Vercel hay Neon: nhận pool kiểu node-postgres, nên test chạy được trên PGlite.
-import { timingSafeEqual, createHash } from "node:crypto";
 import { createAuth, fakeEmail, USERNAME, PASSWORD } from "./auth.js";
 import { ensureSchema } from "./schema.js";
 import { invalid, sync, resetLearner } from "./sync.js";
@@ -10,9 +9,8 @@ const json = (status, body, headers) => {
   return new Response(JSON.stringify(body), { status, headers: h });
 };
 const fail = (status, error) => json(status, { error });
-const same = (a, b) => timingSafeEqual(createHash("sha256").update(a).digest(), createHash("sha256").update(b).digest());
 
-export function createApp({ pool, secret, baseURL, invites = [] }) {
+export function createApp({ pool, secret, baseURL }) {
   const auth = createAuth({ pool, secret, baseURL });
   let ready = null;
   const prepare = () => (ready ??= ensureSchema(pool).catch((e) => { ready = null; throw e; }));
@@ -38,9 +36,8 @@ export function createApp({ pool, secret, baseURL, invites = [] }) {
       return r.response ? json(200, { user: view(r.response.user) }, cookies(r.headers)) : fail(401, "signed_out");
     },
     "POST signup": async (req, b) => {
-      const name = String(b.username ?? "").trim().toLowerCase(), password = String(b.password ?? ""), invite = String(b.invite ?? "").trim();
+      const name = String(b.username ?? "").trim().toLowerCase(), password = String(b.password ?? "");
       if (await tooMany("signup:" + ipOf(req), 20, 60 * MIN)) return fail(429, "too_many");
-      if (!invites.length || !invites.some((x) => same(x, invite))) return fail(403, "bad_invite");
       if (!USERNAME.test(name)) return fail(400, "bad_username");
       if (password.length < PASSWORD.min || password.length > PASSWORD.max) return fail(400, "bad_password");
       try {

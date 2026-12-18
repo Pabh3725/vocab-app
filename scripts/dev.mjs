@@ -1,4 +1,4 @@
-// Chạy thử ở máy: http://localhost:3000. Database PGlite trong thư mục .pglite, không cần Neon. Mã mời: thu-nghiem
+// Chạy thử ở máy: http://localhost:3000. Database PGlite trong thư mục .pglite, không cần Neon.
 import http from "node:http";
 import { readFile } from "node:fs/promises";
 import { extname, join, normalize } from "node:path";
@@ -22,11 +22,11 @@ export async function serve(port, dir) {
     } catch (e) { res.writeHead(404); res.end("404"); }
   });
   await new Promise((ok, no) => server.once("error", no).listen(port, "127.0.0.1", ok));
-  handle = createApp({ pool: await pglitePool(dir), secret: "chi-dung-de-chay-thu-o-may-0123456789", baseURL: "http://localhost:" + port, invites: ["thu-nghiem"] });
+  handle = createApp({ pool: await pglitePool(dir), secret: "chi-dung-de-chay-thu-o-may-0123456789", baseURL: "http://localhost:" + port });
   return server;
 }
 if (process.argv[1] === import.meta.filename) {
-  try { await serve(3000, join(ROOT, ".pglite")); console.log("http://localhost:3000  (mã mời: thu-nghiem)"); } catch (e) {
+  try { await serve(3000, join(ROOT, ".pglite")); console.log("http://localhost:3000"); } catch (e) {
     console.error(e.code === "EADDRINUSE" ? "Cổng 3000 đang bận: server chạy thử có thể đã mở ở cửa sổ khác. Mở http://localhost:3000 xem thử." : e.message); process.exit(1);
   }
 }
