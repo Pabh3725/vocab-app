@@ -6,7 +6,7 @@ import { resetPassword } from "../scripts/reset-password.mjs";
 
 const ORIGIN = "http://localhost:3000", DEV = "device-aaaa", DEV2 = "device-bbbb";
 const pool = await pglitePool();
-const handle = createApp({ pool, secret: "only-for-tests-0123456789-0123456789", baseURL: ORIGIN, invites: ["moi-hoc-cung"] });
+const handle = createApp({ pool, secret: "only-for-tests-0123456789-0123456789", baseURL: ORIGIN });
 // Trình duyệt giả: giữ cookie.
 function browser(ip = "1.1.1.1") {
   const jar = new Map();
@@ -18,23 +18,17 @@ function browser(ip = "1.1.1.1") {
     return { status: res.status, body: await res.json(), set: res.headers.getSetCookie(), jar };
   };
 }
-const signup = async (name, ip) => { const b = browser(ip); const r = await b("POST", "signup", { username: name, password: "mat khau dai", invite: "moi-hoc-cung" }); assert.equal(r.status, 200, JSON.stringify(r.body)); b.user = r.body.user; return b; };
+const signup = async (name, ip) => { const b = browser(ip); const r = await b("POST", "signup", { username: name, password: "mat khau dai" }); assert.equal(r.status, 200, JSON.stringify(r.body)); b.user = r.body.user; return b; };
 const push = (b, x) => b("POST", "sync", { user: b.user.id, device: DEV, since: 0, items: [], days: [], ...x });
 
-test("đăng ký: cần mã mời, username và mật khẩu hợp lệ, không trùng", async () => {
-  const b = browser("2.2.2.2"), up = (x) => b("POST", "signup", { username: "lan_01", password: "mat khau dai", invite: "moi-hoc-cung", ...x });
-  assert.deepEqual([(await up({ invite: "sai" })).body.error, (await up({ invite: "" })).body.error], ["bad_invite", "bad_invite"]);
+test("đăng ký: không cần mã mời; username và mật khẩu hợp lệ, không trùng", async () => {
+  const b = browser("2.2.2.2"), up = (x) => b("POST", "signup", { username: "lan_01", password: "mat khau dai", ...x });
   assert.equal((await up({ username: "a b" })).body.error, "bad_username"); assert.equal((await up({ password: "ngan" })).body.error, "bad_password");
   const r = await up({ username: " Lan_01 " }); assert.equal(r.status, 200); assert.equal(r.body.user.username, "lan_01");
   const cookie = r.set.join("\n"); assert.match(cookie, /HttpOnly/i); assert.match(cookie, /SameSite=Lax/i);
   assert.equal((await b("GET", "me")).body.user.username, "lan_01");
-  assert.equal((await browser("2.2.2.3")("POST", "signup", { username: "LAN_01", password: "mat khau dai", invite: "moi-hoc-cung" })).body.error, "username_taken");
+  assert.equal((await browser("2.2.2.3")("POST", "signup", { username: "LAN_01", password: "mat khau dai" })).body.error, "username_taken");
   const { rows } = await pool.query("select password from accounts"); assert.ok(rows.every((x) => x.password && !x.password.includes("mat khau")));
-});
-test("không đặt mã mời thì đóng đăng ký", async () => {
-  const closed = createApp({ pool, secret: "only-for-tests-0123456789-0123456789", baseURL: ORIGIN, invites: [] });
-  const r = await closed(new Request(ORIGIN + "/api/signup", { method: "POST", headers: { origin: ORIGIN, host: "localhost:3000", "content-type": "application/json" }, body: JSON.stringify({ username: "ai_do", password: "mat khau dai", invite: "" }) }));
-  assert.equal(r.status, 403);
 });
 test("đăng nhập, đăng xuất; báo sai chung; giới hạn số lần thử", async () => {
   await signup("minh_1", "3.3.3.1");
@@ -121,7 +115,7 @@ test("đặt lại từ đầu: chỉ của mình, cần đúng tài khoản; g�
   assert.equal((await push(b, {})).body.items.length, 1); assert.equal((await push(a, { epoch: -1 })).status, 400); assert.equal((await push(a, { epoch: "1" })).status, 400);
 });
 test("database hỏng: trả 503, không lộ chi tiết", async () => {
-  const broken = createApp({ pool: { connect: async () => { throw new Error("bí mật: mat-khau-db"); }, query: async () => { throw new Error("x"); } }, secret: "only-for-tests-0123456789-0123456789", baseURL: ORIGIN, invites: ["abcdef"] });
+  const broken = createApp({ pool: { connect: async () => { throw new Error("bí mật: mat-khau-db"); }, query: async () => { throw new Error("x"); } }, secret: "only-for-tests-0123456789-0123456789", baseURL: ORIGIN });
   const log = console.error; console.error = () => {}; const r = await broken(new Request(ORIGIN + "/api/me")); console.error = log;
   assert.equal(r.status, 503); assert.deepEqual(await r.json(), { error: "server" });
 });
