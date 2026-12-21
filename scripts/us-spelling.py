@@ -11,7 +11,7 @@ for name, keys in (("vocab", ("word", "example_en", "usage")), ("phrases", ("phr
 words = {w.lower() for t in texts for w in re.findall(r"[A-Za-z]+", t)}
 
 # Đuôi -ise / -isation → -ize / -ization, trừ các từ Mỹ cũng viết -ise.
-KEEP_ISE = set("advertise advise arise chastise circumcise comprise compromise concise demise despise devise disguise enterprise excise exercise expertise franchise improvise incise merchandise otherwise paradise poise praise precise premise promise raise reprise revise rise supervise surmise surprise televise treatise wise noise cruise bruise anise valise".split())
+KEEP_ISE = set("advertise advise arise liaise chastise circumcise comprise compromise concise demise despise devise disguise enterprise excise exercise expertise franchise improvise incise merchandise otherwise paradise poise praise precise premise promise raise reprise revise rise supervise surmise surprise televise treatise wise noise cruise bruise anise valise".split())
 # -our → -or (và dạng ghép).
 OUR = "colour favour flavour honour humour labour neighbour behaviour harbour rumour vapour odour savour endeavour vigour armour parlour clamour candour rigour splendour tumour valour".split()
 # -re → -er.
