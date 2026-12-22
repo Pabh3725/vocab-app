@@ -8412,6 +8412,10 @@
    {
     "id": "w4783",
     "word": "specialisation"
+   },
+   {
+    "id": "w5553",
+    "word": "speciality"
    }
   ]
  },
@@ -9596,6 +9600,10 @@
    {
     "id": "w5358",
     "word": "collaboration"
+   },
+   {
+    "id": "w5575",
+    "word": "collaborative"
    }
   ]
  },
@@ -14924,6 +14932,10 @@
    {
     "id": "w5143",
     "word": "unaccountable"
+   },
+   {
+    "id": "w5563",
+    "word": "accounting"
    }
   ]
  },
@@ -17344,6 +17356,10 @@
    {
     "id": "w2548",
     "word": "administration"
+   },
+   {
+    "id": "w5567",
+    "word": "administrative"
    }
   ]
  },
@@ -17634,8 +17650,8 @@
   "note": "",
   "members": [
    {
-    "word": "punctual",
-    "pos": "adjective"
+    "id": "w5558",
+    "word": "punctual"
    },
    {
     "id": "w5479",
@@ -18260,6 +18276,278 @@
    {
     "id": "w5477",
     "word": "orientation"
+   }
+  ]
+ },
+ {
+  "id": "f966",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2721",
+    "word": "confirm"
+   },
+   {
+    "id": "w5547",
+    "word": "confirmation"
+   }
+  ]
+ },
+ {
+  "id": "f967",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "remind",
+    "pos": "verb"
+   },
+   {
+    "id": "w5546",
+    "word": "reminder"
+   }
+  ]
+ },
+ {
+  "id": "f968",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4222",
+    "word": "delegate"
+   },
+   {
+    "id": "w5582",
+    "word": "delegation"
+   }
+  ]
+ },
+ {
+  "id": "f969",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4057",
+    "word": "coordinate"
+   },
+   {
+    "id": "w5574",
+    "word": "coordination"
+   }
+  ]
+ },
+ {
+  "id": "f970",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w446",
+    "word": "absent"
+   },
+   {
+    "id": "w5557",
+    "word": "absence"
+   },
+   {
+    "id": "w5584",
+    "word": "absenteeism"
+   }
+  ]
+ },
+ {
+  "id": "f971",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4409",
+    "word": "reimburse"
+   },
+   {
+    "id": "w5583",
+    "word": "reimbursement"
+   }
+  ]
+ },
+ {
+  "id": "f972",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w2799",
+    "word": "withdraw"
+   },
+   {
+    "id": "w5578",
+    "word": "withdrawal"
+   }
+  ]
+ },
+ {
+  "id": "f973",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1227",
+    "word": "loyal"
+   },
+   {
+    "id": "w5556",
+    "word": "loyalty"
+   },
+   {
+    "word": "disloyal",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f974",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "inspect",
+    "pos": "verb"
+   },
+   {
+    "id": "w5577",
+    "word": "inspection"
+   },
+   {
+    "word": "inspector",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f975",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "partner",
+    "pos": "noun"
+   },
+   {
+    "id": "w5562",
+    "word": "partnership"
+   }
+  ]
+ },
+ {
+  "id": "f976",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w977",
+    "word": "appetite"
+   },
+   {
+    "id": "w5552",
+    "word": "appetiser"
+   }
+  ]
+ },
+ {
+  "id": "f977",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "cater",
+    "pos": "verb"
+   },
+   {
+    "id": "w5564",
+    "word": "catering"
+   }
+  ]
+ },
+ {
+  "id": "f978",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "compliment",
+    "pos": "noun"
+   },
+   {
+    "id": "w5569",
+    "word": "complimentary"
+   }
+  ]
+ },
+ {
+  "id": "f979",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w4670",
+    "word": "confide"
+   },
+   {
+    "id": "w5568",
+    "word": "confidential"
+   },
+   {
+    "word": "confidentiality",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f980",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "ship",
+    "pos": "verb"
+   },
+   {
+    "id": "w5572",
+    "word": "shipment"
+   }
+  ]
+ },
+ {
+  "id": "f981",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "defect",
+    "pos": "noun"
+   },
+   {
+    "id": "w5581",
+    "word": "defective"
    }
   ]
  }
