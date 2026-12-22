@@ -562,5 +562,73 @@
       }
     ]
   },
-  { "id": "feeling-sick", "level": "A2", "name": "Không khoẻ, hiệu thuốc", "dialogues": [] }
+  {
+    "id": "feeling-sick",
+    "level": "A2",
+    "name": "Không khoẻ, hiệu thuốc",
+    "dialogues": [
+      {
+        "id": "d0041",
+        "title": "Hỏi thăm khi ốm",
+        "lines": [
+          { "who": "Amy", "en": "You look pale. What's wrong?", "vi": "Trông bạn xanh xao quá. Sao vậy?", "item": "t0254" },
+          { "who": "Duc", "en": "I don't feel well. I have a headache.", "vi": "Mình thấy không khoẻ. Mình bị đau đầu.", "item": "t0255" },
+          { "who": "Amy", "en": "Oh no. Do you have a fever?", "vi": "Ôi. Bạn có sốt không?", "item": "w168" },
+          { "who": "Duc", "en": "I think so. And my throat hurts.", "vi": "Hình như có. Mà mình còn đau họng nữa.", "item": "t0261" },
+          { "who": "Amy", "en": "You should see a doctor.", "vi": "Bạn nên đi khám bác sĩ.", "item": "t0273" },
+          { "who": "Duc", "en": "Maybe. I'll go home and get some rest first.", "vi": "Chắc vậy. Giờ mình về nhà nghỉ ngơi trước đã.", "item": "t0274" },
+          { "who": "Amy", "en": "OK. I hope you feel better soon.", "vi": "Ừ. Mong bạn sớm khoẻ lại.", "item": "t0275" }
+        ]
+      },
+      {
+        "id": "d0042",
+        "title": "Ở hiệu thuốc",
+        "lines": [
+          { "who": "Pharmacist", "en": "Hi. How can I help you?", "vi": "Chào chị. Tôi giúp gì được ạ?" },
+          { "who": "Lan", "en": "Do you have anything for a sore throat?", "vi": "Có thuốc gì trị đau họng không ạ?", "item": "t0267" },
+          { "who": "Pharmacist", "en": "Sure. How long have you had it?", "vi": "Có ạ. Chị bị bao lâu rồi?", "item": "t0268" },
+          { "who": "Lan", "en": "Since Monday. I also have a runny nose.", "vi": "Từ thứ Hai. Tôi còn bị sổ mũi nữa.", "item": "t0258" },
+          { "who": "Pharmacist", "en": "Try these. Take one twice a day.", "vi": "Chị thử thuốc này. Ngày uống hai lần, mỗi lần một viên.", "item": "t0271" },
+          { "who": "Lan", "en": "Do I need a prescription?", "vi": "Có cần đơn thuốc không ạ?", "item": "t0269" },
+          { "who": "Pharmacist", "en": "No, you don't.", "vi": "Không cần đâu ạ." }
+        ]
+      },
+      {
+        "id": "d0043",
+        "title": "Hỏi cách dùng thuốc",
+        "lines": [
+          { "who": "Tom", "en": "How often should I take this?", "vi": "Thuốc này uống mấy lần ạ?", "item": "t0270" },
+          { "who": "Pharmacist", "en": "Every six hours, with food.", "vi": "Sáu tiếng một lần, uống sau khi ăn." },
+          { "who": "Tom", "en": "Will it make me dizzy?", "vi": "Thuốc có làm tôi chóng mặt không?", "item": "t0259" },
+          { "who": "Pharmacist", "en": "It might. Don't drive after you take it.", "vi": "Có thể. Uống xong đừng lái xe nhé." },
+          { "who": "Tom", "en": "OK. Can I take a painkiller with it?", "vi": "Vâng. Tôi uống thêm thuốc giảm đau được không?", "item": "w2337" },
+          { "who": "Pharmacist", "en": "Yes, that's fine.", "vi": "Được, không sao ạ." }
+        ]
+      },
+      {
+        "id": "d0044",
+        "title": "Báo nghỉ ốm",
+        "lines": [
+          { "who": "Minh", "en": "Hi, Sarah. It's Minh. I can't come in today.", "vi": "Chào chị Sarah. Em Minh đây. Hôm nay em không đến làm được.", "item": "t0277" },
+          { "who": "Sarah", "en": "Oh, what's wrong?", "vi": "Ồ, em sao vậy?" },
+          { "who": "Minh", "en": "I have a cold and a bad cough.", "vi": "Em bị cảm và ho nhiều lắm.", "item": "t0262" },
+          { "who": "Sarah", "en": "That's too bad. Take a day off and rest.", "vi": "Tội ghê. Em nghỉ một hôm đi cho khoẻ.", "item": "p0134" },
+          { "who": "Minh", "en": "Thanks. I'll email you later.", "vi": "Em cảm ơn chị. Lát em email cho chị." },
+          { "who": "Sarah", "en": "Get well soon!", "vi": "Chóng khoẻ nhé!", "item": "t0276" }
+        ]
+      },
+      {
+        "id": "d0045",
+        "title": "Hắt hơi và đứt tay",
+        "lines": [
+          { "who": "Ben", "en": "Achoo!", "vi": "Hắt xì!" },
+          { "who": "Hoa", "en": "Bless you!", "vi": "Chúc sức khoẻ!", "item": "t0264" },
+          { "who": "Ben", "en": "Thanks. I can't stop sneezing today.", "vi": "Cảm ơn. Hôm nay mình hắt hơi mãi.", "item": "t0263" },
+          { "who": "Hoa", "en": "Maybe you're catching a cold.", "vi": "Chắc bạn sắp bị cảm rồi.", "item": "p0158" },
+          { "who": "Ben", "en": "Ouch! I cut my finger. Do you have a Band-Aid?", "vi": "Ái! Mình bị đứt tay. Bạn có băng cá nhân không?", "item": "t0272" },
+          { "who": "Hoa", "en": "Yes, here you go.", "vi": "Có, đây này." }
+        ]
+      }
+    ]
+  }
 ]

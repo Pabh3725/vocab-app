@@ -1,6 +1,6 @@
 # Giao tiếp — danh sách tình huống
 
-Đã duyệt 9 tình huống A2 (09/12/2026). Tiến độ soạn: tình huống 1–8 xong (253 mục mới, 106 mục dùng chung, 40 hội thoại); còn 9.
+Đã duyệt 9 tình huống A2 (09/12/2026). Xong cả 9 tình huống A2 (22/12/2026): 277 mục mới, 124 mục dùng chung, 45 hội thoại.
 
 Lộ trình Giao tiếp: 3 cấp A2 → B1 → B2, khoảng 1.500 mục. Mỗi cấp chia tình huống, mở khoá lần lượt theo thứ tự dưới đây.
 Tiếng Anh-Mỹ, ghi chú Anh-Anh khi khác. Từ đã có trong kho IELTS dùng chung mục, tiến độ chung.
@@ -23,7 +23,7 @@ Mỗi tình huống khoảng: 25–30 từ/cụm, 15–20 mẫu câu, 3–4 hộ
 
 Hội thoại A2: 2–6 lượt nói, câu ngắn, thì hiện tại / quá khứ đơn / will / be going to.
 
-## Phác thảo B1, B2 (để thấy ranh giới, duyệt sau)
+## Phác thảo B1, B2 cũ (sẽ làm lại theo hướng TOEIC, xem Đã chốt)
 
 - **B1 (~550 mục):** gọi điện, để lại lời nhắn · đi khám bác sĩ · ngân hàng, bưu điện · thuê nhà, báo hỏng hóc · công sở hằng ngày (email ngắn, hỏi giúp đỡ) · sân bay, trễ chuyến, thất lạc hành lý · phàn nàn lịch sự · kể chuyện, kể trải nghiệm.
 - **B2 (~500 mục):** phỏng vấn xin việc · họp, trình bày ý kiến, đồng ý / phản đối · thương lượng, mặc cả · giải quyết vấn đề với dịch vụ (khiếu nại, yêu cầu hoàn tiền) · tiệc, sự kiện, xã giao trang trọng · tư vấn, khuyên nhủ, an ủi.
@@ -32,3 +32,4 @@ Hội thoại A2: 2–6 lượt nói, câu ngắn, thì hiện tại / quá kh�
 
 - Giữ 9 tình huống A2, thứ tự mở khoá như bảng.
 - Từ dùng chung với kho IELTS: Giao tiếp hiện cách viết Mỹ (flavor), ghi chú cách viết Anh; bảng chính tả ở `data/us-spelling.json`.
+- Hướng TOEIC (22/12/2026): A2 giữ làm nền giao tiếp đời thường; B1, B2 chuyển sang chủ đề TOEIC, lồng từ vựng và ngữ pháp TOEIC. Thêm dạng bài kiểu Part 2 (hỏi – đáp) và Part 5–6 (điền câu / đoạn). Vẫn chia A2 / B1 / B2. Thiết kế chi tiết chờ duyệt.
