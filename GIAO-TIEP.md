@@ -1,6 +1,6 @@
 # Giao tiếp — danh sách tình huống
 
-Đã duyệt 9 tình huống A2 (09/12/2026). Tiến độ soạn: tình huống 1–7 xong (225 mục mới, 91 mục dùng chung, 35 hội thoại); còn 8–9.
+Đã duyệt 9 tình huống A2 (09/12/2026). Tiến độ soạn: tình huống 1–8 xong (253 mục mới, 106 mục dùng chung, 40 hội thoại); còn 9.
 
 Lộ trình Giao tiếp: 3 cấp A2 → B1 → B2, khoảng 1.500 mục. Mỗi cấp chia tình huống, mở khoá lần lượt theo thứ tự dưới đây.
 Tiếng Anh-Mỹ, ghi chú Anh-Anh khi khác. Từ đã có trong kho IELTS dùng chung mục, tiến độ chung.

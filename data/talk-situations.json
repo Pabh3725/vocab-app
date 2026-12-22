@@ -491,6 +491,76 @@
       }
     ]
   },
-  { "id": "hotel", "level": "A2", "name": "Khách sạn, du lịch ngắn", "dialogues": [] },
+  {
+    "id": "hotel",
+    "level": "A2",
+    "name": "Khách sạn, du lịch ngắn",
+    "dialogues": [
+      {
+        "id": "d0036",
+        "title": "Nhận phòng",
+        "lines": [
+          { "who": "Clerk", "en": "Good afternoon! Are you checking in?", "vi": "Chào buổi chiều! Quý khách nhận phòng ạ?" },
+          { "who": "Lan", "en": "Hi. I have a reservation under Tran.", "vi": "Chào anh. Tôi có đặt phòng tên Trần.", "item": "t0227" },
+          { "who": "Clerk", "en": "Yes, here it is. Can I see your ID, please?", "vi": "Vâng, đây rồi. Cho tôi xem giấy tờ tuỳ thân được không ạ?", "item": "t0228" },
+          { "who": "Lan", "en": "Sure. Here's my passport.", "vi": "Vâng. Hộ chiếu của tôi đây.", "item": "t0230" },
+          { "who": "Clerk", "en": "Thank you. Two nights, right?", "vi": "Cảm ơn chị. Hai đêm phải không ạ?" },
+          { "who": "Lan", "en": "Yes. Is breakfast included?", "vi": "Vâng. Có gồm bữa sáng không?", "item": "t0235" },
+          { "who": "Clerk", "en": "It is. Here's your key card. You're on the fifth floor.", "vi": "Có ạ. Thẻ phòng của chị đây. Phòng ở tầng năm.", "item": "t0232" },
+          { "who": "Lan", "en": "Thanks. Where's the elevator?", "vi": "Cảm ơn anh. Thang máy ở đâu ạ?", "item": "t0233" },
+          { "who": "Clerk", "en": "Just over there. Enjoy your stay!", "vi": "Ngay đằng kia ạ. Chúc chị lưu trú vui vẻ!", "item": "t0253" }
+        ]
+      },
+      {
+        "id": "d0037",
+        "title": "Hỏi lễ tân",
+        "lines": [
+          { "who": "Tom", "en": "Hi. What's the Wi-Fi password?", "vi": "Chào chị. Mật khẩu Wi-Fi là gì vậy?", "item": "t0236" },
+          { "who": "Clerk", "en": "It's on the back of your key card.", "vi": "Ở mặt sau thẻ phòng ạ." },
+          { "who": "Tom", "en": "Great. And what time is checkout?", "vi": "Tốt quá. Còn mấy giờ phải trả phòng?", "item": "t0237" },
+          { "who": "Clerk", "en": "Eleven a.m.", "vi": "Mười một giờ sáng ạ." },
+          { "who": "Tom", "en": "Could I get a wake-up call at six?", "vi": "Gọi báo thức cho tôi lúc sáu giờ được không?", "item": "t0238" },
+          { "who": "Clerk", "en": "Of course. Anything else?", "vi": "Dạ được. Còn gì nữa không ạ?" },
+          { "who": "Tom", "en": "Yes, could I get an extra towel?", "vi": "Có, cho tôi xin thêm một cái khăn được không?", "item": "t0240" }
+        ]
+      },
+      {
+        "id": "d0038",
+        "title": "Báo sự cố trong phòng",
+        "lines": [
+          { "who": "Mai", "en": "Hi, this is room 512. The air conditioning isn't working.", "vi": "Chào anh, tôi ở phòng 512. Điều hoà không chạy.", "item": "t0243" },
+          { "who": "Clerk", "en": "Oh, sorry for the inconvenience.", "vi": "Ôi, xin lỗi chị vì sự bất tiện.", "item": "t0247" },
+          { "who": "Mai", "en": "Also, the room next door is really noisy.", "vi": "Với lại phòng bên cạnh ồn lắm.", "item": "t0245" },
+          { "who": "Mai", "en": "I'd like to change rooms.", "vi": "Tôi muốn đổi phòng.", "item": "t0246" },
+          { "who": "Clerk", "en": "No problem. We can give you a free upgrade.", "vi": "Không vấn đề gì. Chúng tôi nâng hạng phòng miễn phí cho chị.", "item": "w1138" },
+          { "who": "Mai", "en": "Oh, thank you so much!", "vi": "Ồ, cảm ơn anh nhiều!" }
+        ]
+      },
+      {
+        "id": "d0039",
+        "title": "Gửi hành lý, hỏi chỗ chơi",
+        "lines": [
+          { "who": "Ben", "en": "Hi, we're checking out. Can I leave my luggage here?", "vi": "Chào chị, bọn tôi trả phòng. Tôi gửi hành lý ở đây được không?", "item": "t0242" },
+          { "who": "Clerk", "en": "Sure. Until what time?", "vi": "Được ạ. Tới mấy giờ ạ?" },
+          { "who": "Ben", "en": "Until three. What's there to do around here?", "vi": "Tới ba giờ. Quanh đây có gì chơi không?", "item": "t0250" },
+          { "who": "Clerk", "en": "There's a great night market. It's popular with tourists.", "vi": "Có một chợ đêm rất hay. Khách du lịch thích lắm.", "item": "w051" },
+          { "who": "Ben", "en": "Can we book a tour here?", "vi": "Bọn tôi đặt tour ở đây được không?", "item": "t0251" },
+          { "who": "Clerk", "en": "Yes. There's a city tour at noon.", "vi": "Được ạ. Có tour tham quan thành phố lúc mười hai giờ trưa." }
+        ]
+      },
+      {
+        "id": "d0040",
+        "title": "Gặp khách du lịch khác",
+        "lines": [
+          { "who": "Kim", "en": "Are you here for work?", "vi": "Anh chị đến đây công tác à?" },
+          { "who": "Leo", "en": "No, we're here on vacation.", "vi": "Không, bọn tôi đến đây để đi nghỉ.", "item": "t0249" },
+          { "who": "Kim", "en": "Nice! Have you done any sightseeing?", "vi": "Hay quá! Anh chị đi tham quan đâu chưa?", "item": "w1052" },
+          { "who": "Leo", "en": "Yes, a lot! Excuse me, could you take a picture of us?", "vi": "Rồi, nhiều lắm! À, chị chụp giúp bọn tôi một tấm ảnh được không?", "item": "t0252" },
+          { "who": "Kim", "en": "Sure! Say cheese!", "vi": "Được chứ! Cười lên nào!" },
+          { "who": "Leo", "en": "Thanks! Here, let me take one of you too.", "vi": "Cảm ơn chị! Để tôi chụp cho chị một tấm nữa." }
+        ]
+      }
+    ]
+  },
   { "id": "feeling-sick", "level": "A2", "name": "Không khoẻ, hiệu thuốc", "dialogues": [] }
 ]
