@@ -422,7 +422,75 @@
       }
     ]
   },
-  { "id": "getting-around", "level": "A2", "name": "Hỏi đường, đi lại", "dialogues": [] },
+  {
+    "id": "getting-around",
+    "level": "A2",
+    "name": "Hỏi đường, đi lại",
+    "dialogues": [
+      {
+        "id": "d0031",
+        "title": "Hỏi đường trên phố",
+        "lines": [
+          { "who": "Ana", "en": "Excuse me, how do I get to the train station?", "vi": "Xin lỗi, đi đến ga tàu bằng cách nào ạ?", "item": "t0193" },
+          { "who": "Man", "en": "Sorry, I'm not from around here.", "vi": "Xin lỗi, tôi không phải người ở đây.", "item": "t0210" },
+          { "who": "Woman", "en": "The train station? Go straight for two blocks.", "vi": "Ga tàu à? Cháu đi thẳng hai dãy nhà.", "item": "t0197" },
+          { "who": "Ana", "en": "Is it far from here?", "vi": "Có xa đây không ạ?", "item": "t0196" },
+          { "who": "Woman", "en": "No, not at all. Then turn left at the traffic light.", "vi": "Không xa đâu. Rồi rẽ trái ở chỗ đèn giao thông.", "item": "t0201" },
+          { "who": "Woman", "en": "It's a big gray building. You can't miss it.", "vi": "Đó là toà nhà to màu xám. Dễ thấy lắm.", "item": "t0203" },
+          { "who": "Ana", "en": "Great, thank you so much!", "vi": "Hay quá, cảm ơn bác nhiều!" }
+        ]
+      },
+      {
+        "id": "d0032",
+        "title": "Tìm hiệu thuốc",
+        "lines": [
+          { "who": "Tom", "en": "Excuse me, is there a pharmacy near here?", "vi": "Xin lỗi, gần đây có hiệu thuốc không?", "item": "t0194" },
+          { "who": "Linh", "en": "Yes, it's just around the corner.", "vi": "Có, ngay chỗ rẽ thôi.", "item": "t0195" },
+          { "who": "Tom", "en": "Which way?", "vi": "Đi lối nào ạ?" },
+          { "who": "Linh", "en": "Go to the intersection and turn right.", "vi": "Anh đi tới ngã tư rồi rẽ phải.", "item": "t0200" },
+          { "who": "Tom", "en": "Sorry, could you show me on the map?", "vi": "Xin lỗi, chị chỉ giúp tôi trên bản đồ được không?", "item": "t0209" },
+          { "who": "Linh", "en": "Sure. We're here, and it's right there, next to the bank.", "vi": "Được. Mình đang ở đây, còn nó ở ngay kia, cạnh ngân hàng.", "item": "p5428" }
+        ]
+      },
+      {
+        "id": "d0033",
+        "title": "Mua vé tàu điện ngầm",
+        "lines": [
+          { "who": "Hoa", "en": "Hi. A round-trip ticket to Union Square, please.", "vi": "Chào anh. Cho một vé khứ hồi đi Union Square.", "item": "t0213" },
+          { "who": "Clerk", "en": "That's five dollars. The train leaves from platform two.", "vi": "Năm đô ạ. Tàu chạy từ sân ga số hai.", "item": "t0212" },
+          { "who": "Hoa", "en": "Do I need to transfer?", "vi": "Tôi có phải đổi tàu không?", "item": "t0217" },
+          { "who": "Clerk", "en": "No, it's a direct train.", "vi": "Không, tàu đi thẳng ạ." },
+          { "who": "Hoa", "en": "How long does it take to get there?", "vi": "Đi đến đó mất bao lâu?", "item": "t0218" },
+          { "who": "Clerk", "en": "About twenty minutes.", "vi": "Khoảng hai mươi phút." }
+        ]
+      },
+      {
+        "id": "d0034",
+        "title": "Đi xe buýt",
+        "lines": [
+          { "who": "Minh", "en": "Excuse me, does this bus go to the museum?", "vi": "Xin lỗi, xe này có đi qua bảo tàng không ạ?", "item": "t0215" },
+          { "who": "Driver", "en": "Yes, it does.", "vi": "Có." },
+          { "who": "Minh", "en": "Which stop do I get off at?", "vi": "Tôi xuống ở trạm nào ạ?", "item": "t0216" },
+          { "who": "Driver", "en": "Get off at Park Street. I'll tell you.", "vi": "Xuống ở trạm phố Park. Tôi sẽ báo." , "item": "p5356" },
+          { "who": "Minh", "en": "Thank you. How much is the fare?", "vi": "Cảm ơn anh. Giá vé bao nhiêu ạ?", "item": "w1039" },
+          { "who": "Driver", "en": "Two fifty.", "vi": "Hai đô năm mươi." }
+        ]
+      },
+      {
+        "id": "d0035",
+        "title": "Đi taxi",
+        "lines": [
+          { "who": "Driver", "en": "Hi. Where to?", "vi": "Chào anh. Đi đâu ạ?", "item": "t0219" },
+          { "who": "Ben", "en": "Downtown, please. Main and Fifth.", "vi": "Vào trung tâm. Góc phố Main và đường Năm.", "item": "t0207" },
+          { "who": "Driver", "en": "OK. It's rush hour, so it might be slow.", "vi": "Vâng. Đang giờ cao điểm nên có thể đi chậm.", "item": "w598" },
+          { "who": "Ben", "en": "No problem.", "vi": "Không sao." },
+          { "who": "Ben", "en": "Actually, can you drop me off here?", "vi": "À, cho tôi xuống ở đây được không?", "item": "t0220" },
+          { "who": "Driver", "en": "Sure. That's eighteen dollars.", "vi": "Vâng. Của anh mười tám đô." },
+          { "who": "Ben", "en": "Here's twenty. Keep the change.", "vi": "Đây hai mươi. Không cần trả lại đâu.", "item": "t0221" }
+        ]
+      }
+    ]
+  },
   { "id": "hotel", "level": "A2", "name": "Khách sạn, du lịch ngắn", "dialogues": [] },
   { "id": "feeling-sick", "level": "A2", "name": "Không khoẻ, hiệu thuốc", "dialogues": [] }
 ]
