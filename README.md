@@ -4,8 +4,8 @@ Web app giúp người Việt học từ vựng và cụm từ tiếng Anh theo 
 
 ## Tính năng
 
-- **4.799 từ vựng** và **2.446 cụm từ** (phrasal verb, collocation, cụm nối ý, thành ngữ), chia theo 7 band từ 4.0–5.0 đến 8.0+. Mỗi mục có IPA giọng Anh-Anh, từ loại, nghĩa tiếng Việt và câu ví dụ song ngữ. Nghĩa và câu ví dụ đều tự viết.
-- **Họ từ và gốc từ:** 965 họ, gom theo gốc Latin / Hy Lạp (tract = kéo → attract, distract…). Cả họ được học cùng một lượt.
+- **4.843 từ vựng** và **2.490 cụm từ** (phrasal verb, collocation, cụm nối ý, thành ngữ), chia theo 7 band từ 4.0–5.0 đến 8.0+. Mỗi mục có IPA giọng Anh-Anh, từ loại, nghĩa tiếng Việt và câu ví dụ song ngữ. Nghĩa và câu ví dụ đều tự viết.
+- **Họ từ và gốc từ:** 981 họ, gom theo gốc Latin / Hy Lạp (tract = kéo → attract, distract…). Cả họ được học cùng một lượt.
 - **Học theo Stage:**
   1. Giới thiệu: xem thẻ nghĩa, ví dụ, nghe phát âm.
   2. Trắc nghiệm nghĩa: từ → nghĩa, nghĩa → từ, nghe → chọn từ.
