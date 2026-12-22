@@ -638,6 +638,10 @@
   "note": "de- (xuống) + press: đè xuống",
   "members": [
    {
+    "id": "w5435",
+    "word": "depress"
+   },
+   {
     "id": "w1263",
     "word": "depressed"
    },
@@ -924,6 +928,10 @@
    {
     "id": "w2790",
     "word": "submit"
+   },
+   {
+    "id": "w5480",
+    "word": "submission"
    }
   ]
  },
@@ -3478,6 +3486,10 @@
   "note": "",
   "members": [
    {
+    "id": "w5397",
+    "word": "embarrass"
+   },
+   {
     "id": "w1250",
     "word": "embarrassed"
    },
@@ -3530,6 +3542,10 @@
   "note": "",
   "members": [
    {
+    "id": "w5398",
+    "word": "frighten"
+   },
+   {
     "id": "w1253",
     "word": "frightened"
    },
@@ -3546,6 +3562,10 @@
   "note": "",
   "members": [
    {
+    "id": "w5395",
+    "word": "annoy"
+   },
+   {
     "id": "w1254",
     "word": "annoyed"
    },
@@ -3561,6 +3581,10 @@
   "root_vi": "",
   "note": "",
   "members": [
+   {
+    "id": "w5396",
+    "word": "confuse"
+   },
    {
     "id": "w1260",
     "word": "confused"
@@ -3597,6 +3621,10 @@
   "root_vi": "",
   "note": "",
   "members": [
+   {
+    "id": "w5439",
+    "word": "relieve"
+   },
    {
     "id": "w1258",
     "word": "relieved"
@@ -4834,6 +4862,10 @@
   "note": "",
   "members": [
    {
+    "id": "w5408",
+    "word": "comfort"
+   },
+   {
     "word": "comfortable",
     "pos": "adjective"
    },
@@ -5556,6 +5588,10 @@
    {
     "id": "w5290",
     "word": "revolutionary"
+   },
+   {
+    "id": "w5486",
+    "word": "revolutionise"
    }
   ]
  },
@@ -6129,6 +6165,10 @@
   "root_vi": "",
   "note": "",
   "members": [
+   {
+    "id": "w5462",
+    "word": "advance"
+   },
    {
     "id": "w1681",
     "word": "advanced"
@@ -8730,6 +8770,10 @@
   "note": "",
   "members": [
    {
+    "id": "w5431",
+    "word": "urge"
+   },
+   {
     "id": "w4112",
     "word": "urgent"
    },
@@ -9768,6 +9812,10 @@
    {
     "id": "w5363",
     "word": "unconventional"
+   },
+   {
+    "id": "w5540",
+    "word": "convene"
    }
   ]
  },
@@ -11362,6 +11410,10 @@
   "note": "",
   "members": [
    {
+    "id": "w5437",
+    "word": "overwhelm"
+   },
+   {
     "id": "w1946",
     "word": "overwhelmed"
    },
@@ -11868,6 +11920,10 @@
    {
     "id": "w4987",
     "word": "destabilise"
+   },
+   {
+    "id": "w5463",
+    "word": "stabilise"
    }
   ]
  },
@@ -12388,6 +12444,10 @@
    {
     "id": "w4693",
     "word": "overstate"
+   },
+   {
+    "id": "w5422",
+    "word": "statement"
    }
   ]
  },
@@ -15022,6 +15082,10 @@
   "note": "",
   "members": [
    {
+    "id": "w5533",
+    "word": "apprehend"
+   },
+   {
     "id": "w4816",
     "word": "apprehension"
    },
@@ -17264,6 +17328,938 @@
    {
     "word": "unwillingness",
     "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f916",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5454",
+    "word": "administer"
+   },
+   {
+    "id": "w2548",
+    "word": "administration"
+   }
+  ]
+ },
+ {
+  "id": "f917",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5393",
+    "word": "approve"
+   },
+   {
+    "id": "w5421",
+    "word": "approval"
+   },
+   {
+    "word": "disapprove",
+    "pos": "verb"
+   }
+  ]
+ },
+ {
+  "id": "f918",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1530",
+    "word": "authority"
+   },
+   {
+    "id": "w5506",
+    "word": "authorisation"
+   },
+   {
+    "word": "authorise",
+    "pos": "verb"
+   }
+  ]
+ },
+ {
+  "id": "f919",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5429",
+    "word": "merge"
+   },
+   {
+    "id": "w2241",
+    "word": "merger"
+   }
+  ]
+ },
+ {
+  "id": "f920",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5483",
+    "word": "exempt"
+   },
+   {
+    "id": "w4442",
+    "word": "exemption"
+   }
+  ]
+ },
+ {
+  "id": "f921",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5460",
+    "word": "oblige"
+   },
+   {
+    "id": "w2935",
+    "word": "obligation"
+   },
+   {
+    "word": "obligatory",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f922",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5446",
+    "word": "interfere"
+   },
+   {
+    "id": "w4455",
+    "word": "interference"
+   }
+  ]
+ },
+ {
+  "id": "f923",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5502",
+    "word": "align"
+   },
+   {
+    "id": "w4811",
+    "word": "alignment"
+   }
+  ]
+ },
+ {
+  "id": "f924",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5471",
+    "word": "endure"
+   },
+   {
+    "id": "w2318",
+    "word": "endurance"
+   }
+  ]
+ },
+ {
+  "id": "f925",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5500",
+    "word": "dwell"
+   },
+   {
+    "id": "w2620",
+    "word": "dwelling"
+   }
+  ]
+ },
+ {
+  "id": "f926",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5433",
+    "word": "document"
+   },
+   {
+    "id": "w1148",
+    "word": "documentary"
+   },
+   {
+    "word": "documentation",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f927",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w046",
+    "word": "modern"
+   },
+   {
+    "id": "w5432",
+    "word": "modernise"
+   },
+   {
+    "word": "modernisation",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f928",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5474",
+    "word": "suspend"
+   },
+   {
+    "id": "w3168",
+    "word": "suspension"
+   }
+  ]
+ },
+ {
+  "id": "f929",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5515",
+    "word": "daunt"
+   },
+   {
+    "id": "w3822",
+    "word": "daunting"
+   }
+  ]
+ },
+ {
+  "id": "f930",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5405",
+    "word": "bargain"
+   },
+   {
+    "id": "w4788",
+    "word": "bargaining"
+   }
+  ]
+ },
+ {
+  "id": "f931",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5409",
+    "word": "delight"
+   },
+   {
+    "id": "w1262",
+    "word": "delighted"
+   },
+   {
+    "word": "delightful",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f932",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "correct",
+    "pos": "verb"
+   },
+   {
+    "id": "w5425",
+    "word": "correction"
+   }
+  ]
+ },
+ {
+  "id": "f933",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "punctual",
+    "pos": "adjective"
+   },
+   {
+    "id": "w5479",
+    "word": "punctuality"
+   }
+  ]
+ },
+ {
+  "id": "f934",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w1576",
+    "word": "mentor"
+   },
+   {
+    "id": "w5481",
+    "word": "mentorship"
+   }
+  ]
+ },
+ {
+  "id": "f935",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5417",
+    "word": "relate"
+   },
+   {
+    "word": "relation",
+    "pos": "noun"
+   },
+   {
+    "id": "w1201",
+    "word": "relationship"
+   },
+   {
+    "id": "w1202",
+    "word": "relative"
+   },
+   {
+    "id": "w2900",
+    "word": "relatively"
+   }
+  ]
+ },
+ {
+  "id": "f936",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5445",
+    "word": "associate"
+   },
+   {
+    "word": "association",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f937",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5447",
+    "word": "unite"
+   },
+   {
+    "word": "united",
+    "pos": "adjective"
+   },
+   {
+    "word": "unity",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f938",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5455",
+    "word": "insure"
+   },
+   {
+    "id": "w4196",
+    "word": "insurance"
+   }
+  ]
+ },
+ {
+  "id": "f939",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5400",
+    "word": "direct"
+   },
+   {
+    "word": "direction",
+    "pos": "noun"
+   },
+   {
+    "id": "w4336",
+    "word": "directly"
+   },
+   {
+    "id": "w2667",
+    "word": "director"
+   }
+  ]
+ },
+ {
+  "id": "f940",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5498",
+    "word": "detain"
+   },
+   {
+    "id": "w3167",
+    "word": "detention"
+   }
+  ]
+ },
+ {
+  "id": "f941",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5426",
+    "word": "declare"
+   },
+   {
+    "word": "declaration",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f942",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5440",
+    "word": "evacuate"
+   },
+   {
+    "word": "evacuation",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f943",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5441",
+    "word": "navigate"
+   },
+   {
+    "word": "navigation",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f944",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5488",
+    "word": "escalate"
+   },
+   {
+    "word": "escalation",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f945",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5407",
+    "word": "amuse"
+   },
+   {
+    "word": "amused",
+    "pos": "adjective"
+   },
+   {
+    "word": "amusing",
+    "pos": "adjective"
+   },
+   {
+    "word": "amusement",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f946",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5434",
+    "word": "astonish"
+   },
+   {
+    "word": "astonished",
+    "pos": "adjective"
+   },
+   {
+    "word": "astonishing",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f947",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5410",
+    "word": "disgust"
+   },
+   {
+    "word": "disgusted",
+    "pos": "adjective"
+   },
+   {
+    "word": "disgusting",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f948",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5411",
+    "word": "fascinate"
+   },
+   {
+    "word": "fascinated",
+    "pos": "adjective"
+   },
+   {
+    "word": "fascinating",
+    "pos": "adjective"
+   },
+   {
+    "word": "fascination",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f949",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5413",
+    "word": "terrify"
+   },
+   {
+    "word": "terrified",
+    "pos": "adjective"
+   },
+   {
+    "word": "terrifying",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f950",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5465",
+    "word": "horrify"
+   },
+   {
+    "word": "horrified",
+    "pos": "adjective"
+   },
+   {
+    "word": "horrifying",
+    "pos": "adjective"
+   },
+   {
+    "word": "horror",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f951",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5466",
+    "word": "humiliate"
+   },
+   {
+    "word": "humiliated",
+    "pos": "adjective"
+   },
+   {
+    "word": "humiliating",
+    "pos": "adjective"
+   },
+   {
+    "word": "humiliation",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f952",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5436",
+    "word": "irritate"
+   },
+   {
+    "word": "irritated",
+    "pos": "adjective"
+   },
+   {
+    "word": "irritating",
+    "pos": "adjective"
+   },
+   {
+    "word": "irritation",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f953",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5534",
+    "word": "exasperate"
+   },
+   {
+    "word": "exasperated",
+    "pos": "adjective"
+   },
+   {
+    "word": "exasperating",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f954",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5514",
+    "word": "bewilder"
+   },
+   {
+    "word": "bewildered",
+    "pos": "adjective"
+   },
+   {
+    "word": "bewildering",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f955",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5464",
+    "word": "distress"
+   },
+   {
+    "word": "distressed",
+    "pos": "adjective"
+   },
+   {
+    "word": "distressing",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f956",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5438",
+    "word": "puzzle"
+   },
+   {
+    "word": "puzzled",
+    "pos": "adjective"
+   },
+   {
+    "word": "puzzling",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f957",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5518",
+    "word": "startle"
+   },
+   {
+    "word": "startled",
+    "pos": "adjective"
+   },
+   {
+    "word": "startling",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f958",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5493",
+    "word": "outrage"
+   },
+   {
+    "word": "outraged",
+    "pos": "adjective"
+   },
+   {
+    "word": "outrageous",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f959",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5490",
+    "word": "captivate"
+   },
+   {
+    "word": "captivating",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f960",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5492",
+    "word": "grieve"
+   },
+   {
+    "word": "grief",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f961",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5505",
+    "word": "omit"
+   },
+   {
+    "word": "omission",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f962",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "id": "w5444",
+    "word": "expire"
+   },
+   {
+    "word": "expiry",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f963",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "cook",
+    "pos": "verb"
+   },
+   {
+    "id": "w5424",
+    "word": "undercooked"
+   },
+   {
+    "word": "overcooked",
+    "pos": "adjective"
+   }
+  ]
+ },
+ {
+  "id": "f964",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "enclose",
+    "pos": "verb"
+   },
+   {
+    "id": "w5451",
+    "word": "enclosed"
+   },
+   {
+    "word": "enclosure",
+    "pos": "noun"
+   }
+  ]
+ },
+ {
+  "id": "f965",
+  "root": "",
+  "root_vi": "",
+  "note": "",
+  "members": [
+   {
+    "word": "orient",
+    "pos": "verb"
+   },
+   {
+    "id": "w5477",
+    "word": "orientation"
    }
   ]
  }
