@@ -11,8 +11,8 @@ const T = "2026-11-25";
 let seed = 7; const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
 
 test("chỉ lấy mục đã duyệt", () => {
-  assert.equal(items.filter((x) => x.deck === "words").length, 4700);
-  assert.equal(items.filter((x) => x.deck === "phrases").length, 2633);
+  assert.equal(items.filter((x) => x.deck === "words").length, 4244);
+  assert.equal(items.filter((x) => x.deck === "phrases").length, 3089);
   assert.deepEqual(L.normalizeItems([{ id: "x", approved: false }], []), []);
 });
 test("addDays qua tháng, năm", () => {
@@ -147,7 +147,7 @@ test("từ mới thêm cho họ từ: câu ví dụ chứa đúng từ", () => {
 
 test("cụm từ: chia nhóm và dạng câu", () => {
   const n = { A: 0, B: 0, C: 0 }; for (const x of phrases) n[L.phraseGroup(x)]++;
-  assert.deepEqual(n, { A: 2345, B: 121, C: 167 });
+  assert.deepEqual(n, { A: 2801, B: 121, C: 167 });
   for (const x of phrases) for (const opts of [OPTS, MUTE]) {
     const k2 = L.stageKinds(x, 2, opts), k3 = L.stageKinds(x, 3, opts), g = L.phraseGroup(x);
     assert.ok(k2.length >= 2 && k3.length >= 1 && new Set([...k2, ...k3]).size === k2.length + k3.length, x.text);
