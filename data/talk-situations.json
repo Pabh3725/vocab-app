@@ -672,5 +672,11 @@
     "level": "B1",
     "name": "Giao hàng, bưu phẩm",
     "dialogues": []
+  },
+  {
+    "id": "business-travel",
+    "level": "B1",
+    "name": "Đi công tác",
+    "dialogues": []
   }
 ]
