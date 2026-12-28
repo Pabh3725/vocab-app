@@ -92627,8 +92627,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khi có các kết quả trái ngược nhau.",
+  "usage": "in light of contradictory findings"
  },
  {
   "id": "p4412",
@@ -92648,8 +92648,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Do các giới hạn về phương pháp.",
+  "usage": "in view of the methodological constraints"
  },
  {
   "id": "p4413",
@@ -92669,8 +92669,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dựa vào bằng chứng ban đầu.",
+  "usage": "on the strength of preliminary evidence"
  },
  {
   "id": "p4414",
@@ -92690,8 +92690,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dựa trên việc kiểm chứng độc lập.",
+  "usage": "on the basis of independent verification"
  },
  {
   "id": "p4415",
@@ -92711,8 +92711,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Theo đúng quy trình đã quy định.",
+  "usage": "in accordance with established protocols"
  },
  {
   "id": "p4416",
@@ -92732,8 +92732,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khớp với bằng chứng hiện có.",
+  "usage": "in keeping with the available evidence"
  },
  {
   "id": "p4417",
@@ -92753,8 +92753,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tương xứng với mức rủi ro.",
+  "usage": "in proportion to the risks involved"
  },
  {
   "id": "p4418",
@@ -92774,8 +92774,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Có đối chiếu với bộ dữ liệu gốc.",
+  "usage": "with reference to the original dataset"
  },
  {
   "id": "p4419",
@@ -92795,8 +92795,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "So với nhóm không được can thiệp.",
+  "usage": "by comparison with the control group"
  },
  {
   "id": "p4420",
@@ -92816,8 +92816,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Kết hợp thêm các cuộc phỏng vấn.",
+  "usage": "in conjunction with supplementary interviews"
  },
  {
   "id": "p4421",
@@ -92837,8 +92837,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhờ phương pháp nhất quán.",
+  "usage": "by virtue of methodological consistency"
  },
  {
   "id": "p4422",
@@ -92858,8 +92858,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phải hy sinh độ chính xác phân tích.",
+  "usage": "at the expense of analytical precision"
  },
  {
   "id": "p4423",
@@ -92879,8 +92879,8 @@
   "band_max": 9,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vừa sát ngưỡng có ý nghĩa thống kê.",
+  "usage": "at the margins of statistical significance"
  },
  {
   "id": "p4424",
@@ -92900,8 +92900,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trong mức không chắc chắn chấp nhận được.",
+  "usage": "within the bounds of reasonable uncertainty"
  },
  {
   "id": "p4425",
@@ -92921,8 +92921,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vượt quá những gì dữ liệu cho thấy.",
+  "usage": "beyond the scope of the available data"
  },
  {
   "id": "p4426",
@@ -92942,8 +92942,8 @@
   "band_max": 9,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Có thể sai số đo lớn.",
+  "usage": "subject to substantial measurement error"
  },
  {
   "id": "p4427",
@@ -92963,8 +92963,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bất chấp bằng chứng hiện có.",
+  "usage": "in defiance of the available evidence"
  },
  {
   "id": "p4428",
@@ -92984,8 +92984,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trái với phần lớn bằng chứng.",
+  "usage": "against the weight of the evidence"
  },
  {
   "id": "p4429",
@@ -93005,8 +93005,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Có tính đến sự không chắc chắn.",
+  "usage": "with due regard for uncertainty"
  },
  {
   "id": "p4430",
@@ -93026,8 +93026,8 @@
   "band_max": 9,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhằm xác định nguyên nhân – kết quả.",
+  "usage": "for the purposes of causal identification"
  },
  {
   "id": "p4431",
@@ -93047,8 +93047,8 @@
   "band_max": 9,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khi khó quan sát được đầy đủ.",
+  "usage": "under conditions of limited observability"
  },
  {
   "id": "p4432",
@@ -93068,8 +93068,8 @@
   "band_max": 9,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "So với tình huống giả định không có can thiệp.",
+  "usage": "in relation to the counterfactual scenario"
  },
  {
   "id": "p4433",
@@ -93089,8 +93089,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dựa vào các chuẩn so sánh độc lập.",
+  "usage": "by reference to independent benchmarks"
  },
  {
   "id": "p4434",
@@ -93110,8 +93110,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ở chỗ giao nhau của nhiều ngành.",
+  "usage": "at the intersection of multiple disciplines"
  },
  {
   "id": "p4435",
@@ -93131,8 +93131,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trong nghiên cứu theo dõi qua nhiều năm.",
+  "usage": "in the context of longitudinal research"
  },
  {
   "id": "p4436",
@@ -93152,8 +93152,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thuộc quyền quản lý của chính quyền địa phương.",
+  "usage": "under the jurisdiction of local authorities"
  },
  {
   "id": "p4437",
@@ -93173,8 +93173,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trong phạm vi nhiệm vụ của cơ quan quản lý.",
+  "usage": "within the remit of the regulator"
  },
  {
   "id": "p4438",
@@ -93194,8 +93194,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ngoài phạm vi giám sát của quốc hội.",
+  "usage": "outside the remit of parliamentary oversight"
  },
  {
   "id": "p4439",
@@ -93215,8 +93215,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đúng theo nghĩa vụ luật định.",
+  "usage": "in compliance with statutory obligations"
  },
  {
   "id": "p4440",
@@ -93236,8 +93236,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vi phạm các bảo đảm thủ tục cơ bản.",
+  "usage": "in violation of basic procedural safeguards"
  },
  {
   "id": "p4441",
@@ -93257,8 +93257,8 @@
   "band_max": 9,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trái với nguyên tắc đã thống nhất.",
+  "usage": "in contravention of the agreed principles"
  },
  {
   "id": "p4442",
@@ -93278,8 +93278,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thông qua trọng tài độc lập.",
+  "usage": "settle disputes by means of independent arbitration"
  },
  {
   "id": "p4443",
@@ -93299,8 +93299,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhằm giành thêm quyền tự chủ.",
+  "usage": "in pursuit of greater institutional autonomy"
  },
  {
   "id": "p4444",
@@ -93320,8 +93320,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tùy cơ quan có thẩm quyền quyết định.",
+  "usage": "at the discretion of the relevant authority"
  },
  {
   "id": "p4445",
@@ -93341,8 +93341,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vì tôn trọng phong tục địa phương.",
+  "usage": "in deference to local customs"
  },
  {
   "id": "p4446",
@@ -93362,8 +93362,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nếu không tuân thủ quy định.",
+  "usage": "in the event of regulatory non-compliance"
  },
  {
   "id": "p4447",
@@ -93383,8 +93383,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Song song với cải cách rộng hơn.",
+  "usage": "in tandem with wider institutional reform"
  },
  {
   "id": "p4448",
@@ -93404,8 +93404,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khác với việc tự nguyện tự quản.",
+  "usage": "as distinct from voluntary self-regulation"
  },
  {
   "id": "p4449",
@@ -93425,8 +93425,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mượn cớ bảo vệ công chúng.",
+  "usage": "under the guise of public protection"
  },
  {
   "id": "p4450",
@@ -93446,8 +93446,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trước sự phản đối có tổ chức.",
+  "usage": "in the face of organised opposition"
  },
  {
   "id": "p4451",
@@ -93467,8 +93467,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trong bối cảnh thiết chế đang thay đổi.",
+  "usage": "against the backdrop of institutional change"
  },
  {
   "id": "p4452",
@@ -93488,8 +93488,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Để phòng các vụ kiện sau này.",
+  "usage": "in anticipation of future legal challenges"
  },
  {
   "id": "p4453",
@@ -93509,8 +93509,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Theo nguyên tắc phòng ngừa trước.",
+  "usage": "in line with the precautionary principle"
  },
  {
   "id": "p4454",
@@ -93530,8 +93530,8 @@
   "band_max": 7.5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lấy lý do an ninh quốc gia.",
+  "usage": "in the name of national security"
  },
  {
   "id": "p4455",
@@ -93551,8 +93551,8 @@
   "band_max": 9,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Theo lệnh của quan chức cấp cao.",
+  "usage": "at the behest of senior officials"
  },
  {
   "id": "p4456",
@@ -93572,8 +93572,8 @@
   "band_max": 9,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thay vì lấy ý kiến thực chất.",
+  "usage": "in lieu of meaningful consultation"
  },
  {
   "id": "p4457",
@@ -93593,8 +93593,8 @@
   "band_max": 8,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trừ vài trường hợp được quy định hẹp.",
+  "usage": "with the exception of narrowly defined cases"
  },
  {
   "id": "p4458",
@@ -93614,8 +93614,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tập trung vào bằng chứng quyết định.",
+  "usage": "home in on the decisive evidence"
  },
  {
   "id": "p4459",
@@ -93635,8 +93635,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhắm vào điểm mâu thuẫn chính.",
+  "usage": "home in on the central inconsistency"
  },
  {
   "id": "p4460",
@@ -93656,8 +93656,8 @@
   "band_max": 8,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lục tìm ra các giả định ẩn.",
+  "usage": "ferret out hidden assumptions"
  },
  {
   "id": "p4461",
@@ -93677,8 +93677,8 @@
   "band_max": 8,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tìm ra nguyên nhân sự sai lệch.",
+  "usage": "ferret out the source of the discrepancy"
  },
  {
   "id": "p4462",
@@ -93698,8 +93698,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm rõ những khác biệt tinh tế.",
+  "usage": "tease out the subtle distinctions"
  },
  {
   "id": "p4463",
@@ -93719,8 +93719,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lọc kỹ các báo cáo trái ngược.",
+  "usage": "sift through contradictory reports"
  },
  {
   "id": "p4464",
@@ -93740,8 +93740,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lọc kỹ một lượng lớn bằng chứng.",
+  "usage": "sift through a large body of evidence"
  },
  {
   "id": "p4465",
@@ -93761,8 +93761,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ghép thông tin thành lời giải thích mạch lạc.",
+  "usage": "piece together a coherent explanation"
  },
  {
   "id": "p4466",
@@ -93782,8 +93782,8 @@
   "band_max": 7,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ghép lại trình tự sự việc.",
+  "usage": "piece together the sequence of events"
  },
  {
   "id": "p4467",
@@ -93803,8 +93803,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tập trung vào giả định then chốt.",
+  "usage": "zero in on the pivotal assumption"
  },
  {
   "id": "p4468",
@@ -93824,8 +93824,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tập trung vào nguyên nhân bị bỏ quên.",
+  "usage": "zero in on a neglected causal factor"
  },
  {
   "id": "p4469",
@@ -93845,8 +93845,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bổ sung chi tiết cho phần lý thuyết.",
+  "usage": "flesh out the theoretical account"
  },
  {
   "id": "p4470",
@@ -93866,8 +93866,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trình bày chi tiết hệ quả thực tế.",
+  "usage": "flesh out the practical implications"
  },
  {
   "id": "p4471",
@@ -93887,8 +93887,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nói rõ lý do cơ bản.",
+  "usage": "spell out the underlying rationale"
  },
  {
   "id": "p4472",
@@ -93908,8 +93908,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nói rõ điều kiện để thành công.",
+  "usage": "spell out the conditions for success"
  },
  {
   "id": "p4473",
@@ -93929,8 +93929,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đưa bằng chứng cho tuyên bố đang bị tranh cãi.",
+  "usage": "back up a contested assertion"
  },
  {
   "id": "p4474",
@@ -93950,8 +93950,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chứng tỏ giả thuyết ban đầu đúng.",
+  "usage": "The data bear out the original hypothesis."
  },
  {
   "id": "p4475",
@@ -93971,8 +93971,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xác nhận xu hướng như dự đoán.",
+  "usage": "bear out the expected pattern"
  },
  {
   "id": "p4476",
@@ -93992,8 +93992,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm nghi ngờ tính hợp lý của phép so sánh.",
+  "usage": "call into question the validity of the comparison"
  },
  {
   "id": "p4477",
@@ -94013,8 +94013,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm nghi ngờ sự đồng thuận bề ngoài.",
+  "usage": "call into question the apparent consensus"
  },
  {
   "id": "p4478",
@@ -94034,8 +94034,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm nghi ngờ độ tin cậy của ước tính.",
+  "usage": "cast doubt on the reliability of the estimate"
  },
  {
   "id": "p4479",
@@ -94055,8 +94055,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm nghi ngờ lợi ích được nêu.",
+  "usage": "cast doubt on the claimed benefits"
  },
  {
   "id": "p4480",
@@ -94076,8 +94076,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vô tình củng cố định kiến sẵn có.",
+  "usage": "play into pre-existing prejudices"
  },
  {
   "id": "p4481",
@@ -94097,8 +94097,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vô tình củng cố cách kể chuyện quá đơn giản.",
+  "usage": "play into an oversimplified narrative"
  },
  {
   "id": "p4482",
@@ -94118,8 +94118,8 @@
   "band_max": 8,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chăm chú đọc kỹ tài liệu lưu trữ.",
+  "usage": "pore over archival records"
  },
  {
   "id": "p4483",
@@ -94139,8 +94139,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xử lý chỗ không nhất quán trong phương pháp.",
+  "usage": "iron out methodological inconsistencies"
  },
  {
   "id": "p4484",
@@ -94160,8 +94160,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giải quyết các vướng mắc thủ tục còn lại.",
+  "usage": "iron out remaining procedural problems"
  },
  {
   "id": "p4485",
@@ -94181,8 +94181,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thu hẹp các cách giải thích có thể.",
+  "usage": "narrow down the plausible explanations"
  },
  {
   "id": "p4486",
@@ -94202,8 +94202,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thu hẹp các lựa chọn.",
+  "usage": "narrow down the set of alternatives"
  },
  {
   "id": "p4487",
@@ -94223,8 +94223,8 @@
   "band_max": 7,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Loại bỏ một cách giải thích khác.",
+  "usage": "rule out a competing explanation"
  },
  {
   "id": "p4488",
@@ -94244,8 +94244,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Loại trừ khả năng chọn mẫu bị lệch.",
+  "usage": "rule out the possibility of selection bias"
  },
  {
   "id": "p4489",
@@ -94265,8 +94265,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tìm nguồn gốc ở một quyết định chính sách trước.",
+  "usage": "trace sth back to an earlier policy decision"
  },
  {
   "id": "p4490",
@@ -94286,8 +94286,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tìm ra gốc là một giả định sai ban đầu.",
+  "usage": "trace sth back to a flawed initial assumption"
  },
  {
   "id": "p4491",
@@ -94307,8 +94307,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dựa vào nghiên cứu liên ngành.",
+  "usage": "draw upon interdisciplinary research"
  },
  {
   "id": "p4492",
@@ -94328,8 +94328,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dựa vào bằng chứng tích lũy nhiều thập kỷ.",
+  "usage": "draw upon decades of accumulated evidence"
  },
  {
   "id": "p4493",
@@ -94349,8 +94349,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Gạt đi lo ngại đạo đức quan trọng.",
+  "usage": "brush aside important ethical concerns"
  },
  {
   "id": "p4494",
@@ -94370,8 +94370,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Siết chặt chống trốn thuế có hệ thống.",
+  "usage": "clamp down on systematic tax evasion"
  },
  {
   "id": "p4495",
@@ -94391,8 +94391,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Siết chặt chống gian lận mua sắm công.",
+  "usage": "clamp down on fraudulent procurement"
  },
  {
   "id": "p4496",
@@ -94412,8 +94412,8 @@
   "band_max": 7,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trấn áp việc đổ rác trái phép.",
+  "usage": "crack down on illegal dumping"
  },
  {
   "id": "p4497",
@@ -94433,8 +94433,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trấn áp các đường dây lừa đảo.",
+  "usage": "crack down on organised fraud"
  },
  {
   "id": "p4498",
@@ -94454,8 +94454,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Kiên quyết chống lại áp lực của tổ chức.",
+  "usage": "stand up to institutional pressure"
  },
  {
   "id": "p4499",
@@ -94475,8 +94475,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dám chống lại các nhóm lợi ích mạnh.",
+  "usage": "stand up to powerful vested interests"
  },
  {
   "id": "p4500",
@@ -94496,8 +94496,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phản đối hạn chế tùy tiện.",
+  "usage": "push back against arbitrary restrictions"
  },
  {
   "id": "p4501",
@@ -94517,8 +94517,8 @@
   "band_max": 7,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phản đối cách đối xử phân biệt.",
+  "usage": "push back against discriminatory practices"
  },
  {
   "id": "p4502",
@@ -94538,8 +94538,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chịu làm theo tiêu chuẩn mới.",
+  "usage": "fall in line with new compliance standards"
  },
  {
   "id": "p4503",
@@ -94559,8 +94559,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chịu khuất phục trước áp lực bên ngoài.",
+  "usage": "bow to external pressure"
  },
  {
   "id": "p4504",
@@ -94580,8 +94580,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhượng bộ trước yêu sách của các nhóm vận động.",
+  "usage": "bow to the demands of powerful lobbies"
  },
  {
   "id": "p4505",
@@ -94601,8 +94601,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thôi giữ lập trường cứng nhắc.",
+  "usage": "back down from an inflexible position"
  },
  {
   "id": "p4506",
@@ -94622,8 +94622,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Rút lại yêu cầu không thực tế.",
+  "usage": "back down from an unrealistic demand"
  },
  {
   "id": "p4507",
@@ -94643,8 +94643,8 @@
   "band_max": 8,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Rút lại một phần lời hứa công khai quá lớn.",
+  "usage": "walk back a sweeping public promise"
  },
  {
   "id": "p4508",
@@ -94664,8 +94664,8 @@
   "band_max": 8,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Rút lại phần nào tuyên bố trước.",
+  "usage": "walk back an earlier assertion"
  },
  {
   "id": "p4509",
@@ -94685,8 +94685,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm yếu đi các biện pháp bảo vệ đề xuất.",
+  "usage": "water down the proposed safeguards"
  },
  {
   "id": "p4510",
@@ -94706,8 +94706,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nới lỏng tiêu chuẩn môi trường khắt khe.",
+  "usage": "water down strict environmental standards"
  },
  {
   "id": "p4511",
@@ -94727,8 +94727,8 @@
   "band_max": 7,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thu nhỏ chương trình tài trợ đầy tham vọng.",
+  "usage": "scale back an ambitious funding programme"
  },
  {
   "id": "p4512",
@@ -94748,8 +94748,8 @@
   "band_max": 7,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thu nhỏ dự án không bền vững.",
+  "usage": "scale back an unsustainable project"
  },
  {
   "id": "p4513",
@@ -94769,8 +94769,8 @@
   "band_max": 7,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bỏ dần hệ thống báo cáo cũ.",
+  "usage": "phase out outdated reporting systems"
  },
  {
   "id": "p4514",
@@ -94790,8 +94790,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bãi bỏ dần các quy định bảo vệ người tiêu dùng.",
+  "usage": "roll back consumer protections"
  },
  {
   "id": "p4515",
@@ -94811,8 +94811,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đảo ngược các thành quả chính sách trước.",
+  "usage": "roll back earlier policy gains"
  },
  {
   "id": "p4516",
@@ -94832,8 +94832,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Củng cố uy tín của thiết chế.",
+  "usage": "shore up the credibility of institutions"
  },
  {
   "id": "p4517",
@@ -94853,8 +94853,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Củng cố tài chính công đang yếu.",
+  "usage": "shore up fragile public finances"
  },
  {
   "id": "p4518",
@@ -94874,8 +94874,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hỗ trợ để giữ các ngành kém cạnh tranh tồn tại.",
+  "usage": "prop up uncompetitive industries"
  },
  {
   "id": "p4519",
@@ -94895,8 +94895,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đỡ các ngân hàng sắp sụp đổ.",
+  "usage": "prop up failing financial institutions"
  },
  {
   "id": "p4520",
@@ -94916,8 +94916,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bắt chịu trách nhiệm về thất bại hệ thống.",
+  "usage": "hold sb accountable for systematic failures"
  },
  {
   "id": "p4521",
@@ -94937,8 +94937,8 @@
   "band_max": 7,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bắt chịu trách nhiệm vì phụ lòng tin của dân.",
+  "usage": "hold sb accountable for breaches of public trust"
  },
  {
   "id": "p4522",
@@ -94958,8 +94958,8 @@
   "band_max": 8,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phải chịu trách nhiệm về sai sót thủ tục.",
+  "usage": "answer for serious procedural errors"
  },
  {
   "id": "p4523",
@@ -94979,8 +94979,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thực hiện đến cùng cam kết minh bạch.",
+  "usage": "follow through on a commitment to transparency"
  },
  {
   "id": "p4524",
@@ -95000,8 +95000,8 @@
   "band_max": 7,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm đến cùng các cải cách đã thống nhất.",
+  "usage": "follow through on agreed reforms"
  },
  {
   "id": "p4525",
@@ -95021,8 +95021,8 @@
   "band_max": 7,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tiếp tục xử lý khiếu nại còn tồn đọng.",
+  "usage": "follow up on unresolved complaints"
  },
  {
   "id": "p4526",
@@ -95042,8 +95042,8 @@
   "band_max": 7,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thực hiện tiếp các khuyến nghị trước.",
+  "usage": "follow up on earlier recommendations"
  },
  {
   "id": "p4527",
@@ -95063,8 +95063,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thương lượng vất vả để có thỏa hiệp khả thi.",
+  "usage": "hammer out a workable compromise"
  },
  {
   "id": "p4528",
@@ -95084,8 +95084,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thương lượng để đạt thỏa thuận ràng buộc.",
+  "usage": "hammer out a binding agreement"
  },
  {
   "id": "p4529",
@@ -95105,8 +95105,8 @@
   "band_max": 8,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bàn kỹ để chốt chi tiết cải cách.",
+  "usage": "thrash out the details of reform"
  },
  {
   "id": "p4530",
@@ -95126,8 +95126,8 @@
   "band_max": 8,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bàn kỹ để thống nhất các ưu tiên.",
+  "usage": "thrash out competing policy priorities"
  },
  {
   "id": "p4531",
@@ -95147,8 +95147,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tạo ra thay đổi căn bản trong suy nghĩ.",
+  "usage": "bring about a fundamental shift in attitudes"
  },
  {
   "id": "p4532",
@@ -95168,8 +95168,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tạo ra thay đổi lâu dài trong thiết chế.",
+  "usage": "bring about lasting institutional change"
  },
  {
   "id": "p4533",
@@ -95189,8 +95189,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mở ra cải cách quy định sâu rộng.",
+  "usage": "usher in far-reaching regulatory reform"
  },
  {
   "id": "p4534",
@@ -95210,8 +95210,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tạo điều kiện cho hợp tác giữa các nước.",
+  "usage": "pave the way for cross-border cooperation"
  },
  {
   "id": "p4535",
@@ -95231,8 +95231,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tạo tiền đề cho khung chính sách bao quát hơn.",
+  "usage": "pave the way for a more inclusive framework"
  },
  {
   "id": "p4536",
@@ -95252,8 +95252,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khởi đầu một chuỗi cải cách.",
+  "usage": "set in motion a cycle of institutional reform"
  },
  {
   "id": "p4537",
@@ -95273,8 +95273,8 @@
   "band_max": 7.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khởi đầu một sự thay đổi xã hội sâu sắc.",
+  "usage": "set in motion a profound social transformation"
  },
  {
   "id": "p4538",
@@ -95294,8 +95294,8 @@
   "band_max": 8,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói chưa dám gọi là thành công trọn vẹn.",
+  "usage": "dùng khi đánh giá thận trọng"
  },
  {
   "id": "p4539",
@@ -95315,8 +95315,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu hiểu vì sao cách hiểu đó hấp dẫn.",
+  "usage": "I can see why that interpretation is appealing, but…"
  },
  {
   "id": "p4540",
@@ -95336,8 +95336,8 @@
   "band_max": 8,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói có lý nhưng vẫn còn nghi vấn.",
+  "usage": "That seems plausible, though not beyond question."
  },
  {
   "id": "p4541",
@@ -95357,8 +95357,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu cảnh báo không kết luận quá rộng.",
+  "usage": "I'd be cautious about drawing such a broad conclusion."
  },
  {
   "id": "p4542",
@@ -95378,8 +95378,8 @@
   "band_max": 8,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói câu trả lời của mình có điều kiện.",
+  "usage": "My view is more qualified than a simple yes or no."
  },
  {
   "id": "p4543",
@@ -95399,8 +95399,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói như vậy là nói quá.",
+  "usage": "I think that would be overstating the case."
  },
  {
   "id": "p4544",
@@ -95420,8 +95420,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu cảnh báo không áp dụng cho mọi trường hợp.",
+  "usage": "I'd be wary of treating that as a universal rule."
  },
  {
   "id": "p4545",
@@ -95441,8 +95441,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhấn mạnh tầm quan trọng của hoàn cảnh.",
+  "usage": "I'd place a fairly strong emphasis on context."
  },
  {
   "id": "p4546",
@@ -95483,8 +95483,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói thực tế phức tạp hơn.",
+  "usage": "I suspect the reality is rather more complicated."
  },
  {
   "id": "p4548",
@@ -95504,8 +95504,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu đồng ý một phần.",
+  "usage": "I find the argument persuasive up to a point."
  },
  {
   "id": "p4549",
@@ -95525,8 +95525,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu phân biệt ý định với kết quả thực tế.",
+  "usage": "I'd make a distinction between intention and impact."
  },
  {
   "id": "p4550",
@@ -95546,8 +95546,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói không nên tin hẳn tuyên bố đó.",
+  "usage": "That claim needs to be taken with some caution."
  },
  {
   "id": "p4551",
@@ -95567,8 +95567,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói bằng chứng chưa đủ chắc.",
+  "usage": "I don't think the evidence supports that level of certainty."
  },
  {
   "id": "p4552",
@@ -95588,8 +95588,8 @@
   "band_max": 8,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói khó trả lời dứt khoát.",
+  "usage": "It's difficult to be categorical about this."
  },
  {
   "id": "p4553",
@@ -95609,8 +95609,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu bổ sung hai điều kiện.",
+  "usage": "I would qualify that statement in two ways. First, …"
  },
  {
   "id": "p4554",
@@ -95630,8 +95630,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói có thể chưa thấy toàn cảnh.",
+  "usage": "We may be looking at only part of the picture."
  },
  {
   "id": "p4555",
@@ -95651,8 +95651,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu tạm chưa đánh giá.",
+  "usage": "I'd rather reserve judgement until more is known."
  },
  {
   "id": "p4556",
@@ -95672,8 +95672,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói cần so lợi với hại.",
+  "usage": "I think the benefits have to be weighed against the risks."
  },
  {
   "id": "p4557",
@@ -95693,8 +95693,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu đặt vấn đề lợi ích có lâu dài không.",
+  "usage": "One question is whether the gains are sustainable."
  },
  {
   "id": "p4558",
@@ -95714,8 +95714,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhắc xem cả cái giá của lựa chọn bị bỏ.",
+  "usage": "I'd look at the opportunity costs as well."
  },
  {
   "id": "p4559",
@@ -95735,8 +95735,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói phải xem thực tế có hiệu quả không.",
+  "usage": "The real test is whether it works in practice."
  },
  {
   "id": "p4560",
@@ -95756,8 +95756,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói đánh giá theo kết quả lâu dài.",
+  "usage": "I would judge it by its long-term consequences."
  },
  {
   "id": "p4561",
@@ -95777,8 +95777,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu gợi ý xem ai được lợi.",
+  "usage": "It's worth asking who stands to benefit."
  },
  {
   "id": "p4562",
@@ -95798,8 +95798,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu lo cho người bị bỏ lại.",
+  "usage": "I'm more concerned about the people who may be left behind."
  },
  {
   "id": "p4563",
@@ -95819,8 +95819,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói sự đánh đổi không dễ thấy.",
+  "usage": "The trade-offs are much less obvious than they appear."
  },
  {
   "id": "p4564",
@@ -95840,8 +95840,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu đề nghị xem xét động lực bên dưới trước.",
+  "usage": "I would start by examining the underlying incentives."
  },
  {
   "id": "p4565",
@@ -95861,8 +95861,8 @@
   "band_max": 8,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu đồng ý có điều kiện.",
+  "usage": "It may be a sensible measure, provided the safeguards are adequate."
  },
  {
   "id": "p4566",
@@ -95882,8 +95882,8 @@
   "band_max": 8,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói đúng về lý thuyết nhưng khó làm.",
+  "usage": "It seems defensible in principle but hard to implement."
  },
  {
   "id": "p4567",
@@ -95903,8 +95903,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói cần nhiều biện pháp.",
+  "usage": "I doubt a single policy can address all those causes."
  },
  {
   "id": "p4568",
@@ -95924,8 +95924,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói cách làm có ưu và nhược.",
+  "usage": "The approach has merit, though it isn't without drawbacks."
  },
  {
   "id": "p4569",
@@ -95945,8 +95945,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu ủng hộ thay đổi từ từ.",
+  "usage": "I'd favour a phased approach rather than an abrupt change."
  },
  {
   "id": "p4570",
@@ -95966,8 +95966,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nêu lý do phản đối mạnh nhất.",
+  "usage": "The strongest objection, to my mind, is the cost."
  },
  {
   "id": "p4571",
@@ -95987,8 +95987,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói tùy vào bên thực hiện.",
+  "usage": "That would depend heavily on who is responsible for delivery."
  },
  {
   "id": "p4572",
@@ -96008,8 +96008,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhắc hiệu quả không đồng nghĩa công bằng.",
+  "usage": "I wouldn't assume that efficiency always means fairness."
  },
  {
   "id": "p4573",
@@ -96029,8 +96029,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu đề xuất thỏa hiệp.",
+  "usage": "The more realistic option might be a compromise."
  },
  {
   "id": "p4574",
@@ -96050,8 +96050,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu ghi nhận ý nhưng kết luận khác.",
+  "usage": "I take your point, although I'd draw a different conclusion."
  },
  {
   "id": "p4575",
@@ -96071,8 +96071,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu thừa nhận lời phản biện hợp lý.",
+  "usage": "That's a fair challenge to my argument."
  },
  {
   "id": "p4576",
@@ -96092,8 +96092,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói góc nhìn mới với mình.",
+  "usage": "I hadn't considered that angle in quite the same way."
  },
  {
   "id": "p4577",
@@ -96113,8 +96113,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu đề nghị tách tác động ngắn và dài hạn.",
+  "usage": "Could we separate the short-term effects from the long-term ones?"
  },
  {
   "id": "p4578",
@@ -96155,8 +96155,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu chỉ ra hai bên hiểu từ khác nhau.",
+  "usage": "I think we're working with different definitions of the term."
  },
  {
   "id": "p4580",
@@ -96176,8 +96176,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu đề nghị làm rõ giả định trước.",
+  "usage": "Before we disagree, could we clarify the assumptions?"
  },
  {
   "id": "p4581",
@@ -96197,8 +96197,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu hỏi về cách người kia lập luận.",
+  "usage": "I'd be interested to hear how you reached that conclusion."
  },
  {
   "id": "p4582",
@@ -96239,8 +96239,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói hai quan điểm có thể dung hòa.",
+  "usage": "I don't think our positions are necessarily incompatible."
  },
  {
   "id": "p4584",
@@ -96260,8 +96260,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói mỗi bên coi trọng yếu tố khác.",
+  "usage": "Perhaps we're placing weight on different factors."
  },
  {
   "id": "p4585",
@@ -96281,8 +96281,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu xin phản biện nhẹ.",
+  "usage": "Can I push back slightly on that assumption?"
  },
  {
   "id": "p4586",
@@ -96302,8 +96302,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu mở rộng sang vấn đề trách nhiệm.",
+  "usage": "That raises a wider question about accountability."
  },
  {
   "id": "p4587",
@@ -96323,8 +96323,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói chưa hoàn toàn tin.",
+  "usage": "I'm not entirely persuaded by that explanation."
  },
  {
   "id": "p4588",
@@ -96344,8 +96344,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhờ giải thích thêm sự phân biệt.",
+  "usage": "Could you expand on the distinction you just made?"
  },
  {
   "id": "p4589",
@@ -96365,8 +96365,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói cách hiểu đó hẹp.",
+  "usage": "That strikes me as a rather narrow interpretation."
  },
  {
   "id": "p4590",
@@ -96386,8 +96386,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhắc liên quan không có nghĩa là gây ra.",
+  "usage": "Let's not conflate correlation with causation."
  },
  {
   "id": "p4591",
@@ -96407,8 +96407,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói phản đối đó cần trả lời nghiêm túc.",
+  "usage": "I think that objection deserves a substantive response."
  },
  {
   "id": "p4592",
@@ -96428,8 +96428,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu ghi nhận lo ngại mà vẫn giữ đề xuất.",
+  "usage": "We can acknowledge that concern without rejecting the proposal."
  },
  {
   "id": "p4593",
@@ -96449,8 +96449,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhấn mạnh sự không chắc chắn.",
+  "usage": "The point I'd like to emphasise is the uncertainty."
  },
  {
   "id": "p4594",
@@ -96470,8 +96470,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói số liệu cho thấy thay đổi dần.",
+  "usage": "What the figures seem to suggest is a gradual shift."
  },
  {
   "id": "p4595",
@@ -96491,8 +96491,8 @@
   "band_max": 7.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu thận trọng khi đọc xu hướng.",
+  "usage": "I'd interpret that pattern rather cautiously."
  },
  {
   "id": "p4596",
@@ -96512,8 +96512,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói bối cảnh ảnh hưởng cách hiểu số liệu.",
+  "usage": "The broader context changes how I read those numbers."
  },
  {
   "id": "p4597",
@@ -96533,8 +96533,8 @@
   "band_max": 7,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói một ví dụ chưa đủ.",
+  "usage": "I wouldn't put too much weight on a single example."
  },
  {
   "id": "p4598",
@@ -96554,8 +96554,8 @@
   "band_max": 7.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhắc đừng nói quá hệ quả.",
+  "usage": "It is important not to overstate the implications."
  },
  {
   "id": "p4599",
@@ -96575,8 +96575,8 @@
   "band_max": 8,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói chưa chứng minh được nguyên nhân.",
+  "usage": "This does not, in itself, establish causation."
  },
  {
   "id": "p4600",
@@ -96596,8 +96596,8 @@
   "band_max": 8,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhắc thận trọng với xu hướng bề ngoài.",
+  "usage": "The apparent pattern must be interpreted cautiously."
  },
  {
   "id": "p4601",
@@ -96617,8 +96617,8 @@
   "band_max": 7.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhắc đừng phóng đại khác biệt.",
+  "usage": "That said, the distinction should not be exaggerated."
  },
  {
   "id": "p4602",
@@ -96638,8 +96638,8 @@
   "band_max": 7,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu giới hạn ý vừa nêu.",
+  "usage": "This is not to suggest that…"
  },
  {
   "id": "p4603",
@@ -96659,8 +96659,8 @@
   "band_max": 8,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói cách hiểu chỉ là tạm thời.",
+  "usage": "The interpretation is necessarily provisional."
  },
  {
   "id": "p4604",
@@ -96680,8 +96680,8 @@
   "band_max": 7.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói còn quá sớm để kết luận.",
+  "usage": "It would be premature to infer that…"
  },
  {
   "id": "p4605",
@@ -96701,8 +96701,8 @@
   "band_max": 8,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu thừa nhận còn yếu tố khác.",
+  "usage": "Granted, this is not the only relevant consideration."
  },
  {
   "id": "p4606",
@@ -96722,8 +96722,8 @@
   "band_max": 7.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói hai lời giải thích có thể cùng đúng.",
+  "usage": "Yet the two explanations are not mutually exclusive."
  },
  {
   "id": "p4607",
@@ -96743,8 +96743,8 @@
   "band_max": 8,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu phản biện.",
+  "usage": "Against this interpretation, one might argue that…"
  },
  {
   "id": "p4608",
@@ -96764,8 +96764,8 @@
   "band_max": 8,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói lập luận phản bác dựa trên tiền đề khác.",
+  "usage": "The counterargument rests on a different premise."
  },
  {
   "id": "p4609",
@@ -96785,8 +96785,8 @@
   "band_max": 7.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói chỉ đúng trong một số hoàn cảnh.",
+  "usage": "This holds true in some contexts, but not invariably."
  },
  {
   "id": "p4610",
@@ -96806,8 +96806,8 @@
   "band_max": 7.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói dù vậy vẫn có lý do ủng hộ.",
+  "usage": "There is nevertheless a case for reform."
  },
  {
   "id": "p4611",
@@ -96827,8 +96827,8 @@
   "band_max": 7.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói phản đối có lý nhưng chưa quyết định.",
+  "usage": "This is a reasonable objection, albeit not a decisive one."
  },
  {
   "id": "p4612",
@@ -96848,8 +96848,8 @@
   "band_max": 7.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói bất đồng nhỏ hơn tưởng.",
+  "usage": "The point of disagreement is narrower than it first appears."
  },
  {
   "id": "p4613",
@@ -96869,8 +96869,8 @@
   "band_max": 8,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói mỗi lời giải thích riêng là chưa đủ.",
+  "usage": "Neither explanation, taken alone, is sufficient."
  },
  {
   "id": "p4614",
@@ -96890,8 +96890,8 @@
   "band_max": 7,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu hệ quả của kết quả.",
+  "usage": "One implication of this finding is that…"
  },
  {
   "id": "p4615",
@@ -96911,8 +96911,8 @@
   "band_max": 7,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói xu hướng phù hợp với một khả năng.",
+  "usage": "The pattern is consistent with the possibility that…"
  },
  {
   "id": "p4616",
@@ -96932,8 +96932,8 @@
   "band_max": 7.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhấn mạnh tác động không đều.",
+  "usage": "Crucially, the effect is unevenly distributed."
  },
  {
   "id": "p4617",
@@ -96953,8 +96953,8 @@
   "band_max": 8,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói bằng chứng chưa chứng minh được.",
+  "usage": "The evidence stops short of demonstrating that…"
  },
  {
   "id": "p4618",
@@ -96974,8 +96974,8 @@
   "band_max": 8,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói dữ liệu chưa đủ để kết luận.",
+  "usage": "The available data do not warrant the conclusion that…"
  },
  {
   "id": "p4619",
@@ -96995,8 +96995,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói chưa thể loại trừ.",
+  "usage": "There is insufficient evidence to rule out bias."
  },
  {
   "id": "p4620",
@@ -97016,8 +97016,8 @@
   "band_max": 8,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu phân biệt phù hợp và chứng minh.",
+  "usage": "This finding is consistent with, but does not prove, the theory."
  },
  {
   "id": "p4621",
@@ -97037,8 +97037,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu cảnh báo hiểu sai.",
+  "usage": "It would be misleading to interpret A as B."
  },
  {
   "id": "p4622",
@@ -97058,8 +97058,8 @@
   "band_max": 8,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói mối liên hệ có thể do yếu tố khác.",
+  "usage": "The apparent association may be attributable to income."
  },
  {
   "id": "p4623",
@@ -97079,8 +97079,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu hạn chế của cách hiểu.",
+  "usage": "One limitation of this interpretation is that…"
  },
  {
   "id": "p4624",
@@ -97100,8 +97100,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu suy luận có giới hạn.",
+  "usage": "It is reasonable to infer that…, although…"
  },
  {
   "id": "p4625",
@@ -97121,8 +97121,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu nguồn bằng chứng mạnh nhất.",
+  "usage": "The strongest support for this view comes from…"
  },
  {
   "id": "p4626",
@@ -97142,8 +97142,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu phân biệt hai loại bằng chứng.",
+  "usage": "distinguish between evidence of A and evidence for B"
  },
  {
   "id": "p4627",
@@ -97163,8 +97163,8 @@
   "band_max": 8,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói kết quả mới chỉ gợi ý.",
+  "usage": "The findings are suggestive rather than definitive because…"
  },
  {
   "id": "p4628",
@@ -97184,8 +97184,8 @@
   "band_max": 8,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu chỉ giả định then chốt.",
+  "usage": "The interpretation hinges on the assumption that…"
  },
  {
   "id": "p4629",
@@ -97205,8 +97205,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu chỉ nguồn gốc sự không chắc chắn.",
+  "usage": "A key source of uncertainty lies in…"
  },
  {
   "id": "p4630",
@@ -97226,8 +97226,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói lời giải thích yếu đi khi nào.",
+  "usage": "This explanation becomes less convincing when…"
  },
  {
   "id": "p4631",
@@ -97247,8 +97247,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói điều gì làm giả thuyết mạnh hơn.",
+  "usage": "The hypothesis would be strengthened if…"
  },
  {
   "id": "p4632",
@@ -97268,8 +97268,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói chưa rõ mức độ.",
+  "usage": "It remains uncertain to what extent…"
  },
  {
   "id": "p4633",
@@ -97289,8 +97289,8 @@
   "band_max": 8,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu giải thích vì sao sự phân biệt quan trọng.",
+  "usage": "The distinction is consequential because…"
  },
  {
   "id": "p4634",
