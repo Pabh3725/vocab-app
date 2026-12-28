@@ -678,5 +678,11 @@
     "level": "B1",
     "name": "Đi công tác",
     "dialogues": []
+  },
+  {
+    "id": "business-dining",
+    "level": "B1",
+    "name": "Ăn uống, tiếp khách",
+    "dialogues": []
   }
 ]
