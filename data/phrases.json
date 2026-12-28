@@ -101,8 +101,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vặn cho âm lượng, nhiệt độ cao hơn; hoặc (thân mật) có mặt, xuất hiện.",
+  "usage": "turn up the music / heating; turn it up; he turned up late"
  },
  {
   "id": "p0006",
@@ -122,8 +122,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cất đồ vào chỗ của nó cho gọn.",
+  "usage": "put away your toys / clothes; put them away"
  },
  {
   "id": "p0007",
@@ -164,8 +164,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đặt vật đang cầm xuống bàn, sàn.",
+  "usage": "put down the bag / your pen; put it down"
  },
  {
   "id": "p0009",
@@ -269,8 +269,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trở về nơi xuất phát; hoặc nhận lại thứ đã mất, đã cho mượn.",
+  "usage": "get back home / from work; get sth back"
  },
  {
   "id": "p0014",
@@ -332,8 +332,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đề nghị ai đưa cho mình thứ gì hay giúp mình.",
+  "usage": "ask (sb) for sth: ask for help / the bill / advice"
  },
  {
   "id": "p0017",
@@ -353,8 +353,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trả tiền để có món hàng hay dịch vụ.",
+  "usage": "pay for sth; pay (sb) £10 for sth; pay for sb: trả hộ"
  },
  {
   "id": "p0018",
@@ -416,8 +416,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Viết ra giấy để khỏi quên.",
+  "usage": "write down a number / the address; write it down"
  },
  {
   "id": "p0021",
@@ -437,8 +437,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Điền thông tin vào chỗ trống trong mẫu đơn.",
+  "usage": "fill in a form / the blanks; fill it in; (tiếng Mỹ: fill out)"
  },
  {
   "id": "p0022",
@@ -458,8 +458,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đổ cho đầy hoàn toàn.",
+  "usage": "fill up the tank / a glass (with sth); fill it up"
  },
  {
   "id": "p0023",
@@ -521,8 +521,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "(Anh) rửa chén bát sau bữa ăn; (Mỹ) rửa tay mặt.",
+  "usage": "wash up after dinner; (danh từ) the washing-up"
  },
  {
   "id": "p0026",
@@ -542,8 +542,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ăn ở nhà hàng thay vì nấu ở nhà.",
+  "usage": "eat out at weekends; eat out once a week"
  },
  {
   "id": "p0027",
@@ -563,8 +563,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lớn dần từ trẻ con thành người lớn.",
+  "usage": "grow up in a village; What do you want to be when you grow up?"
  },
  {
   "id": "p0028",
@@ -605,8 +605,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đi hay làm chậm hơn.",
+  "usage": "slow down the car; Slow down! You're driving too fast."
  },
  {
   "id": "p0030",
@@ -626,8 +626,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trở nên bình tĩnh sau khi tức giận hay lo lắng.",
+  "usage": "Calm down!; calm sb down"
  },
  {
   "id": "p0031",
@@ -647,8 +647,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trở nên vui hơn; hoặc làm ai bớt buồn.",
+  "usage": "Cheer up!; cheer sb up"
  },
  {
   "id": "p0032",
@@ -668,8 +668,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Kết thúc cuộc gọi bằng cách tắt máy; hoặc treo đồ lên móc.",
+  "usage": "hang up (on sb); hang up your coat"
  },
  {
   "id": "p0033",
@@ -689,8 +689,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "(Thân mật) dành thời gian đi chơi, tụ tập với ai.",
+  "usage": "hang out with friends; hang out at the mall"
  },
  {
   "id": "p0034",
@@ -752,8 +752,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ghi tên tham gia một khóa học, hoạt động hay dịch vụ.",
+  "usage": "sign up for a course / a newsletter; sign up to do sth"
  },
  {
   "id": "p0037",
@@ -815,8 +815,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lấy vật gì ra khỏi nơi chứa; hoặc đưa ai đi chơi, đi ăn.",
+  "usage": "take out a pen / the rubbish; take sb out for dinner"
  },
  {
   "id": "p0040",
@@ -899,8 +899,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ghé thăm nhà ai.",
+  "usage": "come over to my house; Why don't you come over tonight?"
  },
  {
   "id": "p0044",
@@ -941,8 +941,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Là của ai; hoặc là thành viên của nhóm nào.",
+  "usage": "This bag belongs to me.; belong to a club; (không dùng thì tiếp diễn)"
  },
  {
   "id": "p0046",
@@ -962,8 +962,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tìm thông tin trong từ điển, sách hay trên mạng.",
+  "usage": "look up a word (in a dictionary); look it up online"
  },
  {
   "id": "p0047",
@@ -983,8 +983,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu cảnh báo ai coi chừng nguy hiểm.",
+  "usage": "Look out! A car!; look out for sth: để ý tìm / đề phòng"
  },
  {
   "id": "p0048",
@@ -1067,8 +1067,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tiếp tục làm hoặc kéo dài; hoặc đang xảy ra.",
+  "usage": "go on + V-ing; What's going on?; go on with sth"
  },
  {
   "id": "p0052",
@@ -1088,8 +1088,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tiếp tục làm điều gì.",
+  "usage": "carry on + V-ing / with sth; Carry on!"
  },
  {
   "id": "p0053",
@@ -1151,8 +1151,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chấm dứt mối quan hệ yêu đương; hoặc (lớp học, cuộc họp) kết thúc.",
+  "usage": "break up with sb; school breaks up in July"
  },
  {
   "id": "p0056",
@@ -1256,8 +1256,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu thúc giục, động viên hay tỏ ý không tin.",
+  "usage": "Come on, hurry up!; Come on, you can do it!"
  },
  {
   "id": "p0061",
@@ -1760,8 +1760,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm các việc trong nhà như lau dọn, giặt giũ.",
+  "usage": "do the housework at weekends; (không nói: make the housework)"
  },
  {
   "id": "p0085",
@@ -1865,8 +1865,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm sai điều gì.",
+  "usage": "make a mistake in sth; make a lot of mistakes; (không nói: do a mistake)"
  },
  {
   "id": "p0090",
@@ -1907,8 +1907,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Gọi điện cho ai.",
+  "usage": "make a phone call to sb; I need to make a phone call."
  },
  {
   "id": "p0092",
@@ -2012,8 +2012,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ngừng làm việc một lúc để nghỉ.",
+  "usage": "take a break from work / studying; take a short break"
  },
  {
   "id": "p0097",
@@ -2138,8 +2138,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đang bị cảm, sổ mũi, đau họng.",
+  "usage": "have a bad cold; (khác catch a cold: bắt đầu bị)"
  },
  {
   "id": "p0103",
@@ -2327,8 +2327,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chuẩn bị cho sẵn sàng.",
+  "usage": "get ready for school / the party; get ready to go"
  },
  {
   "id": "p0112",
@@ -2348,8 +2348,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không biết mình đang ở đâu, không tìm được đường.",
+  "usage": "get lost in the city; (thô) Get lost!: biến đi"
  },
  {
   "id": "p0113",
@@ -2369,8 +2369,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tập trung nghe hay nhìn kỹ.",
+  "usage": "pay attention to sb/sth; pay attention in class"
  },
  {
   "id": "p0114",
@@ -2453,8 +2453,8 @@
   "band_max": 5,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng thời gian của mình cho việc gì hay với ai.",
+  "usage": "spend time with family; spend time + V-ing"
  },
  {
   "id": "p0118",
@@ -2474,8 +2474,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng thời gian vào việc vô ích.",
+  "usage": "waste time on sth / doing sth; Don't waste time!"
  },
  {
   "id": "p0119",
@@ -2495,8 +2495,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nói đúng những gì đã xảy ra, không giấu giếm.",
+  "usage": "tell (sb) the truth; to tell the truth: thật ra thì; (không nói: say the truth)"
  },
  {
   "id": "p0120",
@@ -2516,8 +2516,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nói điều không đúng sự thật một cách cố ý.",
+  "usage": "tell (sb) a lie; tell lies"
  },
  {
   "id": "p0121",
@@ -2558,8 +2558,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không nói hay không gây tiếng ồn.",
+  "usage": "keep quiet in the library; keep quiet about sth: giữ kín"
  },
  {
   "id": "p0123",
@@ -2579,8 +2579,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giữ bình tĩnh trong tình huống khó.",
+  "usage": "keep calm in an emergency; Keep calm!"
  },
  {
   "id": "p0124",
@@ -2600,8 +2600,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tiếp tục liên lạc với ai dù không gặp thường xuyên.",
+  "usage": "keep in touch with sb; Let's keep in touch!"
  },
  {
   "id": "p0125",
@@ -2621,8 +2621,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mưa rất to và nhiều.",
+  "usage": "heavy rain / snow; (không nói: strong rain)"
  },
  {
   "id": "p0126",
@@ -2663,8 +2663,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không khí sạch, mát ngoài trời.",
+  "usage": "get some fresh air; breathe fresh air"
  },
  {
   "id": "p0128",
@@ -2705,8 +2705,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Người bạn rất thân.",
+  "usage": "a close friend of mine; (close /kləʊs/: gần gũi)"
  },
  {
   "id": "p0130",
@@ -2747,8 +2747,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ngày cả nước được nghỉ làm, nghỉ học.",
+  "usage": "on a public holiday; (Anh cũng nói: bank holiday)"
  },
  {
   "id": "p0132",
@@ -2768,8 +2768,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Công việc làm cả ngày, đủ giờ trong tuần.",
+  "usage": "have / get a full-time job; work full-time"
  },
  {
   "id": "p0133",
@@ -2789,8 +2789,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Công việc làm ít giờ hơn mức đủ thời gian.",
+  "usage": "have a part-time job in a café; work part-time"
  },
  {
   "id": "p0134",
@@ -2810,8 +2810,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ngày được nghỉ, không phải đi làm.",
+  "usage": "have / take a day off; on my day off"
  },
  {
   "id": "p0135",
@@ -2894,8 +2894,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đạt kết quả đủ để vượt qua kỳ thi.",
+  "usage": "pass an exam / a test; (pass không phải là \"dự thi\")"
  },
  {
   "id": "p0139",
@@ -2915,8 +2915,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không đạt đủ điểm trong kỳ thi.",
+  "usage": "fail an exam / a test; (đối lập) pass an exam"
  },
  {
   "id": "p0140",
@@ -2936,8 +2936,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tham dự một kỳ thi.",
+  "usage": "take an exam in English; (Anh cũng nói: sit an exam)"
  },
  {
   "id": "p0141",
@@ -3062,8 +3062,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vận động cơ thể để khỏe mạnh.",
+  "usage": "do exercise every day; (cũng nói: take / get exercise)"
  },
  {
   "id": "p0147",
@@ -3314,8 +3314,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bắt đầu bị cảm lạnh.",
+  "usage": "catch a cold in the rain; (khác have a cold: đang bị)"
  },
  {
   "id": "p0159",
@@ -3419,8 +3419,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sau cùng, sau khi đã có nhiều việc xảy ra.",
+  "usage": "In the end, we decided to stay.; (khác at the end of: vào cuối)"
  },
  {
   "id": "p0164",
@@ -3524,8 +3524,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thêm nữa, cũng thế (đứng cuối câu).",
+  "usage": "I like tea, and coffee as well.; (gần nghĩa) too"
  },
  {
   "id": "p0169",
@@ -3545,8 +3545,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cùng với, không chỉ cái này mà cả cái kia.",
+  "usage": "A as well as B; as well as + V-ing"
  },
  {
   "id": "p0170",
@@ -3587,8 +3587,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trong phần lớn thời gian, thường thường.",
+  "usage": "I'm at home most of the time."
  },
  {
   "id": "p0172",
@@ -3629,8 +3629,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trong cùng một lúc; hoặc dùng để nêu ý trái ngược.",
+  "usage": "arrive at the same time; At the same time, …: tuy nhiên đồng thời"
  },
  {
   "id": "p0174",
@@ -3650,8 +3650,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trong một khoảng thời gian ngắn hoặc vừa phải.",
+  "usage": "wait for a while; I haven't seen him for a while."
  },
  {
   "id": "p0175",
@@ -3671,8 +3671,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng để chuyển sang chuyện khác khi đang nói.",
+  "usage": "By the way, did you call Mai?; (viết tắt) BTW"
  },
  {
   "id": "p0176",
@@ -3692,8 +3692,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không ít hơn; hoặc dùng để nêu điều tốt trong cái xấu.",
+  "usage": "at least 10 people; At least nobody was hurt."
  },
  {
   "id": "p0177",
@@ -3734,8 +3734,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Rất thường xuyên, liên tục.",
+  "usage": "He complains all the time."
  },
  {
   "id": "p0179",
@@ -3776,8 +3776,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu đồng ý giúp; hoặc đáp lại lời cảm ơn, xin lỗi.",
+  "usage": "\"Can you help me?\" – \"No problem.\""
  },
  {
   "id": "p0181",
@@ -3797,8 +3797,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu bảo người kia đừng bận tâm vì chuyện không quan trọng.",
+  "usage": "\"Sorry, I forgot.\" – \"Never mind.\""
  },
  {
   "id": "p0182",
@@ -3860,8 +3860,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu chào khi chia tay, ý mong ai giữ gìn; hoặc cẩn thận.",
+  "usage": "Bye, take care!; take care of sb/sth: chăm sóc"
  },
  {
   "id": "p0185",
@@ -3923,8 +3923,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói việc đó không quan trọng.",
+  "usage": "\"I'm late.\" – \"It doesn't matter.\"; It doesn't matter what/how…"
  },
  {
   "id": "p0188",
@@ -3944,8 +3944,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu hỏi ai đang gặp chuyện gì không ổn.",
+  "usage": "What's the matter?; What's the matter with you?"
  },
  {
   "id": "p0189",
@@ -3965,8 +3965,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cách lịch sự để báo tin không vui hoặc từ chối.",
+  "usage": "I'm afraid (that) …; I'm afraid not.; I'm afraid so."
  },
  {
   "id": "p0190",
@@ -3986,8 +3986,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói câu trả lời còn tùy hoàn cảnh.",
+  "usage": "\"Will you come?\" – \"It depends.\"; it depends on sth"
  },
  {
   "id": "p0191",
@@ -4007,8 +4007,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hoàn toàn không; hoặc dùng đáp lại lời cảm ơn.",
+  "usage": "I'm not tired at all.; \"Thanks!\" – \"Not at all.\""
  },
  {
   "id": "p0192",
@@ -4049,8 +4049,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đủ sớm để làm gì, không bị trễ.",
+  "usage": "in time for sth / to do sth; (khác on time: đúng giờ)"
  },
  {
   "id": "p0194",
@@ -7367,8 +7367,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng để nêu quan điểm riêng của mình.",
+  "usage": "In my opinion, …; (không nói: according to me)"
  },
  {
   "id": "p0352",
@@ -7388,8 +7388,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng trước khi nói thật lòng điều mình nghĩ.",
+  "usage": "To be honest, I didn't like it.; (hợp văn nói)"
  },
  {
   "id": "p0353",
@@ -7430,8 +7430,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng để nói sự thật, thêm chi tiết hay đính chính điều trước đó.",
+  "usage": "In fact, …; (gần nghĩa) actually, as a matter of fact"
  },
  {
   "id": "p0355",
@@ -7514,8 +7514,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trong thời gian gần đây, thời nay.",
+  "usage": "These days, many people work from home.; dùng với thì hiện tại"
  },
  {
   "id": "p0359",
@@ -7892,8 +7892,8 @@
   "band_max": 6,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "(Thân mật) việc rất dễ làm.",
+  "usage": "The test was a piece of cake."
  },
  {
   "id": "p0377",
@@ -7913,8 +7913,8 @@
   "band_max": 6,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Rất hiếm khi xảy ra.",
+  "usage": "I eat fast food once in a blue moon."
  },
  {
   "id": "p0378",
@@ -7976,8 +7976,8 @@
   "band_max": 6,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "(Thân mật) bắt đầu học hành chăm chỉ.",
+  "usage": "I need to hit the books before the exam."
  },
  {
   "id": "p0381",
@@ -8018,8 +8018,8 @@
   "band_max": 5,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói để người kia tự quyết định.",
+  "usage": "\"Pizza or rice?\" – \"It's up to you.\"; be up to sb to do sth"
  },
  {
   "id": "p0383",
@@ -11819,8 +11819,8 @@
   "band_max": 6,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm muộn vẫn tốt hơn là không bao giờ làm.",
+  "usage": "\"You finally replied!\" – \"Better late than never.\""
  },
  {
   "id": "p0564",
@@ -12260,8 +12260,8 @@
   "band_max": 6,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu an ủi rằng sự việc không quá tệ.",
+  "usage": "You failed one test, but it's not the end of the world."
  },
  {
   "id": "p0585",
@@ -20786,8 +20786,8 @@
   "band_max": 6,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cùng chung một tình cảnh khó khăn như người khác.",
+  "usage": "be in the same boat (as sb)"
  },
  {
   "id": "p0991",
@@ -22508,8 +22508,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vào phần đầu của một khoảng thời gian, sự kiện hay câu chuyện.",
+  "usage": "at the beginning of the year / the film; (đối lập) at the end of"
  },
  {
   "id": "p1073",
@@ -22529,8 +22529,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vào phần cuối của một khoảng thời gian hay sự việc.",
+  "usage": "at the end of the day / the month / the street"
  },
  {
   "id": "p1074",
@@ -22550,8 +22550,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khi ai đó được bao nhiêu tuổi.",
+  "usage": "at the age of 18; (cũng nói: at 18)"
  },
  {
   "id": "p1075",
@@ -22571,8 +22571,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khi còn nhỏ tuổi.",
+  "usage": "start playing the piano at a young age"
  },
  {
   "id": "p1076",
@@ -22697,8 +22697,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vào khoảng thời gian sắp tới.",
+  "usage": "in the future; in the near future: trong tương lai gần"
  },
  {
   "id": "p1082",
@@ -22739,8 +22739,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đang gặp chuyện rắc rối hay sắp bị phạt.",
+  "usage": "be in trouble (with sb); get into trouble"
  },
  {
   "id": "p1084",
@@ -22781,8 +22781,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Còn tốt, không bị hư hỏng.",
+  "usage": "keep sth in good condition; a car in good condition"
  },
  {
   "id": "p1086",
@@ -22802,8 +22802,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bị hỏng, xuống cấp.",
+  "usage": "The house is in poor condition.; (cũng nói: in bad condition)"
  },
  {
   "id": "p1087",
@@ -22823,8 +22823,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ở chính giữa; hoặc đang dở dang việc gì.",
+  "usage": "in the middle of the room / the night; in the middle of doing sth"
  },
  {
   "id": "p1088",
@@ -22844,8 +22844,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ở khu vực trung tâm hay chính giữa.",
+  "usage": "in the centre of the city (tiếng Mỹ: center)"
  },
  {
   "id": "p1089",
@@ -23327,8 +23327,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu hỏi thăm khi lâu ngày mới gặp lại.",
+  "usage": "\"How have you been?\" – \"Pretty good, thanks.\""
  },
  {
   "id": "p1112",
@@ -23348,8 +23348,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu hỏi thăm chung về công việc, cuộc sống.",
+  "usage": "(thân mật) How's everything going?; How's it going?"
  },
  {
   "id": "p1113",
@@ -23369,8 +23369,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu hỏi thân mật về những việc người kia làm gần đây.",
+  "usage": "\"What have you been up to?\" – \"Not much.\""
  },
  {
   "id": "p1114",
@@ -23495,8 +23495,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhờ ai giúp một việc cụ thể.",
+  "usage": "Can you help me with my homework / this box?"
  },
  {
   "id": "p1120",
@@ -23516,8 +23516,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhờ giúp lịch sự, thân thiện.",
+  "usage": "Could you give me a hand with these bags?"
  },
  {
   "id": "p1121",
@@ -23537,8 +23537,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhờ giúp rất lịch sự.",
+  "usage": "Would you mind + V-ing?; (đồng ý) No, not at all."
  },
  {
   "id": "p1122",
@@ -23579,8 +23579,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu xin phép làm việc gì.",
+  "usage": "Is it okay if I open the window?"
  },
  {
   "id": "p1124",
@@ -23831,8 +23831,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói khi mình nghe không rõ, nhờ nhắc lại.",
+  "usage": "Sorry, I didn't catch that. Could you repeat it?"
  },
  {
   "id": "p1136",
@@ -23873,8 +23873,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu hỏi để người kia giải thích rõ điều họ vừa nói.",
+  "usage": "What do you mean by \"soon\"?"
  },
  {
   "id": "p1138",
@@ -23936,8 +23936,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu dùng trước khi tóm tắt lại để xác nhận.",
+  "usage": "Let me check if I understand. You want…?"
  },
  {
   "id": "p1141",
@@ -23957,8 +23957,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu diễn đạt lại ý người kia để kiểm tra.",
+  "usage": "So, you mean that we should wait?"
  },
  {
   "id": "p1142",
@@ -23999,8 +23999,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói nhẹ nhàng rằng mình chưa hiểu rõ.",
+  "usage": "I'm not sure I understand. Can you explain again?"
  },
  {
   "id": "p1144",
@@ -24293,8 +24293,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nêu ý kiến hay phỏng đoán một cách không chắc lắm.",
+  "usage": "I suppose so.; I suppose (that) you're right."
  },
  {
   "id": "p1158",
@@ -24776,8 +24776,8 @@
   "band_max": 5,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Có nhiệm vụ lo việc gì; hoặc là nguyên nhân gây ra việc gì.",
+  "usage": "be responsible for sth/doing sth; responsible for the accident"
  },
  {
   "id": "p1181",
@@ -24902,8 +24902,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói việc gì khó làm.",
+  "usage": "It is difficult to + V: It is difficult to find a job."
  },
  {
   "id": "p1187",
@@ -24944,8 +24944,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói việc gì cần nhiều thời gian.",
+  "usage": "It takes time to learn a language.; It takes (sb) + time + to V"
  },
  {
   "id": "p1189",
@@ -24986,8 +24986,8 @@
   "band_max": 5,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói kết quả còn tùy vào điều kiện khác.",
+  "usage": "It depends on the weather / how much it costs."
  },
  {
   "id": "p1191",
@@ -25721,8 +25721,8 @@
   "band_max": 5,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp ai làm việc gì, nhất là việc cần sức.",
+  "usage": "give sb a hand with sth; Can you give me a hand?"
  },
  {
   "id": "p1226",
@@ -26162,8 +26162,8 @@
   "band_max": 5,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thấy khó khăn khi làm việc gì.",
+  "usage": "have trouble with sth; have trouble (in) doing sth"
  },
  {
   "id": "p1247",
@@ -27233,8 +27233,8 @@
   "band_max": 5,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dành thời gian vào việc gì.",
+  "usage": "spend time + V-ing: spend time reading; (không dùng to V)"
  },
  {
   "id": "p1298",
@@ -28808,8 +28808,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trong lúc đang đi đến đâu.",
+  "usage": "on the way to school / work; on my way home (không có 'to' trước home)"
  },
  {
   "id": "p1373",
@@ -29039,8 +29039,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm bằng tay, không dùng máy.",
+  "usage": "made by hand; write sth by hand"
  },
  {
   "id": "p1384",
@@ -29060,8 +29060,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Gửi hay liên lạc qua thư điện tử.",
+  "usage": "send sth by email; contact sb by email"
  },
  {
   "id": "p1385",
@@ -29081,8 +29081,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không muộn hơn lúc kết thúc khoảng thời gian nào đó.",
+  "usage": "by the end of the week / the year; dùng với thì hoàn thành"
  },
  {
   "id": "p1386",
@@ -29165,8 +29165,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Là lần đầu làm hay trải qua việc gì.",
+  "usage": "visit Hanoi for the first time"
  },
  {
   "id": "p1390",
@@ -32378,8 +32378,8 @@
   "band_max": 6,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "(Thân mật) cảm thấy buồn bã.",
+  "usage": "feel blue on rainy days"
  },
  {
   "id": "p1543",
@@ -34919,8 +34919,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Một cách cẩn thận.",
+  "usage": "handle with care; drive with care"
  },
  {
   "id": "p1664",
@@ -34961,8 +34961,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhờ có sự hỗ trợ của ai hay cái gì.",
+  "usage": "with the help of a friend / a dictionary"
  },
  {
   "id": "p1666",
@@ -35003,8 +35003,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khi chưa được ai đồng ý cho phép.",
+  "usage": "use sth without permission; enter without permission"
  },
  {
   "id": "p1668",
@@ -35087,8 +35087,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhờ có ai hay điều gì mà kết quả xảy ra (thường là tốt).",
+  "usage": "thanks to sb/sth: Thanks to your help, I passed."
  },
  {
   "id": "p1672",
@@ -35129,8 +35129,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thay cho, chứ không phải.",
+  "usage": "instead of sb/sth/doing sth: walk instead of taking the bus"
  },
  {
   "id": "p1674",
@@ -35192,8 +35192,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cửa hàng đã bán hết, không còn hàng.",
+  "usage": "be out of stock; (đối lập) in stock"
  },
  {
   "id": "p1677",
@@ -35213,8 +35213,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không có việc làm.",
+  "usage": "be out of work; (gần nghĩa) unemployed"
  },
  {
   "id": "p1678",
@@ -35318,8 +35318,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Được kiểm soát, không còn nguy hiểm hay hỗn loạn.",
+  "usage": "be under control; keep / bring sth under control"
  },
  {
   "id": "p1683",
@@ -35402,8 +35402,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trong suốt cả năm, ở mọi thời điểm.",
+  "usage": "open throughout the year; (cũng nói: all year round)"
  },
  {
   "id": "p1687",
@@ -111968,8 +111968,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Có cùng ý kiến với ai hay đồng tình với điều gì.",
+  "usage": "agree with sb/sth; agree with sb about/on sth; (khác agree to: chấp thuận)"
  },
  {
   "id": "p5333",
@@ -111989,8 +111989,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tin rằng điều gì có thật hay có giá trị.",
+  "usage": "believe in God / ghosts / yourself; (khác believe sb: tin lời ai)"
  },
  {
   "id": "p5334",
@@ -112010,8 +112010,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Coi điều gì là quan trọng và để tâm.",
+  "usage": "care about sb/sth; care about the environment"
  },
  {
   "id": "p5335",
@@ -112031,8 +112031,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lo nghĩ về điều có thể xảy ra không tốt.",
+  "usage": "worry about sb/sth; Don't worry about it."
  },
  {
   "id": "p5336",
@@ -112052,8 +112052,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nói xin lỗi vì đã làm điều gì sai.",
+  "usage": "apologise (to sb) for sth/doing sth (tiếng Mỹ: apologize)"
  },
  {
   "id": "p5337",
@@ -112073,8 +112073,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sẵn sàng cho một sự kiện sắp tới.",
+  "usage": "prepare for an exam / a trip; prepare sb for sth"
  },
  {
   "id": "p5338",
@@ -112094,8 +112094,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nói ra sự không hài lòng về điều gì.",
+  "usage": "complain (to sb) about sth; complain that…"
  },
  {
   "id": "p5339",
@@ -112115,8 +112115,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm một việc hay học một môn không tốt.",
+  "usage": "be bad at maths / sth / doing sth; (đối lập) good at"
  },
  {
   "id": "p5340",
@@ -112157,8 +112157,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đang cảm thấy lo cho ai hay điều gì.",
+  "usage": "be worried about sb/sth; (động từ) worry about"
  },
  {
   "id": "p5342",
@@ -112178,8 +112178,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giống với ai hay cái gì nhưng không hoàn toàn.",
+  "usage": "be similar to sb/sth; similar in size"
  },
  {
   "id": "p5343",
@@ -112199,8 +112199,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không giống với ai hay cái gì.",
+  "usage": "be different from sb/sth; (cũng gặp: different to / than)"
  },
  {
   "id": "p5344",
@@ -112220,8 +112220,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Được nhiều người biết đến nhờ điều gì.",
+  "usage": "be famous for sth/doing sth; Hanoi is famous for pho."
  },
  {
   "id": "p5345",
@@ -112241,8 +112241,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thấy hãnh diện về ai hay điều mình làm được.",
+  "usage": "be proud of sb/sth/doing sth"
  },
  {
   "id": "p5346",
@@ -112262,8 +112262,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chán vì đã làm hay nghe điều gì quá nhiều.",
+  "usage": "be tired of sth/doing sth; (khác tired: mệt)"
  },
  {
   "id": "p5347",
@@ -112283,8 +112283,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chứa nhiều thứ gì, gần như đầy.",
+  "usage": "be full of people / water / energy"
  },
  {
   "id": "p5348",
@@ -112304,8 +112304,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thấy đạt yêu cầu, hài lòng với điều gì.",
+  "usage": "be satisfied with sth; satisfied with the service"
  },
  {
   "id": "p5349",
@@ -112325,8 +112325,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Biết rõ, quen với điều gì.",
+  "usage": "be familiar with sth; (khác familiar to: quen thuộc đối với ai)"
  },
  {
   "id": "p5350",
@@ -112346,8 +112346,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Háo hức, mong đợi điều sắp diễn ra.",
+  "usage": "be excited about sth/doing sth; excited about the trip"
  },
  {
   "id": "p5351",
@@ -112367,8 +112367,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chán vì điều gì không còn thú vị.",
+  "usage": "be bored with sth/doing sth; (cũng nói: bored of)"
  },
  {
   "id": "p5352",
@@ -112619,8 +112619,8 @@
   "band_max": 5.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Từng làm hay từng như thế trong quá khứ, nay thì không.",
+  "usage": "used to + V: I used to live here.; (khác be used to + V-ing: quen với)"
  },
  {
   "id": "p5364",
@@ -114824,8 +114824,8 @@
   "band_max": 0.0,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thư giãn, đừng làm quá sức hay lo lắng quá.",
+  "usage": "Take it easy!; take it easy for a few days"
  },
  {
   "id": "p5469",
@@ -114845,8 +114845,8 @@
   "band_max": 0.0,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thời gian trôi qua rất nhanh mà mình không để ý.",
+  "usage": "Time flies when you're having fun."
  },
  {
   "id": "p5470",
@@ -114866,8 +114866,8 @@
   "band_max": 0.0,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tập luyện nhiều lần thì sẽ làm giỏi.",
+  "usage": "Keep trying – practice makes perfect!"
  },
  {
   "id": "p5471",
@@ -114887,8 +114887,8 @@
   "band_max": 0.0,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu mời khách cứ thoải mái tự nhiên.",
+  "usage": "Come in and make yourself at home."
  },
  {
   "id": "p5472",
@@ -114908,8 +114908,8 @@
   "band_max": 0.0,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Rất đắt, tốn rất nhiều tiền.",
+  "usage": "That car cost a fortune.; (cũng nói: cost an arm and a leg)"
  },
  {
   "id": "p5473",
@@ -114929,8 +114929,8 @@
   "band_max": 0.0,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ngủ rất say, không biết gì.",
+  "usage": "I slept like a log last night."
  },
  {
   "id": "p5474",
@@ -114950,8 +114950,8 @@
   "band_max": 0.0,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đang rất chú ý, sẵn sàng nghe.",
+  "usage": "Tell me – I'm all ears."
  },
  {
   "id": "p5475",
@@ -114971,8 +114971,8 @@
   "band_max": 0.0,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mong cho điều gì diễn ra tốt đẹp.",
+  "usage": "keep your fingers crossed for sb; (ngắn) fingers crossed!"
  },
  {
   "id": "p5476",
@@ -114992,8 +114992,8 @@
   "band_max": 0.0,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dù thời tiết thế nào hay chuyện gì xảy ra cũng vậy.",
+  "usage": "The market opens every day, rain or shine."
  },
  {
   "id": "p5477",
@@ -115013,8 +115013,8 @@
   "band_max": 0.0,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc gì đó nên làm càng sớm càng tốt.",
+  "usage": "\"When should I call?\" – \"The sooner the better.\""
  },
  {
   "id": "p5478",
@@ -115034,8 +115034,8 @@
   "band_max": 0.0,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "(Thân mật) chuyện không quan trọng, không đáng lo.",
+  "usage": "It's no big deal.; make a big deal of sth: làm to chuyện"
  },
  {
   "id": "p5479",
@@ -115055,8 +115055,8 @@
   "band_max": 0.0,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "(Thân mật) người lười, suốt ngày ngồi xem ti vi.",
+  "usage": "Don't be a couch potato – go outside!"
  },
  {
   "id": "p5480",
@@ -115076,8 +115076,8 @@
   "band_max": 0.0,
   "topic": "idioms",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cảm thấy thoải mái, dễ chịu như ở nhà mình.",
+  "usage": "feel at home somewhere / with sb"
  },
  {
   "id": "p5481",
