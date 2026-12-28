@@ -134585,8 +134585,8 @@
   "band_max": 6,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng để nêu điều trái ngược hẳn.",
+  "usage": "In contrast, … ; in contrast to/with sth"
  },
  {
   "id": "w1847",
@@ -134606,8 +134606,8 @@
   "band_max": 6,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng để nêu mặt khác của vấn đề.",
+  "usage": "On the one hand, … On the other hand, …"
  },
  {
   "id": "w1848",
@@ -134627,8 +134627,8 @@
   "band_max": 6,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng để mở đầu phần kết luận.",
+  "usage": "In conclusion, … (đoạn cuối bài luận)"
  },
  {
   "id": "w1850",
@@ -134648,8 +134648,8 @@
   "band_max": 6,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bởi vì, do (đi với danh từ).",
+  "usage": "due to bad weather; be due to sth"
  },
  {
   "id": "w1857",
@@ -134774,8 +134774,8 @@
   "band_max": 6,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Được tạo nên từ những phần.",
+  "usage": "consist of three parts (không dùng ở dạng tiếp diễn)"
  },
  {
   "id": "w1980",
@@ -134816,8 +134816,8 @@
   "band_max": 6,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tạo thành; hoặc bịa ra; hoặc làm lành.",
+  "usage": "women make up 60% of…; make up a story; make up with sb"
  },
  {
   "id": "w1982",
@@ -135152,8 +135152,8 @@
   "band_max": 6,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm bớt lượng tiêu dùng.",
+  "usage": "cut back on sugar / spending"
  },
  {
   "id": "w1998",
@@ -135215,8 +135215,8 @@
   "band_max": 6,
   "topic": "phrasal verbs",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tận dụng cơ hội; hoặc lợi dụng ai.",
+  "usage": "take advantage of an opportunity / sb"
  },
  {
   "id": "w2624",
@@ -135299,8 +135299,8 @@
   "band_max": 6,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vì, do (nêu nguyên nhân dẫn đến kết quả).",
+  "usage": "as a result of the storm"
  },
  {
   "id": "w2959",
@@ -135320,8 +135320,8 @@
   "band_max": 6,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mặc dù (đi với danh từ hoặc V-ing).",
+  "usage": "in spite of the rain / being tired (giống despite)"
  },
  {
   "id": "w2960",
@@ -135383,8 +135383,8 @@
   "band_max": 6,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Với điều kiện là.",
+  "usage": "as long as you study hard…"
  },
  {
   "id": "w2963",
@@ -135404,8 +135404,8 @@
   "band_max": 6,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sau một thời gian dài, về sau này.",
+  "usage": "pay off in the long run"
  },
  {
   "id": "w2964",
@@ -135488,8 +135488,8 @@
   "band_max": 6,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nói theo cách khác, đơn giản hơn.",
+  "usage": "In other words, …"
  },
  {
   "id": "w2968",
@@ -135929,8 +135929,8 @@
   "band_max": 6,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng để nêu ý cuối cùng mà vẫn quan trọng.",
+  "usage": "Last but not least, …"
  },
  {
   "id": "w2996",
@@ -136034,8 +136034,8 @@
   "band_max": 6,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đặc biệt là, nhất là.",
+  "usage": "young people in particular"
  },
  {
   "id": "w3450",
@@ -137420,8 +137420,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thực phẩm đã qua chế biến công nghiệp.",
+  "usage": "eat less processed food"
  },
  {
   "id": "w987",
@@ -138218,8 +138218,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tình trạng quá nhiều xe gây tắc đường.",
+  "usage": "reduce traffic congestion"
  },
  {
   "id": "w1487",
@@ -138260,8 +138260,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Gia đình chỉ gồm bố, mẹ và con.",
+  "usage": "the decline of the nuclear family"
  },
  {
   "id": "w1493",
@@ -138281,8 +138281,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Gia đình gồm cả ông bà, cô chú… sống gần hoặc cùng nhau.",
+  "usage": "live with your extended family"
  },
  {
   "id": "w1494",
@@ -138428,8 +138428,8 @@
   "band_max": 6.5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cách học thuộc lòng mà không hiểu.",
+  "usage": "rely on rote learning"
  },
  {
   "id": "w1575",
@@ -138974,8 +138974,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Môn thể thao mạo hiểm, nguy hiểm.",
+  "usage": "do extreme sports like skydiving"
  },
  {
   "id": "w1745",
@@ -139079,8 +139079,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hệ thống tàu chạy rất nhanh.",
+  "usage": "a high-speed rail network"
  },
  {
   "id": "w1778",
@@ -139142,8 +139142,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dịch vụ do nhà nước cung cấp như y tế, giáo dục, giao thông.",
+  "usage": "invest in public services"
  },
  {
   "id": "w1852",
@@ -139604,8 +139604,8 @@
   "band_max": 6.5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bài thi giống nhau và chấm theo cùng một cách cho mọi người.",
+  "usage": "rely on standardised tests"
  },
  {
   "id": "w2158",
@@ -139625,8 +139625,8 @@
   "band_max": 6.5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc người cùng ngành đánh giá bài nghiên cứu hay bài làm.",
+  "usage": "a peer review process"
  },
  {
   "id": "w2161",
@@ -141578,8 +141578,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tiếng ồn quá lớn gây khó chịu, hại sức khỏe.",
+  "usage": "reduce noise pollution"
  },
  {
   "id": "w2615",
@@ -141746,8 +141746,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tranh vẽ, tác phẩm nghệ thuật trên tường, nơi công cộng.",
+  "usage": "colourful street art"
  },
  {
   "id": "w2680",
@@ -146408,8 +146408,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhà ở có giá vừa túi tiền người thu nhập thấp.",
+  "usage": "a lack of affordable housing"
  },
  {
   "id": "w3648",
@@ -146429,8 +146429,8 @@
   "band_max": 6.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tình trạng không đủ nhà ở cho người dân.",
+  "usage": "solve the housing shortage"
  },
  {
   "id": "w3650",
@@ -146576,8 +146576,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Quầy bán vé; hoặc số vé bán được.",
+  "usage": "a box-office hit / success"
  },
  {
   "id": "w3682",
