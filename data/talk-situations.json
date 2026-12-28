@@ -648,5 +648,11 @@
     "level": "B1",
     "name": "Email, giấy tờ",
     "dialogues": []
+  },
+  {
+    "id": "scheduling",
+    "level": "B1",
+    "name": "Lịch làm việc, cuộc hẹn",
+    "dialogues": []
   }
 ]
