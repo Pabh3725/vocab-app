@@ -56696,8 +56696,8 @@
   "band_max": 6.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu báo tin xấu trang trọng trong thư.",
+  "usage": "I regret to inform you that your application was unsuccessful."
  },
  {
   "id": "p2701",
@@ -56759,8 +56759,8 @@
   "band_max": 6.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu mong hai bên nhường nhau để thống nhất.",
+  "usage": "I hope we can reach a compromise."
  },
  {
   "id": "p2704",
@@ -56780,8 +56780,8 @@
   "band_max": 6.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu hỏi người kia có sẵn sàng xem xét phương án khác.",
+  "usage": "Would you be open to an alternative?"
  },
  {
   "id": "p2705",
@@ -56843,8 +56843,8 @@
   "band_max": 6.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu đồng ý làm theo đề xuất.",
+  "usage": "I'm happy to go along with that suggestion."
  },
  {
   "id": "p2708",
@@ -56885,8 +56885,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Theo nguyên tắc chung.",
+  "usage": "As a general rule, …"
  },
  {
   "id": "p2710",
@@ -56906,8 +56906,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm điểm bắt đầu.",
+  "usage": "Use this as a starting point."
  },
  {
   "id": "p2711",
@@ -56927,8 +56927,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Như số liệu cho thấy.",
+  "usage": "As can be seen from the figures, …"
  },
  {
   "id": "p2712",
@@ -56948,8 +56948,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Về vấn đề này.",
+  "usage": "As far as this issue is concerned, …"
  },
  {
   "id": "p2713",
@@ -56969,8 +56969,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Như được minh họa bởi.",
+  "usage": "as illustrated by the example of…"
  },
  {
   "id": "p2714",
@@ -56990,8 +56990,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Như đã nói ở trên.",
+  "usage": "As noted earlier, …"
  },
  {
   "id": "p2715",
@@ -57011,8 +57011,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Như dữ liệu gợi ý.",
+  "usage": "As the data suggest, …"
  },
  {
   "id": "p2716",
@@ -57074,8 +57074,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Điều mấu chốt là.",
+  "usage": "Crucially, …"
  },
  {
   "id": "p2719",
@@ -57095,8 +57095,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dù có những lo ngại đó.",
+  "usage": "Despite these concerns, …"
  },
  {
   "id": "p2720",
@@ -57137,8 +57137,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhất là đối với trường hợp.",
+  "usage": "especially in the case of children"
  },
  {
   "id": "p2722",
@@ -57200,8 +57200,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trong hoàn cảnh như vậy.",
+  "usage": "Given these circumstances, …"
  },
  {
   "id": "p2725",
@@ -57221,8 +57221,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dựa vào bằng chứng này.",
+  "usage": "Given this evidence, …"
  },
  {
   "id": "p2726",
@@ -57242,8 +57242,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Điều quan trọng là.",
+  "usage": "Importantly, …"
  },
  {
   "id": "p2727",
@@ -57263,8 +57263,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dù thế nào đi nữa.",
+  "usage": "In any event, …"
  },
  {
   "id": "p2728",
@@ -57284,8 +57284,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xét rộng hơn.",
+  "usage": "In broader terms, …"
  },
  {
   "id": "p2729",
@@ -57305,8 +57305,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ở các mặt khác.",
+  "usage": "In other respects, …"
  },
  {
   "id": "p2730",
@@ -57326,8 +57326,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xét về thực tế.",
+  "usage": "In practical terms, …"
  },
  {
   "id": "p2731",
@@ -57347,8 +57347,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khi so sánh tương đối.",
+  "usage": "In relative terms, …"
  },
  {
   "id": "p2732",
@@ -57389,8 +57389,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trong trường hợp cụ thể này.",
+  "usage": "In this instance, …"
  },
  {
   "id": "p2734",
@@ -57410,8 +57410,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cụ thể hơn là.",
+  "usage": "More specifically, …"
  },
  {
   "id": "p2735",
@@ -57452,8 +57452,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Về vấn đề này.",
+  "usage": "Regarding this issue, …"
  },
  {
   "id": "p2737",
@@ -57473,8 +57473,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhìn theo cách khác.",
+  "usage": "Seen from another angle, …"
  },
  {
   "id": "p2738",
@@ -57494,8 +57494,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Điều đáng chú ý là; hoặc một cách đáng kể.",
+  "usage": "Significantly, …; rise significantly"
  },
  {
   "id": "p2739",
@@ -57536,8 +57536,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ở một mức độ.",
+  "usage": "To some degree, …"
  },
  {
   "id": "p2741",
@@ -57578,8 +57578,8 @@
   "band_max": 6.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ghi nhớ điều đó nên.",
+  "usage": "With that in mind, …"
  },
  {
   "id": "p2743",
@@ -57683,8 +57683,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu câu hỏi cốt lõi.",
+  "usage": "A central question is whether…"
  },
  {
   "id": "p2748",
@@ -57704,8 +57704,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu lý lẽ ủng hộ phổ biến.",
+  "usage": "A common argument in favour of zoos is that…"
  },
  {
   "id": "p2749",
@@ -57725,8 +57725,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu lời chê phổ biến.",
+  "usage": "A common criticism of social media is that…"
  },
  {
   "id": "p2750",
@@ -57746,8 +57746,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Một số lượng khá lớn.",
+  "usage": "A considerable number of people…"
  },
  {
   "id": "p2751",
@@ -57788,8 +57788,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu nguyên nhân chính.",
+  "usage": "A key factor contributing to obesity is…"
  },
  {
   "id": "p2753",
@@ -57809,8 +57809,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu hạn chế chính.",
+  "usage": "A key limitation of the study is…"
  },
  {
   "id": "p2754",
@@ -57851,8 +57851,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu nguyên nhân lớn.",
+  "usage": "A major contributing factor is…"
  },
  {
   "id": "p2756",
@@ -57872,8 +57872,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đề xuất cách tốt hơn.",
+  "usage": "A more effective approach might be to + V"
  },
  {
   "id": "p2757",
@@ -57893,8 +57893,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đưa ra lời giải thích.",
+  "usage": "A possible explanation for this is…"
  },
  {
   "id": "p2758",
@@ -57914,8 +57914,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói nhiều nguyên nhân.",
+  "usage": "A range of factors may explain this."
  },
  {
   "id": "p2759",
@@ -57956,8 +57956,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu so sánh xu hướng giống nhau.",
+  "usage": "A similar pattern can be observed in Asia."
  },
  {
   "id": "p2761",
@@ -57977,8 +57977,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu điểm nổi bật.",
+  "usage": "A striking feature of the chart is…"
  },
  {
   "id": "p2762",
@@ -57998,8 +57998,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đề xuất nhiều biện pháp.",
+  "usage": "A variety of measures could be taken to + V"
  },
  {
   "id": "p2763",
@@ -58040,8 +58040,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu bổ sung yếu tố cần xét.",
+  "usage": "An additional consideration is cost."
  },
  {
   "id": "p2765",
@@ -58061,8 +58061,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu cách giải thích khác.",
+  "usage": "An alternative explanation is that…"
  },
  {
   "id": "p2766",
@@ -58082,8 +58082,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu vấn đề quan trọng ngang bằng.",
+  "usage": "An equally important issue is…"
  },
  {
   "id": "p2767",
@@ -58103,8 +58103,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu thêm khía cạnh.",
+  "usage": "Another aspect worth considering is…"
  },
  {
   "id": "p2768",
@@ -58124,8 +58124,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu thêm nguyên nhân.",
+  "usage": "Another contributing factor may be…"
  },
  {
   "id": "p2769",
@@ -58145,8 +58145,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu thêm bất lợi.",
+  "usage": "Another potential drawback is that…"
  },
  {
   "id": "p2770",
@@ -58166,8 +58166,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói hệ quả khi nhu cầu tăng.",
+  "usage": "As demand for energy increases, …"
  },
  {
   "id": "p2771",
@@ -58187,8 +58187,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu giới hạn chủ đề đang bàn.",
+  "usage": "As far as cost is concerned, …"
  },
  {
   "id": "p2772",
@@ -58208,8 +58208,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Như số liệu cho thấy.",
+  "usage": "As the figures indicate, …"
  },
  {
   "id": "p2773",
@@ -58250,8 +58250,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu so sánh với giai đoạn trước.",
+  "usage": "Compared to the previous period, …"
  },
  {
   "id": "p2775",
@@ -58271,8 +58271,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nhượng bộ trước khi nêu mặt xấu.",
+  "usage": "Despite the apparent benefits, …"
  },
  {
   "id": "p2776",
@@ -58292,8 +58292,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu dẫn chứng.",
+  "usage": "Evidence from studies suggests that…"
  },
  {
   "id": "p2777",
@@ -58313,8 +58313,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xét về thực tế.",
+  "usage": "From a practical standpoint, …"
  },
  {
   "id": "p2778",
@@ -58334,8 +58334,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xét về môi trường.",
+  "usage": "From an environmental point of view, …"
  },
  {
   "id": "p2779",
@@ -58355,8 +58355,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nhấn mạnh tầm quan trọng.",
+  "usage": "Given the importance of education, …"
  },
  {
   "id": "p2780",
@@ -58397,8 +58397,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu tính thêm một yếu tố.",
+  "usage": "If we take cost into account, …"
  },
  {
   "id": "p2782",
@@ -58418,8 +58418,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đối chiếu với giai đoạn trước.",
+  "usage": "In contrast to the earlier period, …"
  },
  {
   "id": "p2783",
@@ -58439,8 +58439,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu quy nguyên nhân.",
+  "usage": "In many cases, failure can be attributed to…"
  },
  {
   "id": "p2784",
@@ -58502,8 +58502,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu lập luận thận trọng.",
+  "usage": "It could be argued that…"
  },
  {
   "id": "p2787",
@@ -58565,8 +58565,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói khó kết luận.",
+  "usage": "It is difficult to determine whether…"
  },
  {
   "id": "p2790",
@@ -58607,8 +58607,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu điều được công nhận rộng rãi.",
+  "usage": "It is generally accepted that…"
  },
  {
   "id": "p2792",
@@ -58649,8 +58649,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đưa ra giả định có cơ sở.",
+  "usage": "It is reasonable to assume that…"
  },
  {
   "id": "p2794",
@@ -58670,8 +58670,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đề xuất xem xét.",
+  "usage": "It is worth examining whether…"
  },
  {
   "id": "p2795",
@@ -58691,8 +58691,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu gợi ý hướng tập trung.",
+  "usage": "It may be more useful to focus on…"
  },
  {
   "id": "p2796",
@@ -58712,8 +58712,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói chưa rõ.",
+  "usage": "It remains unclear whether…"
  },
  {
   "id": "p2797",
@@ -58733,8 +58733,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu thừa nhận một điểm.",
+  "usage": "It should be acknowledged that…"
  },
  {
   "id": "p2798",
@@ -58754,8 +58754,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu cảnh báo không nên mặc định.",
+  "usage": "It should not be assumed that…"
  },
  {
   "id": "p2799",
@@ -58796,8 +58796,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu mở đầu phần tổng quan.",
+  "usage": "Looking at the figures as a whole, …"
  },
  {
   "id": "p2801",
@@ -58838,8 +58838,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu mối lo cần chú ý.",
+  "usage": "One concern that should not be overlooked is…"
  },
  {
   "id": "p2803",
@@ -58859,8 +58859,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đưa ra lời giải thích.",
+  "usage": "One explanation for this may be…"
  },
  {
   "id": "p2804",
@@ -58880,8 +58880,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu thách thức lớn.",
+  "usage": "One of the most significant challenges is…"
  },
  {
   "id": "p2805",
@@ -58901,8 +58901,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu lý do hay được nhắc.",
+  "usage": "One reason often given for this is…"
  },
  {
   "id": "p2806",
@@ -58922,8 +58922,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đề xuất giải pháp.",
+  "usage": "One way of addressing this is to + V"
  },
  {
   "id": "p2807",
@@ -58943,8 +58943,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói chỉ phần ít.",
+  "usage": "Only a minority of people…"
  },
  {
   "id": "p2808",
@@ -58964,8 +58964,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đề xuất lựa chọn thay thế.",
+  "usage": "Rather than banning cars, it may be better to…"
  },
  {
   "id": "p2809",
@@ -58985,8 +58985,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu dẫn nghiên cứu.",
+  "usage": "Research in this area has shown that…"
  },
  {
   "id": "p2810",
@@ -59006,8 +59006,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói có nhiều cách lý giải.",
+  "usage": "Several explanations have been proposed for this."
  },
  {
   "id": "p2811",
@@ -59027,8 +59027,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu trình bày hai quan điểm.",
+  "usage": "Some people maintain that…, whereas others…"
  },
  {
   "id": "p2812",
@@ -59048,8 +59048,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu kết luận sau khi xét mọi yếu tố.",
+  "usage": "Taking all these factors into account, …"
  },
  {
   "id": "p2813",
@@ -59069,8 +59069,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu dẫn chứng.",
+  "usage": "The available evidence indicates that…"
  },
  {
   "id": "p2814",
@@ -59111,8 +59111,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu thận trọng khi đọc dữ liệu.",
+  "usage": "The data do not necessarily show that…"
  },
  {
   "id": "p2816",
@@ -59132,8 +59132,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nhấn mạnh khác biệt.",
+  "usage": "The difference between men and women is particularly noticeable."
  },
  {
   "id": "p2817",
@@ -59174,8 +59174,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói mức độ phụ thuộc.",
+  "usage": "The extent to which it works depends on…"
  },
  {
   "id": "p2819",
@@ -59195,8 +59195,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu Task 1 so sánh.",
+  "usage": "The figures reveal a clear difference between A and B."
  },
  {
   "id": "p2820",
@@ -59216,8 +59216,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu Task 1 mô tả thay đổi dần.",
+  "usage": "The figures suggest a gradual change in…"
  },
  {
   "id": "p2821",
@@ -59237,8 +59237,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói tác động khác nhau tùy điều kiện.",
+  "usage": "The impact of the policy is likely to vary depending on…"
  },
  {
   "id": "p2822",
@@ -59258,8 +59258,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu điểm khác biệt chính.",
+  "usage": "The key distinction lies in…"
  },
  {
   "id": "p2823",
@@ -59300,8 +59300,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu Task 1 nêu thay đổi nổi bật.",
+  "usage": "The most noticeable change is…"
  },
  {
   "id": "p2825",
@@ -59321,8 +59321,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu Task 1 mô tả tỷ lệ ít thay đổi.",
+  "usage": "The proportion of students remained relatively stable."
  },
  {
   "id": "p2826",
@@ -59342,8 +59342,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói vấn đề còn gây tranh cãi.",
+  "usage": "The question of whether…remains controversial."
  },
  {
   "id": "p2827",
@@ -59363,8 +59363,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu lưu ý kết quả chưa chắc chắn.",
+  "usage": "The results should be interpreted with caution."
  },
  {
   "id": "p2828",
@@ -59384,8 +59384,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói xu hướng tương tự.",
+  "usage": "The same trend is evident in Europe."
  },
  {
   "id": "p2829",
@@ -59405,8 +59405,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu mối liên hệ thận trọng.",
+  "usage": "There appears to be a link between A and B."
  },
  {
   "id": "p2830",
@@ -59468,8 +59468,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói thiếu bằng chứng.",
+  "usage": "There is little evidence to suggest that…"
  },
  {
   "id": "p2833",
@@ -59489,8 +59489,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói vấn đề phức tạp.",
+  "usage": "There is no straightforward answer to this question."
  },
  {
   "id": "p2834",
@@ -59531,8 +59531,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu niềm tin có cơ sở.",
+  "usage": "There is reason to believe that…"
  },
  {
   "id": "p2836",
@@ -59552,8 +59552,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói có khác biệt lớn.",
+  "usage": "There seems to be considerable variation in…"
  },
  {
   "id": "p2837",
@@ -59594,8 +59594,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu giải thích nguyên nhân chính.",
+  "usage": "This can largely be explained by…"
  },
  {
   "id": "p2839",
@@ -59636,8 +59636,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nhấn mạnh trường hợp liên quan.",
+  "usage": "This is particularly relevant when…"
  },
  {
   "id": "p2841",
@@ -59678,8 +59678,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu kết luận cần nghiên cứu thêm.",
+  "usage": "This suggests that further research is needed."
  },
  {
   "id": "p2843",
@@ -59699,8 +59699,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng để đưa ví dụ minh họa.",
+  "usage": "To illustrate this point, …"
  },
  {
   "id": "p2844",
@@ -59720,8 +59720,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu bàn về mức độ phụ thuộc.",
+  "usage": "To what extent success depends on luck is…"
  },
  {
   "id": "p2845",
@@ -59762,8 +59762,8 @@
   "band_max": 6.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu cảnh báo hệ quả nếu thiếu đầu tư.",
+  "usage": "Without adequate investment, …"
  },
  {
   "id": "p2847",
@@ -59972,8 +59972,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ít nhất là.",
+  "usage": "At a minimum, you should…"
  },
  {
   "id": "p2857",
@@ -60056,8 +60056,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khi mới nghĩ đến.",
+  "usage": "At first thought, …"
  },
  {
   "id": "p2861",
@@ -60140,8 +60140,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Còn tốt hơn nữa.",
+  "usage": "Call him, or better still, visit him."
  },
  {
   "id": "p2865",
@@ -60182,8 +60182,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hơn hẳn rất nhiều.",
+  "usage": "the best by a long way"
  },
  {
   "id": "p2867",
@@ -60203,8 +60203,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Theo mặc định; hoặc vì không có lựa chọn khác.",
+  "usage": "win by default"
  },
  {
   "id": "p2868",
@@ -60287,8 +60287,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Về sau này.",
+  "usage": "a few years down the line"
  },
  {
   "id": "p2872",
@@ -60308,8 +60308,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khắp mọi nơi.",
+  "usage": "travel far and wide"
  },
  {
   "id": "p2873",
@@ -60371,8 +60371,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Theo hướng tốt hơn.",
+  "usage": "change for the better"
  },
  {
   "id": "p2876",
@@ -60392,8 +60392,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Theo hướng xấu đi.",
+  "usage": "change for the worse"
  },
  {
   "id": "p2877",
@@ -60497,8 +60497,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Rõ ràng, dễ dàng hơn hẳn.",
+  "usage": "the best, hands down"
  },
  {
   "id": "p2882",
@@ -60560,8 +60560,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sớm muộn gì cũng xảy ra.",
+  "usage": "It's only a matter of time."
  },
  {
   "id": "p2885",
@@ -60602,8 +60602,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nói chung chung.",
+  "usage": "In broad terms, …"
  },
  {
   "id": "p2887",
@@ -60665,8 +60665,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phần lớn là.",
+  "usage": "in large part due to sth"
  },
  {
   "id": "p2890",
@@ -60749,8 +60749,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Theo nghĩa rộng.",
+  "usage": "in the wider sense of the word"
  },
  {
   "id": "p2894",
@@ -60833,8 +60833,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hầu như không có.",
+  "usage": "little or no evidence"
  },
  {
   "id": "p2898",
@@ -60938,8 +60938,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đặc biệt quan trọng.",
+  "usage": "be of particular importance"
  },
  {
   "id": "p2903",
@@ -60959,8 +60959,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nói về mặt tích cực.",
+  "usage": "On a positive note, …"
  },
  {
   "id": "p2904",
@@ -61001,8 +61001,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Theo thời gian trôi qua.",
+  "usage": "over the course of time"
  },
  {
   "id": "p2906",
@@ -61232,8 +61232,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đến mức mà.",
+  "usage": "to the extent that + mệnh đề"
  },
  {
   "id": "p2917",
@@ -61274,8 +61274,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đã đi vào hoạt động.",
+  "usage": "get the system up and running"
  },
  {
   "id": "p2919",
@@ -61316,8 +61316,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ngay lập tức, không trì hoãn thêm.",
+  "usage": "Let's start without further delay."
  },
  {
   "id": "p2921",
@@ -61337,8 +61337,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chắc chắn, không nghi ngờ.",
+  "usage": "It is without question the best."
  },
  {
   "id": "p2922",
@@ -61358,8 +61358,8 @@
   "band_max": 6.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đáng để ghi nhớ.",
+  "usage": "It's worth bearing in mind that…"
  },
  {
   "id": "p2923",
@@ -61421,8 +61421,8 @@
   "band_max": 6.5,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Quá trình làm quen với điều mới.",
+  "usage": "a steep learning curve"
  },
  {
   "id": "p2926",
@@ -61442,8 +61442,8 @@
   "band_max": 6.5,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc thoát nạn trong gang tấc.",
+  "usage": "have a narrow escape"
  },
  {
   "id": "p2927",
@@ -61463,8 +61463,8 @@
   "band_max": 6.5,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bị bất ngờ không chuẩn bị.",
+  "usage": "be caught off guard by a question"
  },
  {
   "id": "p2928",
@@ -61547,8 +61547,8 @@
   "band_max": 6.5,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm điều mới chưa ai làm.",
+  "usage": "research that breaks new ground"
  },
  {
   "id": "p2932",
@@ -61652,8 +61652,8 @@
   "band_max": 6.5,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Có quá nhiều việc.",
+  "usage": "I have a lot on my plate."
  },
  {
   "id": "p2937",
@@ -61694,8 +61694,8 @@
   "band_max": 6.5,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Về lâu dài.",
+  "usage": "for the long haul"
  },
  {
   "id": "p2939",
@@ -61736,8 +61736,8 @@
   "band_max": 6.5,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chưa quyết định để giữ nhiều lựa chọn.",
+  "usage": "keep your options open"
  },
  {
   "id": "p2941",
@@ -61862,8 +61862,8 @@
   "band_max": 6.5,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhìn tổng thể vấn đề.",
+  "usage": "try to see the bigger picture"
  },
  {
   "id": "p2947",
@@ -61883,8 +61883,8 @@
   "band_max": 6.5,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dù hoàn cảnh tốt hay xấu.",
+  "usage": "stay with sb through thick and thin"
  },
  {
   "id": "p2948",
@@ -61946,8 +61946,8 @@
   "band_max": 6.5,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vượt qua thời kỳ khó khăn.",
+  "usage": "weather the storm of the crisis"
  },
  {
   "id": "p2951",
@@ -62702,8 +62702,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tìm ra quy luật ẩn.",
+  "usage": "uncover a hidden pattern in data"
  },
  {
   "id": "p2987",
@@ -64340,8 +64340,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thích nghi với thời tiết khắc nghiệt.",
+  "usage": "adapt to extreme weather"
  },
  {
   "id": "p3065",
@@ -64445,8 +64445,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bớt phụ thuộc vào than, dầu, khí đốt.",
+  "usage": "reduce dependence on fossil fuels"
  },
  {
   "id": "p3070",
@@ -64550,8 +64550,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phân loại rác tốt hơn.",
+  "usage": "improve waste segregation at home"
  },
  {
   "id": "p3075",
@@ -65159,8 +65159,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bảo vệ thông tin cá nhân.",
+  "usage": "safeguard personal information online"
  },
  {
   "id": "p3104",
@@ -65327,8 +65327,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp làm việc chung từ xa dễ hơn.",
+  "usage": "tools that facilitate remote collaboration"
  },
  {
   "id": "p3112",
@@ -65369,8 +65369,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bảo vệ quyền đối với sáng tạo trí tuệ.",
+  "usage": "protect intellectual property"
  },
  {
   "id": "p3114",
@@ -65579,8 +65579,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chống tin sai trên mạng.",
+  "usage": "combat online misinformation"
  },
  {
   "id": "p3124",
@@ -65705,8 +65705,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nâng tiêu chuẩn để mọi người dễ tiếp cận.",
+  "usage": "improve accessibility standards"
  },
  {
   "id": "p3130",
@@ -65726,8 +65726,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm số người không dùng được công nghệ số.",
+  "usage": "reduce digital exclusion"
  },
  {
   "id": "p3131",
@@ -65831,8 +65831,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hệ thống máy tự đưa ra quyết định.",
+  "usage": "rely on an automated decision system"
  },
  {
   "id": "p3136",
@@ -66167,8 +66167,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nuôi dưỡng khả năng tự suy nghĩ.",
+  "usage": "cultivate independent thinking"
  },
  {
   "id": "p3152",
@@ -66419,8 +66419,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Rèn kỹ năng dùng được ở nhiều công việc.",
+  "usage": "develop transferable skills"
  },
  {
   "id": "p3164",
@@ -66503,8 +66503,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp học sinh không bỏ học.",
+  "usage": "improve student retention"
  },
  {
   "id": "p3168",
@@ -66671,8 +66671,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hỗ trợ việc học thêm kỹ năng suốt đời.",
+  "usage": "support lifelong upskilling"
  },
  {
   "id": "p3176",
@@ -66692,8 +66692,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bỏ rào cản để mọi người tham gia.",
+  "usage": "remove barriers to participation"
  },
  {
   "id": "p3177",
@@ -66797,8 +66797,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Môi trường học tập chào đón mọi người.",
+  "usage": "create an inclusive learning environment"
  },
  {
   "id": "p3182",
@@ -67532,8 +67532,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nâng cao hiểu biết về tiền bạc.",
+  "usage": "strengthen financial literacy"
  },
  {
   "id": "p3217",
@@ -67574,8 +67574,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mở rộng con đường học nghề.",
+  "usage": "expand vocational pathways"
  },
  {
   "id": "p3219",
@@ -67616,8 +67616,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hỗ trợ đào tạo lại người lao động.",
+  "usage": "support workforce retraining"
  },
  {
   "id": "p3221",
@@ -67763,8 +67763,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phân chia nguồn lực tốt hơn.",
+  "usage": "improve resource allocation"
  },
  {
   "id": "p3228",
@@ -67784,8 +67784,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hỗ trợ doanh nghiệp nhỏ.",
+  "usage": "support small-scale enterprises"
  },
  {
   "id": "p3229",
@@ -67805,8 +67805,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chênh lệch giàu nghèo ngày càng lớn.",
+  "usage": "a widening wealth gap"
  },
  {
   "id": "p3230",
@@ -68015,8 +68015,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Quyết định đầu tư khôn ngoan.",
+  "usage": "make a sound investment decision"
  },
  {
   "id": "p3240",
@@ -68099,8 +68099,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cách kinh doanh không gây hại lâu dài.",
+  "usage": "adopt sustainable business practices"
  },
  {
   "id": "p3244",
@@ -68141,8 +68141,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự ổn định tài chính lâu dài.",
+  "usage": "ensure long-term financial security"
  },
  {
   "id": "p3246",
@@ -68267,8 +68267,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nâng cao việc phòng bệnh.",
+  "usage": "improve preventive care"
  },
  {
   "id": "p3252",
@@ -68309,8 +68309,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khuyến khích can thiệp sớm.",
+  "usage": "promote early intervention"
  },
  {
   "id": "p3254",
@@ -68435,8 +68435,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khuyến khích ăn uống cân bằng.",
+  "usage": "encourage balanced nutrition"
  },
  {
   "id": "p3260",
@@ -68477,8 +68477,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm thói quen ngồi nhiều, ít vận động.",
+  "usage": "reduce sedentary behaviour"
  },
  {
   "id": "p3262",
@@ -68498,8 +68498,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hỗ trợ sức khỏe tinh thần.",
+  "usage": "support mental wellbeing"
  },
  {
   "id": "p3263",
@@ -68624,8 +68624,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khuyến khích lựa chọn tốt cho sức khỏe.",
+  "usage": "promote health-conscious choices"
  },
  {
   "id": "p3269",
@@ -68750,8 +68750,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giải quyết những trở ngại khi đi chữa bệnh.",
+  "usage": "address barriers to treatment"
  },
  {
   "id": "p3275",
@@ -69086,8 +69086,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mối lo y tế cộng đồng ngày càng lớn.",
+  "usage": "Obesity is a growing public-health concern."
  },
  {
   "id": "p3291",
@@ -69254,8 +69254,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm cộng đồng gắn bó hơn.",
+  "usage": "strengthen community ties"
  },
  {
   "id": "p3299",
@@ -69359,8 +69359,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chống tình trạng sống cô lập.",
+  "usage": "combat social isolation among the elderly"
  },
  {
   "id": "p3304",
@@ -69422,8 +69422,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phản bác định kiến về giới.",
+  "usage": "challenge gender stereotypes"
  },
  {
   "id": "p3307",
@@ -69506,8 +69506,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thúc đẩy cơ hội ngang nhau.",
+  "usage": "promote equal opportunity"
  },
  {
   "id": "p3311",
@@ -69548,8 +69548,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nuôi dưỡng cảm giác gắn bó.",
+  "usage": "foster a sense of belonging"
  },
  {
   "id": "p3313",
@@ -69695,8 +69695,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giữ gìn truyền thống địa phương.",
+  "usage": "preserve local traditions"
  },
  {
   "id": "p3320",
@@ -69737,8 +69737,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khuyến khích ý thức công dân.",
+  "usage": "encourage civic responsibility"
  },
  {
   "id": "p3322",
@@ -69821,8 +69821,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cộng đồng có nhiều nền văn hóa.",
+  "usage": "live in a culturally diverse community"
  },
  {
   "id": "p3326",
@@ -70094,8 +70094,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bản sắc cộng đồng rõ nét.",
+  "usage": "a strong community identity"
  },
  {
   "id": "p3339",
@@ -70220,8 +70220,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm đường đi bộ liên thông tốt hơn.",
+  "usage": "improve pedestrian connectivity"
  },
  {
   "id": "p3345",
@@ -70283,8 +70283,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xử lý kẹt xe giờ cao điểm.",
+  "usage": "manage peak-hour congestion"
  },
  {
   "id": "p3348",
@@ -70346,8 +70346,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giải quyết vấn đề giá nhà.",
+  "usage": "address housing affordability"
  },
  {
   "id": "p3351",
@@ -70472,8 +70472,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giữ lại không gian xanh trong thành phố.",
+  "usage": "preserve urban green space"
  },
  {
   "id": "p3357",
@@ -70514,8 +70514,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm giao thông an toàn hơn.",
+  "usage": "improve road-user safety"
  },
  {
   "id": "p3359",
@@ -70556,8 +70556,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm sự phụ thuộc vào xe hơi.",
+  "usage": "discourage car dependency"
  },
  {
   "id": "p3361",
@@ -70892,8 +70892,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tình trạng thiếu nhà nghiêm trọng.",
+  "usage": "face a severe housing shortage"
  },
  {
   "id": "p3377",
@@ -70934,8 +70934,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Môi trường thuận tiện cho người đi bộ.",
+  "usage": "create a pedestrian-friendly environment"
  },
  {
   "id": "p3379",
@@ -71018,8 +71018,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xã hội phụ thuộc vào xe hơi.",
+  "usage": "live in a car-dependent society"
  },
  {
   "id": "p3383",
@@ -71081,8 +71081,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chi phí sống ở thành phố ngày càng cao.",
+  "usage": "the rising cost of urban living"
  },
  {
   "id": "p3386",
@@ -71123,8 +71123,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xu hướng thành thị hóa nhanh.",
+  "usage": "a rapid urbanisation trend (Mỹ: urbanization)"
  },
  {
   "id": "p3388",
@@ -71144,8 +71144,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hệ thống giao thông kết nối với nhau.",
+  "usage": "develop an integrated transport system"
  },
  {
   "id": "p3389",
@@ -71186,8 +71186,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Kế hoạch nhà ở lâu dài.",
+  "usage": "adopt a long-term housing strategy"
  },
  {
   "id": "p3391",
@@ -71795,8 +71795,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khác nhau nhiều giữa các vùng.",
+  "usage": "Prices vary considerably across regions."
  },
  {
   "id": "p3420",
@@ -71816,8 +71816,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không có quy luật rõ ràng.",
+  "usage": "The data show no consistent pattern."
  },
  {
   "id": "p3421",
@@ -71837,8 +71837,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xu hướng tăng kéo dài.",
+  "usage": "show a sustained upward trend"
  },
  {
   "id": "p3422",
@@ -72131,8 +72131,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Con số thấp bất ngờ.",
+  "usage": "record an unexpectedly low figure"
  },
  {
   "id": "p3436",
@@ -72467,8 +72467,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cân nhắc lợi ích có thể có.",
+  "usage": "weigh the potential benefits against the risks"
  },
  {
   "id": "p3452",
@@ -72824,8 +72824,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhận ra mâu thuẫn có thể xảy ra.",
+  "usage": "recognise a potential conflict of interest"
  },
  {
   "id": "p3469",
@@ -73097,8 +73097,8 @@
   "band_max": 6.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lựa chọn chiến lược khó khăn.",
+  "usage": "face a difficult strategic choice"
  },
  {
   "id": "p3482",
@@ -73706,8 +73706,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hành động dựa vào thông tin đáng tin.",
+  "usage": "act on credible information"
  },
  {
   "id": "p3511",
@@ -73748,8 +73748,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tính trước khả năng chậm trễ.",
+  "usage": "allow for unexpected delays"
  },
  {
   "id": "p3513",
@@ -74084,8 +74084,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ghé hỏi thăm người hàng xóm cần giúp đỡ.",
+  "usage": "check up on a vulnerable neighbour (Mỹ: neighbor)"
  },
  {
   "id": "p3529",
@@ -74378,8 +74378,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tìm hiểu bằng chứng kỹ hơn.",
+  "usage": "dig deeper into the evidence"
  },
  {
   "id": "p3543",
@@ -74441,8 +74441,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dựa vào nhiều kinh nghiệm.",
+  "usage": "draw on extensive experience"
  },
  {
   "id": "p3546",
@@ -74462,8 +74462,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dần xa cách đồng nghiệp cũ.",
+  "usage": "drift apart from former colleagues"
  },
  {
   "id": "p3547",
@@ -74525,8 +74525,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tính đến các chi phí ẩn.",
+  "usage": "factor in hidden costs"
  },
  {
   "id": "p3550",
@@ -74630,8 +74630,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Truyền đạt được ý phức tạp.",
+  "usage": "get across a complex idea simply"
  },
  {
   "id": "p3555",
@@ -74735,8 +74735,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bắt tay vào xử lý vấn đề.",
+  "usage": "get down to addressing the issue"
  },
  {
   "id": "p3560",
@@ -74756,8 +74756,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tạo thói quen tự nhìn lại.",
+  "usage": "get into the habit of reflecting"
  },
  {
   "id": "p3561",
@@ -74777,8 +74777,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tiếp tục làm các việc cần thiết.",
+  "usage": "get on with essential work"
  },
  {
   "id": "p3562",
@@ -74798,8 +74798,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vượt qua thất bại đầu tiên.",
+  "usage": "get over an initial setback"
  },
  {
   "id": "p3563",
@@ -74840,8 +74840,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vượt qua thời kỳ chuyển đổi khó.",
+  "usage": "get through a challenging transition"
  },
  {
   "id": "p3565",
@@ -74861,8 +74861,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tiến hành khảo sát (theo cách nào đó).",
+  "usage": "How should we go about conducting a survey?"
  },
  {
   "id": "p3566",
@@ -74903,8 +74903,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chấp nhận quyết định của số đông.",
+  "usage": "go along with a majority decision"
  },
  {
   "id": "p3568",
@@ -74966,8 +74966,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xem lại kỹ bằng chứng.",
+  "usage": "go over the evidence carefully"
  },
  {
   "id": "p3571",
@@ -74987,8 +74987,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dần trở nên phù hợp với vai trò lãnh đạo.",
+  "usage": "grow into a leadership role"
  },
  {
   "id": "p3572",
@@ -75050,8 +75050,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giữ lại không cho biết thông tin quan trọng.",
+  "usage": "hold back critical information"
  },
  {
   "id": "p3575",
@@ -75134,8 +75134,8 @@
   "band_max": 6.5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Kiên trì làm việc khó.",
+  "usage": "keep at a difficult task"
  },
  {
   "id": "p3579",
