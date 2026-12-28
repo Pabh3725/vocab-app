@@ -33407,8 +33407,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Quá nhiều việc phải làm.",
+  "usage": "have / cope with a heavy workload"
  },
  {
   "id": "p1592",
@@ -33533,8 +33533,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc được ưu tiên cao.",
+  "usage": "be a high priority for sb"
  },
  {
   "id": "p1598",
@@ -33638,8 +33638,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khả năng giao tiếp, cư xử tốt với người khác.",
+  "usage": "develop / improve social skills"
  },
  {
   "id": "p1603",
@@ -33743,8 +33743,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Những thứ có sẵn trong tự nhiên như nước, khoáng sản, rừng.",
+  "usage": "protect / use natural resources"
  },
  {
   "id": "p1608",
@@ -33806,8 +33806,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vùng quê.",
+  "usage": "people in rural areas"
  },
  {
   "id": "p1611",
@@ -33827,8 +33827,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vùng thành thị.",
+  "usage": "live in urban areas"
  },
  {
   "id": "p1612",
@@ -33869,8 +33869,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Các cơ hội tìm được việc làm.",
+  "usage": "create / offer job opportunities"
  },
  {
   "id": "p1614",
@@ -33953,8 +33953,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khả năng truyền đạt và trao đổi với người khác.",
+  "usage": "good communication skills"
  },
  {
   "id": "p1618",
@@ -34016,8 +34016,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thông tin chính xác, có thể tin được.",
+  "usage": "get reliable information from…"
  },
  {
   "id": "p1621",
@@ -34247,8 +34247,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự tăng chậm và đều.",
+  "usage": "a gradual increase in sth"
  },
  {
   "id": "p1632",
@@ -34331,8 +34331,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xu hướng đi lên.",
+  "usage": "show an upward trend; (đối lập) downward trend"
  },
  {
   "id": "p1636",
@@ -34541,8 +34541,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trải nghiệm của chính mình.",
+  "usage": "from personal experience"
  },
  {
   "id": "p1646",
@@ -34667,8 +34667,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hoàn cảnh xuất thân của gia đình.",
+  "usage": "people from different family backgrounds"
  },
  {
   "id": "p1652",
@@ -34688,8 +34688,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Những điểm khác nhau giữa các nền văn hóa.",
+  "usage": "understand cultural differences"
  },
  {
   "id": "p1653",
@@ -34709,8 +34709,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Những người sống trong cùng khu vực.",
+  "usage": "help / support the local community"
  },
  {
   "id": "p1654",
@@ -34772,8 +34772,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự tăng lên của dân số.",
+  "usage": "rapid population growth"
  },
  {
   "id": "p1657",
@@ -34793,8 +34793,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp nhiều người không bị chết.",
+  "usage": "Seat belts save lives."
  },
  {
   "id": "p1658",
@@ -37418,8 +37418,8 @@
   "band_max": 6,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu quan điểm phổ biến của nhiều người.",
+  "usage": "It is widely believed that exercise improves mood."
  },
  {
   "id": "p1783",
@@ -37439,8 +37439,8 @@
   "band_max": 6,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu giới thiệu một quan điểm trong bài nghị luận.",
+  "usage": "Some people argue that…, while others…"
  },
  {
   "id": "p1784",
@@ -37460,8 +37460,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu giới thiệu quan điểm đối lập.",
+  "usage": "Others believe that…"
  },
  {
   "id": "p1785",
@@ -37544,8 +37544,8 @@
   "band_max": 6,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói mình đồng ý một phần.",
+  "usage": "I partly agree with this view."
  },
  {
   "id": "p1789",
@@ -37565,8 +37565,8 @@
   "band_max": 6,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu phản đối hoàn toàn.",
+  "usage": "I completely disagree with the idea that…"
  },
  {
   "id": "p1790",
@@ -37670,8 +37670,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu khẳng định điều hiển nhiên.",
+  "usage": "It is clear that…"
  },
  {
   "id": "p1795",
@@ -37691,8 +37691,8 @@
   "band_max": 6,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói điều gì có khả năng cao xảy ra.",
+  "usage": "It is likely that prices will rise."
  },
  {
   "id": "p1796",
@@ -37712,8 +37712,8 @@
   "band_max": 6,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói điều gì có thể xảy ra.",
+  "usage": "It is possible that…"
  },
  {
   "id": "p1797",
@@ -37754,8 +37754,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu mở đầu mô tả biểu đồ (Writing Task 1).",
+  "usage": "The chart shows the number of…"
  },
  {
   "id": "p1799",
@@ -37775,8 +37775,8 @@
   "band_max": 6,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu mở đầu mô tả đồ thị đường.",
+  "usage": "The graph illustrates changes in…"
  },
  {
   "id": "p1800",
@@ -37796,8 +37796,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu mở đầu mô tả bảng số liệu.",
+  "usage": "The table compares A and B in terms of…"
  },
  {
   "id": "p1801",
@@ -37901,8 +37901,8 @@
   "band_max": 6,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu mô tả số lượng tăng lên.",
+  "usage": "The number of tourists increased sharply / by 20%."
  },
  {
   "id": "p1806",
@@ -38111,8 +38111,8 @@
   "band_max": 6,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu mở đầu phần tổng quan trong Task 1.",
+  "usage": "Overall, it is clear that…"
  },
  {
   "id": "p1816",
@@ -38636,8 +38636,8 @@
   "band_max": 6,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng trước khi nói điều công bằng, khách quan về ai, kể cả sau khi chê.",
+  "usage": "To be fair, he did try his best."
  },
  {
   "id": "p1841",
@@ -42962,8 +42962,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự giảm rất nhẹ.",
+  "usage": "a slight drop in sth"
  },
  {
   "id": "p2047",
@@ -44264,8 +44264,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chi phí cho cuộc sống hằng ngày.",
+  "usage": "cover / pay living expenses"
  },
  {
   "id": "p2109",
@@ -44705,8 +44705,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lương như nhau cho cùng công việc.",
+  "usage": "equal pay for men and women"
  },
  {
   "id": "p2130",
@@ -45209,8 +45209,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự khỏe mạnh của cơ thể.",
+  "usage": "improve your physical fitness"
  },
  {
   "id": "p2154",
@@ -45419,8 +45419,8 @@
   "band_max": 5,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cảnh sát, cứu hỏa, cứu thương.",
+  "usage": "call the emergency services"
  },
  {
   "id": "p2164",
@@ -45587,8 +45587,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc giữ gìn thiên nhiên khỏi bị hủy hoại.",
+  "usage": "laws on environmental protection"
  },
  {
   "id": "p2172",
@@ -46112,8 +46112,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tinh thần gắn bó, giúp đỡ nhau trong cộng đồng.",
+  "usage": "a strong community spirit"
  },
  {
   "id": "p2197",
@@ -47477,8 +47477,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc bảo vệ dữ liệu khỏi bị đánh cắp hay mất.",
+  "usage": "improve data security"
  },
  {
   "id": "p2262",
@@ -47687,8 +47687,8 @@
   "band_max": 6,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nghiên cứu khoa học.",
+  "usage": "carry out scientific research"
  },
  {
   "id": "p2272",
@@ -55436,8 +55436,8 @@
   "band_max": 6,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nhấn mạnh điều quan trọng nhất.",
+  "usage": "What matters most is your health."
  },
  {
   "id": "p2641",
@@ -55604,8 +55604,8 @@
   "band_max": 6,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đề xuất một khả năng.",
+  "usage": "One option would be to + V"
  },
  {
   "id": "p2649",
@@ -56087,8 +56087,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói điều vừa nghe gợi nhớ một chuyện khác.",
+  "usage": "That reminds me of my childhood."
  },
  {
   "id": "p2672",
@@ -56612,8 +56612,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu kết thư trang trọng, mong được hồi âm.",
+  "usage": "dùng ở cuối email / thư; (look forward to + V-ing)"
  },
  {
   "id": "p2697",
@@ -56738,8 +56738,8 @@
   "band_max": 5,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu cảm ơn khi xin lỗi hay báo tin bất tiện.",
+  "usage": "We apologise for the delay. Thank you for your understanding."
  },
  {
   "id": "p2703",
@@ -56822,8 +56822,8 @@
   "band_max": 6,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu đồng ý rằng đề xuất có lý.",
+  "usage": "That sounds reasonable to me."
  },
  {
   "id": "p2707",
@@ -59951,8 +59951,8 @@
   "band_max": 6,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khi thời gian trôi qua dần dần.",
+  "usage": "As time goes by, things will get easier."
  },
  {
   "id": "p2856",
@@ -60875,8 +60875,8 @@
   "band_max": 5,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng để nêu điều còn quan trọng hơn điều vừa nói.",
+  "usage": "It's cheap and, more importantly, it's safe."
  },
  {
   "id": "p2900",
@@ -60896,8 +60896,8 @@
   "band_max": 6,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhiều hơn bất kỳ lúc nào trước đây.",
+  "usage": "We need you now more than ever."
  },
  {
   "id": "p2901",
@@ -84290,8 +84290,8 @@
   "band_max": 6,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trước hoặc vào lúc điều gì xảy ra.",
+  "usage": "By the time we arrived, the film had started. (thường dùng thì hoàn thành)"
  },
  {
   "id": "p4015",
@@ -112787,8 +112787,8 @@
   "band_max": 5.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cuối cùng thì (trái với dự tính); hoặc dùng để nêu lý do cần nhớ.",
+  "usage": "He came after all.; Don't blame her – she's only five, after all."
  },
  {
   "id": "p5372",
@@ -112808,8 +112808,8 @@
   "band_max": 5.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trong vài năm vừa qua.",
+  "usage": "In recent years, …; dùng với thì hiện tại hoàn thành"
  },
  {
   "id": "p5373",
@@ -115748,8 +115748,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vào lúc sát giờ nhất.",
+  "usage": "cancel at the last minute; a last-minute decision"
  },
  {
   "id": "p5513",
@@ -115769,8 +115769,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đáng bỏ công sức hay tiền bạc.",
+  "usage": "It was expensive, but it's worth it.; be worth + V-ing"
  },
  {
   "id": "p5514",
@@ -115790,8 +115790,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhận lời mời một cách hào hứng.",
+  "usage": "\"Would you like to come?\" – \"I'd love to.\""
  },
  {
   "id": "p5515",
@@ -115811,8 +115811,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu chốt đồng ý với thỏa thuận.",
+  "usage": "\"I'll cook, you wash up.\" – \"It's a deal.\""
  },
  {
   "id": "p5516",
@@ -115832,8 +115832,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu trả lời \"không\" một cách lịch sự, tiếc nuối.",
+  "usage": "\"Is there any left?\" – \"I'm afraid not.\""
  },
  {
   "id": "p5517",
@@ -115853,8 +115853,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không phải trả tiền.",
+  "usage": "get sth for free; work for free"
  },
  {
   "id": "p5518",
@@ -115874,8 +115874,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không mất phí (văn phong trang trọng, trong thông báo).",
+  "usage": "Delivery is free of charge."
  },
  {
   "id": "p5519",
@@ -115895,8 +115895,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đích thân có mặt, không qua thư hay điện thoại.",
+  "usage": "apply in person; meet sb in person"
  },
  {
   "id": "p5520",
@@ -115916,8 +115916,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chậm hơn kế hoạch.",
+  "usage": "be / fall behind schedule; (đối lập) ahead of schedule"
  },
  {
   "id": "p5521",
@@ -115937,8 +115937,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đúng theo kế hoạch hay lịch trình.",
+  "usage": "The project is on schedule."
  },
  {
   "id": "p5522",
@@ -115958,8 +115958,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đang đi xa, không có mặt ở thành phố mình sống.",
+  "usage": "be out of town on business"
  },
  {
   "id": "p5523",
@@ -115979,8 +115979,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Người đến trước sẽ được phục vụ hay nhận trước.",
+  "usage": "Seats are first come, first served."
  },
  {
   "id": "p5524",
@@ -120746,8 +120746,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không có đủ cái gì.",
+  "usage": "be short of money / time"
  },
  {
   "id": "p5751",
@@ -120767,8 +120767,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Có mùi của cái gì.",
+  "usage": "smell of smoke / coffee"
  },
  {
   "id": "p5752",
@@ -120788,8 +120788,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Biết chắc về điều gì.",
+  "usage": "be sure about sth; be sure of sth"
  },
  {
   "id": "p5753",
@@ -120809,8 +120809,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ngạc nhiên vì điều gì.",
+  "usage": "be surprised at/by sth"
  },
  {
   "id": "p5754",
@@ -120830,8 +120830,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Kể cho ai biết về điều gì.",
+  "usage": "tell sb about sth"
  },
  {
   "id": "p5755",
@@ -121628,8 +121628,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Có vẻ như là.",
+  "usage": "seem to be + adj/N; It seems to be broken."
  },
  {
   "id": "p5793",
@@ -121649,8 +121649,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mong được làm gì.",
+  "usage": "hope to + V: I hope to see you soon."
  },
  {
   "id": "p5794",
@@ -121670,8 +121670,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Có ý định làm gì.",
+  "usage": "plan to + V"
  },
  {
   "id": "p5795",
@@ -121691,8 +121691,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hứa sẽ làm gì.",
+  "usage": "promise (sb) to + V"
  },
  {
   "id": "p5796",
@@ -121712,8 +121712,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhớ để làm việc cần làm.",
+  "usage": "remember to + V; (khác remember + V-ing: nhớ đã làm)"
  },
  {
   "id": "p5797",
@@ -121733,8 +121733,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm như thể điều gì là thật.",
+  "usage": "pretend to + V: pretend to be asleep"
  },
  {
   "id": "p5798",
@@ -122447,8 +122447,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Gặp trục trặc, không như dự định.",
+  "usage": "Something went wrong."
  },
  {
   "id": "p5832",
@@ -122468,8 +122468,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bị tai nạn.",
+  "usage": "have a car accident"
  },
  {
   "id": "p5833",
@@ -122489,8 +122489,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thành tích tốt nhất thế giới.",
+  "usage": "set / break / hold a world record"
  },
  {
   "id": "p5834",
@@ -122510,8 +122510,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chuyến đi chơi đi về trong ngày.",
+  "usage": "go on a day trip to the beach"
  },
  {
   "id": "p5835",
@@ -122531,8 +122531,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc đi ngắm hàng mà không mua.",
+  "usage": "go window shopping"
  },
  {
   "id": "p5836",
@@ -122552,8 +122552,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khả năng hiểu và tạo ra sự hài hước.",
+  "usage": "have a good sense of humour (Mỹ: humor)"
  },
  {
   "id": "p5837",
@@ -122573,8 +122573,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giữ cơ thể khỏe mạnh, cân đối.",
+  "usage": "keep in shape by swimming"
  },
  {
   "id": "p5838",
@@ -122594,8 +122594,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bắt đầu có con.",
+  "usage": "want to start a family"
  },
  {
   "id": "p5839",
@@ -122615,8 +122615,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trêu chọc, chế nhạo ai.",
+  "usage": "make fun of sb/sth"
  },
  {
   "id": "p5840",
@@ -122636,8 +122636,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhận ra hai thứ khác nhau.",
+  "usage": "tell the difference between A and B"
  },
  {
   "id": "p5841",
@@ -122657,8 +122657,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "(Thân mật) thử làm.",
+  "usage": "have a go at sth / doing sth"
  },
  {
   "id": "p5842",
@@ -122678,8 +122678,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bị lạc đường.",
+  "usage": "lose your way in the forest"
  },
  {
   "id": "p5843",
@@ -122699,8 +122699,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đi đến đâu đó.",
+  "usage": "make your way to the exit / home"
  },
  {
   "id": "p5844",
@@ -122720,8 +122720,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không kiểm soát được nữa.",
+  "usage": "lose control of the car / yourself"
  },
  {
   "id": "p5845",
@@ -122741,8 +122741,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhận trách nhiệm về lỗi.",
+  "usage": "take the blame for sth"
  },
  {
   "id": "p5846",
@@ -122762,8 +122762,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Kiếm được rất nhiều tiền.",
+  "usage": "make a fortune from sth"
  },
  {
   "id": "p5847",
@@ -122783,8 +122783,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dịp quan trọng như sinh nhật, đám cưới.",
+  "usage": "wear sth on special occasions"
  },
  {
   "id": "p5848",
@@ -122804,8 +122804,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "(Thân mật) vui đùa với ai.",
+  "usage": "have a laugh with friends"
  },
  {
   "id": "p5849",
@@ -122825,8 +122825,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cười to thành tiếng.",
+  "usage": "make sb laugh out loud; (viết tắt) LOL"
  },
  {
   "id": "p5850",
@@ -122951,8 +122951,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu bày tỏ tiếc nuối.",
+  "usage": "It's a pity (that) you can't come."
  },
  {
   "id": "p5856",
@@ -122972,8 +122972,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lẽ ra phải xảy ra từ lâu rồi.",
+  "usage": "It's about time!; It's about time + quá khứ"
  },
  {
   "id": "p5857",
@@ -125114,8 +125114,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chuyển sang sống ở nhà khác.",
+  "usage": "move house next month"
  },
  {
   "id": "p5959",
@@ -125135,8 +125135,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "(Thân mật) cách đây rất lâu.",
+  "usage": "I saw that film ages ago."
  },
  {
   "id": "p5960",
@@ -125156,8 +125156,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng khi hỏi lịch sự xem có phải không.",
+  "usage": "Are you Mai, by any chance?"
  },
  {
   "id": "p5961",
@@ -125177,8 +125177,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Kể từ bây giờ trở đi.",
+  "usage": "From now on, I'll be on time."
  },
  {
   "id": "p5962",
@@ -125198,8 +125198,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tính đến thời điểm này.",
+  "usage": "Up to now, …; (gần nghĩa) so far"
  },
  {
   "id": "p5963",
@@ -125219,8 +125219,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Kể từ lúc đó cho đến nay.",
+  "usage": "ever since + mốc / mệnh đề; dùng với hiện tại hoàn thành"
  },
  {
   "id": "p5964",
@@ -125240,8 +125240,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Biết đâu điều tốt có thể xảy ra.",
+  "usage": "Buy a ticket – you never know!"
  },
  {
   "id": "p5965",
@@ -125261,8 +125261,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chuyển sang nói chuyện khác.",
+  "usage": "Let's change the subject."
  },
  {
   "id": "p5966",
@@ -125282,8 +125282,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bắt buộc phải làm.",
+  "usage": "have no choice but to + V"
  },
  {
   "id": "p5967",
@@ -125303,8 +125303,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nói sao cho người khác hiểu rõ ý mình.",
+  "usage": "Do I make myself clear?"
  },
  {
   "id": "p5968",
@@ -125324,8 +125324,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "(Thân mật) mệt rã rời.",
+  "usage": "I'm dead tired."
  },
  {
   "id": "p5969",
@@ -125345,8 +125345,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sai sót do con người gây ra.",
+  "usage": "caused by human error"
  },
  {
   "id": "p5970",
@@ -125366,8 +125366,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tính cách, hành vi tự nhiên của con người.",
+  "usage": "It's human nature to…"
  },
  {
   "id": "p5971",
@@ -125387,8 +125387,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cảm nhận đầu tiên khi mới gặp.",
+  "usage": "First impressions matter."
  },
  {
   "id": "p5972",
@@ -125408,8 +125408,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cuộc nói chuyện xã giao về chuyện nhỏ nhặt.",
+  "usage": "make small talk"
  },
  {
   "id": "p5973",
@@ -125429,8 +125429,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Gọi điện báo nghỉ làm vì ốm.",
+  "usage": "call in sick today"
  },
  {
   "id": "p5974",
@@ -127403,8 +127403,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng để nêu ý kiến riêng.",
+  "usage": "If you ask me, it's a bad idea."
  },
  {
   "id": "p6068",
@@ -129965,8 +129965,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khi có tình huống khẩn cấp.",
+  "usage": "In case of emergency, call 115."
  },
  {
   "id": "p6190",
@@ -130049,8 +130049,8 @@
   "band_max": 0.0,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói điều gì có thể xảy ra.",
+  "usage": "There is a possibility that…"
  },
  {
   "id": "p6194",
@@ -130091,8 +130091,8 @@
   "band_max": 0.0,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu lý do chủ yếu.",
+  "usage": "The main reason why people move is…"
  },
  {
   "id": "p6196",
@@ -130490,8 +130490,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mang đặc điểm thường thấy của ai hay cái gì.",
+  "usage": "be typical of sb/sth"
  },
  {
   "id": "p6215",
@@ -130973,8 +130973,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Có giá mà ai đó có thể trả được.",
+  "usage": "be affordable for most families"
  },
  {
   "id": "p6238",
@@ -130994,8 +130994,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Áp lực do thi cử.",
+  "usage": "cope with exam pressure"
  },
  {
   "id": "p6239",
@@ -131015,8 +131015,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Con đường phát triển nghề nghiệp.",
+  "usage": "choose a career path"
  },
  {
   "id": "p6240",
@@ -131036,8 +131036,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không kịp thời hạn.",
+  "usage": "miss a deadline; (đối lập) meet a deadline"
  },
  {
   "id": "p6241",
@@ -131057,8 +131057,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm căng thẳng.",
+  "usage": "reduce stress by exercising"
  },
  {
   "id": "p6242",
@@ -131120,8 +131120,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Rất căng thẳng, lo âu.",
+  "usage": "be / feel stressed out about sth"
  },
  {
   "id": "p6245",
@@ -131141,8 +131141,8 @@
   "band_max": 0.0,
   "topic": "fixed phrases",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mệt rã rời; hoặc (đồ vật) cũ, mòn vì dùng nhiều.",
+  "usage": "I'm worn out.; worn-out shoes"
  },
  {
   "id": "p6246",
@@ -131162,8 +131162,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ngủ dậy muộn hơn mọi khi.",
+  "usage": "have a lie-in on Sunday"
  },
  {
   "id": "p6247",
@@ -131183,8 +131183,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "(Thân mật) ăn nhanh một chút.",
+  "usage": "grab a bite (to eat)"
  },
  {
   "id": "p6248",
@@ -131225,8 +131225,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thu được kiến thức.",
+  "usage": "gain knowledge of/about sth"
  },
  {
   "id": "p6250",
@@ -131309,8 +131309,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tận dụng hết mức.",
+  "usage": "make the most of your time / opportunity"
  },
  {
   "id": "p6254",
@@ -131687,8 +131687,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tham dự hội nghị.",
+  "usage": "attend a conference on sth"
  },
  {
   "id": "p6272",
@@ -131771,8 +131771,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Được trả lại tiền.",
+  "usage": "receive a full refund"
  },
  {
   "id": "p6276",
@@ -131876,8 +131876,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xác nhận lại chỗ đã đặt.",
+  "usage": "confirm a reservation by email"
  },
  {
   "id": "p6281",
@@ -131897,8 +131897,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đặt trước phòng.",
+  "usage": "reserve a room for two nights"
  },
  {
   "id": "p6282",
@@ -131918,8 +131918,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bộ phận phụ trách sổ sách, tài chính trong công ty.",
+  "usage": "work in the accounting department"
  },
  {
   "id": "p6283",
@@ -132128,8 +132128,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nói chuyện về một chủ đề trước người nghe.",
+  "usage": "give a talk on/about sth"
  },
  {
   "id": "p6293",
@@ -132233,8 +132233,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đã được lên lịch sẽ làm gì.",
+  "usage": "be scheduled to + V: The flight is scheduled to leave at 9."
  },
  {
   "id": "p6298",
@@ -132254,8 +132254,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Rời đi từ nơi nào.",
+  "usage": "depart from Gate 5 / platform 2"
  },
  {
   "id": "p6299",
@@ -132296,8 +132296,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Được làm ra nhằm mục đích gì.",
+  "usage": "be designed to + V"
  },
  {
   "id": "p6301",
@@ -132338,8 +132338,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cung cấp cho ai thứ gì.",
+  "usage": "provide sb with sth; provide sth for/to sb"
  },
  {
   "id": "p6303",
@@ -132380,8 +132380,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Còn hiệu lực trong khoảng thời gian hay phạm vi nào.",
+  "usage": "valid for one year / two people"
  },
  {
   "id": "p6305",
@@ -132401,8 +132401,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mua một món hàng (trang trọng).",
+  "usage": "make a purchase online"
  },
  {
   "id": "p6306",
@@ -132695,8 +132695,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Có sẵn để dùng; hoặc rảnh để làm gì.",
+  "usage": "be available for sb/sth; available for a meeting"
  },
  {
   "id": "p6320",
@@ -133388,8 +133388,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thay đổi để hợp với hoàn cảnh mới.",
+  "usage": "adapt to a new environment / culture"
  },
  {
   "id": "p6353",
@@ -133409,8 +133409,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dần làm quen với tình huống mới.",
+  "usage": "adjust to a new job / life abroad"
  },
  {
   "id": "p6354",
@@ -134039,8 +134039,8 @@
   "band_max": 0.0,
   "topic": "frames",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vì giờ đây một điều đã xảy ra nên…",
+  "usage": "Now that you're here, we can start."
  },
  {
   "id": "p6384",
@@ -134123,8 +134123,8 @@
   "band_max": 0.0,
   "topic": "collocations",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Người làm việc ở kho hàng.",
+  "usage": "work as a warehouse worker"
  },
  {
   "id": "p6388",
@@ -134165,8 +134165,8 @@
   "band_max": 0.0,
   "topic": "word patterns",
   "approved": true,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lấy cái gì làm cơ sở.",
+  "usage": "be based on sth / a true story"
  },
  {
   "id": "p6390",
