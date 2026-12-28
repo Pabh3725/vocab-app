@@ -23,13 +23,29 @@ Mỗi tình huống khoảng: 25–30 từ/cụm, 15–20 mẫu câu, 3–4 hộ
 
 Hội thoại A2: 2–6 lượt nói, câu ngắn, thì hiện tại / quá khứ đơn / will / be going to.
 
-## Phác thảo B1, B2 cũ (sẽ làm lại theo hướng TOEIC, xem Đã chốt)
+## Cấp B1 — TOEIC việc văn phòng hằng ngày (~550 mục, 10 chủ đề; duyệt 28/12/2026)
 
-- **B1 (~550 mục):** gọi điện, để lại lời nhắn · đi khám bác sĩ · ngân hàng, bưu điện · thuê nhà, báo hỏng hóc · công sở hằng ngày (email ngắn, hỏi giúp đỡ) · sân bay, trễ chuyến, thất lạc hành lý · phàn nàn lịch sự · kể chuyện, kể trải nghiệm.
-- **B2 (~500 mục):** phỏng vấn xin việc · họp, trình bày ý kiến, đồng ý / phản đối · thương lượng, mặc cả · giải quyết vấn đề với dịch vụ (khiếu nại, yêu cầu hoàn tiền) · tiệc, sự kiện, xã giao trang trọng · tư vấn, khuyên nhủ, an ủi.
+Mỗi chủ đề: khoảng 30–35 từ / cụm (từ đã có trong kho IELTS thì dùng chung, tiến độ chung) và 15–20 mẫu câu hỏi – đáp kiểu Part 2. Không viết hội thoại.
+
+| # | Chủ đề (id) | Ví dụ từ / cụm | Ví dụ mẫu câu |
+|---|---|---|---|
+| 1 | **Văn phòng, đồ dùng** (office) | photocopier, supplies, cubicle, out of order, run out of | Where do we keep the printer paper? · It's in the supply closet. |
+| 2 | **Điện thoại, lời nhắn** (phone) | extension, put through, hold on, voicemail, call back | May I ask who's calling? · Could you tell her I called? |
+| 3 | **Email, giấy tờ** (paperwork) | attachment, forward, deadline, draft, sign off on | Did you get my email? · I'll send it over by noon. |
+| 4 | **Lịch làm việc, cuộc hẹn** (scheduling) | appointment, postpone, available, agenda, conflict | When would be a good time to meet? · How about Tuesday morning? |
+| 5 | **Đồng nghiệp, ca làm** (coworkers) | shift, cover for, day off, colleague, staff | Could you cover my shift on Friday? · Sure, no problem. |
+| 6 | **Mua hàng, đặt hàng** (ordering) | order, in stock, supplier, invoice, discount | When will the order arrive? · It should be here by Thursday. |
+| 7 | **Giao hàng, bưu phẩm** (shipping) | package, shipping, tracking number, deliver, express | Has the package been shipped yet? · Yes, yesterday afternoon. |
+| 8 | **Đi công tác** (business-travel) | business trip, itinerary, boarding pass, delay, reimburse | Who's booking the flights? · The travel agent is. |
+| 9 | **Ăn uống, tiếp khách** (business-dining) | catering, reservation, client, cafeteria, treat | Should we take the client to lunch? · Good idea. |
+| 10 | **Nhà cửa, bảo trì** (property) | maintenance, repair, landlord, lease, renovation | Who should I call about the leak? · Maintenance, extension 204. |
+
+## Cấp B2 — TOEIC (~500 mục, 9 chủ đề; đã duyệt, làm sau B1)
+
+Tuyển dụng, phỏng vấn · Nhân sự, đào tạo · Họp, trình bày · Tiếp thị, bán hàng · Tài chính, ngân sách · Hợp đồng, thương lượng · Sản xuất, nhà máy · Khách hàng, khiếu nại · Sự kiện, hội nghị.
 
 ## Đã chốt
 
 - Giữ 9 tình huống A2, thứ tự mở khoá như bảng.
 - Từ dùng chung với kho IELTS: Giao tiếp hiện cách viết Mỹ (flavor), ghi chú cách viết Anh; bảng chính tả ở `data/us-spelling.json`.
-- Hướng TOEIC (22/12/2026): A2 giữ làm nền giao tiếp đời thường; B1, B2 chuyển sang chủ đề TOEIC, lồng từ vựng và ngữ pháp TOEIC. Thêm dạng bài kiểu Part 2 (hỏi – đáp) và Part 5–6 (điền câu / đoạn). Vẫn chia A2 / B1 / B2. Thiết kế chi tiết chờ duyệt.
+- Hướng TOEIC (22/12/2026): A2 giữ làm nền giao tiếp đời thường; B1, B2 chuyển sang chủ đề TOEIC, lồng từ vựng và ngữ pháp TOEIC. Thêm dạng bài kiểu Part 2 (hỏi – đáp) và Part 5–6 (điền câu / đoạn). Vẫn chia A2 / B1 / B2. 28/12/2026 chốt: B1, B2 là từ vựng TOEIC (từ + cụm + mẫu câu hỏi – đáp), không hội thoại; mục trùng kho IELTS dùng chung, học ở bên nào rồi thì bên kia bỏ qua.

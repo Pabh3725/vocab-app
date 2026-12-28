@@ -20,7 +20,7 @@ test("dữ liệu Giao tiếp: mục mới deck talk, band là cấp; ref gắn 
 });
 
 test("lộ trình: cấp → tình huống theo thứ tự file, mục theo thứ tự dòng; tình huống chưa soạn thì bỏ", () => {
-  assert.deepEqual(talk.levels.map((l) => l.band), ["A2"]);
+  assert.deepEqual(talk.levels.map((l) => l.band), ["A2", "B1"]);
   const t = talk.topics.A2;
   assert.ok(t.every((x) => x.ids.length > 0));
   assert.equal(t[0].name, "greetings");

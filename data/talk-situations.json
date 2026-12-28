@@ -630,5 +630,11 @@
         ]
       }
     ]
+  },
+  {
+    "id": "office",
+    "level": "B1",
+    "name": "Văn phòng, đồ dùng",
+    "dialogues": []
   }
 ]
