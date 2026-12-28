@@ -50,7 +50,6 @@ f048,"mit, miss","gửi, cho đi",emit; emission,e- (ra) + mit: thải ra
 f049,"mit, miss","gửi, cho đi",admit; admission,ad- (vào) + mit: cho vào
 f050,sist,đứng,exist; existence; existing,"ex- (ra) + sist: đứng ra, có mặt"
 f051,sist,đứng,assist; assistant; assistance,as- (bên cạnh) + sist: đứng bên cạnh giúp
-f052,sist,đứng,consist of,con- (cùng) + sist: cùng đứng lại thành một khối
 f053,"ceed, cess",đi,succeed; success; successful; successfully; unsuccessful,suc- (theo sau) + ceed: đi tới đích
 f054,"ceed, cess",đi,access; accessible,ac- (tới) + cess: đi tới được
 f055,"ceed, cess",đi,process,pro- (tới trước) + cess: đi từng bước
@@ -97,7 +96,7 @@ f095,serv,"giữ, phục vụ",conserve; conservation; conservationist,con- (cù
 f096,sign,"dấu, ký hiệu",sign[noun]; signal; signature; signify,dấu hiệu
 f097,sign,"dấu, ký hiệu",design; designer,de- (ra) + sign: vạch ra hình dạng
 f098,sign,"dấu, ký hiệu",assign; assignment,as- (cho) + sign: đánh dấu giao cho ai
-f099,"pend, pens","treo, cân",depend[verb]; depend on; dependent; independent; independence; independently; dependency; interdependence,"de- (xuống) + pend: treo vào, dựa vào; in- (không): không dựa vào ai"
+f099,"pend, pens","treo, cân",depend[verb]; dependent; independent; independence; independently; dependency; interdependence,"de- (xuống) + pend: treo vào, dựa vào; in- (không): không dựa vào ai"
 f100,"pend, pens","treo, cân",expense; expensive[adjective]; expenditure; inexpensive[adjective],ex- (ra) + pens: cân ra tiền để trả
 f101,val,giá trị,value; valuable; invaluable; valuation; overvalued; undervalued; devalue; valueless[adjective],giá trị; invaluable: quý đến mức không định giá được
 f102,val,giá trị,evaluate; evaluation,e- (ra) + val: định ra giá trị
@@ -235,7 +234,7 @@ f233,,,organise; organisation,
 f234,,,renew; renewable; renewal,
 f235,,,use[verb]; useful[adjective]; useless; user; reuse; reusable; unusable[adjective]; usage[noun],
 f236,,,retire; retirement; retiree; retired[adjective],
-f237,,,rely on; reliable; unreliable; reliability,
+f237,,,reliable; unreliable; reliability,
 f238,,,reason; reasonable; reasonably; reasoning[noun]; unreasonable[adjective],
 f239,,,afford; affordable,
 f240,,,comfort; comfortable[adjective]; uncomfortable; discomfort[noun],
