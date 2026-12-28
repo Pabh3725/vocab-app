@@ -684,5 +684,11 @@
     "level": "B1",
     "name": "Ăn uống, tiếp khách",
     "dialogues": []
+  },
+  {
+    "id": "property",
+    "level": "B1",
+    "name": "Nhà cửa, bảo trì",
+    "dialogues": []
   }
 ]
