@@ -64508,8 +64508,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cải tạo đất bị ô nhiễm để dùng lại.",
+  "usage": "reclaim contaminated land for housing"
  },
  {
   "id": "p3073",
@@ -64529,8 +64529,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tạo dải đất nối các khu sống để động vật di chuyển.",
+  "usage": "introduce habitat corridors"
  },
  {
   "id": "p3074",
@@ -64571,8 +64571,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tăng khả năng thích ứng.",
+  "usage": "build adaptive capacity in communities"
  },
  {
   "id": "p3076",
@@ -64592,8 +64592,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng nhiều loại nguồn năng lượng khác nhau.",
+  "usage": "diversify energy sources"
  },
  {
   "id": "p3077",
@@ -64613,8 +64613,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hạn chế tối đa xáo trộn môi trường tự nhiên.",
+  "usage": "minimise ecological disruption"
  },
  {
   "id": "p3078",
@@ -64634,8 +64634,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp hệ sinh thái tự phục hồi.",
+  "usage": "support ecosystem regeneration"
  },
  {
   "id": "p3079",
@@ -64655,8 +64655,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đo lượng khí thải mà một hoạt động gây ra.",
+  "usage": "quantify the carbon footprint of a product"
  },
  {
   "id": "p3080",
@@ -64676,8 +64676,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ưu tiên phương tiện đi lại ít khí thải.",
+  "usage": "prioritise low-carbon mobility"
  },
  {
   "id": "p3081",
@@ -64697,8 +64697,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đưa nguồn điện tái tạo vào hệ thống.",
+  "usage": "integrate renewable capacity into the grid"
  },
  {
   "id": "p3082",
@@ -64718,8 +64718,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giải quyết tình trạng thiếu nước bấp bênh.",
+  "usage": "address water insecurity"
  },
  {
   "id": "p3083",
@@ -64739,8 +64739,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự xuống cấp của môi trường tự nhiên.",
+  "usage": "prevent ecological degradation"
  },
  {
   "id": "p3084",
@@ -64760,8 +64760,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Các ngành thải nhiều khí carbon.",
+  "usage": "regulate carbon-intensive industries"
  },
  {
   "id": "p3085",
@@ -64781,8 +64781,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mức độ sử dụng năng lượng tái tạo.",
+  "usage": "increase renewable energy uptake"
  },
  {
   "id": "p3086",
@@ -64802,8 +64802,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Quá trình tiến tới mức thải khí ròng bằng không.",
+  "usage": "support a net-zero transition"
  },
  {
   "id": "p3087",
@@ -64823,8 +64823,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự đánh đổi giữa lợi ích và tác hại môi trường.",
+  "usage": "accept an environmental trade-off"
  },
  {
   "id": "p3088",
@@ -64844,8 +64844,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Kế hoạch thích nghi với biến đổi khí hậu.",
+  "usage": "develop a climate adaptation strategy"
  },
  {
   "id": "p3089",
@@ -64865,8 +64865,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tài nguyên có hạn, sẽ cạn.",
+  "usage": "rely on finite natural resources"
  },
  {
   "id": "p3090",
@@ -64886,8 +64886,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tác hại môi trường không thể đảo ngược.",
+  "usage": "cause an irreversible ecological impact"
  },
  {
   "id": "p3091",
@@ -64907,8 +64907,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nền kinh tế dùng tài nguyên tiết kiệm.",
+  "usage": "move towards a resource-efficient economy"
  },
  {
   "id": "p3092",
@@ -64928,8 +64928,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hệ sinh thái ven biển dễ bị tổn hại.",
+  "usage": "protect a vulnerable coastal ecosystem"
  },
  {
   "id": "p3093",
@@ -64949,8 +64949,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lựa chọn ít khí thải có thể thực hiện.",
+  "usage": "offer a viable low-carbon alternative"
  },
  {
   "id": "p3094",
@@ -64970,8 +64970,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giới hạn mà môi trường có thể chịu đựng.",
+  "usage": "exceed the environmental carrying capacity"
  },
  {
   "id": "p3095",
@@ -64991,8 +64991,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cách tiêu dùng không gây hại lâu dài.",
+  "usage": "promote a sustainable consumption pattern"
  },
  {
   "id": "p3096",
@@ -65012,8 +65012,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sản xuất tốn nhiều năng lượng.",
+  "usage": "energy-intensive manufacturing such as steel"
  },
  {
   "id": "p3097",
@@ -65033,8 +65033,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tác động môi trường tích tụ dần.",
+  "usage": "assess the cumulative environmental effect"
  },
  {
   "id": "p3098",
@@ -65054,8 +65054,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc người dân phải dời đi vì khí hậu.",
+  "usage": "climate-related displacement"
  },
  {
   "id": "p3099",
@@ -65075,8 +65075,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mục tiêu bảo tồn lâu dài.",
+  "usage": "set a long-term conservation goal"
  },
  {
   "id": "p3100",
@@ -65096,8 +65096,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hút quá nhiều nước ngầm.",
+  "usage": "excessive groundwater extraction causes sinking"
  },
  {
   "id": "p3101",
@@ -65117,8 +65117,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chính sách môi trường đề phòng trước rủi ro.",
+  "usage": "adopt a precautionary environmental policy"
  },
  {
   "id": "p3102",
@@ -65138,8 +65138,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mức giảm khí thải đo được.",
+  "usage": "achieve a measurable emissions reduction"
  },
  {
   "id": "p3103",
@@ -65180,8 +65180,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm sự thiên lệch do thuật toán gây ra.",
+  "usage": "mitigate algorithmic bias"
  },
  {
   "id": "p3105",
@@ -65201,8 +65201,8 @@
   "band_max": 9,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp các hệ thống kết nối, làm việc với nhau tốt hơn.",
+  "usage": "enhance system interoperability"
  },
  {
   "id": "p3106",
@@ -65222,8 +65222,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Quản lý dữ liệu chặt chẽ hơn.",
+  "usage": "strengthen data governance"
  },
  {
   "id": "p3107",
@@ -65243,8 +65243,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xác minh danh tính trên mạng.",
+  "usage": "verify digital identities"
  },
  {
   "id": "p3108",
@@ -65264,8 +65264,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vá các lỗ hổng an ninh mạng.",
+  "usage": "address cybersecurity vulnerabilities"
  },
  {
   "id": "p3109",
@@ -65285,8 +65285,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Để máy tự làm các việc lặp lại.",
+  "usage": "automate repetitive workflows"
  },
  {
   "id": "p3110",
@@ -65306,8 +65306,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng tài nguyên máy tính hiệu quả nhất.",
+  "usage": "optimise computational resources"
  },
  {
   "id": "p3111",
@@ -65348,8 +65348,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nâng cao hiểu biết về công nghệ.",
+  "usage": "improve technological literacy"
  },
  {
   "id": "p3113",
@@ -65390,8 +65390,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đảm bảo dữ liệu chuyển được sang dịch vụ khác.",
+  "usage": "ensure data portability"
  },
  {
   "id": "p3115",
@@ -65411,8 +65411,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tăng quyền tự quyết của người dùng.",
+  "usage": "enhance user autonomy"
  },
  {
   "id": "p3116",
@@ -65432,8 +65432,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đánh giá độ tin cậy của mô hình.",
+  "usage": "evaluate model reliability"
  },
  {
   "id": "p3117",
@@ -65453,8 +65453,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giám sát các quyết định do máy đưa ra.",
+  "usage": "monitor automated decisions"
  },
  {
   "id": "p3118",
@@ -65474,8 +65474,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm thời gian hệ thống ngừng hoạt động.",
+  "usage": "minimise technical downtime"
  },
  {
   "id": "p3119",
@@ -65495,8 +65495,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Triển khai hạ tầng có thể mở rộng.",
+  "usage": "deploy scalable infrastructure"
  },
  {
   "id": "p3120",
@@ -65516,8 +65516,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đảm bảo phiên bản mới vẫn dùng được với cái cũ.",
+  "usage": "maintain backwards compatibility"
  },
  {
   "id": "p3121",
@@ -65537,8 +65537,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giải thích quyết định của thuật toán.",
+  "usage": "explain algorithmic decisions to users"
  },
  {
   "id": "p3122",
@@ -65558,8 +65558,8 @@
   "band_max": 9,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm tình trạng một bên biết nhiều hơn bên kia.",
+  "usage": "reduce information asymmetry"
  },
  {
   "id": "p3123",
@@ -65600,8 +65600,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dự đoán mối nguy mới.",
+  "usage": "anticipate emerging threats"
  },
  {
   "id": "p3125",
@@ -65621,8 +65621,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khuyến khích sáng tạo có trách nhiệm.",
+  "usage": "promote responsible innovation"
  },
  {
   "id": "p3126",
@@ -65642,8 +65642,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đặt biện pháp bảo đảm đạo đức.",
+  "usage": "establish ethical safeguards"
  },
  {
   "id": "p3127",
@@ -65663,8 +65663,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp mạng chịu được sự cố tốt hơn.",
+  "usage": "strengthen network resilience"
  },
  {
   "id": "p3128",
@@ -65684,8 +65684,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giữ vai trò giám sát thực sự của con người.",
+  "usage": "retain meaningful human oversight"
  },
  {
   "id": "p3129",
@@ -65747,8 +65747,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đánh giá rủi ro ngoài ý muốn khi tự động hóa.",
+  "usage": "assess unintended automation risks"
  },
  {
   "id": "p3132",
@@ -65768,8 +65768,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự minh bạch về cách thuật toán hoạt động.",
+  "usage": "demand algorithmic transparency"
  },
  {
   "id": "p3133",
@@ -65789,8 +65789,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khả năng hạ tầng số chịu được sự cố.",
+  "usage": "improve digital infrastructure resilience"
  },
  {
   "id": "p3134",
@@ -65810,8 +65810,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thiết kế bảo vệ quyền riêng tư.",
+  "usage": "adopt a privacy-preserving design"
  },
  {
   "id": "p3135",
@@ -65852,8 +65852,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Rủi ro công nghệ mới xuất hiện.",
+  "usage": "address an emerging technological risk"
  },
  {
   "id": "p3137",
@@ -65873,8 +65873,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc khả năng dùng công nghệ số không đều giữa các nhóm.",
+  "usage": "the unequal distribution of digital access"
  },
  {
   "id": "p3138",
@@ -65894,8 +65894,8 @@
   "band_max": 9,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc quản lý dữ liệu có trách nhiệm.",
+  "usage": "practise responsible data stewardship"
  },
  {
   "id": "p3139",
@@ -65915,8 +65915,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cách thiết kế lấy người dùng làm trung tâm.",
+  "usage": "take a human-centred design approach (Mỹ: centered)"
  },
  {
   "id": "p3140",
@@ -65936,8 +65936,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mối nguy an ninh mạng có thật.",
+  "usage": "face a credible cybersecurity threat"
  },
  {
   "id": "p3141",
@@ -65957,8 +65957,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc công nghệ nhanh chóng lỗi thời.",
+  "usage": "rapid technological obsolescence"
  },
  {
   "id": "p3142",
@@ -65978,8 +65978,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ảnh hưởng của tự động hóa tới xã hội.",
+  "usage": "the societal impact of automation"
  },
  {
   "id": "p3143",
@@ -65999,8 +65999,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tương tác thông qua công nghệ số.",
+  "usage": "a digitally mediated interaction"
  },
  {
   "id": "p3144",
@@ -66020,8 +66020,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc điều chỉnh theo từng người dựa trên dữ liệu.",
+  "usage": "data-driven personalisation (Mỹ: personalization)"
  },
  {
   "id": "p3145",
@@ -66041,8 +66041,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Quyền riêng tư trên mạng mất dần.",
+  "usage": "the erosion of online privacy"
  },
  {
   "id": "p3146",
@@ -66062,8 +66062,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hệ thống thông tin chịu được sự cố.",
+  "usage": "build a resilient information system"
  },
  {
   "id": "p3147",
@@ -66083,8 +66083,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khung nguyên tắc phát triển trí tuệ nhân tạo có trách nhiệm.",
+  "usage": "adopt a responsible AI framework"
  },
  {
   "id": "p3148",
@@ -66104,8 +66104,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc áp dụng công nghệ không đều.",
+  "usage": "uneven technological adoption across regions"
  },
  {
   "id": "p3149",
@@ -66125,8 +66125,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khó khăn khi kết nối nhiều nền tảng.",
+  "usage": "face a cross-platform integration challenge"
  },
  {
   "id": "p3150",
@@ -66146,8 +66146,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Quy trình xác minh người dùng chắc chắn.",
+  "usage": "implement a robust authentication process"
  },
  {
   "id": "p3151",
@@ -66188,8 +66188,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khuyến khích ham hiểu biết.",
+  "usage": "foster intellectual curiosity"
  },
  {
   "id": "p3153",
@@ -66209,8 +66209,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bồi dưỡng khả năng đọc hiểu có phản biện.",
+  "usage": "nurture critical literacy"
  },
  {
   "id": "p3154",
@@ -66230,8 +66230,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Củng cố hiểu biết về khái niệm.",
+  "usage": "reinforce conceptual understanding"
  },
  {
   "id": "p3155",
@@ -66251,8 +66251,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Điều chỉnh việc dạy theo từng người học.",
+  "usage": "tailor instruction to individual needs"
  },
  {
   "id": "p3156",
@@ -66272,8 +66272,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đánh giá kết quả học tập toàn diện.",
+  "usage": "assess learning outcomes holistically"
  },
  {
   "id": "p3157",
@@ -66293,8 +66293,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hỗ trợ dạy theo trình độ khác nhau.",
+  "usage": "support differentiated instruction"
  },
  {
   "id": "p3158",
@@ -66314,8 +66314,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khuyến khích học kết hợp nhiều môn.",
+  "usage": "promote interdisciplinary learning"
  },
  {
   "id": "p3159",
@@ -66335,8 +66335,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thu hẹp chênh lệch kết quả học tập.",
+  "usage": "reduce attainment gaps"
  },
  {
   "id": "p3160",
@@ -66356,8 +66356,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mở rộng cơ hội học tập công bằng.",
+  "usage": "expand equitable access to education"
  },
  {
   "id": "p3161",
@@ -66377,8 +66377,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đưa đánh giá trong quá trình học vào giảng dạy.",
+  "usage": "integrate formative assessment"
  },
  {
   "id": "p3162",
@@ -66398,8 +66398,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Rèn khả năng lập luận phân tích.",
+  "usage": "strengthen analytical reasoning"
  },
  {
   "id": "p3163",
@@ -66440,8 +66440,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sửa lại chương trình học lỗi thời.",
+  "usage": "revise outdated curricula"
  },
  {
   "id": "p3165",
@@ -66461,8 +66461,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đánh giá các biện pháp giáo dục.",
+  "usage": "evaluate educational interventions"
  },
  {
   "id": "p3166",
@@ -66482,8 +66482,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giải quyết chênh lệch học tập.",
+  "usage": "address learning disparities"
  },
  {
   "id": "p3167",
@@ -66524,8 +66524,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nuôi dưỡng động lực tự thân.",
+  "usage": "cultivate intrinsic motivation"
  },
  {
   "id": "p3169",
@@ -66545,8 +66545,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khuyến khích tự nhìn lại cách làm.",
+  "usage": "encourage reflective practice"
  },
  {
   "id": "p3170",
@@ -66566,8 +66566,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Củng cố sự trung thực trong học tập.",
+  "usage": "strengthen academic integrity"
  },
  {
   "id": "p3171",
@@ -66587,8 +66587,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khuyến khích dạy học dựa trên nghiên cứu.",
+  "usage": "promote evidence-informed teaching"
  },
  {
   "id": "p3172",
@@ -66608,8 +66608,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Điều chỉnh cách dạy.",
+  "usage": "adapt instructional strategies"
  },
  {
   "id": "p3173",
@@ -66629,8 +66629,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đo trình độ học vấn đạt được.",
+  "usage": "measure educational attainment"
  },
  {
   "id": "p3174",
@@ -66650,8 +66650,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nối lý thuyết với thực tế.",
+  "usage": "bridge theory and application"
  },
  {
   "id": "p3175",
@@ -66713,8 +66713,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tạo điều kiện góp ý có ích.",
+  "usage": "facilitate meaningful feedback"
  },
  {
   "id": "p3178",
@@ -66734,8 +66734,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khuyến khích người học tự xây dựng kiến thức.",
+  "usage": "encourage active knowledge construction"
  },
  {
   "id": "p3179",
@@ -66755,8 +66755,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tăng tính tự chủ của người học.",
+  "usage": "enhance learner autonomy"
  },
  {
   "id": "p3180",
@@ -66776,8 +66776,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nâng cao trình độ ngôn ngữ.",
+  "usage": "strengthen language proficiency"
  },
  {
   "id": "p3181",
@@ -66818,8 +66818,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cách dạy lấy người học làm trung tâm.",
+  "usage": "adopt a learner-centred approach"
  },
  {
   "id": "p3183",
@@ -66839,8 +66839,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mục tiêu học tập rõ ràng.",
+  "usage": "set a well-defined learning objective"
  },
  {
   "id": "p3184",
@@ -66860,8 +66860,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chênh lệch lớn về kết quả học tập.",
+  "usage": "close a substantial attainment gap"
  },
  {
   "id": "p3185",
@@ -66881,8 +66881,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khả năng nhớ kiến thức lâu.",
+  "usage": "improve long-term knowledge retention"
  },
  {
   "id": "p3186",
@@ -66902,8 +66902,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự khớp nối giữa mục tiêu, nội dung và đánh giá.",
+  "usage": "ensure curriculum alignment"
  },
  {
   "id": "p3187",
@@ -66923,8 +66923,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vòng góp ý – chỉnh sửa trong quá trình học.",
+  "usage": "build a formative feedback cycle"
  },
  {
   "id": "p3188",
@@ -66944,8 +66944,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Kỹ năng tư duy bậc cao như phân tích, đánh giá.",
+  "usage": "develop higher-order thinking skills"
  },
  {
   "id": "p3189",
@@ -66965,8 +66965,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cách dạy mới.",
+  "usage": "introduce a pedagogical innovation"
  },
  {
   "id": "p3190",
@@ -66986,8 +66986,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Góc nhìn từ nhiều ngành.",
+  "usage": "take a multidisciplinary perspective"
  },
  {
   "id": "p3191",
@@ -67007,8 +67007,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự thiệt thòi về học tập kéo dài.",
+  "usage": "face a persistent learning disadvantage"
  },
  {
   "id": "p3192",
@@ -67028,8 +67028,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc cung cấp giáo dục công bằng.",
+  "usage": "ensure equitable educational provision"
  },
  {
   "id": "p3193",
@@ -67049,8 +67049,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cách hỗ trợ người học từng bước hiệu quả.",
+  "usage": "use an effective scaffolding strategy"
  },
  {
   "id": "p3194",
@@ -67070,8 +67070,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mô hình học qua đặt câu hỏi và tìm tòi.",
+  "usage": "adopt an inquiry-based learning model"
  },
  {
   "id": "p3195",
@@ -67091,8 +67091,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Văn hóa coi trọng thành tích.",
+  "usage": "an achievement-oriented culture"
  },
  {
   "id": "p3196",
@@ -67112,8 +67112,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Con đường học tập dễ tiếp cận.",
+  "usage": "offer an accessible learning pathway"
  },
  {
   "id": "p3197",
@@ -67133,8 +67133,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tương tác trên lớp có ích.",
+  "usage": "promote meaningful classroom interaction"
  },
  {
   "id": "p3198",
@@ -67154,8 +67154,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc áp dụng điều đã học vào tình huống mới.",
+  "usage": "encourage the transfer of learning"
  },
  {
   "id": "p3199",
@@ -67175,8 +67175,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chương trình học đòi hỏi cao.",
+  "usage": "an academically rigorous programme (Mỹ: program)"
  },
  {
   "id": "p3200",
@@ -67196,8 +67196,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Có thêm nhiều nguồn thu khác nhau.",
+  "usage": "diversify revenue streams"
  },
  {
   "id": "p3201",
@@ -67217,8 +67217,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp lao động dễ chuyển việc, chuyển nơi làm.",
+  "usage": "improve labour mobility"
  },
  {
   "id": "p3202",
@@ -67238,8 +67238,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm thất nghiệp do thay đổi cơ cấu kinh tế.",
+  "usage": "reduce structural unemployment"
  },
  {
   "id": "p3203",
@@ -67259,8 +67259,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giải quyết việc kỹ năng không khớp nhu cầu.",
+  "usage": "address skills mismatches"
  },
  {
   "id": "p3204",
@@ -67280,8 +67280,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tăng khả năng thích ứng của người lao động.",
+  "usage": "enhance workforce adaptability"
  },
  {
   "id": "p3205",
@@ -67301,8 +67301,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tăng sức mạnh thương lượng tập thể.",
+  "usage": "strengthen collective bargaining"
  },
  {
   "id": "p3206",
@@ -67322,8 +67322,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thúc đẩy khởi nghiệp bền vững.",
+  "usage": "promote sustainable entrepreneurship"
  },
  {
   "id": "p3207",
@@ -67343,8 +67343,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thu hút đầu tư tạo ra giá trị.",
+  "usage": "attract productive investment"
  },
  {
   "id": "p3208",
@@ -67364,8 +67364,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giữ kỷ luật chi tiêu ngân sách.",
+  "usage": "maintain fiscal discipline"
  },
  {
   "id": "p3209",
@@ -67385,8 +67385,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Kích thích người dân trong nước mua sắm.",
+  "usage": "stimulate domestic demand"
  },
  {
   "id": "p3210",
@@ -67406,8 +67406,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm áp lực tăng giá.",
+  "usage": "mitigate inflationary pressures"
  },
  {
   "id": "p3211",
@@ -67427,8 +67427,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giữ ổn định sức mua của gia đình.",
+  "usage": "stabilise household purchasing power"
  },
  {
   "id": "p3212",
@@ -67448,8 +67448,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp người dân dễ cải thiện mức thu nhập.",
+  "usage": "improve income mobility"
  },
  {
   "id": "p3213",
@@ -67469,8 +67469,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giải quyết tình trạng lương không tăng.",
+  "usage": "address wage stagnation"
  },
  {
   "id": "p3214",
@@ -67490,8 +67490,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm việc vài công ty chi phối thị trường.",
+  "usage": "reduce market concentration"
  },
  {
   "id": "p3215",
@@ -67511,8 +67511,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm hoạt động hiệu quả hơn.",
+  "usage": "increase operational efficiency"
  },
  {
   "id": "p3216",
@@ -67553,8 +67553,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mở rộng nhiều loại hình kinh tế.",
+  "usage": "diversify economic activity"
  },
  {
   "id": "p3218",
@@ -67637,8 +67637,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khuyến khích đầu tư có trách nhiệm.",
+  "usage": "encourage responsible investment"
  },
  {
   "id": "p3222",
@@ -67658,8 +67658,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ứng phó áp lực từ thay đổi dân số.",
+  "usage": "manage demographic pressures"
  },
  {
   "id": "p3223",
@@ -67679,8 +67679,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Gỡ các điểm nghẽn làm năng suất thấp.",
+  "usage": "address productivity bottlenecks"
  },
  {
   "id": "p3224",
@@ -67700,8 +67700,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm biến động thị trường quá mạnh.",
+  "usage": "reduce excessive market volatility"
  },
  {
   "id": "p3225",
@@ -67721,8 +67721,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giữ sức cạnh tranh lâu dài.",
+  "usage": "sustain long-term competitiveness"
  },
  {
   "id": "p3226",
@@ -67742,8 +67742,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm gián đoạn trong chuỗi cung ứng.",
+  "usage": "minimise supply-chain disruption"
  },
  {
   "id": "p3227",
@@ -67826,8 +67826,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thị trường lao động chịu được cú sốc.",
+  "usage": "build a resilient labour market"
  },
  {
   "id": "p3231",
@@ -67847,8 +67847,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thiếu người có kỹ năng kéo dài.",
+  "usage": "face a persistent skills shortage"
  },
  {
   "id": "p3232",
@@ -67868,8 +67868,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự thay đổi cơ cấu kinh tế.",
+  "usage": "adapt to structural economic change"
  },
  {
   "id": "p3233",
@@ -67889,8 +67889,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Môi trường kinh doanh nhiều biến động.",
+  "usage": "operate in a volatile business environment"
  },
  {
   "id": "p3234",
@@ -67910,8 +67910,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chiến lược tăng trưởng khả thi.",
+  "usage": "develop a viable growth strategy"
  },
  {
   "id": "p3235",
@@ -67931,8 +67931,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mức tăng năng suất bền vững.",
+  "usage": "achieve a sustained productivity gain"
  },
  {
   "id": "p3236",
@@ -67952,8 +67952,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự khó đoán của thị trường tài chính.",
+  "usage": "a time of financial market uncertainty"
  },
  {
   "id": "p3237",
@@ -67973,8 +67973,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thị trường việc làm ngày càng bấp bênh.",
+  "usage": "an increasingly precarious job market"
  },
  {
   "id": "p3238",
@@ -67994,8 +67994,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lực lượng lao động có sức cạnh tranh.",
+  "usage": "develop a competitive labour force"
  },
  {
   "id": "p3239",
@@ -68036,8 +68036,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khu vực việc làm không có hợp đồng, không được quản lý chính thức.",
+  "usage": "work in the informal employment sector"
  },
  {
   "id": "p3241",
@@ -68057,8 +68057,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giai đoạn kinh tế co lại.",
+  "usage": "during a period of economic contraction"
  },
  {
   "id": "p3242",
@@ -68078,8 +68078,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chênh lệch thu nhập lớn.",
+  "usage": "a substantial income disparity"
  },
  {
   "id": "p3243",
@@ -68120,8 +68120,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nghề có chuyên môn rất sâu.",
+  "usage": "a highly specialised occupation"
  },
  {
   "id": "p3245",
@@ -68162,8 +68162,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ngành cần nhiều nhân công.",
+  "usage": "a labour-intensive industry such as textiles"
  },
  {
   "id": "p3247",
@@ -68183,8 +68183,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nền kinh tế dựa vào tri thức.",
+  "usage": "transition to a knowledge-based economy"
  },
  {
   "id": "p3248",
@@ -68204,8 +68204,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự phục hồi kinh tế không đều.",
+  "usage": "an uneven economic recovery"
  },
  {
   "id": "p3249",
@@ -68225,8 +68225,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm dịu các triệu chứng kéo dài.",
+  "usage": "alleviate chronic symptoms"
  },
  {
   "id": "p3250",
@@ -68246,8 +68246,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giải quyết bất công về sức khỏe.",
+  "usage": "address health inequities"
  },
  {
   "id": "p3251",
@@ -68288,8 +68288,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Theo dõi dịch bệnh chặt hơn.",
+  "usage": "strengthen disease surveillance"
  },
  {
   "id": "p3253",
@@ -68330,8 +68330,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp bệnh nhân làm đúng theo điều trị.",
+  "usage": "improve treatment adherence"
  },
  {
   "id": "p3255",
@@ -68351,8 +68351,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm tử vong có thể tránh được.",
+  "usage": "reduce preventable mortality"
  },
  {
   "id": "p3256",
@@ -68372,8 +68372,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mở rộng dịch vụ khám chữa bệnh ban đầu.",
+  "usage": "expand primary-care provision"
  },
  {
   "id": "p3257",
@@ -68393,8 +68393,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Củng cố hạ tầng y tế cộng đồng.",
+  "usage": "strengthen public-health infrastructure"
  },
  {
   "id": "p3258",
@@ -68414,8 +68414,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giải quyết chênh lệch về chăm sóc y tế.",
+  "usage": "address healthcare disparities"
  },
  {
   "id": "p3259",
@@ -68456,8 +68456,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phát hiện sớm yếu tố nguy cơ.",
+  "usage": "identify risk factors early"
  },
  {
   "id": "p3261",
@@ -68519,8 +68519,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hỗ trợ việc chăm sóc lấy bệnh nhân làm trung tâm.",
+  "usage": "facilitate patient-centred care"
  },
  {
   "id": "p3264",
@@ -68561,8 +68561,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đánh giá nguy cơ trên toàn dân.",
+  "usage": "assess population-level risks"
  },
  {
   "id": "p3266",
@@ -68582,8 +68582,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giải quyết sự kỳ thị với người bệnh.",
+  "usage": "address stigma surrounding mental illness"
  },
  {
   "id": "p3267",
@@ -68603,8 +68603,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm nhập viện không cần thiết.",
+  "usage": "reduce unnecessary hospitalisation"
  },
  {
   "id": "p3268",
@@ -68645,8 +68645,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phân chia nguồn lực y tế ít ỏi.",
+  "usage": "allocate scarce medical resources"
  },
  {
   "id": "p3270",
@@ -68666,8 +68666,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp bác sĩ ra quyết định tốt hơn.",
+  "usage": "enhance clinical decision-making"
  },
  {
   "id": "p3271",
@@ -68687,8 +68687,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chuẩn bị tốt hơn cho tình huống khẩn cấp.",
+  "usage": "strengthen emergency preparedness"
  },
  {
   "id": "p3272",
@@ -68708,8 +68708,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hỗ trợ điều trị dựa vào bằng chứng.",
+  "usage": "support evidence-based treatment"
  },
  {
   "id": "p3273",
@@ -68729,8 +68729,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp việc chăm sóc không bị gián đoạn.",
+  "usage": "improve continuity of care"
  },
  {
   "id": "p3274",
@@ -68771,8 +68771,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đánh giá hiệu quả chữa trị.",
+  "usage": "evaluate treatment effectiveness"
  },
  {
   "id": "p3276",
@@ -68792,8 +68792,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm tiếp xúc với chất ô nhiễm.",
+  "usage": "reduce exposure to pollutants"
  },
  {
   "id": "p3277",
@@ -68813,8 +68813,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp người dân quyết định về sức khỏe khi đã hiểu rõ.",
+  "usage": "promote informed health decisions"
  },
  {
   "id": "p3278",
@@ -68834,8 +68834,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nguy cơ sức khỏe có thể tránh.",
+  "usage": "a preventable health risk"
  },
  {
   "id": "p3279",
@@ -68855,8 +68855,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phác đồ điều trị dựa vào bằng chứng.",
+  "usage": "follow an evidence-based treatment plan"
  },
  {
   "id": "p3280",
@@ -68876,8 +68876,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Gánh nặng do bệnh lâu năm.",
+  "usage": "reduce the chronic disease burden"
  },
  {
   "id": "p3281",
@@ -68897,8 +68897,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chênh lệch lớn về chăm sóc y tế.",
+  "usage": "a substantial healthcare disparity"
  },
  {
   "id": "p3282",
@@ -68918,8 +68918,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cách chăm sóc đặt bệnh nhân làm trung tâm.",
+  "usage": "adopt a patient-centred approach"
  },
  {
   "id": "p3283",
@@ -68939,8 +68939,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Biện pháp phòng bệnh.",
+  "usage": "a preventative health measure"
  },
  {
   "id": "p3284",
@@ -68960,8 +68960,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Kế hoạch toàn diện cho sức khỏe.",
+  "usage": "develop a comprehensive wellbeing strategy"
  },
  {
   "id": "p3285",
@@ -68981,8 +68981,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Kết quả điều trị đo được.",
+  "usage": "a measurable clinical outcome"
  },
  {
   "id": "p3286",
@@ -69002,8 +69002,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Yếu tố nguy cơ có thể thay đổi được.",
+  "usage": "Smoking is a modifiable risk factor."
  },
  {
   "id": "p3287",
@@ -69023,8 +69023,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hệ thống y tế thiếu nguồn lực.",
+  "usage": "a resource-constrained health system"
  },
  {
   "id": "p3288",
@@ -69044,8 +69044,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc bệnh tật đè nặng lên một số nhóm hơn.",
+  "usage": "the unequal burden of disease"
  },
  {
   "id": "p3289",
@@ -69065,8 +69065,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Biện pháp áp dụng cho cả dân số.",
+  "usage": "a population-wide intervention"
  },
  {
   "id": "p3290",
@@ -69107,8 +69107,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Môi trường giúp mọi người khỏe hơn.",
+  "usage": "create a health-promoting environment"
  },
  {
   "id": "p3292",
@@ -69128,8 +69128,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc chăm sóc người bệnh hiệu quả.",
+  "usage": "ensure the effective delivery of care"
  },
  {
   "id": "p3293",
@@ -69149,8 +69149,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cách chẩn đoán đáng tin.",
+  "usage": "develop a reliable diagnostic method"
  },
  {
   "id": "p3294",
@@ -69170,8 +69170,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mô hình y tế phối hợp nhiều dịch vụ.",
+  "usage": "adopt an integrated healthcare model"
  },
  {
   "id": "p3295",
@@ -69191,8 +69191,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chất lượng sống xét về sức khỏe.",
+  "usage": "improve health-related quality of life"
  },
  {
   "id": "p3296",
@@ -69212,8 +69212,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phản bác định kiến lâu đời.",
+  "usage": "challenge entrenched stereotypes"
  },
  {
   "id": "p3297",
@@ -69233,8 +69233,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thúc đẩy sự gắn kết xã hội.",
+  "usage": "foster social cohesion"
  },
  {
   "id": "p3298",
@@ -69275,8 +69275,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giữ gìn di sản phi vật thể.",
+  "usage": "preserve intangible heritage"
  },
  {
   "id": "p3300",
@@ -69296,8 +69296,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khuyến khích trao đổi giữa các nền văn hóa.",
+  "usage": "promote intercultural dialogue"
  },
  {
   "id": "p3301",
@@ -69317,8 +69317,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khuyến khích mọi người cùng tham gia.",
+  "usage": "encourage inclusive participation"
  },
  {
   "id": "p3302",
@@ -69338,8 +69338,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giải quyết phân biệt đối xử ăn sâu trong hệ thống.",
+  "usage": "address systemic discrimination"
  },
  {
   "id": "p3303",
@@ -69380,8 +69380,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thu hẹp khác biệt giữa các thế hệ.",
+  "usage": "bridge generational divides"
  },
  {
   "id": "p3305",
@@ -69401,8 +69401,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp văn hóa được tiếp nối.",
+  "usage": "support cultural continuity"
  },
  {
   "id": "p3306",
@@ -69443,8 +69443,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giữ ký ức chung của cộng đồng.",
+  "usage": "maintain collective memory"
  },
  {
   "id": "p3308",
@@ -69464,8 +69464,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm sự chia rẽ xã hội.",
+  "usage": "reduce social polarisation (Mỹ: polarization)"
  },
  {
   "id": "p3309",
@@ -69485,8 +69485,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tăng tình đoàn kết xã hội.",
+  "usage": "strengthen social solidarity"
  },
  {
   "id": "p3310",
@@ -69527,8 +69527,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thừa nhận nhiều bản sắc khác nhau.",
+  "usage": "recognise diverse identities"
  },
  {
   "id": "p3312",
@@ -69569,8 +69569,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phản bác các luận điệu gây hại.",
+  "usage": "counter harmful narratives"
  },
  {
   "id": "p3314",
@@ -69590,8 +69590,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phản đối cách đối xử phân biệt.",
+  "usage": "challenge discriminatory practices"
  },
  {
   "id": "p3315",
@@ -69611,8 +69611,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp cộng đồng yếu thế có tiếng nói.",
+  "usage": "empower marginalised communities"
  },
  {
   "id": "p3316",
@@ -69632,8 +69632,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tạo điều kiện cho cộng đồng tham gia.",
+  "usage": "facilitate community participation"
  },
  {
   "id": "p3317",
@@ -69653,8 +69653,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nuôi dưỡng sự tôn trọng lẫn nhau.",
+  "usage": "cultivate mutual respect"
  },
  {
   "id": "p3318",
@@ -69674,8 +69674,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giải quyết bất công giữa các thế hệ.",
+  "usage": "address intergenerational inequality"
  },
  {
   "id": "p3319",
@@ -69716,8 +69716,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thừa nhận bất công trong lịch sử.",
+  "usage": "recognise historical injustices"
  },
  {
   "id": "p3321",
@@ -69758,8 +69758,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xây dựng lại lòng tin giữa người với người.",
+  "usage": "rebuild interpersonal trust"
  },
  {
   "id": "p3323",
@@ -69779,8 +69779,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phản bác chuẩn mực gạt bỏ người khác.",
+  "usage": "challenge exclusionary norms"
  },
  {
   "id": "p3324",
@@ -69800,8 +69800,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chuẩn mực xã hội ăn sâu.",
+  "usage": "challenge an entrenched social norm"
  },
  {
   "id": "p3325",
@@ -69842,8 +69842,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không gian công cộng chào đón mọi người.",
+  "usage": "design an inclusive public space"
  },
  {
   "id": "p3327",
@@ -69863,8 +69863,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cảm nhận bản sắc chung.",
+  "usage": "a collective sense of identity"
  },
  {
   "id": "p3328",
@@ -69884,8 +69884,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Truyền thống văn hóa bền lâu.",
+  "usage": "an enduring cultural tradition"
  },
  {
   "id": "p3329",
@@ -69905,8 +69905,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Rào cản hệ thống ngăn sự hòa nhập.",
+  "usage": "a structural barrier to inclusion"
  },
  {
   "id": "p3330",
@@ -69926,8 +69926,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thay đổi lớn về cơ cấu dân số.",
+  "usage": "a significant demographic shift"
  },
  {
   "id": "p3331",
@@ -69947,8 +69947,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhóm bị xã hội gạt ra lề.",
+  "usage": "support a socially marginalised group"
  },
  {
   "id": "p3332",
@@ -69968,8 +69968,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc truyền giá trị từ thế hệ này sang thế hệ khác.",
+  "usage": "the intergenerational transmission of values"
  },
  {
   "id": "p3333",
