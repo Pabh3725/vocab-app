@@ -97310,8 +97310,8 @@
   "band_max": 8,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói cần hiểu vấn đề có giới hạn hơn.",
+  "usage": "The evidence points to a more qualified interpretation of the results."
  },
  {
   "id": "p4635",
@@ -97331,8 +97331,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nhượng bộ về mặt thực tế rồi phản biện.",
+  "usage": "While the ban may be justified on practical grounds, …"
  },
  {
   "id": "p4636",
@@ -97352,8 +97352,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói lợi ích phụ thuộc điều kiện.",
+  "usage": "The advantages of remote work are conditional on…"
  },
  {
   "id": "p4637",
@@ -97373,8 +97373,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói tranh luận phức tạp hơn vì.",
+  "usage": "The debate is complicated by the fact that…"
  },
  {
   "id": "p4638",
@@ -97394,8 +97394,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu chỉ ra mâu thuẫn giữa hai mục tiêu.",
+  "usage": "There is a tension between growth and sustainability that cannot be ignored."
  },
  {
   "id": "p4639",
@@ -97415,8 +97415,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đề xuất cách hiểu vấn đề khác.",
+  "usage": "The issue is better understood as a social problem rather than…"
  },
  {
   "id": "p4640",
@@ -97436,8 +97436,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu mở rộng câu hỏi.",
+  "usage": "It is not enough to ask whether it works; we must also consider…"
  },
  {
   "id": "p4641",
@@ -97457,8 +97457,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói lý lẽ phụ thuộc định nghĩa.",
+  "usage": "The case for it depends partly on how success is defined."
  },
  {
   "id": "p4642",
@@ -97478,8 +97478,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đề xuất lập trường cân bằng.",
+  "usage": "A more convincing position would acknowledge both A and B."
  },
  {
   "id": "p4643",
@@ -97499,8 +97499,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nhượng bộ rồi giới hạn kết luận.",
+  "usage": "It may be true that…, but this does not necessarily imply…"
  },
  {
   "id": "p4644",
@@ -97520,8 +97520,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đề nghị cách tiếp cận khác.",
+  "usage": "Rather than treating it as a failure, we should examine…"
  },
  {
   "id": "p4645",
@@ -97541,8 +97541,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói dù thành công vẫn chưa giải quyết hết.",
+  "usage": "Even if the plan were to succeed, it would not address…"
  },
  {
   "id": "p4646",
@@ -97562,8 +97562,8 @@
   "band_max": 8,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói lập luận mạnh hơn khi xét thêm yếu tố.",
+  "usage": "The argument gains force when cost is taken into account."
  },
  {
   "id": "p4647",
@@ -97583,8 +97583,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu chỉ điểm yếu chính.",
+  "usage": "A central weakness of the theory is its failure to account for…"
  },
  {
   "id": "p4648",
@@ -97604,8 +97604,8 @@
   "band_max": 8,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu cảnh báo đánh đồng.",
+  "usage": "One should be wary of equating wealth with happiness."
  },
  {
   "id": "p4649",
@@ -97625,8 +97625,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu chuyển trọng tâm vấn đề.",
+  "usage": "The question is less about money than about trust."
  },
  {
   "id": "p4650",
@@ -97646,8 +97646,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói lợi ở chỗ này có thể hại ở chỗ khác.",
+  "usage": "What appears beneficial in the short term may prove harmful in the long term."
  },
  {
   "id": "p4651",
@@ -97667,8 +97667,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đòi xét cả hai mặt.",
+  "usage": "A balanced evaluation requires attention to both costs and benefits."
  },
  {
   "id": "p4652",
@@ -97688,8 +97688,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói điểm mạnh bị hạn chế bởi.",
+  "usage": "The strength of this argument is offset by…"
  },
  {
   "id": "p4653",
@@ -97709,8 +97709,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu ủng hộ có điều kiện.",
+  "usage": "There are compelling reasons to favour it, provided that…"
  },
  {
   "id": "p4654",
@@ -97730,8 +97730,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói chỉ là một trong nhiều nguyên nhân.",
+  "usage": "Diet may be a contributing factor, but it is unlikely to be the sole cause."
  },
  {
   "id": "p4655",
@@ -97751,8 +97751,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói hệ quả lan rộng.",
+  "usage": "The consequences of pollution extend well beyond cities."
  },
  {
   "id": "p4656",
@@ -97772,8 +97772,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu cảnh báo nếu không hành động.",
+  "usage": "By failing to act, institutions risk losing trust."
  },
  {
   "id": "p4657",
@@ -97793,8 +97793,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói mức ảnh hưởng tùy điều kiện.",
+  "usage": "The extent to which A affects B depends on…"
  },
  {
   "id": "p4658",
@@ -97814,8 +97814,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu cảnh báo hệ quả ngoài ý muốn.",
+  "usage": "A shift towards automation could have unintended repercussions for workers."
  },
  {
   "id": "p4659",
@@ -97835,8 +97835,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói lợi ích chia không đều.",
+  "usage": "The benefits of growth are likely to be unevenly distributed."
  },
  {
   "id": "p4660",
@@ -97856,8 +97856,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói chính sách vô tình khuyến khích điều xấu.",
+  "usage": "The policy may inadvertently create incentives to cheat."
  },
  {
   "id": "p4661",
@@ -97877,8 +97877,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói rủi ro còn lớn hơn.",
+  "usage": "The risk is not merely that costs rise but that…"
  },
  {
   "id": "p4662",
@@ -97898,8 +97898,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu hai nguyên nhân.",
+  "usage": "This may be explained partly by A and partly by B."
  },
  {
   "id": "p4663",
@@ -97919,8 +97919,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói quan hệ thông qua yếu tố trung gian.",
+  "usage": "The relationship between income and health is mediated by education."
  },
  {
   "id": "p4664",
@@ -97940,8 +97940,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu yêu cầu cho mọi nỗ lực.",
+  "usage": "Any attempt to reform must account for…"
  },
  {
   "id": "p4665",
@@ -97961,8 +97961,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu tác dụng phụ.",
+  "usage": "One unintended effect of the ban could be…"
  },
  {
   "id": "p4666",
@@ -97982,8 +97982,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu cảnh báo vấn đề kéo dài.",
+  "usage": "A failure to address poverty is likely to perpetuate inequality."
  },
  {
   "id": "p4667",
@@ -98003,8 +98003,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói vấn đề tệ thêm khi.",
+  "usage": "The problem is compounded when…"
  },
  {
   "id": "p4668",
@@ -98024,8 +98024,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói áp lực sẽ thể hiện ở đâu.",
+  "usage": "The resulting pressures may manifest themselves in higher prices."
  },
  {
   "id": "p4669",
@@ -98045,8 +98045,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói tác động tích tụ dần.",
+  "usage": "The effects of stress are likely to accumulate over time."
  },
  {
   "id": "p4670",
@@ -98066,8 +98066,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói cơ chế khác nhau giữa các nhóm.",
+  "usage": "The underlying mechanism may differ across countries."
  },
  {
   "id": "p4671",
@@ -98087,8 +98087,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói chính sách có lợi bên này hại bên kia.",
+  "usage": "A policy that benefits cities may nevertheless disadvantage villages."
  },
  {
   "id": "p4672",
@@ -98108,8 +98108,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói tác động cộng dồn lớn.",
+  "usage": "The cumulative effect of small changes could be substantial."
  },
  {
   "id": "p4673",
@@ -98129,8 +98129,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói cải cách cần nhiều hơn.",
+  "usage": "Effective reform requires more than simply spending money."
  },
  {
   "id": "p4674",
@@ -98150,8 +98150,8 @@
   "band_max": 8,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu điều kiện tiên quyết.",
+  "usage": "A necessary precondition for growth is stability."
  },
  {
   "id": "p4675",
@@ -98171,8 +98171,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói hiệu quả phụ thuộc vào đâu.",
+  "usage": "The effectiveness of the law will hinge on enforcement."
  },
  {
   "id": "p4676",
@@ -98192,8 +98192,8 @@
   "band_max": 8,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói khả thi trong giới hạn.",
+  "usage": "The proposal is viable only insofar as funding exists."
  },
  {
   "id": "p4677",
@@ -98213,8 +98213,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đề xuất phản ứng vừa phải.",
+  "usage": "A more proportionate response would involve…"
  },
  {
   "id": "p4678",
@@ -98234,8 +98234,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu ưu tiên gỡ rào cản.",
+  "usage": "The priority should be to remove barriers to education."
  },
  {
   "id": "p4679",
@@ -98255,8 +98255,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đề xuất thay vì áp đặt.",
+  "usage": "Rather than imposing bans, policymakers could…"
  },
  {
   "id": "p4680",
@@ -98276,8 +98276,8 @@
   "band_max": 7,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói cần kèm biện pháp khác.",
+  "usage": "Implementation should be accompanied by training."
  },
  {
   "id": "p4681",
@@ -98297,8 +98297,8 @@
   "band_max": 7.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói lợi ích của chuyển đổi từ từ.",
+  "usage": "A phased transition would allow businesses to adapt."
  },
  {
   "id": "p4682",
@@ -98318,8 +98318,8 @@
   "band_max": 7.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xét về thực tế.",
+  "usage": "For all practical purposes, …"
  },
  {
   "id": "p4683",
@@ -98339,8 +98339,8 @@
   "band_max": 7.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ở tầng cơ bản nhất.",
+  "usage": "At the most fundamental level, …"
  },
  {
   "id": "p4684",
@@ -98360,8 +98360,8 @@
   "band_max": 8,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tự bản thân nó.",
+  "usage": "Money in and of itself is not bad."
  },
  {
   "id": "p4685",
@@ -98402,8 +98402,8 @@
   "band_max": 7.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phần lớn là nhờ.",
+  "usage": "in no small measure due to sth"
  },
  {
   "id": "p4687",
@@ -98444,8 +98444,8 @@
   "band_max": 7.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trái với mọi dự đoán.",
+  "usage": "Against all expectations, they won."
  },
  {
   "id": "p4689",
@@ -98465,8 +98465,8 @@
   "band_max": 8,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ở thời điểm then chốt.",
+  "usage": "at a critical juncture in history"
  },
  {
   "id": "p4690",
@@ -98486,8 +98486,8 @@
   "band_max": 7.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ngay sau sự kiện.",
+  "usage": "in the immediate aftermath of the crisis"
  },
  {
   "id": "p4691",
@@ -98528,8 +98528,8 @@
   "band_max": 7.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khi hoàn cảnh cho phép.",
+  "usage": "as circumstances permit"
  },
  {
   "id": "p4693",
@@ -98549,8 +98549,8 @@
   "band_max": 7,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng khi khiêm tốn đưa ý kiến.",
+  "usage": "For what it is worth, I think…"
  },
  {
   "id": "p4694",
@@ -98633,8 +98633,8 @@
   "band_max": 7.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khi xem xét kỹ hơn.",
+  "usage": "under closer scrutiny"
  },
  {
   "id": "p4698",
@@ -98696,8 +98696,8 @@
   "band_max": 9,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không làm mất tính tổng quát (thuật ngữ toán, học thuật).",
+  "usage": "Without loss of generality, assume…"
  },
  {
   "id": "p4701",
@@ -98717,8 +98717,8 @@
   "band_max": 7.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Để cho đầy đủ.",
+  "usage": "For the sake of completeness, …"
  },
  {
   "id": "p4702",
@@ -98738,8 +98738,8 @@
   "band_max": 9,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xét khả năng nào cao hơn.",
+  "usage": "On the balance of probabilities, …"
  },
  {
   "id": "p4703",
@@ -98759,8 +98759,8 @@
   "band_max": 8,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Theo nghĩa chặt chẽ nhất.",
+  "usage": "in the strictest sense of the word"
  },
  {
   "id": "p4704",
@@ -98780,8 +98780,8 @@
   "band_max": 8,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dù có nhiều hạn chế.",
+  "usage": "For all its shortcomings, …"
  },
  {
   "id": "p4705",
@@ -98801,8 +98801,8 @@
   "band_max": 7.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Còn có thể được sửa đổi.",
+  "usage": "The plan is subject to further revision."
  },
  {
   "id": "p4706",
@@ -98822,8 +98822,8 @@
   "band_max": 7.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tùy giám khảo quyết định.",
+  "usage": "at the discretion of the examiner"
  },
  {
   "id": "p4707",
@@ -98843,8 +98843,8 @@
   "band_max": 8,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không thêm điều kiện giới hạn.",
+  "usage": "accept sth without further qualification"
  },
  {
   "id": "p4708",
@@ -98864,8 +98864,8 @@
   "band_max": 7.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm điểm xuất phát để phân tích.",
+  "usage": "use sth as an analytical starting point"
  },
  {
   "id": "p4709",
@@ -98885,8 +98885,8 @@
   "band_max": 9,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xét tổng cộng.",
+  "usage": "In the aggregate, …"
  },
  {
   "id": "p4710",
@@ -98906,8 +98906,8 @@
   "band_max": 8,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Theo tỷ lệ chứ không theo số lượng.",
+  "usage": "in relative rather than absolute terms"
  },
  {
   "id": "p4711",
@@ -98927,8 +98927,8 @@
   "band_max": 7.5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "So với các ước tính trước.",
+  "usage": "by comparison with previous estimates"
  },
  {
   "id": "p4712",
@@ -98948,8 +98948,8 @@
   "band_max": 7,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Có cân nhắc thích đáng.",
+  "usage": "with due consideration"
  },
  {
   "id": "p4713",
@@ -98990,8 +98990,8 @@
   "band_max": 7.5,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mải chi tiết mà không thấy tổng thể.",
+  "usage": "Don't miss the forest for the trees."
  },
  {
   "id": "p4715",
@@ -99011,8 +99011,8 @@
   "band_max": 7,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thay đổi luật chơi giữa chừng cho có lợi.",
+  "usage": "They keep moving the goalposts."
  },
  {
   "id": "p4716",
@@ -99032,8 +99032,8 @@
   "band_max": 7,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phải giữ cân bằng trong tình huống khó.",
+  "usage": "walk a tightrope between A and B"
  },
  {
   "id": "p4717",
@@ -99074,8 +99074,8 @@
   "band_max": 7,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tạo ra thay đổi đáng kể.",
+  "usage": "The policy didn't move the needle."
  },
  {
   "id": "p4719",
@@ -99095,8 +99095,8 @@
   "band_max": 7,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Có lợi ích hay rủi ro trực tiếp trong việc gì.",
+  "usage": "Investors who have skin in the game…"
  },
  {
   "id": "p4720",
@@ -99116,8 +99116,8 @@
   "band_max": 7,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trì hoãn giải quyết vấn đề.",
+  "usage": "kick the can down the road"
  },
  {
   "id": "p4721",
@@ -99179,8 +99179,8 @@
   "band_max": 7,
   "topic": "idioms",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chờ tình hình lắng xuống.",
+  "usage": "let the dust settle before deciding"
  },
  {
   "id": "p4724",
@@ -99221,8 +99221,8 @@
   "band_max": 8,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói điều kiện giới hạn đó quan trọng.",
+  "usage": "That qualification matters because…"
  },
  {
   "id": "p4726",
@@ -99242,8 +99242,8 @@
   "band_max": 8,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói suy luận chỉ đúng khi.",
+  "usage": "That inference is defensible only if…"
  },
  {
   "id": "p4727",
@@ -99263,8 +99263,8 @@
   "band_max": 8,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu thận trọng trước khi kết luận.",
+  "usage": "Without implying that the evidence is conclusive, …"
  },
  {
   "id": "p4728",
@@ -99284,8 +99284,8 @@
   "band_max": 7.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu tránh nói quá.",
+  "usage": "To avoid overstating the case, …"
  },
  {
   "id": "p4729",
@@ -99305,8 +99305,8 @@
   "band_max": 7.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu gỡ mâu thuẫn bề ngoài.",
+  "usage": "The apparent contradiction may be resolved by…"
  },
  {
   "id": "p4730",
@@ -99326,8 +99326,8 @@
   "band_max": 7.5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu chỉ ra điểm khác giữa hai trường hợp.",
+  "usage": "What distinguishes the two cases is…"
  },
  {
   "id": "p4731",
@@ -99347,8 +99347,8 @@
   "band_max": 8,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dù có những phản đối đó.",
+  "usage": "Notwithstanding these objections, …"
  },
  {
   "id": "p4732",
@@ -99368,8 +99368,8 @@
   "band_max": 8,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu rút ra thêm kết luận.",
+  "usage": "A further inference may be drawn from…"
  },
  {
   "id": "p4733",
@@ -99389,8 +99389,8 @@
   "band_max": 8,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói nếu xem riêng số liệu.",
+  "usage": "Viewed in isolation, the figures suggest…"
  },
  {
   "id": "p4734",
@@ -99410,8 +99410,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đáp ứng nhu cầu học khác nhau.",
+  "usage": "accommodate diverse learning needs"
  },
  {
   "id": "p4735",
@@ -99431,8 +99431,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thích ứng với thay đổi dân số.",
+  "usage": "accommodate changing demographic patterns"
  },
  {
   "id": "p4736",
@@ -99452,8 +99452,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đáp ứng các yêu cầu trái nhau.",
+  "usage": "accommodate competing demands"
  },
  {
   "id": "p4737",
@@ -99473,8 +99473,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đáp ứng nhu cầu người khuyết tật.",
+  "usage": "accommodate the needs of disabled users"
  },
  {
   "id": "p4738",
@@ -99494,8 +99494,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thích ứng khi nhu cầu khó đoán.",
+  "usage": "accommodate uncertainty in demand"
  },
  {
   "id": "p4739",
@@ -99515,8 +99515,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chấp nhận các tập quán văn hóa khác nhau.",
+  "usage": "accommodate different cultural practices"
  },
  {
   "id": "p4740",
@@ -99536,8 +99536,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đáp ứng cách làm việc linh hoạt.",
+  "usage": "accommodate flexible working patterns"
  },
  {
   "id": "p4741",
@@ -99557,8 +99557,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Linh hoạt với trường hợp đặc biệt.",
+  "usage": "accommodate exceptional circumstances"
  },
  {
   "id": "p4742",
@@ -99578,8 +99578,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp mọi người tham gia thực chất.",
+  "usage": "facilitate meaningful participation"
  },
  {
   "id": "p4743",
@@ -99599,8 +99599,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp hợp tác giữa các nước dễ hơn.",
+  "usage": "facilitate cross-border collaboration"
  },
  {
   "id": "p4744",
@@ -99620,8 +99620,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp mọi người tiếp cận công bằng.",
+  "usage": "facilitate equitable access"
  },
  {
   "id": "p4745",
@@ -99641,8 +99641,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp trao đổi chuyên môn.",
+  "usage": "facilitate the exchange of expertise"
  },
  {
   "id": "p4746",
@@ -99662,8 +99662,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp quyết định dựa trên đủ thông tin.",
+  "usage": "facilitate informed decision-making"
  },
  {
   "id": "p4747",
@@ -99683,8 +99683,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp can thiệp sớm.",
+  "usage": "facilitate early intervention"
  },
  {
   "id": "p4748",
@@ -99704,8 +99704,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp đàm phán thuận lợi.",
+  "usage": "facilitate constructive negotiations"
  },
  {
   "id": "p4749",
@@ -99725,8 +99725,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bù cho chi phí vận hành tăng.",
+  "usage": "offset rising operating costs"
  },
  {
   "id": "p4750",
@@ -99746,8 +99746,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bù cho phần thu nhập mất.",
+  "usage": "offset the loss of income"
  },
  {
   "id": "p4751",
@@ -99767,8 +99767,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bù trừ khí thải carbon.",
+  "usage": "offset carbon emissions by planting trees"
  },
  {
   "id": "p4752",
@@ -99788,8 +99788,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bù cho tác động xấu lan rộng.",
+  "usage": "offset negative spillover effects"
  },
  {
   "id": "p4753",
@@ -99809,8 +99809,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bù lại chi phí đầu tư ban đầu.",
+  "usage": "offset initial investment expenses"
  },
  {
   "id": "p4754",
@@ -99830,8 +99830,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bù cho việc nhu cầu giảm.",
+  "usage": "offset a decline in demand"
  },
  {
   "id": "p4755",
@@ -99851,8 +99851,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bù cho các khoản nợ lâu dài.",
+  "usage": "offset long-term liabilities"
  },
  {
   "id": "p4756",
@@ -99872,8 +99872,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm bớt gánh nặng thuế.",
+  "usage": "offset the burden of taxation"
  },
  {
   "id": "p4757",
@@ -99893,8 +99893,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lợi nhiều hơn những bất lợi có thể có.",
+  "usage": "The benefits outweigh the potential drawbacks."
  },
  {
   "id": "p4758",
@@ -99914,8 +99914,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lớn hơn khoản tiết kiệm dự kiến.",
+  "usage": "The costs outweigh the expected savings."
  },
  {
   "id": "p4759",
@@ -99935,8 +99935,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lớn hơn lợi ích của việc can thiệp.",
+  "usage": "The risks outweigh the benefits of intervention."
  },
  {
   "id": "p4760",
@@ -99956,8 +99956,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đáng hơn gánh nặng giấy tờ.",
+  "usage": "The gains outweigh the administrative burden."
  },
  {
   "id": "p4761",
@@ -99977,8 +99977,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lợi lâu dài lớn hơn chi phí trước mắt.",
+  "usage": "The benefits outweigh the short-term costs."
  },
  {
   "id": "p4762",
@@ -99998,8 +99998,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lợi ích lớn hơn rủi ro mất uy tín.",
+  "usage": "outweigh the reputational risks"
  },
  {
   "id": "p4763",
@@ -100019,8 +100019,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lớn hơn lợi ích xã hội.",
+  "usage": "The costs may outweigh the social benefits."
  },
  {
   "id": "p4764",
@@ -100040,8 +100040,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lớn hơn ưu điểm của việc tập trung quyền.",
+  "usage": "outweigh the advantages of centralisation"
  },
  {
   "id": "p4765",
@@ -100061,8 +100061,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vượt ranh giới hẹp giữa các ngành.",
+  "usage": "transcend narrow disciplinary divisions"
  },
  {
   "id": "p4766",
@@ -100082,8 +100082,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vượt lên trên lợi ích đảng phái.",
+  "usage": "transcend partisan interests"
  },
  {
   "id": "p4767",
@@ -100103,8 +100103,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vượt khỏi cách phân loại thông thường.",
+  "usage": "transcend conventional categories"
  },
  {
   "id": "p4768",
@@ -100124,8 +100124,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vượt qua khác biệt thế hệ.",
+  "usage": "transcend generational differences"
  },
  {
   "id": "p4769",
@@ -100145,8 +100145,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vượt xa kỳ vọng thông thường.",
+  "usage": "transcend established expectations"
  },
  {
   "id": "p4770",
@@ -100166,8 +100166,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vượt qua rào cản văn hóa.",
+  "usage": "transcend cultural barriers"
  },
  {
   "id": "p4771",
@@ -100187,8 +100187,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vượt qua giới hạn địa lý.",
+  "usage": "transcend geographical constraints"
  },
  {
   "id": "p4772",
@@ -100208,8 +100208,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thách thức cơ cấu quyền lực lâu đời.",
+  "usage": "challenge entrenched power structures"
  },
  {
   "id": "p4773",
@@ -100229,8 +100229,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thách thức chuẩn mực xã hội đang thịnh hành.",
+  "usage": "challenge prevailing social norms"
  },
  {
   "id": "p4774",
@@ -100250,8 +100250,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đặt câu hỏi với giả định chưa kiểm chứng.",
+  "usage": "challenge untested assumptions"
  },
  {
   "id": "p4775",
@@ -100271,8 +100271,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thách thức cách hiểu chiếm ưu thế.",
+  "usage": "challenge dominant interpretations"
  },
  {
   "id": "p4776",
@@ -100292,8 +100292,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phản bác sự đồng thuận bề ngoài.",
+  "usage": "challenge the apparent consensus"
  },
  {
   "id": "p4777",
@@ -100313,8 +100313,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thách thức thứ bậc truyền thống.",
+  "usage": "challenge traditional hierarchies"
  },
  {
   "id": "p4778",
@@ -100334,8 +100334,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thách thức cách làm hiện tại của tổ chức.",
+  "usage": "challenge existing institutional practices"
  },
  {
   "id": "p4779",
@@ -100355,8 +100355,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xoay xở khéo trong bộ máy phức tạp.",
+  "usage": "navigate institutional complexity"
  },
  {
   "id": "p4780",
@@ -100376,8 +100376,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xoay xở khi tình hình rất khó đoán.",
+  "usage": "navigate profound uncertainty"
  },
  {
   "id": "p4781",
@@ -100397,8 +100397,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xử lý khéo các lựa chọn đạo đức khó.",
+  "usage": "navigate difficult ethical choices"
  },
  {
   "id": "p4782",
@@ -100418,8 +100418,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xoay xở giữa các bổn phận mâu thuẫn.",
+  "usage": "navigate competing obligations"
  },
  {
   "id": "p4783",
@@ -100439,8 +100439,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vượt qua thủ tục xin duyệt phức tạp.",
+  "usage": "navigate complex approval procedures"
  },
  {
   "id": "p4784",
@@ -100460,8 +100460,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cư xử khéo với các vấn đề văn hóa tế nhị.",
+  "usage": "navigate cultural sensitivities"
  },
  {
   "id": "p4785",
@@ -100481,8 +100481,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xoay xở khi thị trường biến động.",
+  "usage": "navigate volatile market conditions"
  },
  {
   "id": "p4786",
@@ -100502,8 +100502,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vật lộn với những câu hỏi đạo đức chưa có lời giải.",
+  "usage": "grapple with unresolved moral dilemmas"
  },
  {
   "id": "p4787",
@@ -100523,8 +100523,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vật lộn với bất bình đẳng dai dẳng.",
+  "usage": "grapple with persistent inequality"
  },
  {
   "id": "p4788",
@@ -100544,8 +100544,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vật lộn với hệ quả của tự động hóa.",
+  "usage": "grapple with the implications of automation"
  },
  {
   "id": "p4789",
@@ -100565,8 +100565,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đau đầu với nhiều cách hiểu khác nhau về thành công.",
+  "usage": "grapple with competing definitions of success"
  },
  {
   "id": "p4790",
@@ -100586,8 +100586,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vật lộn với hậu quả của phân biệt đối xử.",
+  "usage": "grapple with the legacy of discrimination"
  },
  {
   "id": "p4791",
@@ -100607,8 +100607,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đối phó với triển vọng kinh tế khó đoán.",
+  "usage": "grapple with uncertain economic prospects"
  },
  {
   "id": "p4792",
@@ -100628,8 +100628,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vật lộn với giới hạn đạo đức của công nghệ.",
+  "usage": "grapple with the ethical limits of technology"
  },
  {
   "id": "p4793",
@@ -100649,8 +100649,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vật lộn với những câu hỏi phức tạp về bản sắc.",
+  "usage": "grapple with complex questions of identity"
  },
  {
   "id": "p4794",
@@ -100670,8 +100670,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tính đến sự khác nhau giữa các vùng.",
+  "usage": "account for regional variations"
  },
  {
   "id": "p4795",
@@ -100691,8 +100691,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chiếm phần lớn lượng khí thải.",
+  "usage": "Transport accounts for a substantial share of emissions."
  },
  {
   "id": "p4796",
@@ -100712,8 +100712,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tính đến ảnh hưởng của việc chọn mẫu lệch.",
+  "usage": "account for the effects of selection bias"
  },
  {
   "id": "p4797",
@@ -100733,8 +100733,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tính đến kỳ vọng xã hội đang đổi.",
+  "usage": "account for changing social expectations"
  },
  {
   "id": "p4798",
@@ -100754,8 +100754,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tính đến các yếu tố bị bỏ sót.",
+  "usage": "account for omitted variables"
  },
  {
   "id": "p4799",
@@ -100775,8 +100775,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giải thích sự không khớp bề ngoài.",
+  "usage": "account for an apparent discrepancy"
  },
  {
   "id": "p4800",
@@ -100796,8 +100796,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giải thích hay tính đến việc nhu cầu lên xuống.",
+  "usage": "account for fluctuations in demand"
  },
  {
   "id": "p4801",
@@ -100817,8 +100817,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Gây ra khó khăn không lường trước.",
+  "usage": "give rise to unanticipated challenges"
  },
  {
   "id": "p4802",
@@ -100838,8 +100838,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tạo ra bổn phận mâu thuẫn.",
+  "usage": "give rise to conflicting obligations"
  },
  {
   "id": "p4803",
@@ -100859,8 +100859,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm nảy sinh lo ngại chính đáng.",
+  "usage": "give rise to legitimate concerns"
  },
  {
   "id": "p4804",
@@ -100880,8 +100880,8 @@
   "band_max": 9,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khiến một bên biết nhiều hơn bên kia.",
+  "usage": "give rise to an asymmetry of information"
  },
  {
   "id": "p4805",
@@ -100901,8 +100901,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Gây ra những kiểu loại trừ mới.",
+  "usage": "give rise to new forms of exclusion"
  },
  {
   "id": "p4806",
@@ -100922,8 +100922,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dẫn đến nhiều cách hiểu khác nhau.",
+  "usage": "give rise to divergent interpretations"
  },
  {
   "id": "p4807",
@@ -100943,8 +100943,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Gây ra sự phụ thuộc lâu dài.",
+  "usage": "give rise to long-term dependencies"
  },
  {
   "id": "p4808",
@@ -100964,8 +100964,8 @@
   "band_max": 9,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tạo ra động lực khiến người ta làm điều sai.",
+  "usage": "give rise to perverse incentives"
  },
  {
   "id": "p4809",
@@ -100985,8 +100985,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phụ thuộc vào năng lực của tổ chức.",
+  "usage": "Success hinges on institutional capacity."
  },
  {
   "id": "p4810",
@@ -101006,8 +101006,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phụ thuộc vào sự đồng ý của dân.",
+  "usage": "hinge on public consent"
  },
  {
   "id": "p4811",
@@ -101027,8 +101027,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phụ thuộc vào bằng chứng đáng tin.",
+  "usage": "hinge on reliable evidence"
  },
  {
   "id": "p4812",
@@ -101048,8 +101048,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phụ thuộc vào việc có kinh phí.",
+  "usage": "hinge on the availability of funding"
  },
  {
   "id": "p4813",
@@ -101069,8 +101069,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phụ thuộc vào thay đổi thái độ của dân.",
+  "usage": "hinge on changes in public attitudes"
  },
  {
   "id": "p4814",
@@ -101090,8 +101090,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phụ thuộc vào cách thiết kế ưu đãi.",
+  "usage": "hinge on the design of incentives"
  },
  {
   "id": "p4815",
@@ -101111,8 +101111,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phụ thuộc vào quyết tâm chính trị.",
+  "usage": "hinge on political will"
  },
  {
   "id": "p4816",
@@ -101132,8 +101132,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bằng chứng thực nghiệm thuyết phục.",
+  "usage": "provide compelling empirical evidence"
  },
  {
   "id": "p4817",
@@ -101153,8 +101153,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lời giải thích nguyên nhân thuyết phục.",
+  "usage": "offer a compelling causal explanation"
  },
  {
   "id": "p4818",
@@ -101174,8 +101174,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lập luận lý thuyết thuyết phục.",
+  "usage": "a compelling theoretical argument"
  },
  {
   "id": "p4819",
@@ -101195,8 +101195,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ví dụ phản bác thuyết phục.",
+  "usage": "present a compelling counterexample"
  },
  {
   "id": "p4820",
@@ -101216,8 +101216,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lý do chính sách thuyết phục.",
+  "usage": "a compelling policy rationale"
  },
  {
   "id": "p4821",
@@ -101237,8 +101237,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lời giải thích thuyết phục cho sự chênh lệch.",
+  "usage": "a compelling explanation of the discrepancy"
  },
  {
   "id": "p4822",
@@ -101258,8 +101258,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu chuyện thay đổi đầy sức thuyết phục.",
+  "usage": "a compelling narrative of change"
  },
  {
   "id": "p4823",
@@ -101279,8 +101279,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nhiều nghiên cứu thuyết phục.",
+  "usage": "a compelling body of research"
  },
  {
   "id": "p4824",
@@ -101300,8 +101300,8 @@
   "band_max": 9,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khung suy luận vững chắc.",
+  "usage": "a robust inferential framework"
  },
  {
   "id": "p4825",
@@ -101321,8 +101321,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Quy trình kiểm chứng chặt chẽ.",
+  "usage": "a robust validation procedure"
  },
  {
   "id": "p4826",
@@ -101342,8 +101342,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cách chọn mẫu vững chắc.",
+  "usage": "a robust sampling methodology"
  },
  {
   "id": "p4827",
@@ -101363,8 +101363,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hệ thống quản lý rủi ro vững chắc.",
+  "usage": "a robust risk management system"
  },
  {
   "id": "p4828",
@@ -101384,8 +101384,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khung đảm bảo chất lượng vững chắc.",
+  "usage": "a robust quality assurance framework"
  },
  {
   "id": "p4829",
@@ -101405,8 +101405,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cơ chế quản trị vững chắc.",
+  "usage": "robust governance arrangements"
  },
  {
   "id": "p4830",
@@ -101426,8 +101426,8 @@
   "band_max": 7,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nguồn bằng chứng vững chắc.",
+  "usage": "build a robust evidence base"
  },
  {
   "id": "p4831",
@@ -101447,8 +101447,8 @@
   "band_max": 9,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Suy luận nguyên nhân còn tạm thời.",
+  "usage": "a tentative causal inference"
  },
  {
   "id": "p4832",
@@ -101468,8 +101468,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cách hiểu dữ liệu còn tạm thời.",
+  "usage": "a tentative interpretation of the data"
  },
  {
   "id": "p4833",
@@ -101489,8 +101489,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khuyến nghị chính sách chưa chắc chắn.",
+  "usage": "make a tentative policy recommendation"
  },
  {
   "id": "p4834",
@@ -101510,8 +101510,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giả thuyết nghiên cứu tạm thời.",
+  "usage": "propose a tentative research hypothesis"
  },
  {
   "id": "p4835",
@@ -101531,8 +101531,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Kết luận tạm về hiệu quả.",
+  "usage": "a tentative conclusion about effectiveness"
  },
  {
   "id": "p4836",
@@ -101552,8 +101552,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lời giải thích tạm cho xu hướng.",
+  "usage": "a tentative explanation of the trend"
  },
  {
   "id": "p4837",
@@ -101573,8 +101573,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc tạm quy trách nhiệm.",
+  "usage": "a tentative attribution of responsibility"
  },
  {
   "id": "p4838",
@@ -101594,8 +101594,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ước tính nhu cầu sơ bộ.",
+  "usage": "a tentative estimate of demand"
  },
  {
   "id": "p4839",
@@ -101615,8 +101615,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thách thức chính sách nhiều mặt.",
+  "usage": "a multifaceted policy challenge"
  },
  {
   "id": "p4840",
@@ -101636,8 +101636,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khủng hoảng y tế nhiều mặt.",
+  "usage": "a multifaceted public health crisis"
  },
  {
   "id": "p4841",
@@ -101657,8 +101657,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tình huống đạo đức phức tạp nhiều mặt.",
+  "usage": "a multifaceted ethical dilemma"
  },
  {
   "id": "p4842",
@@ -101678,8 +101678,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vấn đề tổ chức nhiều mặt.",
+  "usage": "a multifaceted institutional problem"
  },
  {
   "id": "p4843",
@@ -101699,8 +101699,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cách cải cách kết hợp nhiều hướng.",
+  "usage": "a multifaceted approach to reform"
  },
  {
   "id": "p4844",
@@ -101720,8 +101720,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cách hiểu sức khỏe toàn diện nhiều mặt.",
+  "usage": "a multifaceted understanding of wellbeing"
  },
  {
   "id": "p4845",
@@ -101741,8 +101741,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chiến lược thích ứng nhiều mặt.",
+  "usage": "a multifaceted strategy for adaptation"
  },
  {
   "id": "p4846",
@@ -101762,8 +101762,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hạn chế vốn có của phương pháp.",
+  "usage": "an inherent methodological limitation"
  },
  {
   "id": "p4847",
@@ -101783,8 +101783,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự không chắc chắn vốn có khi dự báo.",
+  "usage": "the inherent uncertainty in forecasting"
  },
  {
   "id": "p4848",
@@ -101804,8 +101804,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xung đột lợi ích có sẵn.",
+  "usage": "an inherent conflict of interest"
  },
  {
   "id": "p4849",
@@ -101825,8 +101825,8 @@
   "band_max": 8,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự chênh lệch quyền lực vốn có.",
+  "usage": "an inherent asymmetry of power"
  },
  {
   "id": "p4850",
@@ -101846,8 +101846,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự đánh đổi vốn có giữa chi phí và lợi ích.",
+  "usage": "an inherent trade-off between costs and benefits"
  },
  {
   "id": "p4851",
@@ -101867,8 +101867,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nguy cơ thiên lệch vốn có.",
+  "usage": "an inherent risk of bias"
  },
  {
   "id": "p4852",
@@ -101888,8 +101888,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự phức tạp vốn có của xã hội.",
+  "usage": "the inherent complexity of social systems"
  },
  {
   "id": "p4853",
@@ -101909,8 +101909,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mâu thuẫn vốn có giữa các giá trị.",
+  "usage": "an inherent tension between values"
  },
  {
   "id": "p4854",
@@ -101930,8 +101930,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự thiên lệch tràn lan trong tổ chức.",
+  "usage": "pervasive institutional bias"
  },
  {
   "id": "p4855",
@@ -101951,8 +101951,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự nghi ngờ chính quyền lan rộng.",
+  "usage": "pervasive mistrust of authorities"
  },
  {
   "id": "p4856",
@@ -101972,8 +101972,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bất bình đẳng xã hội tràn lan.",
+  "usage": "pervasive social inequality"
  },
  {
   "id": "p4857",
@@ -101993,8 +101993,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cảm giác bất an lan rộng.",
+  "usage": "a pervasive sense of insecurity"
  },
  {
   "id": "p4858",
@@ -102014,8 +102014,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Văn hóa răm rắp tuân theo lan rộng.",
+  "usage": "a pervasive culture of compliance"
  },
  {
   "id": "p4859",
@@ -102035,8 +102035,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự bất định về tương lai lan rộng.",
+  "usage": "pervasive uncertainty about the future"
  },
  {
   "id": "p4860",
@@ -102056,8 +102056,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nỗi sợ bị gạt ra lan rộng.",
+  "usage": "a pervasive fear of exclusion"
  },
  {
   "id": "p4861",
@@ -102077,8 +102077,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tình trạng dịch vụ luôn thiếu tiền do hệ thống.",
+  "usage": "the systemic underfunding of services"
  },
  {
   "id": "p4862",
@@ -102098,8 +102098,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Những thất bại giám sát mang tính hệ thống.",
+  "usage": "systemic failures of oversight"
  },
  {
   "id": "p4863",
@@ -102119,8 +102119,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Rào cản tham gia do hệ thống tạo ra.",
+  "usage": "systemic barriers to participation"
  },
  {
   "id": "p4864",
@@ -102140,8 +102140,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sự méo mó thị trường do hệ thống.",
+  "usage": "systemic distortions in markets"
  },
  {
   "id": "p4865",
@@ -102161,8 +102161,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Điểm yếu hệ thống trong quản trị.",
+  "usage": "systemic weaknesses in governance"
  },
  {
   "id": "p4866",
@@ -102182,8 +102182,8 @@
   "band_max": 7.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Việc gạt bỏ nhóm thiểu số một cách có hệ thống.",
+  "usage": "the systemic exclusion of minority groups"
  },
  {
   "id": "p4867",
