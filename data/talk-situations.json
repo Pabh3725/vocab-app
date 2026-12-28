@@ -642,5 +642,11 @@
     "level": "B1",
     "name": "Điện thoại, lời nhắn",
     "dialogues": []
+  },
+  {
+    "id": "paperwork",
+    "level": "B1",
+    "name": "Email, giấy tờ",
+    "dialogues": []
   }
 ]
