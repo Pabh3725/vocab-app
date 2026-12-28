@@ -654,5 +654,11 @@
     "level": "B1",
     "name": "Lịch làm việc, cuộc hẹn",
     "dialogues": []
+  },
+  {
+    "id": "coworkers",
+    "level": "B1",
+    "name": "Đồng nghiệp, ca làm",
+    "dialogues": []
   }
 ]
