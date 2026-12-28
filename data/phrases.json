@@ -773,8 +773,8 @@
   "band_max": 5,
   "topic": "home",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bấm công tắc cho đèn hay máy chạy.",
+  "usage": "switch on the light / TV; switch it on; (gần nghĩa) turn on"
  },
  {
   "id": "p0038",
@@ -794,8 +794,8 @@
   "band_max": 5,
   "topic": "home",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bấm công tắc cho đèn hay máy ngừng.",
+  "usage": "switch off the light; switch it off; (gần nghĩa) turn off"
  },
  {
   "id": "p0039",
@@ -1508,8 +1508,8 @@
   "band_max": 5,
   "topic": "shopping",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Gửi trả lại thứ mình đã nhận.",
+  "usage": "send back a faulty product; send it back"
  },
  {
   "id": "p0073",
@@ -1781,8 +1781,8 @@
   "band_max": 5,
   "topic": "home",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "(Anh) rửa chén bát sau bữa ăn.",
+  "usage": "do the washing-up after dinner; (Mỹ: do the dishes)"
  },
  {
   "id": "p0086",
@@ -1949,8 +1949,8 @@
   "band_max": 5,
   "topic": "home",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Gây ra tiếng ồn.",
+  "usage": "make (a) noise; Don't make so much noise!"
  },
  {
   "id": "p0094",
@@ -2642,8 +2642,8 @@
   "band_max": 5,
   "topic": "nature",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Gió thổi rất mạnh.",
+  "usage": "strong winds; (không nói: heavy wind)"
  },
  {
   "id": "p0127",
@@ -2684,8 +2684,8 @@
   "band_max": 5,
   "topic": "food",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hoa quả mới hái, chưa chế biến.",
+  "usage": "eat fresh fruit and vegetables"
  },
  {
   "id": "p0129",
@@ -2726,8 +2726,8 @@
   "band_max": 5,
   "topic": "time",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ngày có rất nhiều việc phải làm.",
+  "usage": "have a busy day"
  },
  {
   "id": "p0131",
@@ -3251,8 +3251,8 @@
   "band_max": 5,
   "topic": "daily",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ra khỏi nhà; hoặc rời gia đình để sống riêng.",
+  "usage": "leave home at 7; leave home at 18"
  },
  {
   "id": "p0156",
@@ -3755,8 +3755,8 @@
   "band_max": 5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Rồi tiếp đó.",
+  "usage": "…, and then …"
  },
  {
   "id": "p0180",
@@ -5939,8 +5939,8 @@
   "band_max": 5,
   "topic": "education",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Theo học một khóa học.",
+  "usage": "do a course in cooking; (cũng nói: take a course)"
  },
  {
   "id": "p0284",
@@ -6191,8 +6191,8 @@
   "band_max": 5,
   "topic": "education",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ghi nhật ký đều đặn.",
+  "usage": "keep a diary every day"
  },
  {
   "id": "p0296",
@@ -7010,8 +7010,8 @@
   "band_max": 5,
   "topic": "health",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ngủ một lúc để nghỉ.",
+  "usage": "Try to get some sleep."
  },
  {
   "id": "p0335",
@@ -7703,8 +7703,8 @@
   "band_max": 5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Theo quan điểm của tôi.",
+  "usage": "In my view, …"
  },
  {
   "id": "p0368",
@@ -10559,8 +10559,8 @@
   "band_max": 5,
   "topic": "health",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tác động không mong muốn của thuốc.",
+  "usage": "have side effects"
  },
  {
   "id": "p0504",
@@ -10769,8 +10769,8 @@
   "band_max": 5,
   "topic": "education",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cách làm mang lại kết quả tốt.",
+  "usage": "an effective way to + V / of + V-ing"
  },
  {
   "id": "p0514",
@@ -12554,8 +12554,8 @@
   "band_max": 5,
   "topic": "government",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đóng thuế cho nhà nước.",
+  "usage": "pay taxes on income"
  },
  {
   "id": "p0599",
@@ -21017,8 +21017,8 @@
   "band_max": 3.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm sai nhiều lần.",
+  "usage": "Everyone makes mistakes."
  },
  {
   "id": "p1002",
@@ -21038,8 +21038,8 @@
   "band_max": 4.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lên kế hoạch.",
+  "usage": "make a plan for the trip"
  },
  {
   "id": "p1003",
@@ -21206,8 +21206,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đề nghị, yêu cầu điều gì.",
+  "usage": "make a request for sth"
  },
  {
   "id": "p1011",
@@ -21227,8 +21227,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Phát biểu trước đông người.",
+  "usage": "make a speech at the wedding"
  },
  {
   "id": "p1012",
@@ -21269,8 +21269,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tìm ra điều mới.",
+  "usage": "make an important discovery"
  },
  {
   "id": "p1014",
@@ -21521,8 +21521,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ghi lại để khỏi quên.",
+  "usage": "make a note of sth"
  },
  {
   "id": "p1026",
@@ -21605,8 +21605,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thay đổi điều gì.",
+  "usage": "make a change to sth"
  },
  {
   "id": "p1030",
@@ -21647,8 +21647,8 @@
   "band_max": 3.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm việc nhà.",
+  "usage": "do housework at weekends"
  },
  {
   "id": "p1032",
@@ -21689,8 +21689,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm việc tốt.",
+  "usage": "You did a good job!"
  },
  {
   "id": "p1034",
@@ -21731,8 +21731,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đọc sách một lúc.",
+  "usage": "do some reading before bed"
  },
  {
   "id": "p1036",
@@ -21752,8 +21752,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Viết một ít.",
+  "usage": "do some writing every day"
  },
  {
   "id": "p1037",
@@ -21773,8 +21773,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm bài kiểm tra.",
+  "usage": "do a test in class"
  },
  {
   "id": "p1038",
@@ -21815,8 +21815,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm một dự án.",
+  "usage": "do a project on sth"
  },
  {
   "id": "p1040",
@@ -21878,8 +21878,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "(Mỹ) tắm trong bồn.",
+  "usage": "take a hot bath; (Anh: have a bath)"
  },
  {
   "id": "p1043",
@@ -21899,8 +21899,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chụp ảnh.",
+  "usage": "take a picture of sb/sth"
  },
  {
   "id": "p1044",
@@ -22067,8 +22067,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đi bộ thư giãn.",
+  "usage": "take a walk in the park"
  },
  {
   "id": "p1052",
@@ -22088,8 +22088,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Theo học một khóa học.",
+  "usage": "take a course in English"
  },
  {
   "id": "p1053",
@@ -22109,8 +22109,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm bài kiểm tra.",
+  "usage": "take a driving test"
  },
  {
   "id": "p1054",
@@ -22361,8 +22361,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đang học đại học.",
+  "usage": "study at university; (Mỹ: in college)"
  },
  {
   "id": "p1066",
@@ -22382,8 +22382,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ở chỗ làm việc.",
+  "usage": "be at the office"
  },
  {
   "id": "p1067",
@@ -22403,8 +22403,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ở nhà ga.",
+  "usage": "meet at the station"
  },
  {
   "id": "p1068",
@@ -22424,8 +22424,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ở sân bay.",
+  "usage": "arrive at the airport"
  },
  {
   "id": "p1069",
@@ -22466,8 +22466,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vào giữa trưa, 12 giờ.",
+  "usage": "at noon"
  },
  {
   "id": "p1071",
@@ -22487,8 +22487,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vào 12 giờ đêm.",
+  "usage": "at midnight"
  },
  {
   "id": "p1072",
@@ -22592,8 +22592,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Với giá rẻ.",
+  "usage": "buy sth at a low price"
  },
  {
   "id": "p1077",
@@ -22613,8 +22613,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Với tốc độ nhanh.",
+  "usage": "drive at a high speed"
  },
  {
   "id": "p1078",
@@ -22865,8 +22865,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ở phía bắc.",
+  "usage": "in the north of Vietnam"
  },
  {
   "id": "p1090",
@@ -22886,8 +22886,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ở phía nam.",
+  "usage": "in the south of the country"
  },
  {
   "id": "p1091",
@@ -23033,8 +23033,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tỉnh lại sau khi ngất; hoặc đạt tới tổng số.",
+  "usage": "come to after fainting; The bill came to $50."
  },
  {
   "id": "p1098",
@@ -23264,8 +23264,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu chào hỏi khi gặp nhau.",
+  "usage": "(đáp) Fine, thanks. And you?"
  },
  {
   "id": "p1109",
@@ -23285,8 +23285,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói khi lần đầu gặp ai.",
+  "usage": "(đáp) Nice to meet you too."
  },
  {
   "id": "p1110",
@@ -23306,8 +23306,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu chào khi gặp lại người quen.",
+  "usage": "It's good to see you again."
  },
  {
   "id": "p1111",
@@ -23390,8 +23390,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói khi lâu ngày mới gặp.",
+  "usage": "It's been a long time since…"
  },
  {
   "id": "p1115",
@@ -23411,8 +23411,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu cảm ơn ai đã đến.",
+  "usage": "Thanks for coming to my party."
  },
  {
   "id": "p1116",
@@ -23432,8 +23432,8 @@
   "band_max": 3.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu chào khi chia tay.",
+  "usage": "Bye, see you later!"
  },
  {
   "id": "p1117",
@@ -23453,8 +23453,8 @@
   "band_max": 3.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu chúc khi chia tay.",
+  "usage": "(đáp) You too."
  },
  {
   "id": "p1118",
@@ -23474,8 +23474,8 @@
   "band_max": 3.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu mở đầu lịch sự khi hỏi hay làm phiền ai.",
+  "usage": "Excuse me, where is the bank?"
  },
  {
   "id": "p1119",
@@ -23558,8 +23558,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu xin phép hỏi một cách lịch sự.",
+  "usage": "Could I ask you a question about…?"
  },
  {
   "id": "p1123",
@@ -23600,8 +23600,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu xin phép vào phòng.",
+  "usage": "May I come in?"
  },
  {
   "id": "p1125",
@@ -23621,8 +23621,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhờ vả lịch sự.",
+  "usage": "Could you please close the door?"
  },
  {
   "id": "p1126",
@@ -23642,8 +23642,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu hỏi mượn đồ.",
+  "usage": "Can I borrow your pen?"
  },
  {
   "id": "p1127",
@@ -23684,8 +23684,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu gọi món ở nhà hàng.",
+  "usage": "I'd like to order the chicken."
  },
  {
   "id": "p1129",
@@ -23705,8 +23705,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu xin hay gọi món lịch sự.",
+  "usage": "Could I have the bill, please?"
  },
  {
   "id": "p1130",
@@ -23726,8 +23726,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhờ chỉ cách làm.",
+  "usage": "Can you show me how to use this?"
  },
  {
   "id": "p1131",
@@ -23789,8 +23789,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhờ nói lại.",
+  "usage": "Sorry, could you repeat that, please?"
  },
  {
   "id": "p1134",
@@ -23810,8 +23810,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhờ nói chậm lại.",
+  "usage": "Could you speak more slowly, please?"
  },
  {
   "id": "p1135",
@@ -23852,8 +23852,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu hỏi nghĩa của từ.",
+  "usage": "What does \"huge\" mean?"
  },
  {
   "id": "p1137",
@@ -23894,8 +23894,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhờ giải thích rõ hơn.",
+  "usage": "Could you explain that again?"
  },
  {
   "id": "p1139",
@@ -23915,8 +23915,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nhờ đưa ví dụ minh họa.",
+  "usage": "Could you give me an example?"
  },
  {
   "id": "p1140",
@@ -23978,8 +23978,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu kiểm tra xem mình hiểu đúng ý chưa.",
+  "usage": "Do you mean tomorrow?"
  },
  {
   "id": "p1143",
@@ -24104,8 +24104,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nêu ý kiến đơn giản.",
+  "usage": "I think (that) it's a good idea."
  },
  {
   "id": "p1149",
@@ -24125,8 +24125,8 @@
   "band_max": 4.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nêu quan điểm cá nhân.",
+  "usage": "In my opinion, …"
  },
  {
   "id": "p1150",
@@ -24209,8 +24209,8 @@
   "band_max": 4.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng trước khi nói thật lòng.",
+  "usage": "To be honest, I don't like it."
  },
  {
   "id": "p1154",
@@ -24230,8 +24230,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cách nêu ý kiến nhẹ nhàng.",
+  "usage": "I would say that…"
  },
  {
   "id": "p1155",
@@ -24314,8 +24314,8 @@
   "band_max": 5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Từ nối hai ý cùng chiều.",
+  "usage": "A and B"
  },
  {
   "id": "p1159",
@@ -24335,8 +24335,8 @@
   "band_max": 5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Hơn nữa, thêm vào đó.",
+  "usage": "Not only that, but…"
  },
  {
   "id": "p1160",
@@ -24356,8 +24356,8 @@
   "band_max": 5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ngoài ra còn.",
+  "usage": "As well as that, …"
  },
  {
   "id": "p1161",
@@ -24377,8 +24377,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu giới thiệu bản thân, trạng thái.",
+  "usage": "I am a student / tired."
  },
  {
   "id": "p1162",
@@ -24398,8 +24398,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói mình có gì.",
+  "usage": "I have two brothers."
  },
  {
   "id": "p1163",
@@ -24419,8 +24419,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói sở thích.",
+  "usage": "I like + N / V-ing"
  },
  {
   "id": "p1164",
@@ -24440,8 +24440,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói điều mình không thích.",
+  "usage": "I don't like + N / V-ing"
  },
  {
   "id": "p1165",
@@ -24461,8 +24461,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói mong muốn.",
+  "usage": "I want to + V"
  },
  {
   "id": "p1166",
@@ -24482,8 +24482,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói việc cần làm.",
+  "usage": "I need to + V"
  },
  {
   "id": "p1167",
@@ -24503,8 +24503,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói khả năng.",
+  "usage": "I can + V"
  },
  {
   "id": "p1168",
@@ -24524,8 +24524,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói không làm được.",
+  "usage": "I can't + V"
  },
  {
   "id": "p1169",
@@ -24545,8 +24545,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói thói quen.",
+  "usage": "I usually + V"
  },
  {
   "id": "p1170",
@@ -24566,8 +24566,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói việc thỉnh thoảng làm.",
+  "usage": "I sometimes + V"
  },
  {
   "id": "p1171",
@@ -24587,8 +24587,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói việc hay làm.",
+  "usage": "I often + V"
  },
  {
   "id": "p1172",
@@ -24608,8 +24608,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói việc không bao giờ làm.",
+  "usage": "I never + V"
  },
  {
   "id": "p1173",
@@ -24629,8 +24629,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói dự định.",
+  "usage": "I am going to + V"
  },
  {
   "id": "p1174",
@@ -24650,8 +24650,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói mong muốn lịch sự.",
+  "usage": "I would like to + V"
  },
  {
   "id": "p1175",
@@ -24671,8 +24671,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói mình thích làm gì.",
+  "usage": "I enjoy + V-ing"
  },
  {
   "id": "p1176",
@@ -24755,8 +24755,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói mình sợ gì.",
+  "usage": "I am afraid of dogs."
  },
  {
   "id": "p1180",
@@ -24797,8 +24797,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói có một thứ (số ít).",
+  "usage": "There is a cat in the garden."
  },
  {
   "id": "p1182",
@@ -24818,8 +24818,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói có nhiều thứ.",
+  "usage": "There are many books."
  },
  {
   "id": "p1183",
@@ -24839,8 +24839,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói đã có (số ít, quá khứ).",
+  "usage": "There was a problem."
  },
  {
   "id": "p1184",
@@ -24860,8 +24860,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói đã có (số nhiều, quá khứ).",
+  "usage": "There were many people."
  },
  {
   "id": "p1185",
@@ -24881,8 +24881,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói việc gì dễ làm.",
+  "usage": "It is easy to + V"
  },
  {
   "id": "p1186",
@@ -25007,8 +25007,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nhận xét về ai hay cái gì.",
+  "usage": "I think Hanoi is beautiful."
  },
  {
   "id": "p1192",
@@ -25028,8 +25028,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu niềm tin, ý kiến.",
+  "usage": "I believe that…"
  },
  {
   "id": "p1193",
@@ -25049,8 +25049,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu cảm nhận.",
+  "usage": "I feel that…"
  },
  {
   "id": "p1194",
@@ -25070,8 +25070,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu hy vọng.",
+  "usage": "I hope that…"
  },
  {
   "id": "p1195",
@@ -25112,8 +25112,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu sở thích kèm lý do.",
+  "usage": "I like summer because…"
  },
  {
   "id": "p1197",
@@ -25175,8 +25175,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu lý do.",
+  "usage": "The reason is that…"
  },
  {
   "id": "p1200",
@@ -25280,8 +25280,8 @@
   "band_max": 5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu khen hay bày tỏ vui mừng.",
+  "usage": "That's great news!"
  },
  {
   "id": "p1205",
@@ -25406,8 +25406,8 @@
   "band_max": 5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giống như mọi lần.",
+  "usage": "As always, he was late."
  },
  {
   "id": "p1211",
@@ -25448,8 +25448,8 @@
   "band_max": 5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Suốt cả đêm.",
+  "usage": "dance all night long"
  },
  {
   "id": "p1213",
@@ -25553,8 +25553,8 @@
   "band_max": 5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đứng hay ngồi ngay cạnh nhau.",
+  "usage": "walk side by side"
  },
  {
   "id": "p1218",
@@ -25805,8 +25805,8 @@
   "band_max": 5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng để mở đầu khi liệt kê.",
+  "usage": "First, … Next, …"
  },
  {
   "id": "p1230",
@@ -25847,8 +25847,8 @@
   "band_max": 5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng để nêu bước tiếp theo.",
+  "usage": "Next, …"
  },
  {
   "id": "p1232",
@@ -25868,8 +25868,8 @@
   "band_max": 5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sau việc đó.",
+  "usage": "Then, …"
  },
  {
   "id": "p1233",
@@ -25889,8 +25889,8 @@
   "band_max": 5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Về sau, một lúc sau.",
+  "usage": "Later on, …"
  },
  {
   "id": "p1234",
@@ -25931,8 +25931,8 @@
   "band_max": 5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thêm vào đó, cũng.",
+  "usage": "I also like tea."
  },
  {
   "id": "p1236",
@@ -26015,8 +26015,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ăn nhẹ giữa các bữa.",
+  "usage": "have a snack in the afternoon"
  },
  {
   "id": "p1240",
@@ -26057,8 +26057,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nói chuyện với ai.",
+  "usage": "have a conversation with sb"
  },
  {
   "id": "p1242",
@@ -26099,8 +26099,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tổ chức hay tham gia cuộc họp.",
+  "usage": "have a meeting with sb"
  },
  {
   "id": "p1244",
@@ -26120,8 +26120,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nghĩ ra ý tưởng.",
+  "usage": "I have an idea!"
  },
  {
   "id": "p1245",
@@ -26141,8 +26141,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Gặp khó khăn.",
+  "usage": "have a problem with sth"
  },
  {
   "id": "p1246",
@@ -26204,8 +26204,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Có cơ hội.",
+  "usage": "have an opportunity to + V"
  },
  {
   "id": "p1249",
@@ -26330,8 +26330,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cùng quan tâm một điều.",
+  "usage": "have a common interest in sth"
  },
  {
   "id": "p1255",
@@ -26393,8 +26393,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Sống lành mạnh.",
+  "usage": "try to have a healthy lifestyle"
  },
  {
   "id": "p1258",
@@ -26414,8 +26414,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ăn uống đủ chất.",
+  "usage": "have a balanced diet"
  },
  {
   "id": "p1259",
@@ -26540,8 +26540,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Được giúp đỡ.",
+  "usage": "get support from sb"
  },
  {
   "id": "p1265",
@@ -26561,8 +26561,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Thu thập thông tin.",
+  "usage": "get information about sth"
  },
  {
   "id": "p1266",
@@ -26582,8 +26582,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Có thêm kinh nghiệm.",
+  "usage": "get experience in sth"
  },
  {
   "id": "p1267",
@@ -26624,8 +26624,8 @@
   "band_max": 4.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Liên lạc với ai.",
+  "usage": "get in touch with sb"
  },
  {
   "id": "p1269",
@@ -26687,8 +26687,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đạt điểm cao.",
+  "usage": "get a good grade in maths"
  },
  {
   "id": "p1272",
@@ -26708,8 +26708,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Trả lời.",
+  "usage": "give an answer to a question"
  },
  {
   "id": "p1273",
@@ -26792,8 +26792,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giúp đỡ, ủng hộ.",
+  "usage": "give support to sb"
  },
  {
   "id": "p1277",
@@ -26876,8 +26876,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đưa ra lý do.",
+  "usage": "give a reason for sth"
  },
  {
   "id": "p1281",
@@ -26897,8 +26897,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cảnh báo.",
+  "usage": "give sb a warning"
  },
  {
   "id": "p1282",
@@ -27065,8 +27065,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giữ cho chi phí ở mức thấp.",
+  "usage": "keep costs low"
  },
  {
   "id": "p1290",
@@ -27086,8 +27086,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giữ cho môi trường sạch.",
+  "usage": "keep the environment clean"
  },
  {
   "id": "p1291",
@@ -27107,8 +27107,8 @@
   "band_max": 4.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Chú ý đến ai hay điều gì.",
+  "usage": "pay attention to the teacher"
  },
  {
   "id": "p1292",
@@ -27128,8 +27128,8 @@
   "band_max": 4.5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đến thăm.",
+  "usage": "pay a visit to sb / a place"
  },
  {
   "id": "p1293",
@@ -27275,8 +27275,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tiết kiệm tài nguyên.",
+  "usage": "save natural resources"
  },
  {
   "id": "p1300",
@@ -27296,8 +27296,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tiêu tiền vào việc vô ích.",
+  "usage": "waste money on sth"
  },
  {
   "id": "p1301",
@@ -27317,8 +27317,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng năng lượng lãng phí.",
+  "usage": "Don't waste energy."
  },
  {
   "id": "p1302",
@@ -27359,8 +27359,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Để mất cơ hội.",
+  "usage": "lose a chance to + V"
  },
  {
   "id": "p1304",
@@ -27401,8 +27401,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Không còn liên lạc với.",
+  "usage": "lose touch with old friends"
  },
  {
   "id": "p1306",
@@ -27569,8 +27569,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đạt được mục tiêu.",
+  "usage": "reach your goal"
  },
  {
   "id": "p1314",
@@ -27653,8 +27653,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đạt kết quả tốt.",
+  "usage": "achieve good results in exams"
  },
  {
   "id": "p1318",
@@ -27695,8 +27695,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đạt điểm số cao.",
+  "usage": "achieve a high score in IELTS"
  },
  {
   "id": "p1320",
@@ -27737,8 +27737,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vượt qua thử thách.",
+  "usage": "meet the challenge of sth"
  },
  {
   "id": "p1322",
@@ -27779,8 +27779,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đối diện với thử thách.",
+  "usage": "face a big challenge"
  },
  {
   "id": "p1324",
@@ -27905,8 +27905,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Tìm thông tin.",
+  "usage": "find information online"
  },
  {
   "id": "p1330",
@@ -28052,8 +28052,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Cho lời khuyên.",
+  "usage": "offer advice to sb"
  },
  {
   "id": "p1337",
@@ -28073,8 +28073,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đưa ra cách giải quyết.",
+  "usage": "offer a solution to a problem"
  },
  {
   "id": "p1338",
@@ -28136,8 +28136,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Nâng cao kỹ năng.",
+  "usage": "improve your English skills"
  },
  {
   "id": "p1341",
@@ -28199,8 +28199,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm giao thông công cộng tốt hơn.",
+  "usage": "improve public transport in cities"
  },
  {
   "id": "p1344",
@@ -28220,8 +28220,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm cuộc sống tốt hơn.",
+  "usage": "improve the quality of life"
  },
  {
   "id": "p1345",
@@ -28262,8 +28262,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Làm sức khỏe tốt hơn.",
+  "usage": "improve your health"
  },
  {
   "id": "p1347",
@@ -28304,8 +28304,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giảm chi phí.",
+  "usage": "reduce costs by…"
  },
  {
   "id": "p1349",
@@ -28703,8 +28703,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vào buổi sáng ngày thứ Hai.",
+  "usage": "on + thứ + buổi: on Friday evening"
  },
  {
   "id": "p1368",
@@ -28724,8 +28724,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đang trong chuyến đi.",
+  "usage": "be on a trip to Japan"
  },
  {
   "id": "p1369",
@@ -28829,8 +28829,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ở phía tay trái.",
+  "usage": "on the left of the picture"
  },
  {
   "id": "p1374",
@@ -28850,8 +28850,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ở phía tay phải.",
+  "usage": "on the right of the door"
  },
  {
   "id": "p1375",
@@ -28871,8 +28871,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Ở phía đối diện.",
+  "usage": "on the other side of the road"
  },
  {
   "id": "p1376",
@@ -28997,8 +28997,8 @@
   "band_max": 5,
   "topic": "prepositional phrases",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Đi bằng xe đạp.",
+  "usage": "go to school by bicycle"
  },
  {
   "id": "p1382",
@@ -29291,8 +29291,8 @@
   "band_max": 5,
   "topic": "phrasal verbs",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Để ý tìm; hoặc đề phòng.",
+  "usage": "look out for sb / pickpockets"
  },
  {
   "id": "p1396",
@@ -30110,8 +30110,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu công nhận ý kiến người kia có lý.",
+  "usage": "That's a fair point, but…"
  },
  {
   "id": "p1435",
@@ -30152,8 +30152,8 @@
   "band_max": 3.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói điều mình quan tâm.",
+  "usage": "I'm interested in + N / V-ing"
  },
  {
   "id": "p1437",
@@ -30173,8 +30173,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "(Thân mật) mẫu câu nói mình rất mê gì.",
+  "usage": "I'm really into music."
  },
  {
   "id": "p1438",
@@ -30194,8 +30194,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói mình yêu thích gì.",
+  "usage": "I'm fond of reading."
  },
  {
   "id": "p1439",
@@ -30257,8 +30257,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói nhẹ nhàng mình không thích.",
+  "usage": "I'm not a big fan of horror films."
  },
  {
   "id": "p1442",
@@ -30278,8 +30278,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu nói mình không hứng thú.",
+  "usage": "I'm not keen on + N / V-ing"
  },
  {
   "id": "p1443",
@@ -30320,8 +30320,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói điều mình thích nhất.",
+  "usage": "My favourite thing is… (Mỹ: favorite)"
  },
  {
   "id": "p1445",
@@ -30341,8 +30341,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói lựa chọn quen thuộc.",
+  "usage": "I usually choose tea."
  },
  {
   "id": "p1446",
@@ -30383,8 +30383,8 @@
   "band_max": 3.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng để mở đầu khi trình bày.",
+  "usage": "First of all, …"
  },
  {
   "id": "p1448",
@@ -30425,8 +30425,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu mở đầu khi kể chuyện.",
+  "usage": "Let me tell you about my trip."
  },
  {
   "id": "p1450",
@@ -30656,8 +30656,8 @@
   "band_max": 3.5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng để nói kết cục câu chuyện.",
+  "usage": "In the end, we stayed home."
  },
  {
   "id": "p1461",
@@ -30677,8 +30677,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu kết khi kể kỷ niệm.",
+  "usage": "dùng ở cuối câu chuyện"
  },
  {
   "id": "p1462",
@@ -30698,8 +30698,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu mời lịch sự.",
+  "usage": "Would you like to come?"
  },
  {
   "id": "p1463",
@@ -30740,8 +30740,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu gợi ý.",
+  "usage": "How about + N / V-ing?"
  },
  {
   "id": "p1465",
@@ -30761,8 +30761,8 @@
   "band_max": 5,
   "topic": "functional expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu gợi ý hay hỏi lại.",
+  "usage": "What about going out?"
  },
  {
   "id": "p1466",
@@ -30824,8 +30824,8 @@
   "band_max": 5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Từ nối hai ý trái ngược.",
+  "usage": "A but B"
  },
  {
   "id": "p1469",
@@ -30887,8 +30887,8 @@
   "band_max": 5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Từ nêu lý do.",
+  "usage": "because + mệnh đề"
  },
  {
   "id": "p1472",
@@ -30929,8 +30929,8 @@
   "band_max": 5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Bởi vì (đứng đầu mệnh đề, trang trọng hơn).",
+  "usage": "As it was late, we left."
  },
  {
   "id": "p1474",
@@ -30950,8 +30950,8 @@
   "band_max": 3.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng để đưa ví dụ.",
+  "usage": "For example, …"
  },
  {
   "id": "p1475",
@@ -30971,8 +30971,8 @@
   "band_max": 4.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Dùng để đưa ví dụ.",
+  "usage": "For instance, …"
  },
  {
   "id": "p1476",
@@ -31055,8 +31055,8 @@
   "band_max": 4.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu so sánh.",
+  "usage": "Compared with cities, villages are quiet."
  },
  {
   "id": "p1480",
@@ -31076,8 +31076,8 @@
   "band_max": 4.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đối lập hai ý.",
+  "usage": "While some…, others…"
  },
  {
   "id": "p1481",
@@ -31097,8 +31097,8 @@
   "band_max": 4.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nhượng bộ.",
+  "usage": "Although it rained, we went out."
  },
  {
   "id": "p1482",
@@ -31118,8 +31118,8 @@
   "band_max": 4.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nhượng bộ nhấn mạnh.",
+  "usage": "Even though…, …"
  },
  {
   "id": "p1483",
@@ -31139,8 +31139,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Câu điều kiện loại 1.",
+  "usage": "If it rains, we will stay home."
  },
  {
   "id": "p1484",
@@ -31181,8 +31181,8 @@
   "band_max": 4.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói nếu không thì.",
+  "usage": "Unless you hurry, you'll be late."
  },
  {
   "id": "p1486",
@@ -31202,8 +31202,8 @@
   "band_max": 4.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói ngay sau khi.",
+  "usage": "As soon as I arrive, I'll call."
  },
  {
   "id": "p1487",
@@ -31223,8 +31223,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói việc xảy ra trước.",
+  "usage": "Before you leave, …"
  },
  {
   "id": "p1488",
@@ -31244,8 +31244,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói việc xảy ra sau.",
+  "usage": "After I finish, …"
  },
  {
   "id": "p1489",
@@ -31265,8 +31265,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói thời điểm.",
+  "usage": "When I was young, …"
  },
  {
   "id": "p1490",
@@ -31286,8 +31286,8 @@
   "band_max": 4.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nói mỗi lần.",
+  "usage": "Whenever I see her, …"
  },
  {
   "id": "p1491",
@@ -31328,8 +31328,8 @@
   "band_max": 4.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nhấn mạnh có cả hai.",
+  "usage": "not only A but also B"
  },
  {
   "id": "p1493",
@@ -31370,8 +31370,8 @@
   "band_max": 4.5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu chọn một trong hai.",
+  "usage": "either A or B"
  },
  {
   "id": "p1495",
@@ -31601,8 +31601,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu lợi ích chính.",
+  "usage": "The main benefit of exercise is…"
  },
  {
   "id": "p1506",
@@ -31685,8 +31685,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu nêu cách tốt nhất.",
+  "usage": "The best way to learn is to practise."
  },
  {
   "id": "p1510",
@@ -31706,8 +31706,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đề xuất cách cải thiện.",
+  "usage": "One way to improve health is to…"
  },
  {
   "id": "p1511",
@@ -31769,8 +31769,8 @@
   "band_max": 5,
   "topic": "sentence frames",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Mẫu câu đề xuất cho nhà nước.",
+  "usage": "The government should + V"
  },
  {
   "id": "p1514",
@@ -31811,8 +31811,8 @@
   "band_max": 5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Rải rác nhiều chỗ.",
+  "usage": "scattered here and there"
  },
  {
   "id": "p1516",
@@ -31832,8 +31832,8 @@
   "band_max": 5,
   "topic": "fixed expressions",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Lên rồi xuống; hoặc đi tới đi lui.",
+  "usage": "walk up and down; prices go up and down"
  },
  {
   "id": "p1517",
@@ -32525,8 +32525,8 @@
   "band_max": 5,
   "topic": "linking",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Vì thế (nêu kết quả).",
+  "usage": "It rained, so we stayed in."
  },
  {
   "id": "p1550",
@@ -33134,8 +33134,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Khuyến khích học sinh học.",
+  "usage": "encourage students to learn independently"
  },
  {
   "id": "p1579",
@@ -33575,8 +33575,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Giá thành rẻ.",
+  "usage": "at low cost; low-cost airlines"
  },
  {
   "id": "p1600",
@@ -33617,8 +33617,8 @@
   "band_max": 5,
   "topic": "collocation",
   "approved": false,
-  "explain_vi": "",
-  "usage": ""
+  "explain_vi": "Xe riêng của cá nhân.",
+  "usage": "use private vehicles"
  },
  {
   "id": "p1602",
