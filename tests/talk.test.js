@@ -41,7 +41,9 @@ test("hội thoại: lượt nói gắn mục; điền vào hội thoại có ng
 });
 
 test("dạng câu: mẫu câu có câu người kia nói thêm chọn câu đáp ở Stage 2; mục có trong hội thoại thêm điền vào hội thoại ở Stage 3", () => {
-  assert.ok(L.stageKinds(byId.t0001, 2, OPTS).includes("reply"));
+  assert.ok(L.stageKinds(byId.t0002, 2, OPTS).includes("reply"));
+  assert.ok(L.stageKinds(byId.p5445, 2, OPTS).includes("reply"), "mục dùng chung mang câu người kia nói từ dòng ref");
+  assert.equal(byId.p5445.register, "trung tính"); assert.equal(L.replyOptions(byId.p5445, items, rnd).length, 3);
   assert.ok(!L.stageKinds(byId.t0009, 2, OPTS).includes("reply"));
   assert.ok(L.stageKinds(byId.t0013, 3, OPTS).includes("dialog"));
   assert.ok(!L.stageKinds(byId.t0013, 4, OPTS).includes("dialog"), "Stage 4 không trắc nghiệm");
@@ -83,6 +85,6 @@ test("kế hoạch hôm nay của lộ trình Giao tiếp: mục mới theo tìn
   assert.deepEqual(plan.fresh, ids.filter((id) => id !== shared && id !== ids[0] && id !== "t0030").slice(0, 10));
   assert.deepEqual(plan.practice, [ids[0]]);
   assert.deepEqual(plan.due, ["t0030"], "ôn mục của lộ trình, không ôn từ IELTS không thuộc Giao tiếp");
-  const o = L.otherPaths({ progress: { t0001: { s: 2, p: 0 } }, byId, today: T, deck: "words", bands: { words: "4.0-5.0", phrases: "4.0-5.0", talk: "A2" } });
+  const o = L.otherPaths({ progress: { t0002: { s: 2, p: 0 } }, byId, today: T, deck: "words", bands: { words: "4.0-5.0", phrases: "4.0-5.0", talk: "A2" } });
   assert.deepEqual(o, [{ deck: "talk", band: "A2", active: 1, due: 0 }]);
 });

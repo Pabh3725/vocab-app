@@ -34,7 +34,9 @@ export function addDays(key, n) {
 
 // ---------- Dữ liệu ----------
 // Giao tiếp (talk): mục mới có deck "talk", band là cấp (A2…), chủ đề là tình huống; type theo kind (word / phrase / pattern).
-// Dòng kind "ref" trỏ tới mục có sẵn trong kho: chỉ thêm cách viết và IPA Mỹ (it.us).
+// Dòng kind "ref" trỏ tới mục có sẵn trong kho: thêm cách viết và IPA Mỹ (it.us), và phần riêng của Giao tiếp nếu có
+// (sắc thái, cách nói khác, câu người kia nói, loose, từ Anh-Anh).
+const talkExtra = (x) => ({ uk: x.uk || "", register: x.register || "", others: x.others || "", cue: x.cue_en ? { en: x.cue_en, vi: x.cue_vi || "" } : null, loose: !!x.loose });
 export function normalizeItems(words, phrases, talk = []) {
   const toItem = (x, deck) => ({
     id: x.id, deck, type: deck === "words" || x.kind === "word" ? "word" : "phrase",
@@ -47,7 +49,7 @@ export function normalizeItems(words, phrases, talk = []) {
     exs: [[x.example_en, x.example_vi], [x.example2_en, x.example2_vi], [x.example3_en, x.example3_vi]].filter(([en]) => en).map(([en, vi]) => ({ en, vi: vi || "" })),
     band: deck === "talk" ? x.level : x.band, topic: deck === "talk" ? x.situation : x.topic,
     // Giao tiếp: từ Anh-Anh tương ứng (UK flat), sắc thái, cách nói khác, câu người kia nói (để chọn câu đáp).
-    ...(deck === "talk" ? { uk: x.uk || "", register: x.register || "", others: x.others || "", cue: x.cue_en ? { en: x.cue_en, vi: x.cue_vi || "" } : null, loose: !!x.loose } : {}),
+    ...(deck === "talk" ? talkExtra(x) : {}),
   });
   const items = [
     ...words.filter((x) => x.approved).map((x) => toItem(x, "words")),
@@ -55,7 +57,11 @@ export function normalizeItems(words, phrases, talk = []) {
     ...talk.filter((x) => x.approved && x.kind !== "ref").map((x) => toItem(x, "talk")),
   ];
   const byId = new Map(items.map((x) => [x.id, x]));
-  for (const r of talk) if (r.kind === "ref" && byId.has(r.id)) byId.get(r.id).us = { text: r.text || "", ipa: r.ipa || "" };
+  for (const r of talk) if (r.kind === "ref" && byId.has(r.id)) {
+    const it = byId.get(r.id), extra = talkExtra(r);
+    it.us = { text: r.text || "", ipa: r.ipa || "" };
+    for (const k in extra) if (extra[k]) it[k] = extra[k];
+  }
   return items;
 }
 
@@ -115,7 +121,7 @@ export function dialogOptions(gap, lines, rnd, n = 3) {
 const isQuestion = (s) => /\?\s*$/.test(s);
 export function replyOptions(it, pool, rnd, n = 3) {
   const cue = normalizeAnswer(it.cue.en), sit = it.talk && it.talk.sit, ask = isQuestion(it.cue.en);
-  const cands = pool.filter((c) => c.deck === "talk" && c.pos === it.pos && c.id !== it.id && c.talk && !isFrame(c) && !c.loose && (ask || !isQuestion(c.text)) && !(c.cue && normalizeAnswer(c.cue.en) === cue));
+  const cands = pool.filter((c) => c.deck === "talk" && c.pos === "pattern" && c.id !== it.id && c.talk && !isFrame(c) && !c.loose && (ask || !isQuestion(c.text)) && !(c.cue && normalizeAnswer(c.cue.en) === cue));
   const out = [], texts = new Set([normalizeAnswer(it.text)]), other = cands.filter((c) => c.talk.sit !== sit);
   for (const list of [other.filter((c) => c.band === it.band), other, cands]) for (const c of shuffle(list, rnd)) { if (out.length >= n) return out; const k = normalizeAnswer(c.text); if (!texts.has(k)) { texts.add(k); out.push(c); } }
   return out;

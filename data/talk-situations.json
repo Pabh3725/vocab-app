@@ -9,7 +9,7 @@
         "title": "Làm quen ở bữa tiệc",
         "lines": [
           { "who": "Mia", "en": "Hi, I'm Mia.", "vi": "Chào bạn, mình là Mia." },
-          { "who": "Duc", "en": "Hi, Mia. I'm Duc. Nice to meet you.", "vi": "Chào Mia. Mình là Đức. Rất vui được gặp bạn.", "item": "t0001" },
+          { "who": "Duc", "en": "Hi, Mia. I'm Duc. Nice to meet you.", "vi": "Chào Mia. Mình là Đức. Rất vui được gặp bạn.", "item": "p5445" },
           { "who": "Mia", "en": "Nice to meet you too. Where are you from?", "vi": "Mình cũng rất vui được gặp bạn. Bạn đến từ đâu?", "item": "t0002" },
           { "who": "Duc", "en": "I'm from Da Nang, but I live here now.", "vi": "Mình đến từ Đà Nẵng, nhưng giờ sống ở đây.", "item": "t0010" },
           { "who": "Mia", "en": "Oh, cool. What do you do?", "vi": "Ồ, hay quá. Bạn làm nghề gì?", "item": "t0013" },
@@ -54,7 +54,7 @@
           { "who": "Ben", "en": "Yes, I just moved in. I'm Ben.", "vi": "Vâng, em mới dọn đến. Em là Ben." },
           { "who": "Lan", "en": "I'm Lan. Welcome to the building!", "vi": "Chị là Lan. Chào mừng đến toà nhà!" },
           { "who": "Ben", "en": "Thanks! I moved to this city last month, so I'm new here.", "vi": "Cảm ơn chị! Em chuyển đến thành phố này tháng trước nên còn lạ lắm.", "item": "t0027" },
-          { "who": "Lan", "en": "Same here. I moved here in the spring.", "vi": "Chị cũng vậy. Chị chuyển đến hồi mùa xuân.", "item": "t0028" }
+          { "who": "Lan", "en": "Same here. I moved here in the spring.", "vi": "Chị cũng vậy. Chị chuyển đến hồi mùa xuân.", "item": "p5485" }
         ]
       },
       {
@@ -122,7 +122,7 @@
           { "who": "Huy", "en": "Sorry I'm late. The traffic was terrible.", "vi": "Xin lỗi mình đến muộn. Kẹt xe kinh khủng." },
           { "who": "Emma", "en": "Don't worry about it. We just started.", "vi": "Không sao đâu. Tụi mình vừa mới bắt đầu.", "item": "t0060" },
           { "who": "Huy", "en": "Oh, and thanks so much for your notes yesterday.", "vi": "À, cảm ơn nhiều vì hôm qua cho mình mượn vở.", "item": "t0056" },
-          { "who": "Emma", "en": "No worries.", "vi": "Không có gì.", "item": "t0057" },
+          { "who": "Emma", "en": "No worries.", "vi": "Không có gì.", "item": "p1202" },
           { "who": "Huy", "en": "Oops! I spilled your water. Sorry about that.", "vi": "Ối! Mình làm đổ nước của bạn rồi. Xin lỗi nhé.", "item": "t0058" },
           { "who": "Emma", "en": "It's fine. It's just water.", "vi": "Không sao. Chỉ là nước thôi mà." },
           { "who": "Sam", "en": "Excuse me, I think that's my seat.", "vi": "Xin lỗi, hình như đó là chỗ của mình." },
@@ -152,12 +152,12 @@
         "id": "d0011",
         "title": "Buổi sáng vội vàng",
         "lines": [
-          { "who": "Mom", "en": "Wake up! It's already seven thirty!", "vi": "Dậy đi! Bảy rưỡi rồi đấy!", "item": "t0066" },
+          { "who": "Mom", "en": "Wake up! It's already seven thirty!", "vi": "Dậy đi! Bảy rưỡi rồi đấy!", "item": "p5357" },
           { "who": "Bao", "en": "What? I didn't hear my alarm!", "vi": "Hả? Con không nghe thấy chuông báo thức!", "item": "t0067" },
           { "who": "Mom", "en": "You stayed up late again, didn't you?", "vi": "Con lại thức khuya đúng không?", "item": "p0067" },
           { "who": "Bao", "en": "Just a little. Ugh, I'm going to be late.", "vi": "Có một chút thôi. Trời ơi, con sắp muộn rồi." },
-          { "who": "Mom", "en": "Hurry up and get dressed. I'll drive you.", "vi": "Nhanh mặc đồ đi. Mẹ chở con đi.", "item": "t0069" },
-          { "who": "Bao", "en": "Thanks, Mom! I'll brush my teeth really fast.", "vi": "Cảm ơn mẹ! Con đánh răng thật nhanh đây.", "item": "t0071" }
+          { "who": "Mom", "en": "Hurry up and get dressed. I'll drive you.", "vi": "Nhanh mặc đồ đi. Mẹ chở con đi.", "item": "p0108" },
+          { "who": "Bao", "en": "Thanks, Mom! I'll brush my teeth really fast.", "vi": "Cảm ơn mẹ! Con đánh răng thật nhanh đây.", "item": "p0149" }
         ]
       },
       {
@@ -168,7 +168,7 @@
           { "who": "Duy", "en": "It's your turn. I did them yesterday.", "vi": "Đến lượt bạn đấy. Hôm qua mình rửa rồi.", "item": "t0084" },
           { "who": "Jen", "en": "OK, fine. But can you take out the trash?", "vi": "Thôi được. Nhưng bạn đổ rác nhé?", "item": "t0078" },
           { "who": "Duy", "en": "Sure. And the living room is really messy.", "vi": "Được. Mà phòng khách bừa quá.", "item": "t0082" },
-          { "who": "Jen", "en": "Let's clean up after dinner, then.", "vi": "Vậy ăn tối xong mình dọn nhé.", "item": "t0080" },
+          { "who": "Jen", "en": "Let's clean up after dinner, then.", "vi": "Vậy ăn tối xong mình dọn nhé.", "item": "p0023" },
           { "who": "Duy", "en": "Deal.", "vi": "Chốt." }
         ]
       },
@@ -203,7 +203,7 @@
         "lines": [
           { "who": "Mai", "en": "Could you give me a hand?", "vi": "Anh giúp em một tay được không?", "item": "p1120" },
           { "who": "Sam", "en": "Sure, what do you need?", "vi": "Được chứ, em cần gì?", "item": "t0085" },
-          { "who": "Mai", "en": "Can you turn off the stove? I'm in the bathroom.", "vi": "Anh tắt bếp giúp em được không? Em đang trong nhà tắm.", "item": "t0092" },
+          { "who": "Mai", "en": "Can you turn off the stove? I'm in the bathroom.", "vi": "Anh tắt bếp giúp em được không? Em đang trong nhà tắm.", "item": "p5352" },
           { "who": "Sam", "en": "Done. Anything else?", "vi": "Xong rồi. Còn gì nữa không?" },
           { "who": "Mai", "en": "Yes, please put the groceries in the fridge.", "vi": "Có, anh cất đồ đi chợ vào tủ lạnh giúp em.", "item": "t0098" },
           { "who": "Sam", "en": "OK. Oh, the faucet in the kitchen is leaking again.", "vi": "Ừ. À, vòi nước trong bếp lại rỉ nước rồi.", "item": "t0091" },
@@ -247,7 +247,7 @@
         "title": "Mời dự tiệc sinh nhật",
         "lines": [
           { "who": "Lisa", "en": "I'm having a party on Friday. Would you like to come?", "vi": "Thứ Sáu mình mở tiệc. Bạn có muốn đến không?", "item": "t0109" },
-          { "who": "Nam", "en": "I'd love to! What's the occasion?", "vi": "Có chứ! Có dịp gì vậy?", "item": "t0110" },
+          { "who": "Nam", "en": "I'd love to! What's the occasion?", "vi": "Có chứ! Có dịp gì vậy?", "item": "p5514" },
           { "who": "Lisa", "en": "It's my birthday.", "vi": "Sinh nhật mình." },
           { "who": "Nam", "en": "Oh, happy birthday! Can I bring anything?", "vi": "Ồ, chúc mừng sinh nhật! Mình mang gì đến được không?" },
           { "who": "Lisa", "en": "Just yourself. I'll send you an invitation with the address.", "vi": "Bạn đến là được rồi. Mình sẽ gửi thiệp mời kèm địa chỉ.", "item": "t0125" },
@@ -611,7 +611,7 @@
         "lines": [
           { "who": "Minh", "en": "Hi, Sarah. It's Minh. I can't come in today.", "vi": "Chào chị Sarah. Em Minh đây. Hôm nay em không đến làm được.", "item": "t0277" },
           { "who": "Sarah", "en": "Oh, what's wrong?", "vi": "Ồ, em sao vậy?" },
-          { "who": "Minh", "en": "I have a cold and a bad cough.", "vi": "Em bị cảm và ho nhiều lắm.", "item": "t0262" },
+          { "who": "Minh", "en": "I have a cold and a bad cough.", "vi": "Em bị cảm và ho nhiều lắm.", "item": "p0102" },
           { "who": "Sarah", "en": "That's too bad. Take a day off and rest.", "vi": "Tội ghê. Em nghỉ một hôm đi cho khoẻ.", "item": "p0134" },
           { "who": "Minh", "en": "Thanks. I'll email you later.", "vi": "Em cảm ơn chị. Lát em email cho chị." },
           { "who": "Sarah", "en": "Get well soon!", "vi": "Chóng khoẻ nhé!", "item": "t0276" }
@@ -623,7 +623,7 @@
         "lines": [
           { "who": "Ben", "en": "Achoo!", "vi": "Hắt xì!" },
           { "who": "Hoa", "en": "Bless you!", "vi": "Chúc sức khoẻ!", "item": "t0264" },
-          { "who": "Ben", "en": "Thanks. I can't stop sneezing today.", "vi": "Cảm ơn. Hôm nay mình hắt hơi mãi.", "item": "t0263" },
+          { "who": "Ben", "en": "Thanks. I can't stop sneezing today.", "vi": "Cảm ơn. Hôm nay mình hắt hơi mãi.", "item": "w950" },
           { "who": "Hoa", "en": "Maybe you're catching a cold.", "vi": "Chắc bạn sắp bị cảm rồi.", "item": "p0158" },
           { "who": "Ben", "en": "Ouch! I cut my finger. Do you have a Band-Aid?", "vi": "Ái! Mình bị đứt tay. Bạn có băng cá nhân không?", "item": "t0272" },
           { "who": "Hoa", "en": "Yes, here you go.", "vi": "Có, đây này." }

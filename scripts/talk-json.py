@@ -1,6 +1,7 @@
 # Giao tiếp: đọc data/talk.csv, kiểm tra rồi ghi data/talk.json (thêm cột level lấy theo tình huống).
 #   - kind: word / phrase / pattern (mục mới, id t0001…) hoặc ref (mục có sẵn trong kho IELTS, id w… / p…;
 #     chỉ điền text khi cách viết Mỹ khác, và ipa là IPA Mỹ).
+#   - Dòng ref cũng mang được phần riêng của Giao tiếp (uk, register, others, cue, loose). Mục riêng trùng chữ với mục trong kho thì báo lỗi.
 #   - loose = true: câu đáp dùng được trong nhiều tình huống (Same here, No worries…), không dùng làm đáp án sai của bài chọn câu đáp.
 #   - Thứ tự dòng trong mỗi tình huống là thứ tự giới thiệu khi học.
 #   - Tình huống và hội thoại ở data/talk-situations.json; lượt nói có "item" là mục mà lượt đó dùng (bài điền vào hội thoại).
@@ -13,6 +14,11 @@ vocab = {x["id"]: x for x in json.load(open("data/vocab.json", encoding="utf-8")
 phrases = {x["id"]: x for x in json.load(open("data/phrases.json", encoding="utf-8"))}
 level = {s["id"]: s["level"] for s in sits}
 REGISTERS = {"", "thân mật", "trung tính", "lịch sự", "trang trọng"}
+# Mục riêng không được trùng chữ với mục đã duyệt trong kho (trùng thì dùng dòng ref để tiến độ chung),
+# trừ khi khác nghĩa: id mục riêng → nghĩa trong kho.
+SAME_TEXT_OK = {"t0040": "pour = rót", "t0132": "server = máy chủ", "t0159": "store = lưu trữ", "t0164": "bargain = mặc cả", "t0217": "transfer = chuyển khoản"}
+norm = lambda s: s.lower().replace("’", "'").strip(" .?!")
+kho = {norm(x["word"]): x["id"] for x in vocab.values() if x["approved"]} | {norm(x["phrase"]): x["id"] for x in phrases.values() if x["approved"]}
 
 errs, seen = [], set()
 def err(r, msg): errs.append(r.get("id", "?") + ": " + msg)
@@ -27,7 +33,10 @@ for r in rows:
         if not x: err(r, "không có trong kho")
         elif not x["approved"]: err(r, "mục trong kho chưa duyệt")
         if not r["ipa"]: err(r, "thiếu IPA Mỹ")
+        if bool(r["cue_en"]) != bool(r["cue_vi"]): err(r, "thiếu một nửa của cue_en")
+        if r["loose"] not in ("", "true"): err(r, "loose chỉ để trống hoặc true")
         continue
+    if norm(r["text"]) in kho and i not in SAME_TEXT_OK: err(r, "trùng với " + kho[norm(r["text"])] + " trong kho: đổi thành dòng ref (và thêm vào MERGED ở js/merged.js)")
     if not re.fullmatch(r"t\d{4}", i): err(r, "id mục mới phải là t + 4 số")
     if r["kind"] not in ("word", "phrase", "pattern"): err(r, "kind lạ: " + r["kind"])
     for c in ("text", "ipa", "pos", "meaning_vi", "explain_vi", "example_en", "example_vi"):
