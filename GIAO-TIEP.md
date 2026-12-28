@@ -40,9 +40,21 @@ Mỗi chủ đề: khoảng 30–35 từ / cụm (từ đã có trong kho IELTS 
 | 9 | **Ăn uống, tiếp khách** (business-dining) | catering, reservation, client, cafeteria, treat | Should we take the client to lunch? · Good idea. |
 | 10 | **Nhà cửa, bảo trì** (property) | maintenance, repair, landlord, lease, renovation | Who should I call about the leak? · Maintenance, extension 204. |
 
-## Cấp B2 — TOEIC (~500 mục, 9 chủ đề; đã duyệt, làm sau B1)
+## Cấp B2 — TOEIC việc khó, trang trọng hơn (~500 mục, 9 chủ đề; xong 28/12/2026)
 
-Tuyển dụng, phỏng vấn · Nhân sự, đào tạo · Họp, trình bày · Tiếp thị, bán hàng · Tài chính, ngân sách · Hợp đồng, thương lượng · Sản xuất, nhà máy · Khách hàng, khiếu nại · Sự kiện, hội nghị.
+Như B1: mỗi chủ đề khoảng 30–35 từ / cụm và 20 mẫu câu hỏi – đáp kiểu Part 2, không hội thoại. Xong cả 9 chủ đề: 498 dòng (306 mục mới t0696–t1001, 192 mục dùng chung với kho IELTS).
+
+| # | Chủ đề (id) | Ví dụ từ / cụm | Ví dụ mẫu câu |
+|---|---|---|---|
+| 1 | **Tuyển dụng, phỏng vấn** (recruiting) | resume (UK CV), cover letter, job posting, hiring manager, hear back | When would you be able to start? · I need to give two weeks' notice first. |
+| 2 | **Nhân sự, đào tạo** (hr-training) | human resources, performance review, raise (UK pay rise), sick leave, in-house | How many vacation days do we get? · Fifteen a year, plus public holidays. |
+| 3 | **Họp, trình bày** (meetings) | take the minutes, on mute, share your screen, action item, wrap up | I think you're on mute. · Sorry about that. Can you hear me now? |
+| 4 | **Tiếp thị, bán hàng** (marketing-sales) | market research, focus group, sales target, loyalty program, best-seller | Did you meet your sales target this month? · Almost. I was just two sales short. |
+| 5 | **Tài chính, ngân sách** (finance) | fiscal year, quarter, over budget, cash flow, overhead | Are we still within budget? · Not quite. We're about five percent over. |
+| 6 | **Hợp đồng, thương lượng** (contracts) | terms, fine print, counteroffer, meet someone halfway, upfront | Is the price negotiable? · Slightly, if you sign a two-year contract. |
+| 7 | **Sản xuất, nhà máy** (manufacturing) | assembly line, raw materials, quality control, downtime, protective gear | Why has the assembly line stopped? · One of the machines broke down. |
+| 8 | **Khách hàng, khiếu nại** (customer-service) | return policy, full refund, store credit, case number, faulty | Is the product still under warranty? · No, the warranty expired last month. |
+| 9 | **Sự kiện, hội nghị** (events) | trade show, booth (UK stand), keynote speaker, registration fee, hybrid | Can I attend the conference online? · Yes, it's a hybrid event this year. |
 
 ## Đã chốt
 
