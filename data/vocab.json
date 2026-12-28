@@ -31304,7 +31304,7 @@
     "example_en": "The task was difficult; nonetheless, we finished it.",
     "example_vi": "Nhiệm vụ khó; dù vậy, chúng tôi đã hoàn thành.",
     "explain_vi": "Mặc dù vậy, dù có điều vừa nói.",
-    "usage": "; nonetheless, …; = nevertheless; trang trọng hơn but",
+    "usage": "A; nonetheless, B; = nevertheless; trang trọng hơn but",
     "band": "6.0-6.5",
     "band_min": 6,
     "band_max": 6.5,
