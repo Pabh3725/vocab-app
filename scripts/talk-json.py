@@ -16,7 +16,7 @@ level = {s["id"]: s["level"] for s in sits}
 REGISTERS = {"", "thân mật", "trung tính", "lịch sự", "trang trọng"}
 # Mục riêng không được trùng chữ với mục đã duyệt trong kho (trùng thì dùng dòng ref để tiến độ chung),
 # trừ khi khác nghĩa: id mục riêng → nghĩa trong kho.
-SAME_TEXT_OK = {"t0040": "pour = rót", "t0132": "server = máy chủ", "t0159": "store = lưu trữ", "t0164": "bargain = mặc cả", "t0217": "transfer = chuyển khoản", "t0294": "lobby = vận động hành lang", "t0301": "monitor = theo dõi, giám sát", "t0370": "attachment = sự gắn bó", "t0384": "document = ghi chép lại (động từ)", "t0504": "quote = trích dẫn", "t0582": "terminal = giai đoạn cuối (bệnh)", "t0698": "resume = tiếp tục lại (động từ)", "t0704": "reference = tài liệu tham khảo; sự nhắc đến"}
+SAME_TEXT_OK = {"t0040": "pour = rót", "t0132": "server = máy chủ", "t0159": "store = lưu trữ", "t0164": "bargain = mặc cả", "t0217": "transfer = chuyển khoản", "t0294": "lobby = vận động hành lang", "t0301": "monitor = theo dõi, giám sát", "t0370": "attachment = sự gắn bó", "t0384": "document = ghi chép lại (động từ)", "t0504": "quote = trích dẫn", "t0582": "terminal = giai đoạn cuối (bệnh)", "t0698": "resume = tiếp tục lại (động từ)", "t0704": "reference = tài liệu tham khảo; sự nhắc đến", "t0842": "overhead = ở trên cao, trên đầu"}
 norm = lambda s: s.lower().replace("’", "'").strip(" .?!")
 kho = {norm(x["word"]): x["id"] for x in vocab.values() if x["approved"]} | {norm(x["phrase"]): x["id"] for x in phrases.values() if x["approved"]}
 
