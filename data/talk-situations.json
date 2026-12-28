@@ -690,5 +690,11 @@
     "level": "B1",
     "name": "Nhà cửa, bảo trì",
     "dialogues": []
+  },
+  {
+    "id": "recruiting",
+    "level": "B2",
+    "name": "Tuyển dụng, phỏng vấn",
+    "dialogues": []
   }
 ]
