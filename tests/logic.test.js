@@ -557,3 +557,11 @@ test("câu ví dụ: điền câu / chọn khung lấy câu 2, 3; chỉ có câu
   const fr = phrases.find((x) => x.text === "Neither ... nor ..."), f3 = L.normalizeItems([], [{ ...raw(fr), example2_en: "Neither Tom nor Anna came.", example2_vi: "Cả Tom và Anna đều không đến." }])[0];
   assert.deepEqual(L.pickExample(f3, "frame", rnd), { i: 1, hideVi: true });
 });
+
+test("gợi ý khi gõ cụm: chữ cái đầu mỗi từ và số chữ", () => {
+  assert.equal(L.maskHint("caught a cold"), "c_____ a c___");
+  assert.equal(L.maskHint("keep in touch"), "k___ i_ t____");
+  assert.equal(L.maskHint("one's own"), "o__'_ o__");
+  assert.equal(L.maskHint("well-being"), "w___-_____");
+  assert.equal(L.maskHint("not only ... but also"), "n__ o___ … b__ a___");
+});

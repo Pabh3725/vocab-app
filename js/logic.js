@@ -509,6 +509,8 @@ export const isCorrectTyped = (it, value) => sameText(it, value, it.text) || (!!
 export const isCorrectGap = (it, value, gap) => normalizeAnswer(value) === normalizeAnswer(gap.answer) || sameText(it, value, it.text);
 // Gõ cụm vào câu ví dụ: đúng dạng trong câu (took a photo; put … away) hoặc dạng gốc của cụm.
 export const blankAnswer = (cz) => cz.answer + (cz.answer2 ? " " + cz.answer2 : "");
+// Gợi ý khi gõ cụm: giữ chữ cái đầu mỗi từ, các chữ sau thành "_" để thấy số chữ (caught a cold → c_____ a c___).
+export const maskHint = (text) => text.split(/\s+/).filter(Boolean).map((w) => (DOTS.test(w) ? "…" : w.replace(/[\p{L}\p{N}]/gu, (ch, i) => (/[\p{L}\p{N}]/u.test(w.slice(0, i)) ? "_" : ch)))).join(" ");
 export const isCorrectBlank = (it, value, cz) => normalizeAnswer(value) === normalizeAnswer(blankAnswer(cz)) || sameText(it, value, it.text);
 
 // Gõ sai đúng một chữ (thiếu, thừa, sai hoặc đảo hai chữ cạnh nhau) ở đáp án từ 6 chữ trở lên: báo gõ lại, không chấm.
