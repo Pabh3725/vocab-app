@@ -951,12 +951,12 @@ const EX0 = { i: 0 }; // phòng câu hỏi thiếu câu ví dụ đã chọn
 const ExVi = ({ it, ex }) => !ex.hideVi && html`<p className="muted small" style=${{ marginTop: 6 }}>${L.exampleAt(it, ex).vi}</p>`;
 function Blank({ it, ex }) {
   const cz = L.cloze(it, ex.i);
-  // Collocation: bản dịch câu hay diễn đạt lại, gợi ý thêm nghĩa của cụm để biết đang hỏi cụm nào.
+  // Cụm từ: bản dịch câu hay diễn đạt lại, gợi ý thêm nghĩa của cụm để biết đang hỏi cụm nào.
   return html`<div><p className="sentence">${cz.before}<span className="blank"> </span>${cz.mid && html`${cz.mid}<span className="blank"> </span>`}${cz.after}</p><${ExVi} it=${it} ex=${ex} />
-    ${it.pos === "collocation" && html`<p className="small" style=${{ marginTop: 6 }}>Gợi ý: cụm có nghĩa “${it.vi}”</p>`}</div>`;
+    ${!L.isWord(it) && html`<p className="small" style=${{ marginTop: 6 }}>Gợi ý: cụm có nghĩa “${it.vi}”</p>`}</div>`;
 }
 function FrameBlank({ it, ex }) {
-  return html`<div><p className="sentence">${L.frameCloze(it, ex.i).map((x, i) => (x.gap ? html`<span key=${i} className="blank"> </span>` : x.text))}</p><${ExVi} it=${it} ex=${ex} /></div>`;
+  return html`<div><p className="sentence">${L.frameCloze(it, ex.i).map((x, i) => (x.gap ? html`<span key=${i} className="blank"> </span>` : x.text))}</p><${ExVi} it=${it} ex=${ex} /><p className="small" style=${{ marginTop: 6 }}>Gợi ý: khung có nghĩa “${it.vi}”</p></div>`;
 }
 function MCQ({ q, it, cat, locked, answered, onKnow, onAnswer, onNoListen }) {
   const [picked, setPicked] = useState(null);
